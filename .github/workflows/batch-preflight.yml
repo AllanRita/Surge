@@ -7,6 +7,7 @@ on:
       - '.github/scripts/sync_blackmatrix7.py'
       - '.github/scripts/test_sync_blackmatrix7.py'
       - '.github/scripts/check_personal_subscriptions.py'
+      - '.github/scripts/test_check_personal_subscriptions.py'
       - 'Rule/Personal/**'
       - '.github/workflows/batch-preflight.yml'
       - '.github/explicit-rule-exclusions.json'
@@ -58,10 +59,13 @@ jobs:
           PY
 
       - name: Run V2.1 domain retention regression tests
-        run: python -m unittest discover -s .github/scripts -p test_sync_blackmatrix7.py -v
+        run: python -m unittest discover -s .github/scripts -p 'test_sync_blackmatrix7.py' -v
+
+      - name: Run V2.2 subscription diagnostic tests
+        run: python -m unittest discover -s .github/scripts -p 'test_check_personal_subscriptions.py' -v
 
       - name: Check personal subscription URLs (read-only)
-        run: python .github/scripts/check_personal_subscriptions.py
+        run: python .github/scripts/check_personal_subscriptions.py --report "$RUNNER_TEMP/personal-subscription-report.json"
 
       - name: Download OpenPhish intelligence
         id: feed
@@ -119,6 +123,14 @@ jobs:
           print("## Surge single-source sync")
           for name in ("checkout", "python", "preflight", "feed", "publish"):
               print(f"- {name}: {steps.get(name, {}).get('outcome', 'skipped')}")
+
+          personal = Path(os.environ["RUNNER_TEMP"]) / "personal-subscription-report.json"
+          if personal.is_file():
+              report = json.loads(personal.read_text(encoding="utf-8"))
+              print(f"- Personal subscriptions: {report['passed']}/{report['checked']} passed")
+              for item in report["results"]:
+                  if item["status"] != "ok":
+                      print(f"  - {item['path']}: {item['category']} (HTTP {item.get('http_status', 'n/a')})")
 
           run = os.environ["GITHUB_RUN_ID"]
           attempt = os.environ["GITHUB_RUN_ATTEMPT"]
