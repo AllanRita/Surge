@@ -1,5 +1,36 @@
 # Surge Project State
 
+## Authoritative V2.4 completion target (2026-11-30)
+
+This section supersedes all older workflow versions, batch instructions, source policies, and status claims below. Older sections are retained only as historical audit material; do not execute their obsolete instructions.
+
+### User-approved operating contract
+- Continue the single-source blackmatrix7/ios_rule_script Surge-rule maintenance only. No new authors and no icon-library work.
+- Existing OpenPhish coverage is sufficient. Do not add feeds, fetch/troubleshoot URLhaus, or request credentials. Only exact `DOMAIN,hostname` matches are eligible for automatic removal; never delete broad suffixes, shared-provider domains, or unrelated business domains based on a feed match.
+- Preserve `Rule/Personal`, the user's main Surge configuration, rule order, policy groups, and all unrelated repository paths. Personal subscriptions are read-only diagnostics only.
+- Preserve exact deletion tombstones. Never infer deleted content or restore tombstoned content without an explicit user restoration request.
+- Keep the current scheduled cadence unchanged: daily at 03:17 UTC, plus manual dispatch and selected push triggers. Do not change frequency without user instruction.
+- Do not claim completion based on a green workflow alone. Verify the run, published report, manifest hashes, and changed-file scope.
+
+### V2.1–V2.4 implementation
+- V2.1: upstream drop threshold guard, last-known-good file retention, exact-domain removal review, and regression tests. New integration tests now pre-load every missing file backup before sync writes; a missing/empty backup fails closed.
+- V2.2: read-only personal subscription checks for HTTP status, network/DNS/timeout, content SHA-256 equality, and rule format. Transient network errors and HTTP 429/5xx retry up to three attempts; permanent 403/404 do not retry.
+- V2.3: publication retries concurrent main-branch updates up to three attempts; workflow concurrency is serialized. All validation gates run before publishing, so a failed gate does not publish rule changes. GitHub Actions rerun is the recovery path; no automatic unbounded retry loop.
+- V2.4: fail-closed final acceptance gate checks validation errors, OpenPhish availability, personal-rule integrity flag, upstream manifest file existence/size/SHA-256, retained backup existence, and changed-file scope. The gate is only accepted after a real Actions run passes end-to-end.
+
+### Latest verified facts before V2.4 final run
+- Last fully verified successful maintenance run: #76 (46286378156). V2.1 tests, V2.2 diagnostic tests, personal URL checks, OpenPhish download, and publication all passed.
+- Runs #74 and #75 failed due to a syntax error in the newly added subscription diagnostic tests; this was fixed in the subsequent commit and #76 passed.
+- V2.4 final acceptance code and tests are now being integrated. Do not mark V2.4 complete until a post-integration Actions run succeeds and the resulting report and changed-file scope are independently checked.
+- Current rule library baseline from the last published report: 861 rule files, 690 rule folders, zero validation errors; `Rule/Personal` unchanged. These counts are historical until refreshed by the next successful report.
+
+### Mandatory next action on resume
+1. Inspect the newest `batch-preflight.yml` Actions run.
+2. If failed, read the job log, fix the exact defect, and rerun; do not publish if any validation gate fails.
+3. If passed, inspect the published `Rule/Upstream/SECURITY-SYNC-REPORT.json`, confirm all manifest hashes and the V2.4 summary, and verify no changes outside `.github/`, `Rule/Upstream/`, and this state file.
+4. Only then mark V2.4 accepted and continue routine maintenance under this contract.
+
+
 ## Current authoritative V2.0 handoff (2026-11-29 15:58 UTC)
 
 This summary supersedes conflicting historical instructions below. Historical sections are retained for audit only.
