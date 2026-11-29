@@ -6,6 +6,8 @@ on:
     paths:
       - '.github/scripts/sync_blackmatrix7.py'
       - '.github/scripts/test_sync_blackmatrix7.py'
+      - '.github/scripts/check_personal_subscriptions.py'
+      - 'Rule/Personal/**'
       - '.github/workflows/batch-preflight.yml'
       - '.github/explicit-rule-exclusions.json'
       - 'Rule/Upstream/README.md'
@@ -58,7 +60,7 @@ jobs:
       - name: Run V2.1 domain retention regression tests
         run: python -m unittest discover -s .github/scripts -p test_sync_blackmatrix7.py -v
 
-      - name: Download OpenPhish intelligence
+      - name: Check personal subscription URLs (read-only)\n        run: python .github/scripts/check_personal_subscriptions.py\n\n      - name: Download OpenPhish intelligence
         id: feed
         shell: bash
         run: |
