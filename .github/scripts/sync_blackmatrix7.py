@@ -53,6 +53,21 @@ def retained_file_bytes(path):
         raise ValueError(f"Last-known-good rule file is empty: {path}")
     return data
 
+def load_retained_upstream_files(root, missing_paths):
+    """Load every missing upstream file from the local last-known-good snapshot.
+
+    All backups are validated before the caller writes any synchronized content.
+    This makes a missing directory/file or corrupt backup fail closed.
+    """
+    root = Path(root)
+    retained = {}
+    for rel in sorted(missing_paths):
+        rel = Path(rel)
+        if rel.is_absolute() or ".." in rel.parts:
+            raise ValueError(f"Unsafe retained relative path: {rel}")
+        retained[rel] = retained_file_bytes(root / rel)
+    return retained
+
 def review_domains(old, current, blocked, path, reviews):
     """Compare only within one subscription path and matching rule options."""
     if old == current:
@@ -163,6 +178,7 @@ def main():
             if old_cache.is_symlink(): raise SystemExit("Unsafe SourceMetadata symlink")
             shutil.rmtree(old_cache)
         retained_paths = sorted(missing_upstream_paths(baseline, incoming))
+        retained_backups = load_retained_upstream_files(ROOT, retained_paths)
         reviews = []
         for p in ROOT.rglob("*.list"):
             rel = p.relative_to(ROOT)
@@ -192,7 +208,7 @@ def main():
                 if not data.strip():
                     raise SystemExit(f"Empty upstream rule file: {rel}")
             else:
-                data = retained_file_bytes(dst)
+                data = retained_backups[rel]
             bom, lines = rule_lines(data)
             blocked=excluded_lines.get(str(dst),set())
             kept=[line for line in lines if line.strip() not in blocked]
