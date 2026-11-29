@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - '.github/scripts/sync_blackmatrix7.py'
+      - '.github/scripts/test_sync_blackmatrix7.py'
       - '.github/workflows/batch-preflight.yml'
       - '.github/explicit-rule-exclusions.json'
       - 'Rule/Upstream/README.md'
@@ -53,6 +54,9 @@ jobs:
               assert item["rule"].strip()
           print("deletion manifest schema valid")
           PY
+
+      - name: Run V2.1 domain retention regression tests
+        run: python -m unittest discover -s .github/scripts -p test_sync_blackmatrix7.py -v
 
       - name: Download OpenPhish intelligence
         id: feed
