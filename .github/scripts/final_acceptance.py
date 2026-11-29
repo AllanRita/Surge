@@ -31,7 +31,7 @@ def validate_report(report):
     else:
         for item in manifest:
             path = Path(item.get("path", ""))
-            if path.is_absolute() or ".." in path.parts or not path.parts or path.parts[0] != "Rule/Upstream":
+            if path.is_absolute() or ".." in path.parts or not path.parts or path.parts[:2] != ("Rule", "Upstream"):
                 errors.append(f"manifest path escapes Rule/Upstream: {path}")
                 continue
             if path.is_symlink() or not path.is_file():
