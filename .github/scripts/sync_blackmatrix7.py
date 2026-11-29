@@ -29,6 +29,20 @@ def rule_lines(data):
     bom = b"\xef\xbb\xbf" if data.startswith(b"\xef\xbb\xbf") else b""
     return bom, data[len(bom):].decode("utf-8").splitlines(keepends=True)
 
+def guard_source_drop(baseline, incoming, minimum_ratio=0.75):
+    """Fail closed when the upstream snapshot suddenly loses too much coverage."""
+    if baseline and len(incoming) < len(baseline) * minimum_ratio:
+        missing = sorted(str(path) for path in baseline - incoming)
+        raise ValueError(
+            f"Upstream count dropped below {minimum_ratio:.0%} "
+            f"({len(baseline)} -> {len(incoming)}). Missing paths: "
+            + ", ".join(missing)
+        )
+
+def missing_upstream_paths(baseline, incoming):
+    """Return previously tracked paths absent from this upstream snapshot."""
+    return set(baseline) - set(incoming)
+
 def review_domains(old, current, blocked, path, reviews):
     """Compare only within one subscription path and matching rule options."""
     if old == current:
@@ -137,7 +151,7 @@ def main():
         if old_cache.exists():
             if old_cache.is_symlink(): raise SystemExit("Unsafe SourceMetadata symlink")
             shutil.rmtree(old_cache)
-        retained_paths = []
+        retained_paths = sorted(missing_upstream_paths(baseline, incoming))
         reviews = []
         for p in ROOT.rglob("*.list"):
             rel = p.relative_to(ROOT)
@@ -146,7 +160,8 @@ def main():
             if rel.parts[0].casefold() in excluded:
                 p.unlink()
             elif rel not in incoming:
-                retained_paths.append(rel)
+                # Keep last-known-good file; it is not replaced by an absent upstream path.
+                pass
         for p in list(ROOT.rglob("README.md")):
             if p.parent != ROOT and p.is_file() and not p.is_symlink(): p.unlink()
         for folder in sorted((p for p in ROOT.rglob("*") if p.is_dir()),key=lambda x:len(x.parts),reverse=True):
