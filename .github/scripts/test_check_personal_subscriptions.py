@@ -4,7 +4,7 @@ from pathlib import Path
 from urllib.error import HTTPError
 from unittest.mock import patch
 
-from check_personal_subscriptions import classify_http_status, validate_rule_text, check_file
+from check_personal_subscriptions import classify_http_status, validate_rule_text, check_file, fetch_with_retry
 
 class FakeResponse:
     def __init__(self, data, status=200):
@@ -51,6 +51,29 @@ class SubscriptionDiagnosticTests(unittest.TestCase):
                     result = check_file(path, fetcher=denied)
         self.assertEqual(result["category"], "access_denied")
         self.assertEqual(result["http_status"], 403)
+
+
+    def test_transient_503_retries_then_succeeds(self):
+        calls = []
+        sleeps = []
+        def flaky(*args, **kwargs):
+            calls.append(1)
+            if len(calls) == 1:
+                raise HTTPError("https://example.invalid", 503, "Unavailable", {}, None)
+            return FakeResponse(b"ok")
+        with fetch_with_retry(None, fetcher=flaky, sleeper=sleeps.append) as response:
+            self.assertEqual(response.read(), b"ok")
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(sleeps, [1])
+
+    def test_404_is_not_retried(self):
+        calls = []
+        def missing(*args, **kwargs):
+            calls.append(1)
+            raise HTTPError("https://example.invalid", 404, "Not Found", {}, None)
+        with self.assertRaises(HTTPError):
+            fetch_with_retry(None, fetcher=missing, sleeper=lambda _: None)
+        self.assertEqual(len(calls), 1)
 
 if __name__ == "__main__":
     unittest.main()
