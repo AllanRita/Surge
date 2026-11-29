@@ -8,6 +8,8 @@ on:
       - '.github/scripts/test_sync_blackmatrix7.py'
       - '.github/scripts/check_personal_subscriptions.py'
       - '.github/scripts/test_check_personal_subscriptions.py'
+      - '.github/scripts/final_acceptance.py'
+      - '.github/scripts/test_final_acceptance.py'
       - 'Rule/Personal/**'
       - '.github/workflows/batch-preflight.yml'
       - '.github/explicit-rule-exclusions.json'
@@ -44,7 +46,7 @@ jobs:
       - name: Compile-check sync script and validate deletion manifest
         id: preflight
         run: |
-          python -m py_compile .github/scripts/sync_blackmatrix7.py
+          python -m py_compile .github/scripts/sync_blackmatrix7.py .github/scripts/check_personal_subscriptions.py .github/scripts/final_acceptance.py
           python - <<'PY'
           import json
           from pathlib import Path
@@ -63,6 +65,9 @@ jobs:
 
       - name: Run V2.2 subscription diagnostic tests
         run: python -m unittest discover -s .github/scripts -p 'test_check_personal_subscriptions.py' -v
+
+      - name: Run V2.4 final acceptance gate tests
+        run: python -m unittest discover -s .github/scripts -p 'test_final_acceptance.py' -v
 
       - name: Check personal subscription URLs (read-only)
         run: python .github/scripts/check_personal_subscriptions.py --report "$RUNNER_TEMP/personal-subscription-report.json"
@@ -108,6 +113,10 @@ jobs:
           echo "Could not publish after three retries."
           exit 1
 
+      - name: Run V2.4 final acceptance gate
+        id: final_acceptance
+        run: python .github/scripts/final_acceptance.py --report "$RUNNER_TEMP/surge-report-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT.json"
+
       - name: Summarize security coverage and validation
         if: always()
         shell: bash
@@ -121,7 +130,7 @@ jobs:
 
           steps = json.loads(os.environ["STEP_OUTCOMES"])
           print("## Surge single-source sync")
-          for name in ("checkout", "python", "preflight", "feed", "publish"):
+          for name in ("checkout", "python", "preflight", "feed", "publish", "final_acceptance"):
               print(f"- {name}: {steps.get(name, {}).get('outcome', 'skipped')}")
 
           personal = Path(os.environ["RUNNER_TEMP"]) / "personal-subscription-report.json"
