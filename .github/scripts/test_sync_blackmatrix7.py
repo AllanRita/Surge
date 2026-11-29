@@ -2,7 +2,7 @@
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from sync_blackmatrix7 import review_domains, guard_source_drop, missing_upstream_paths, retained_file_bytes
+from sync_blackmatrix7 import review_domains, guard_source_drop, missing_upstream_paths, retained_file_bytes, load_retained_upstream_files
 
 class ReviewTests(unittest.TestCase):
     def review(self, old, new, blocked=()):
@@ -75,6 +75,31 @@ class UpstreamRetentionTests(unittest.TestCase):
             empty.write_bytes(b"")
             with self.assertRaises(ValueError):
                 retained_file_bytes(empty)
+
+
+    def test_simulated_entire_directory_deletion_loads_all_backups(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "DeletedApp").mkdir()
+            first = b"DOMAIN,one.example\\n"
+            second = b"DOMAIN,two.example\\n"
+            (root / "DeletedApp" / "One.list").write_bytes(first)
+            (root / "DeletedApp" / "Two.list").write_bytes(second)
+            retained = load_retained_upstream_files(
+                root, {Path("DeletedApp/One.list"), Path("DeletedApp/Two.list")}
+            )
+            self.assertEqual(retained[Path("DeletedApp/One.list")], first)
+            self.assertEqual(retained[Path("DeletedApp/Two.list")], second)
+
+    def test_directory_deletion_with_one_missing_backup_fails_closed(self):
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "DeletedApp").mkdir()
+            (root / "DeletedApp" / "One.list").write_bytes(b"DOMAIN,one.example\\n")
+            with self.assertRaises(FileNotFoundError):
+                load_retained_upstream_files(
+                    root, {Path("DeletedApp/One.list"), Path("DeletedApp/Two.list")}
+                )
 
 if __name__ == "__main__":
     unittest.main()
