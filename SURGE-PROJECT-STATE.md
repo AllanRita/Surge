@@ -18,6 +18,13 @@ This section supersedes all older workflow versions, batch instructions, source 
 - V2.3: publication retries concurrent main-branch updates up to three attempts; workflow concurrency is serialized. All validation gates run before publishing, so a failed gate does not publish rule changes. GitHub Actions rerun is the recovery path; no automatic unbounded retry loop.
 - V2.4: fail-closed final acceptance gate checks validation errors, OpenPhish availability, personal-rule integrity flag, upstream manifest file existence/size/SHA-256, retained backup existence, and changed-file scope. The gate is only accepted after a real Actions run passes end-to-end.
 
+### V2.4 final acceptance — verified 2026-11-30
+- GitHub Actions run #83 / ID 46287161230 completed successfully. Every job step passed, including V2.1 retention regression tests, V2.2 subscription diagnostics, read-only personal subscription checks, OpenPhish fetch, publish, and the V2.4 final acceptance gate.
+- Published report generated 2026-11-29T17:01:07Z: 861 upstream rule files, 690 folders, 0 validation errors, 277 OpenPhish hosts, 0 exact matches, 0 removals, 0 retained missing files, 861 manifest entries, and Rule/Personal unchanged.
+- The final gate verified the manifest paths, file existence, byte counts and SHA-256 values; checked retained-file availability; and checked the latest commit's changed-file scope. The sync commit changed only Rule/Upstream/SECURITY-SYNC-REPORT.json.
+- Publication contention was encountered in earlier attempts. The workflow now uses six bounded exponential-backoff retries without force-push; run #83 completed the publish and final gate successfully.
+- V2.4 is accepted for this implementation baseline. Continue routine maintenance and regression checks; do not invent V2.5 work unless the user requests it.
+
 ### Latest verified facts before V2.4 final run
 - Last fully verified successful maintenance run: #76 (46286378156). V2.1 tests, V2.2 diagnostic tests, personal URL checks, OpenPhish download, and publication all passed.
 - Runs #74 and #75 failed due to a syntax error in the newly added subscription diagnostic tests; this was fixed in the subsequent commit and #76 passed.
@@ -43,7 +50,7 @@ This summary supersedes conflicting historical instructions below. Historical se
 - Next: verify actual sync implementation and regression coverage for upstream missing-file retention, domain-removal review, persistent deletion records and publication scope; fix verified defects only. Then verify subscription availability and report actionable failures. Historical user-deleted line manifest remains empty; never infer missing records.
 
 
-Last updated: 2026-11-27 15:02 UTC
+Last updated: 2026-11-30 17:01 UTC
 Repository: `AllanRita/Surge`
 Default branch: `main`
 
