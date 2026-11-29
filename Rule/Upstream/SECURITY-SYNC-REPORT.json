@@ -1,8 +1,10 @@
 {
-  "generated_utc": "2026-11-29T02:13:13.015051+00:00",
+  "generated_utc": "2026-11-29T02:19:53.369349+00:00",
   "source": "blackmatrix7/ios_rule_script",
   "source_branch": "master",
   "source_commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
+  "retained_missing_files": [],
+  "upstream_domain_review": [],
   "upstream_rule_files": 861,
   "upstream_file_manifest": [
     {
