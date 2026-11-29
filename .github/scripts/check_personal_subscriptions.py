@@ -1,9 +1,11 @@
-"""Read-only availability and byte-integrity checks for personal Surge rule URLs."""
+"""Read-only availability, content-integrity and rule-format diagnostics."""
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.error import URLError, HTTPError
+import argparse
 import hashlib
-import sys
+import json
+import socket
 
 BASE = "https://raw.githubusercontent.com/AllanRita/Surge/main/Rule/Personal/"
 ROOT = Path("Rule/Personal")
@@ -11,47 +13,94 @@ ALLOWED = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
            "IP-CIDR", "IP-CIDR6", "GEOIP", "USER-AGENT", "PROCESS-NAME",
            "URL-REGEX", "DEST-PORT", "SRC-PORT", "RULE-SET", "DOMAIN-SET"}
 
+def classify_http_status(status):
+    if status == 200:
+        return "ok"
+    if status == 403:
+        return "access_denied"
+    if status == 404:
+        return "not_found"
+    if status == 429:
+        return "rate_limited"
+    if status >= 500:
+        return "upstream_server_error"
+    return "unexpected_http_status"
+
+def validate_rule_text(data):
+    try:
+        lines = data.decode("utf-8-sig").splitlines()
+    except UnicodeDecodeError:
+        return [{"category": "invalid_encoding", "line": None}]
+    errors = []
+    for number, line in enumerate(lines, 1):
+        value = line.strip()
+        if not value or value.startswith(("#", ";", "//")):
+            continue
+        kind = value.split(",", 1)[0].strip().upper()
+        if "," in value and kind not in ALLOWED:
+            errors.append({"category": "unsupported_rule_type", "line": number, "rule_type": kind})
+    return errors
+
+def check_file(path, fetcher=urlopen):
+    result = {"path": str(path), "url": BASE + path.relative_to(ROOT).as_posix(), "status": "failed"}
+    if path.is_symlink():
+        result["category"] = "unsafe_symlink"
+        return result
+    local = path.read_bytes()
+    if not local.strip():
+        result["category"] = "empty_local_file"
+        return result
+    request = Request(result["url"], headers={"User-Agent": "Surge-Personal-Subscription-Check/1.0"})
+    try:
+        with fetcher(request, timeout=20) as response:
+            status = response.status
+            remote = response.read()
+    except HTTPError as exc:
+        result.update(category=classify_http_status(exc.code), http_status=exc.code)
+        return result
+    except (TimeoutError, socket.timeout):
+        result["category"] = "timeout"
+        return result
+    except URLError as exc:
+        reason = exc.reason
+        result["category"] = "dns_or_connection_error" if isinstance(reason, (socket.gaierror, ConnectionError)) else "network_error"
+        return result
+    result["http_status"] = status
+    result["category"] = classify_http_status(status)
+    if status != 200:
+        return result
+    result["remote_sha256"] = hashlib.sha256(remote).hexdigest()
+    result["local_sha256"] = hashlib.sha256(local).hexdigest()
+    if remote != local:
+        result["category"] = "content_mismatch"
+        return result
+    format_errors = validate_rule_text(remote)
+    if format_errors:
+        result["category"] = "invalid_rule_format"
+        result["format_errors"] = format_errors
+        return result
+    result.update(status="ok", category="verified")
+    return result
+
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--report", help="Write machine-readable JSON diagnostic report")
+    args = parser.parse_args()
     if ROOT.is_symlink() or not ROOT.is_dir():
         raise SystemExit("Rule/Personal missing or unsafe")
     files = sorted(ROOT.rglob("*.list"))
     if not files:
         raise SystemExit("No personal .list subscriptions found")
-    failures = []
-    for path in files:
-        if path.is_symlink():
-            failures.append(f"{path}: symlink")
-            continue
-        local = path.read_bytes()
-        if not local.strip():
-            failures.append(f"{path}: empty local file")
-            continue
-        try:
-            req = Request(BASE + path.relative_to(ROOT).as_posix(),
-                          headers={"User-Agent": "Surge-Personal-Subscription-Check/1.0"})
-            with urlopen(req, timeout=20) as response:
-                remote = response.read()
-                status = response.status
-            if status != 200:
-                failures.append(f"{path}: HTTP {status}")
-                continue
-            if remote != local:
-                failures.append(f"{path}: raw URL content differs from main checkout")
-                continue
-            for number, line in enumerate(remote.decode("utf-8-sig").splitlines(), 1):
-                value = line.strip()
-                if not value or value.startswith(("#", ";", "//")):
-                    continue
-                kind = value.split(",", 1)[0].strip().upper()
-                if "," in value and kind not in ALLOWED:
-                    failures.append(f"{path}:{number}: unsupported rule type {kind}")
-            print(f"OK {path} sha256={hashlib.sha256(remote).hexdigest()}")
-        except (HTTPError, URLError, TimeoutError, UnicodeDecodeError) as exc:
-            failures.append(f"{path}: {type(exc).__name__}: {exc}")
-    if failures:
-        print("\\n".join(failures), file=sys.stderr)
+    results = [check_file(path) for path in files]
+    report = {"checked": len(results), "passed": sum(x["status"] == "ok" for x in results),
+              "failed": sum(x["status"] != "ok" for x in results), "results": results}
+    if args.report:
+        Path(args.report).write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    for item in results:
+        print(f"{item['status'].upper()} {item['path']}: {item['category']}")
+    print(f"Verified {report['passed']}/{report['checked']} personal subscription URL(s); read-only.")
+    if report["failed"]:
         raise SystemExit(1)
-    print(f"Verified {len(files)} personal subscription URL(s); no files modified.")
 
 if __name__ == "__main__":
     main()
