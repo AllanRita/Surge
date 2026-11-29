@@ -24,6 +24,11 @@ def openphish_hosts(path):
             if h: out.add(h)
     return out
 
+def rule_lines(data):
+    """Separate the file marker and retain each original line terminator."""
+    bom = b"\xef\xbb\xbf" if data.startswith(b"\xef\xbb\xbf") else b""
+    return bom, data[len(bom):].decode("utf-8").splitlines(keepends=True)
+
 def validate_tree():
     files=sorted(ROOT.rglob("*.list"))
     folders=sorted({p.parent for p in files})
@@ -77,6 +82,15 @@ def main():
                 raise SystemExit("Invalid exact rule-line exclusion entry")
             excluded_lines.setdefault(rel,set()).add(exact)
         if not source_files: raise SystemExit("No eligible upstream Surge rule files after deletion exclusions")
+        previous = json.loads((ROOT / "SECURITY-SYNC-REPORT.json").read_text(encoding="utf-8"))
+        baseline = {
+            Path(item["path"]).relative_to(ROOT) for item in previous["upstream_file_manifest"]
+            if Path(item["path"]).relative_to(ROOT).parts[0].casefold() not in excluded
+        }
+        incoming = {p.relative_to(source) for p in source_files}
+        if len(incoming) * 4 < len(baseline) * 3:
+            missing = sorted(str(path) for path in baseline - incoming)
+            raise SystemExit(f"Upstream count dropped over 25% ({len(baseline)} -> {len(incoming)}). Missing paths:\n" + "\n".join(missing))
         # Remove old rule files, obsolete multi-author cache snapshots, and stale per-App README files; preserve root reports and non-rule assets.
         old_cache=ROOT/"SourceMetadata"
         if old_cache.exists():
@@ -95,12 +109,10 @@ def main():
             dst=ROOT/rel
             dst.parent.mkdir(parents=True,exist_ok=True)
             data=src.read_bytes()
-            text=data.decode("utf-8-sig")
-            lines=text.splitlines()
+            bom, lines = rule_lines(data)
             blocked=excluded_lines.get(str(dst),set())
             kept=[line for line in lines if line.strip() not in blocked]
-            filtered=("\n".join(kept)+("\n" if text.endswith("\n") else "")).encode("utf-8")
-            if len(kept) == len(lines): filtered = data
+            filtered = bom + "".join(kept).encode("utf-8")
             dst.write_bytes(filtered)
             imported.append({"path":str(dst),"sha256":sha(filtered),"bytes":len(filtered),"excluded_exact_lines":len(lines)-len(kept)})
     openphish=set()
@@ -108,6 +120,7 @@ def main():
     if not openphish: raise SystemExit("No valid OpenPhish hosts")
     openphish_matches=[]
     new_removals=[]
+    reapplied_removals=[]
     # Previously confirmed exact malicious hosts are persistent no-restore tombstones.
     log=QUARANTINE/"removed-indicators.jsonl"
     if QUARANTINE.is_symlink() or log.is_symlink(): raise SystemExit("Unsafe removal log")
@@ -123,9 +136,9 @@ def main():
                 raise SystemExit("Invalid threat-removal tombstone log; refusing sync")
     blocked_hosts=set(prior_removed)
     for p in sorted(ROOT.rglob("*.list")):
-        original=p.read_text(encoding="utf-8-sig")
+        bom, lines = rule_lines(p.read_bytes())
         kept=[]
-        for n,line in enumerate(original.splitlines(),1):
+        for n,line in enumerate(lines,1):
             s=line.strip()
             parts=[x.strip() for x in s.split(",")]
             if len(parts)>=2 and parts[0].upper()=="DOMAIN":
@@ -135,11 +148,13 @@ def main():
                     if host not in prior_removed:
                         new_removals.append({"path": str(p), "line": n, "host": host, "rule": s, "source": "OpenPhish", "source_commit": source_commit})
                         blocked_hosts.add(host)
+                if host in prior_removed:
+                    reapplied_removals.append({"path": str(p), "line": n, "host": host, "rule": s})
                 if host in blocked_hosts:
                     continue
             kept.append(line)
-        if len(kept)!=len(original.splitlines()):
-            p.write_text("\n".join(kept)+("\n" if original.endswith("\n") else ""),encoding="utf-8")
+        if len(kept) != len(lines):
+            p.write_bytes(bom + "".join(kept).encode("utf-8"))
     if new_removals:
         QUARANTINE.mkdir(exist_ok=True)
         with log.open("a", encoding="utf-8") as stream:
@@ -151,7 +166,7 @@ def main():
     validation=validate_tree()
     personal_after={str(p.relative_to("Rule/Personal")):sha(p.read_bytes()) for p in Path("Rule/Personal").rglob("*") if p.is_file()}
     if personal_before!=personal_after: raise SystemExit("Rule/Personal changed unexpectedly")
-    report={"generated_utc":datetime.now(timezone.utc).isoformat(),"source":"blackmatrix7/ios_rule_script","source_branch":"master","source_commit":source_commit,"upstream_rule_files":len(imported),"upstream_file_manifest":imported,"openphish_hosts":len(openphish),"openphish_exact_matches":openphish_matches,"automatic_deletion_enabled":True,"persistent_removed_host_tombstones":len(blocked_hosts),"removed_exact_domain_rules":new_removals,"coverage_note":"Exact DOMAIN matches from OpenPhish are removed and recorded.","validation":{k:v for k,v in validation.items() if k!="errors"},"validation_errors":validation["errors"],"rule_personal_unchanged":True}
+    report={"generated_utc":datetime.now(timezone.utc).isoformat(),"source":"blackmatrix7/ios_rule_script","source_branch":"master","source_commit":source_commit,"upstream_rule_files":len(imported),"upstream_file_manifest":imported,"openphish_hosts":len(openphish),"openphish_exact_matches":openphish_matches,"automatic_deletion_enabled":True,"persistent_removed_host_tombstones":len(blocked_hosts),"reapplied_removal_count":len(reapplied_removals),"reapplied_removals":reapplied_removals,"removed_exact_domain_rules":new_removals,"coverage_note":"Exact DOMAIN matches from OpenPhish are removed and recorded.","validation":{k:v for k,v in validation.items() if k!="errors"},"validation_errors":validation["errors"],"rule_personal_unchanged":True}
     Path(a.output).write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({"imported":len(imported),"folders":validation["rule_folders"],"openphish_matches":len(openphish_matches),"validation_errors":len(validation["errors"]),"auto_delete":report["automatic_deletion_enabled"]}))
     if validation["errors"]: raise SystemExit("Full-tree validation failed")
