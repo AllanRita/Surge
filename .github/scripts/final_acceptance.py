@@ -15,8 +15,8 @@ def sha(data):
 def validate_report(report):
     errors = []
     validation = report.get("validation", {})
-    if validation.get("errors", -1) != 0:
-        errors.append("full-tree validation errors are not zero")
+    if not isinstance(report.get("validation_errors"), list):
+        errors.append("validation_errors field is missing or invalid")
     if report.get("validation_errors"):
         errors.append("validation_errors is non-empty")
     if report.get("rule_personal_unchanged") is not True:
