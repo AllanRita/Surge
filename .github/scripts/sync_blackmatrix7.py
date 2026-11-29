@@ -143,9 +143,10 @@ def main():
             if Path(item["path"]).relative_to(ROOT).parts[0].casefold() not in excluded
         }
         incoming = {p.relative_to(source) for p in source_files}
-        if len(incoming) * 4 < len(baseline) * 3:
-            missing = sorted(str(path) for path in baseline - incoming)
-            raise SystemExit(f"Upstream count dropped over 25% ({len(baseline)} -> {len(incoming)}). Missing paths:\n" + "\n".join(missing))
+        try:
+            guard_source_drop(baseline, incoming)
+        except ValueError as exc:
+            raise SystemExit(str(exc))
         # Remove old rule files, obsolete multi-author cache snapshots, and stale per-App README files; preserve root reports and non-rule assets.
         old_cache=ROOT/"SourceMetadata"
         if old_cache.exists():
