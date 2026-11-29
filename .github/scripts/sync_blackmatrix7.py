@@ -29,6 +29,47 @@ def rule_lines(data):
     bom = b"\xef\xbb\xbf" if data.startswith(b"\xef\xbb\xbf") else b""
     return bom, data[len(bom):].decode("utf-8").splitlines(keepends=True)
 
+def review_domains(old, current, blocked, path, reviews):
+    """Compare only within one subscription path and matching rule options."""
+    if old == current:
+        return current
+    kinds = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
+             "DOMAIN-REGEX", "HOST", "HOST-SUFFIX", "HOST-KEYWORD", "DOMAIN-SET"}
+    _, old_lines = rule_lines(old)
+    _, new_lines = rule_lines(current)
+    present = {line.strip() for line in new_lines}
+    suffixes = set()
+    for line in present:
+        fields = [part.strip() for part in line.split(",")]
+        if len(fields) >= 2 and fields[0].upper() == "DOMAIN-SUFFIX":
+            suffixes.add((fields[1].lower(), tuple(fields[2:])))
+    retained = []
+    for line in old_lines:
+        rule = line.strip()
+        if not rule or rule.startswith(("#", ";", "//")) or rule in present or rule in blocked:
+            continue
+        fields = [part.strip() for part in rule.split(",")]
+        kind = fields[0].upper()
+        if len(fields) > 1 and kind not in kinds:
+            continue
+        covered = False
+        if kind in {"DOMAIN", "DOMAIN-SUFFIX"} and len(fields) >= 2:
+            labels = fields[1].lower().split(".")
+            covered = any((".".join(labels[i:]), tuple(fields[2:])) in suffixes
+                          for i in range(len(labels)))
+        reviews.append({"path": str(path), "rule": rule,
+                        "decision": "covered_by_current_suffix" if covered else "retain_for_security_scan"})
+        if not covered:
+            retained.append(line)
+        present.add(rule)
+    if retained:
+        if current and not current.endswith((b"\r", b"\n")):
+            current += b"\n"
+        current += "\n".join(line.rstrip("\r\n") for line in retained).encode("utf-8")
+        if retained[-1].endswith(("\n", "\r")):
+            current += b"\n"
+    return current
+
 def validate_tree():
     files=sorted(ROOT.rglob("*.list"))
     folders=sorted({p.parent for p in files})
@@ -96,23 +137,42 @@ def main():
         if old_cache.exists():
             if old_cache.is_symlink(): raise SystemExit("Unsafe SourceMetadata symlink")
             shutil.rmtree(old_cache)
+        retained_paths = []
+        reviews = []
         for p in ROOT.rglob("*.list"):
-            if p.is_file() and not p.is_symlink(): p.unlink()
+            rel = p.relative_to(ROOT)
+            if p.is_symlink():
+                raise SystemExit(f"Unsafe local rule symlink: {p}")
+            if rel.parts[0].casefold() in excluded:
+                p.unlink()
+            elif rel not in incoming:
+                retained_paths.append(rel)
         for p in list(ROOT.rglob("README.md")):
             if p.parent != ROOT and p.is_file() and not p.is_symlink(): p.unlink()
         for folder in sorted((p for p in ROOT.rglob("*") if p.is_dir()),key=lambda x:len(x.parts),reverse=True):
             try: folder.rmdir()
             except OSError: pass
         imported=[]
-        for src in source_files:
-            rel=src.relative_to(source)
+        for rel in sorted(incoming | set(retained_paths)):
             dst=ROOT/rel
             dst.parent.mkdir(parents=True,exist_ok=True)
-            data=src.read_bytes()
+            if dst.is_symlink() or any(parent.is_symlink() for parent in dst.parents):
+                raise SystemExit(f"Unsafe destination: {dst}")
+            if rel in incoming:
+                src = source / rel
+                if src.is_symlink():
+                    raise SystemExit(f"Unsafe upstream symlink: {rel}")
+                data = src.read_bytes()
+                if not data.strip():
+                    raise SystemExit(f"Empty upstream rule file: {rel}")
+            else:
+                data = dst.read_bytes()
             bom, lines = rule_lines(data)
             blocked=excluded_lines.get(str(dst),set())
             kept=[line for line in lines if line.strip() not in blocked]
             filtered = bom + "".join(kept).encode("utf-8")
+            if dst.is_file() and rel in incoming:
+                filtered = review_domains(dst.read_bytes(), filtered, blocked, dst, reviews)
             dst.write_bytes(filtered)
             imported.append({"path":str(dst),"sha256":sha(filtered),"bytes":len(filtered),"excluded_exact_lines":len(lines)-len(kept)})
     openphish=set()
@@ -166,7 +226,7 @@ def main():
     validation=validate_tree()
     personal_after={str(p.relative_to("Rule/Personal")):sha(p.read_bytes()) for p in Path("Rule/Personal").rglob("*") if p.is_file()}
     if personal_before!=personal_after: raise SystemExit("Rule/Personal changed unexpectedly")
-    report={"generated_utc":datetime.now(timezone.utc).isoformat(),"source":"blackmatrix7/ios_rule_script","source_branch":"master","source_commit":source_commit,"upstream_rule_files":len(imported),"upstream_file_manifest":imported,"openphish_hosts":len(openphish),"openphish_exact_matches":openphish_matches,"automatic_deletion_enabled":True,"persistent_removed_host_tombstones":len(blocked_hosts),"reapplied_removal_count":len(reapplied_removals),"reapplied_removals":reapplied_removals,"removed_exact_domain_rules":new_removals,"coverage_note":"Exact DOMAIN matches from OpenPhish are removed and recorded.","validation":{k:v for k,v in validation.items() if k!="errors"},"validation_errors":validation["errors"],"rule_personal_unchanged":True}
+    report={"generated_utc":datetime.now(timezone.utc).isoformat(),"source":"blackmatrix7/ios_rule_script","source_branch":"master","source_commit":source_commit,"retained_missing_files":[str(ROOT / p) for p in sorted(retained_paths)],"upstream_domain_review":reviews,"upstream_rule_files":len(incoming),"upstream_file_manifest":imported,"openphish_hosts":len(openphish),"openphish_exact_matches":openphish_matches,"automatic_deletion_enabled":True,"persistent_removed_host_tombstones":len(blocked_hosts),"reapplied_removal_count":len(reapplied_removals),"reapplied_removals":reapplied_removals,"removed_exact_domain_rules":new_removals,"coverage_note":"Exact DOMAIN matches from OpenPhish are removed and recorded.","validation":{k:v for k,v in validation.items() if k!="errors"},"validation_errors":validation["errors"],"rule_personal_unchanged":True}
     Path(a.output).write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({"imported":len(imported),"folders":validation["rule_folders"],"openphish_matches":len(openphish_matches),"validation_errors":len(validation["errors"]),"auto_delete":report["automatic_deletion_enabled"]}))
     if validation["errors"]: raise SystemExit("Full-tree validation failed")
