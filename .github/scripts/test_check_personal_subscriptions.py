@@ -1,5 +1,4 @@
 """Offline tests for personal subscription diagnostics."""
-import io
 import unittest
 from pathlib import Path
 from urllib.error import HTTPError
@@ -26,30 +25,30 @@ class SubscriptionDiagnosticTests(unittest.TestCase):
         self.assertEqual(classify_http_status(503), "upstream_server_error")
 
     def test_valid_rule_format(self):
-        self.assertEqual(validate_rule_text(b"# comment\\nDOMAIN-SUFFIX,example.com\\n"), [])
+        self.assertEqual(validate_rule_text(b"# comment\nDOMAIN-SUFFIX,example.com\n"), [])
 
     def test_invalid_rule_type_reported_with_line(self):
-        self.assertEqual(validate_rule_text(b"# comment\\nBOGUS,example.com\\n"),
+        self.assertEqual(validate_rule_text(b"# comment\nBOGUS,example.com\n"),
                          [{"category": "unsupported_rule_type", "line": 2, "rule_type": "BOGUS"}])
 
     def test_content_match_passes(self):
+        path = Path("Rule/Personal/Test.list")
+        data = b"DOMAIN-SUFFIX,example.com\n"
         with patch("check_personal_subscriptions.ROOT", Path("Rule/Personal")):
-            path = Path("Rule/Personal/Test.list")
-            data = b"DOMAIN-SUFFIX,example.com\\n"
-            with patch.object(Path, "is_symlink", return_value=False), \\
-                 patch.object(Path, "read_bytes", return_value=data):
-                result = check_file(path, fetcher=lambda *a, **k: FakeResponse(data))
+            with patch.object(Path, "is_symlink", return_value=False):
+                with patch.object(Path, "read_bytes", return_value=data):
+                    result = check_file(path, fetcher=lambda *a, **k: FakeResponse(data))
         self.assertEqual(result["category"], "verified")
         self.assertEqual(result["status"], "ok")
 
     def test_http_403_is_actionable(self):
+        path = Path("Rule/Personal/Test.list")
         with patch("check_personal_subscriptions.ROOT", Path("Rule/Personal")):
-            path = Path("Rule/Personal/Test.list")
-            with patch.object(Path, "is_symlink", return_value=False), \\
-                 patch.object(Path, "read_bytes", return_value=b"DOMAIN,a.example\\n"):
-                def denied(*args, **kwargs):
-                    raise HTTPError("https://example.invalid", 403, "Forbidden", {}, None)
-                result = check_file(path, fetcher=denied)
+            with patch.object(Path, "is_symlink", return_value=False):
+                with patch.object(Path, "read_bytes", return_value=b"DOMAIN,a.example\n"):
+                    def denied(*args, **kwargs):
+                        raise HTTPError("https://example.invalid", 403, "Forbidden", {}, None)
+                    result = check_file(path, fetcher=denied)
         self.assertEqual(result["category"], "access_denied")
         self.assertEqual(result["http_status"], 403)
 
