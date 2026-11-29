@@ -43,6 +43,16 @@ def missing_upstream_paths(baseline, incoming):
     """Return previously tracked paths absent from this upstream snapshot."""
     return set(baseline) - set(incoming)
 
+def retained_file_bytes(path):
+    """Read the last-known-good local copy; fail closed if it is unavailable."""
+    path = Path(path)
+    if path.is_symlink() or not path.is_file():
+        raise FileNotFoundError(f"Last-known-good rule file is missing or unsafe: {path}")
+    data = path.read_bytes()
+    if not data:
+        raise ValueError(f"Last-known-good rule file is empty: {path}")
+    return data
+
 def review_domains(old, current, blocked, path, reviews):
     """Compare only within one subscription path and matching rule options."""
     if old == current:
@@ -182,7 +192,7 @@ def main():
                 if not data.strip():
                     raise SystemExit(f"Empty upstream rule file: {rel}")
             else:
-                data = dst.read_bytes()
+                data = retained_file_bytes(dst)
             bom, lines = rule_lines(data)
             blocked=excluded_lines.get(str(dst),set())
             kept=[line for line in lines if line.strip() not in blocked]
