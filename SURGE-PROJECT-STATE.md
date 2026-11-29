@@ -1,5 +1,17 @@
 # Surge Project State
 
+## Current authoritative V2.0 handoff (2026-11-29 15:58 UTC)
+
+This summary supersedes conflicting historical instructions below. Historical sections are retained for audit only.
+
+- User confirms existing OpenPhish coverage is sufficient. Do not expand feeds, troubleshoot URLhaus, or request credentials. Exact DOMAIN host matches from OpenPhish may be automatically removed and recorded; no broad suffix or shared-provider deletion.
+- Sync only blackmatrix7/ios_rule_script Surge rules. Validate the entire collection in one run; no 100-folder batching or multi-author consolidation. Preserve last-known-good files if upstream removes them; review upstream domain removals before accepting them. Preserve explicit exclusions and recorded security removals.
+- Never modify Rule/Personal, user main configuration or its ordering; keep icon work separate. Do not arbitrarily alter normal business domains.
+- Latest verified run #64 (46259389287), 2026-11-29 11:53 UTC: success, 861 files, 690 directories, zero validation errors, 283 OpenPhish hosts, zero exact matches/removals, personal rules unchanged. Automatic exact-match deletion enabled; no live positive match in this run.
+- Current workflow schedule is daily at 03:17 UTC, plus manual dispatch and selected pushes. Do not change cadence without user instruction.
+- Next: verify actual sync implementation and regression coverage for upstream missing-file retention, domain-removal review, persistent deletion records and publication scope; fix verified defects only. Then verify subscription availability and report actionable failures. Historical user-deleted line manifest remains empty; never infer missing records.
+
+
 Last updated: 2026-11-27 15:02 UTC
 Repository: `AllanRita/Surge`
 Default branch: `main`
