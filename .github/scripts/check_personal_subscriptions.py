@@ -6,6 +6,7 @@ import argparse
 import hashlib
 import json
 import socket
+import time
 
 BASE = "https://raw.githubusercontent.com/AllanRita/Surge/main/Rule/Personal/"
 ROOT = Path("Rule/Personal")
@@ -41,6 +42,29 @@ def validate_rule_text(data):
             errors.append({"category": "unsupported_rule_type", "line": number, "rule_type": kind})
     return errors
 
+def fetch_with_retry(request, fetcher=urlopen, attempts=3, sleeper=time.sleep):
+    """Retry only transient network failures and HTTP 429/5xx responses."""
+    for attempt in range(attempts):
+        try:
+            response = fetcher(request, timeout=20)
+            if response.status == 429 or response.status >= 500:
+                status = response.status
+                response.close()
+                if attempt + 1 < attempts:
+                    sleeper(2 ** attempt)
+                    continue
+            return response
+        except HTTPError as exc:
+            if (exc.code == 429 or exc.code >= 500) and attempt + 1 < attempts:
+                sleeper(2 ** attempt)
+                continue
+            raise
+        except (TimeoutError, socket.timeout, URLError):
+            if attempt + 1 >= attempts:
+                raise
+            sleeper(2 ** attempt)
+    raise RuntimeError("Subscription request retry loop exhausted")
+
 def check_file(path, fetcher=urlopen):
     result = {"path": str(path), "url": BASE + path.relative_to(ROOT).as_posix(), "status": "failed"}
     if path.is_symlink():
@@ -52,7 +76,7 @@ def check_file(path, fetcher=urlopen):
         return result
     request = Request(result["url"], headers={"User-Agent": "Surge-Personal-Subscription-Check/1.0"})
     try:
-        with fetcher(request, timeout=20) as response:
+        with fetch_with_retry(request, fetcher=fetcher) as response:
             status = response.status
             remote = response.read()
     except HTTPError as exc:
