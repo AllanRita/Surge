@@ -1,6 +1,8 @@
 """Regression checks for conservative domain removal review."""
 import unittest
-from sync_blackmatrix7 import review_domains, guard_source_drop, missing_upstream_paths
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from sync_blackmatrix7 import review_domains, guard_source_drop, missing_upstream_paths, retained_file_bytes
 
 class ReviewTests(unittest.TestCase):
     def review(self, old, new, blocked=()):
@@ -47,6 +49,32 @@ class UpstreamRetentionTests(unittest.TestCase):
         baseline = {"A/A.list", "B/B.list", "C/C.list"}
         incoming = {"A/A.list"}
         self.assertEqual(missing_upstream_paths(baseline, incoming), {"B/B.list", "C/C.list"})
+
+
+    def test_simulated_single_file_deletion_retains_last_known_good_bytes(self):
+        with TemporaryDirectory() as tmp:
+            old_file = Path(tmp) / "App" / "App.list"
+            old_file.parent.mkdir()
+            original = b"# last known good\\r\\nDOMAIN,api.example.com\\r\\n"
+            old_file.write_bytes(original)
+            baseline = {"App/App.list", "Other/Other.list"}
+            incoming = {"Other/Other.list"}
+            missing = missing_upstream_paths(baseline, incoming)
+            self.assertEqual(missing, {"App/App.list"})
+            self.assertEqual(retained_file_bytes(old_file), original)
+
+    def test_missing_local_backup_fails_closed(self):
+        with TemporaryDirectory() as tmp:
+            absent = Path(tmp) / "App.list"
+            with self.assertRaises(FileNotFoundError):
+                retained_file_bytes(absent)
+
+    def test_empty_local_backup_fails_closed(self):
+        with TemporaryDirectory() as tmp:
+            empty = Path(tmp) / "App.list"
+            empty.write_bytes(b"")
+            with self.assertRaises(ValueError):
+                retained_file_bytes(empty)
 
 if __name__ == "__main__":
     unittest.main()
