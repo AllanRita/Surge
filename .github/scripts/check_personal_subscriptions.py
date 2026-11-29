@@ -95,7 +95,7 @@ def main():
     report = {"checked": len(results), "passed": sum(x["status"] == "ok" for x in results),
               "failed": sum(x["status"] != "ok" for x in results), "results": results}
     if args.report:
-        Path(args.report).write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        Path(args.report).write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     for item in results:
         print(f"{item['status'].upper()} {item['path']}: {item['category']}")
     print(f"Verified {report['passed']}/{report['checked']} personal subscription URL(s); read-only.")
