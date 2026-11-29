@@ -6,15 +6,15 @@ External icon links only. No image mirroring.
 
 | Index | Icons | Link |
 |---|---:|---|
-| All.json | 9646 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
+| All.json | 9674 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
 | Flags.json | 602 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Flags.json) |
 | Streaming.json | 736 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Streaming.json) |
 | AI.json | 59 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/AI.json) |
 | Packs/Apple-Emoji.json | 3587 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Apple-Emoji.json) |
 | Packs/Apple-Flags.json | 262 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Apple-Flags.json) |
-| Packs/Apple-iOS.json | 531 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Apple-iOS.json) |
+| Packs/Apple-iOS.json | 543 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Apple-iOS.json) |
 | Packs/Apple-iOS-History.json | 3 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Apple-iOS-History.json) |
-| Packs/Google-Play.json | 532 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Google-Play.json) |
+| Packs/Google-Play.json | 548 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Google-Play.json) |
 | Packs/Google-Play-History.json | 0 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Google-Play-History.json) |
 | Packs/Qure-Color.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Qure-Color.json) |
 | Packs/Qure-Mini.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Qure-Mini.json) |
@@ -582,21 +582,33 @@ External icon links only. No image mirroring.
 - [966142320](https://apps.apple.com/jp/app/id966142320)
 - [1093693053](https://apps.apple.com/us/app/id1093693053)
 - [1527690831](https://apps.apple.com/cn/app/id1527690831)
+- [370901726](https://apps.apple.com/gb/app/id370901726)
+- [398195347](https://apps.apple.com/de/app/id398195347)
+- [437564823](https://apps.apple.com/eg/app/id437564823)
+- [489845659](https://apps.apple.com/eg/app/id489845659)
+- [977968085](https://apps.apple.com/za/app/id977968085)
+- [365804068](https://apps.apple.com/it/app/id365804068)
+- [400485671](https://apps.apple.com/pt/app/id400485671)
+- [386764438](https://apps.apple.com/gr/app/id386764438)
+- [6748914251](https://apps.apple.com/ie/app/id6748914251)
+- [1570860098](https://apps.apple.com/ng/app/id1570860098)
+- [1466214871](https://apps.apple.com/gh/app/id1466214871)
+- [583700738](https://apps.apple.com/cn/app/id583700738)
 
 ## Apple icon history
 
-Current apps: 528
+Current apps: 540
 Visible historical URLs: 3
 Hidden historical URLs: 0
-Archived versions: 531
+Archived versions: 543
 
 ## Google Play
 
-Manual registered URLs: 532
-Visible current URLs: 532
+Manual registered URLs: 548
+Visible current URLs: 548
 Visible historical URLs: 0
 Hidden URLs: 0
-Archived URLs: 532
+Archived URLs: 548
 
 Google Play icons are registered manually in Custom.json. No store scraping. Removing a registered URL makes it historical; the archive is retained.
 
