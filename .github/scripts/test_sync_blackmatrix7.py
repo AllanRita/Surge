@@ -1,6 +1,6 @@
 """Regression checks for conservative domain removal review."""
 import unittest
-from sync_blackmatrix7 import review_domains
+from sync_blackmatrix7 import review_domains, guard_source_drop, missing_upstream_paths
 
 class ReviewTests(unittest.TestCase):
     def review(self, old, new, blocked=()):
@@ -30,6 +30,23 @@ class ReviewTests(unittest.TestCase):
     def test_unchanged_bytes(self):
         data = b"\xef\xbb\xbf# header\r\nDOMAIN,a.example.com\r\n"
         self.assertEqual(self.review(data, data), (data, []))
+
+class UpstreamRetentionTests(unittest.TestCase):
+    def test_small_upstream_drop_fails_closed(self):
+        baseline = {f"App{i}.list" for i in range(100)}
+        incoming = {f"App{i}.list" for i in range(74)}
+        with self.assertRaisesRegex(ValueError, "dropped below 75%"):
+            guard_source_drop(baseline, incoming)
+
+    def test_exactly_75_percent_is_allowed(self):
+        baseline = {f"App{i}.list" for i in range(100)}
+        incoming = {f"App{i}.list" for i in range(75)}
+        guard_source_drop(baseline, incoming)
+
+    def test_missing_files_are_identified_for_retention(self):
+        baseline = {"A/A.list", "B/B.list", "C/C.list"}
+        incoming = {"A/A.list"}
+        self.assertEqual(missing_upstream_paths(baseline, incoming), {"B/B.list", "C/C.list"})
 
 if __name__ == "__main__":
     unittest.main()
