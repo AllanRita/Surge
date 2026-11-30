@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T17:01:07.199857+00:00",
+  "generated_utc": "2026-11-30T13:42:25.709603+00:00",
   "source": "blackmatrix7/ios_rule_script",
   "source_branch": "master",
   "source_commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
@@ -5174,7 +5174,7 @@
       "excluded_exact_lines": 0
     }
   ],
-  "openphish_hosts": 277,
+  "openphish_hosts": 282,
   "openphish_exact_matches": [],
   "automatic_deletion_enabled": true,
   "persistent_removed_host_tombstones": 0,
