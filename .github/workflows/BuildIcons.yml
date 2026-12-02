@@ -784,7 +784,6 @@ jobs:
           plans=[
               ('All.json','全部图标',core+emoji),
               ('Flags.json','全球地区',flags+apple_flags),
-              ('Streaming.json','流媒体、音乐与人工智能',media+ai),
               ('Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json','个人补充图库',custom_icons),
               ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json','Apple Emoji 现有图库',emoji),
               ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json','Apple 国家地区旗帜现有图库',apple_flags),
@@ -808,7 +807,6 @@ jobs:
           aggregate_outputs={
               'All.json',
               'Flags.json',
-              'Streaming.json',
           }
 
           apple_outputs={
@@ -910,7 +908,7 @@ jobs:
                   f'| {file} | {len(prepared[file]["icons"])} | [JSON]({BASE+file}) |'
               )
 
-          lines+=['','## Directory Structure','','- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.','- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.','- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.','- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.','- Current-Icon-Libraries and History-Archive contain selectable icon packs; Registration-Index contains updater input data, not an icon pack.','- All.json is the only Surge subscription entry point. Flags.json and Streaming.json are internal category indexes only.','','## Storage Rules','','- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.','- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json.','- Apple Emoji, Apple flags and current Apple App Store artwork are current libraries. Previous Apple App Store artwork belongs in the Apple history archive.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork remains in the Google history archive.','- Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.',
+          lines+=['','## Directory Structure','','- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.','- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.','- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.','- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.','- Current-Icon-Libraries and History-Archive contain selectable icon packs; Registration-Index contains updater input data, not an icon pack.','- All.json is the only Surge subscription entry point. Flags.json remains a supplementary country/region category pack. AI, streaming and music icons are retained in All.json; no separate category file is maintained.','','## Storage Rules','','- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.','- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json.','- Apple Emoji, Apple flags and current Apple App Store artwork are current libraries. Previous Apple App Store artwork belongs in the Apple history archive.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork remains in the Google history archive.','- Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.',
               '- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.','- Deduplicate identical image URLs only. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Preserve original external image URLs; do not mirror image binaries.','','## Sources','']+[
               f'- [{s}]({u})'
               for s,u in SOURCES+EXTRA
@@ -1037,7 +1035,6 @@ jobs:
           path: |
             Icon/All.json
             Icon/Flags.json
-            Icon/Streaming.json
             Icon/README.md
             Icon/Workflow-Data/Apple-App-Store-Cache.json
             Icon/Workflow-Data/Apple-App-Store-History-State.json
@@ -1082,7 +1079,6 @@ jobs:
               for x in (
                   'All.json',
                   'Flags.json',
-                  'Streaming.json',
                   'README.md',
                   'Workflow-Data/Apple-App-Store-Cache.json',
                   'Workflow-Data/Apple-App-Store-History-State.json',
