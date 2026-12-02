@@ -11,7 +11,7 @@ Version: V3.5.0 — organized icon libraries and registration indexes
 | `All.json` | The one and only Surge subscription entry point. |
 | `Flags.json` | Internal country/region category index; not a separate icon pack or subscription. |
 | `Streaming.json` | Internal streaming, music and AI category index; not a separate icon pack or subscription. |
-| `Source-Cache.json`, `Apple-iOS-Cache.json`, root history files | Internal workflow state; not selectable icon libraries. |
+| `Workflow-Data/` | Internal updater state and caches; not selectable icon libraries. |
 
 ## Personal icon library structure
 
@@ -28,9 +28,17 @@ Version: V3.5.0 — organized icon libraries and registration indexes
 - `Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json`: current Apple App Store artwork.
 - `History-Archive/Apple-App-Store-History-Icon-Library.json`: selectable historical Apple artwork archive.
 - `Registration-Index/Apple-App-Store-Registration-Index.json`: Apple app IDs, storefronts and fallback URLs used by the updater.
-- `Reference-Index/Apple-SF-Symbols-Reference-Index.json`: SF Symbols name/version reference only; it contains no artwork and is not a Surge icon pack.
 
-### Google Series
+### Workflow data
+
+- `Workflow-Data/Apple-App-Store-Cache.json`: current Apple artwork URL cache keyed by storefront and app ID.
+- `Workflow-Data/Apple-App-Store-History-State.json`: Apple artwork history, validation checks and processing cursor.
+- `Workflow-Data/Google-Play-History-State.json`: Google Play historical URL archive, validation checks and processing cursor.
+- `Workflow-Data/Source-Cache.json`: validated source cache used for fallback and safe builds.
+
+These files are required by the updater. They are separate from the selectable personal icon libraries and must not be deleted independently.
+
+## Google Series
 
 - `Current-Icon-Libraries/Google-Play-Current-Icon-Library.json`: current Google Play icon pack.
 - `History-Archive/Google-Play-History-Icon-Library.json`: selectable historical Google Play artwork archive.
