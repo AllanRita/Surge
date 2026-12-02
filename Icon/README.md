@@ -19,7 +19,7 @@ External icon links only. No image mirroring.
 - `Personal/Apple-iOS.json`: current Apple App Store app icons.
 - `Personal/Apple-iOS-History.json`: visible Apple historical app icons.
 - `Personal/Google-Play.json`: manually registered Google Play app icons.
-- `Personal/Google-Play-History.json`: Google Play icon history.
+- `Personal/Google-Play-History.json`: Google Play icons removed from the active `Custom.json` registration. It is expected to be empty while all archived Google Play URLs remain active; keep the file so future removals automatically appear here.
 - `Personal/Reference/`: reference-only material, not a selectable icon pack. SF Symbols index contains names/versions only, not artwork.
 
 ## Author collections
@@ -42,8 +42,8 @@ The following root-level files are internal workflow state and are not independe
 
 - `Source-Cache.json`
 - `Apple-iOS-Cache.json`
-- `Apple-iOS-History.json`
-- `Google-Play-History.json`
+- `Apple-iOS-History.json`: internal append-only Apple app/version history, cache, validation checks and cursor. Not a Surge icon pack.
+- `Google-Play-History.json`: internal append-only Google Play URL archive, availability checks and cursor. Not a Surge icon pack.
 
 ## Maintenance rules
 
@@ -52,5 +52,7 @@ The following root-level files are internal workflow state and are not independe
 - Do not place documentation or name-only indexes among selectable icon packs.
 - Keep original external image URLs; do not mirror image binaries.
 - Do not rename generated root indexes because their subscription URLs must remain stable.
+- Root-level history files are workflow state; similarly named files under `Personal/` are user-facing icon packs. They are different data structures and must not be moved, merged, or deleted as duplicates.
+- `Personal/Google-Play-History.json` currently has 0 visible historical icons because all 548 archived Google Play URLs are still active in `Personal/Google-Play.json`. This is a valid empty state, not a failed collection.
 - The build workflow is the source of truth for generated pack paths and publication.
 
