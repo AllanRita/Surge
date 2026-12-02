@@ -4,32 +4,53 @@ Version: V3.3.0 Smart Build + Enhanced Security
 
 External icon links only. No image mirroring.
 
+## Directory Guide
+
+The directory is intentionally kept compatible with the existing build workflow and subscription URLs. Do not rename or move generated root-level indexes or workflow state files without updating and testing `.github/workflows/BuildIcons.yml`.
+
+| Location | Purpose | Contents |
+|---|---|---|
+| `Icon/All.json` | Main subscription index | Consolidated icon collection |
+| `Icon/Flags.json` | Main subscription index | Country and region flags |
+| `Icon/Streaming.json` | Main subscription index | Streaming and music icons |
+| `Icon/AI.json` | Main subscription index | AI app icons |
+| `Icon/Custom.json` | User-maintained source | Manually registered Apple and Google Play app icon URLs |
+| `Icon/Packs/` | Individual icon packs | Apple Emoji, Apple flags, Apple/Google app packs, and third-party packs |
+| `Icon/Reference/` | Reference data only | SF Symbols name index; not a Surge icon pack |
+| `Icon/Source-Cache.json` | Build state | Validated upstream source cache |
+| `Icon/Apple-iOS-Cache.json` | Build state | Apple App Store cache |
+| `Icon/Apple-iOS-History.json` | Build state | Apple app icon history/archive |
+| `Icon/Google-Play-History.json` | Build state | Google Play icon history/archive |
+
+### Important distinctions
+
+- `Packs/` contains selectable icon-set JSON files. Keep source pack names stable because the build workflow refers to them directly.
+- `Reference/` is not part of the icon subscription. Files here must not be counted as selectable icon packs.
+- Root-level generated indexes and cache/history files are kept in place for workflow compatibility.
+- Apple Emoji already exists at `Packs/Apple-Emoji.json`; do not fetch it again as a new pack.
+- SF Symbols is a native Apple symbol library. The reference index lists names and reported versions only; it does not contain glyph artwork and is not importable as a custom icon pack.
+- Keep external icon URLs only. Do not mirror image binaries.
+
+## Published Indexes
+
 | Index | Icons | Link |
 |---|---:|---|
 | All.json | 9707 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
 | Flags.json | 602 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Flags.json) |
 | Streaming.json | 746 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Streaming.json) |
 | AI.json | 59 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/AI.json) |
-| Packs/Apple-Emoji.json | 3587 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Apple-Emoji.json) |
-| Packs/Apple-Flags.json | 262 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Apple-Flags.json) |
-| Packs/Apple-iOS.json | 576 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Apple-iOS.json) |
-| Packs/Apple-iOS-History.json | 36 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Apple-iOS-History.json) |
-| Packs/Google-Play.json | 548 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Google-Play.json) |
-| Packs/Google-Play-History.json | 0 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Google-Play-History.json) |
-| Packs/Qure-Color.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Qure-Color.json) |
-| Packs/Qure-Mini.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Qure-Mini.json) |
-| Packs/Qure-Light.json | 319 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Qure-Light.json) |
-| Packs/Orz3-Color.json | 60 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Orz3-Color.json) |
-| Packs/Orz3-Alpha.json | 53 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Orz3-Alpha.json) |
-| Packs/Orz3-Mini.json | 86 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Orz3-Mini.json) |
-| Packs/Orz3-ColorPlus.json | 86 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Orz3-ColorPlus.json) |
-| Packs/Orz3-MiniPlus.json | 10 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Orz3-MiniPlus.json) |
-| Packs/Lige.json | 755 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Lige.json) |
-| Packs/Semporia.json | 379 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Semporia.json) |
-| Packs/Oasisic.json | 298 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Oasisic.json) |
-| Packs/KeLee.json | 388 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/KeLee.json) |
-| Packs/fmz200.json | 1604 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/fmz200.json) |
-| Packs/KeLee-Flags.json | 262 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/KeLee-Flags.json) |
+
+## Main Icon Packs
+
+| Pack | Link |
+|---|---|
+| Apple Emoji | [Apple-Emoji.json](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Apple-Emoji.json) |
+| Apple Flags | [Apple-Flags.json](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Apple-Flags.json) |
+| Apple App Store | [Apple-iOS.json](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Apple-iOS.json) |
+| Apple App History | [Apple-iOS-History.json](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Apple-iOS-History.json) |
+| Google Play | [Google-Play.json](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Google-Play.json) |
+| Google Play History | [Google-Play-History.json](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Packs/Google-Play-History.json) |
+| SF Symbols reference (not a pack) | [Reference/SF-Symbols-Index.json](https://github.com/AllanRita/Surge/blob/main/Icon/Reference/SF-Symbols-Index.json) |
 
 ## Sources
 
