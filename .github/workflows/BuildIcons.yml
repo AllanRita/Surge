@@ -1,4 +1,8 @@
 name: Build Icon Library
+
+concurrency:
+  group: surge-icon-library-main
+  cancel-in-progress: false
 on:
   workflow_dispatch:
   push:
@@ -1147,7 +1151,23 @@ jobs:
 
             echo "::add-mask::$auth"
 
-            git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" push origin HEAD:main
+            # The build can finish after another workflow or manual edit has updated main.
+            # Rebase onto the latest main and retry instead of failing with a non-fast-forward push.
+            pushed=false
+            for attempt in 1 2 3 4 5; do
+              git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" fetch origin main
+              git rebase FETCH_HEAD
+              if git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" push origin HEAD:main; then
+                pushed=true
+                break
+              fi
+              echo "Push attempt $attempt failed; retrying after refreshing main."
+              sleep $((attempt * 2))
+            done
+            if [ "$pushed" != true ]; then
+              echo "Unable to publish after 5 attempts; inspect concurrent changes." >&2
+              exit 1
+            fi
 
           fi
 
