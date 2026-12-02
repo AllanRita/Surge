@@ -5,7 +5,9 @@ on:
   push:
     branches: [main]
     paths:
-      - 'Icon/Personal/Custom.json'
+      - 'Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Registration-Index.json'
+      - 'Icon/Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json'
+      - 'Icon/Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json'
       - '.github/workflows/BuildIcons.yml'
   schedule:
     - cron: '17 2 * * 1'
@@ -182,28 +184,996 @@ jobs:
                   raise ValueError('File too large: '+file)
               return json.loads(p.read_text(encoding='utf-8'),object_pairs_hook=unique_object)
 
-          custom=read('Personal/Custom.json')
-          if not isinstance(custom,dict) or not isinstance(custom.get('ios_apps'),list):
-              raise ValueError('Custom.json must contain ios_apps')
+          additions_registration=read('Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Registration-Index.json')
+          apple_registration=read('Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json')
+          google_registration=read('Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json')
 
-          custom_all=clean('Custom',custom['icons'])
+          if not isinstance(additions_registration,dict) or not isinstance(additions_registration.get('icons'),list):
+              raise ValueError('Personal additions registration index must contain icons')
 
-          custom_icons=[
-              r for r in custom_all
-              if not valid_url('Google Play',r['url'])
-          ]
+          if not isinstance(apple_registration,dict) or not isinstance(apple_registration.get('ios_apps'),list):
+              raise ValueError('Apple App Store registration index must contain ios_apps')
 
+          if not isinstance(google_registration,dict) or not isinstance(google_registration.get('icons'),list):
+              raise ValueError('Google Play registration index must contain icons')
+
+          custom_icons=clean('Personal Additions',additions_registration['icons'])
+          if any(valid_url('Google Play',r['url']) for r in custom_icons):
+              raise ValueError('Google Play URLs must be stored in the Google registration index')
+
+          google_rows=clean('Google Play',google_registration['icons'])
           google_input=[
               dict(
                   r,
-                  name=re.sub(r'\s*·\s*Google Play$','',r['name'],flags=re.I).strip()
-              )
-              for r in custom_all
-              if valid_url('Google Play',r['url'])
+                  name=re.sub(r'\s*·\s*Google Play
+
+          if not 1<=len(apps)<=MAX_APPS:
+              raise ValueError('Invalid iOS app count')
+
+          keys=set()
+          labels=set()
+
+          for a in apps:
+              if not isinstance(a,dict) or not name_ok(a.get('name')) or type(a.get('app_id')) is not int or not 1<=a['app_id']<10**20 or not isinstance(a.get('country'),str) or not re.fullmatch(r'[a-z]{2}',a['country']) or not name_ok(a.get('category')):
+                  raise ValueError('Invalid iOS registration')
+
+              key=a['country']+':'+str(a['app_id'])
+              label=a['name'].strip().casefold()
+
+              if key in keys or label in labels:
+                  raise ValueError('Duplicate iOS registration')
+
+              keys.add(key)
+              labels.add(label)
+
+              if 'fallback_url' in a and not valid_url('iOS',a['fallback_url']):
+                  raise ValueError('Invalid Apple fallback URL')
+
+          def lookup(a):
+              return f"https://itunes.apple.com/lookup?id={a['app_id']}&country={a['country']}&entity=software"
+
+          allowed={u for _,u in SOURCES+EXTRA}|{APPLE+'emoji.json'}|{lookup(a) for a in apps}
+
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs):
+                  return None
+
+          opener=build_opener(NoRedirect())
+
+          def fetch(url,attempts=3,timeout=35):
+              if url not in allowed:
+                  raise ValueError('Unapproved index URL')
+
+              for i in range(attempts):
+                  try:
+                      req=Request(
+                          url,
+                          headers={
+                              'User-Agent':UA,
+                              'Accept':'application/json,*/*'
+                          }
+                      )
+
+                      with opener.open(req,timeout=timeout) as res:
+                          if res.geturl()!=url:
+                              raise ValueError('Redirect blocked')
+                          raw=res.read(MAX_BYTES+1)
+
+                      if len(raw)>MAX_BYTES:
+                          raise ValueError('Input too large')
+
+                      return json.loads(raw,object_pairs_hook=unique_object)
+
+                  except Exception:
+                      if i+1==attempts:
+                          raise
+                      time.sleep(2**i)
+
+          def validate_checks(source,checks,cursor,archive):
+              if not isinstance(checks,dict) or len(checks)>MAX_HISTORY or type(cursor) is not int or cursor<0:
+                  raise ValueError('Invalid history check structure: '+source)
+
+              for u,r in checks.items():
+                  if not valid_url(source,u) or not isinstance(r,dict) or r.get('status') not in {'available','not_found','unverified'} or not isinstance(r.get('checked_at'),str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z',r['checked_at']):
+                      raise ValueError('Invalid history check record')
+
+                  r.setdefault('misses',0)
+                  r.setdefault('hidden',False)
+
+                  if type(r['misses']) is not int or not 0<=r['misses']<=FAIL_LIMIT or type(r['hidden']) is not bool:
+                      raise ValueError('Invalid history status')
+
+              if not set(checks).issubset(archive):
+                  raise ValueError('Unexpected history check URL')
+
+          source_cache=read('Source-Cache.json',{})
+          if not isinstance(source_cache,dict) or not set(source_cache).issubset({s for s,_ in SOURCES+EXTRA}):
+              raise ValueError('Invalid source cache')
+          data={}
+          source_warnings=[]
+          for source,url in SOURCES+EXTRA:
+              previous=clean(source,source_cache[source]) if source in source_cache else None
+              try:
+                  rows=clean(source,fetch(url)['icons'])
+                  if previous is not None:
+                      old={unquote(r['url']) for r in previous}
+                      new={unquote(r['url']) for r in rows}
+                      if len(old-new)>max(10,math.ceil(len(old)*.25)) or len(new-old)>max(20,math.ceil(len(old)*.50)):
+                          raise ValueError('Abnormal source change')
+              except Exception:
+                  if previous is None:
+                      raise
+                  rows=previous
+                  source_warnings.append(source)
+              data[source]=rows
+
+
+          core=custom_icons+[
+              r for s,_ in SOURCES+EXTRA
+              for r in data[s]
           ]
 
+          # Apple App Store history
+
+          old_cache=read('Apple-iOS-Cache.json',{})
+
+          if not isinstance(old_cache,dict) or len(old_cache)>MAX_APPS or not all(re.fullmatch(r'[a-z]{2}:[0-9]{1,20}',k) and valid_url('iOS',v) for k,v in old_cache.items()):
+              raise ValueError('Invalid Apple cache')
+
+          saved=read(
+              'Apple-iOS-History.json',
+              {'apps':{},'checks':{},'cursor':0}
+          )
+
+          if not isinstance(saved,dict):
+              raise ValueError('Invalid Apple history')
+
+          history=saved.get('apps')
+          checks=saved.get('checks')
+          cursor=saved.get('cursor')
+
+          if not isinstance(history,dict):
+              raise ValueError('Invalid Apple history structure')
+
+          for k,versions in history.items():
+              if not re.fullmatch(r'[a-z]{2}:[0-9]{1,20}',k) or not isinstance(versions,list) or not versions or len(versions)>MAX_HISTORY or not all(valid_url('iOS',v) for v in versions) or len({unquote(v) for v in versions})!=len(versions):
+                  raise ValueError('Invalid history entry')
+
+          if sum(len(v) for v in history.values())>MAX_HISTORY:
+              raise ValueError('History capacity exceeded')
+
+          validate_checks(
+              'iOS',
+              checks,
+              cursor,
+              {u for versions in history.values() for u in versions}
+          )
+
+          def remember(versions,url):
+              if url and all(unquote(url)!=unquote(v) for v in versions):
+                  versions.append(url)
+
+          for k,u in old_cache.items():
+              remember(history.setdefault(k,[]),u)
+
+          cache={}
+          current_rows=[]
+          history_rows=[]
+          warnings=[]
+          skipped=[]
+          new_versions=0
+
+          for a in apps:
+              key=a['country']+':'+str(a['app_id'])
+              versions=history.setdefault(key,[])
+
+              remember(versions,a.get('fallback_url'))
+              remember(versions,old_cache.get(key))
+
+              try:
+                  response=fetch(
+                      lookup(a),
+                      attempts=1,
+                      timeout=15
+                  )
+
+                  matches=[
+                      r for r in response['results']
+                      if isinstance(r,dict)
+                      and str(r.get('trackId'))==str(a['app_id'])
+                      and r.get('kind')=='software'
+                  ]
+
+                  if len(matches)!=1:
+                      raise ValueError('Apple app ID mismatch')
+
+                  artwork=next(
+                      (
+                          matches[0].get(f)
+                          for f in (
+                              'artworkUrl512',
+                              'artworkUrl100',
+                              'artworkUrl60'
+                          )
+                          if valid_url('iOS',matches[0].get(f))
+                      ),
+                      None
+                  )
+
+                  if not artwork:
+                      raise ValueError('Missing trusted Apple artwork')
+
+              except Exception:
+                  artwork=old_cache.get(key) or a.get('fallback_url')
+
+                  if not valid_url('iOS',artwork):
+                      if not versions:
+                          history.pop(key,None)
+                          skipped.append(str(a['app_id']))
+                          continue
+                      raise ValueError('No trusted fallback for '+a['name']) from None
+
+                  warnings.append(a['name'])
+
+              before=len(versions)
+              remember(versions,artwork)
+              new_versions+=len(versions)-before
+              cache[key]=artwork
+
+              current_rows.append({
+                  'name':a['name'],
+                  'url':artwork,
+                  'category':a['category']
+              })
+
+              history_rows.extend(
+                  {
+                      'name':a['name'],
+                      'url':u,
+                      'category':a['category'],
+                      'history_version':i
+                  }
+                  for i,u in enumerate(versions,1)
+                  if unquote(u)!=unquote(artwork)
+              )
+
+              time.sleep(3.2)
+
+          if sum(len(v) for v in history.values())>MAX_HISTORY:
+              raise ValueError('History capacity exceeded')
+
+          # Google Play: manual URL registration; append-only archive.
+          # Removing a URL from the Google Play registration index makes it historical.
+
+          google_saved=read(
+              'Google-Play-History.json',
+              {'icons':[],'checks':{},'cursor':0}
+          )
+
+          if not isinstance(google_saved,dict):
+              raise ValueError('Invalid Google history')
+
+          google_archive=clean(
+              'Google Play',
+              google_saved.get('icons')
+          )
+
+          google_checks=google_saved.get('checks')
+          google_cursor=google_saved.get('cursor')
+
+          google_by_url={
+              unquote(r['url']):r
+              for r in google_archive
+          }
+
+          if len(google_by_url)!=len(google_archive) or len(google_archive)>MAX_HISTORY:
+              raise ValueError('Invalid Google archive capacity or duplicate URL')
+
+          validate_checks(
+              'Google Play',
+              google_checks,
+              google_cursor,
+              {r['url'] for r in google_archive}
+          )
+
+          google_active=set()
+          google_new=0
+
+          for r in google_input:
+              key=unquote(r['url'])
+              google_active.add(key)
+
+              if key not in google_by_url:
+                  google_archive.append(r)
+                  google_by_url[key]=r
+                  google_new+=1
+
+          if len(google_archive)>MAX_HISTORY:
+              raise ValueError('Google history capacity exceeded')
+
+          # HEAD checks only; block redirects and never download image bodies.
+
+          def probe(source,url):
+              if not valid_url(source,url):
+                  raise ValueError('Unsafe history probe URL')
+
+              try:
+                  req=Request(
+                      url,
+                      method='HEAD',
+                      headers={
+                          'User-Agent':UA,
+                          'Accept':'image/*'
+                      }
+                  )
+
+                  with opener.open(req,timeout=5) as res:
+                      if res.geturl()==url and res.status==200 and res.headers.get_content_type() in {'image/png','image/jpeg','image/webp'}:
+                          return 'available'
+
+              except HTTPError as e:
+                  if e.code in {404,410}:
+                      return 'not_found'
+
+              except Exception:
+                  pass
+
+              return 'unverified'
+
+          def update_check(previous,status,stamp):
+              misses=previous.get('misses',0)
+              hidden=previous.get('hidden',False)
+
+              if status=='available':
+                  misses=0
+                  hidden=False
+
+              elif status=='not_found':
+                  misses=min(FAIL_LIMIT,misses+1)
+                  hidden=hidden or misses>=FAIL_LIMIT
+
+              else:
+                  misses=0
+
+              return {
+                  'status':status,
+                  'checked_at':stamp,
+                  'misses':misses,
+                  'hidden':hidden
+              }
+
+          def probe_batch(urls,cursor,limit,day,checks):
+              if not urls:
+                  return [],0
+
+              start=cursor%len(urls)
+              batch=[]
+              scanned=0
+
+              while scanned<len(urls) and len(batch)<limit:
+                  u=urls[(start+scanned)%len(urls)]
+                  scanned+=1
+
+                  if checks.get(u,{}).get('checked_at','')[:10]!=day:
+                      batch.append(u)
+
+              return batch,(start+scanned)%len(urls)
+
+          def run_checks(source,urls,cursor,checks):
+              today=datetime.now(timezone.utc).strftime('%Y-%m-%d')
+
+              batch,cursor=probe_batch(
+                  sorted(set(urls)),
+                  cursor,
+                  CHECK_LIMIT,
+                  today,
+                  checks
+              )
+
+              hidden_now=restored_now=0
+
+              for u in batch:
+                  prev=checks.get(u,{})
+
+                  stamp=datetime.now(
+                      timezone.utc
+                  ).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+                  result=update_check(
+                      prev,
+                      probe(source,u),
+                      stamp
+                  )
+
+                  hidden_now+=int(
+                      result['hidden']
+                      and not prev.get('hidden',False)
+                  )
+
+                  restored_now+=int(
+                      not result['hidden']
+                      and prev.get('hidden',False)
+                  )
+
+                  checks[u]=result
+                  time.sleep(0.3)
+
+              return cursor,len(batch),hidden_now,restored_now
+
+          # Apple current icons remain visible.
+
+          current=clean('iOS',current_rows)
+          historical=clean('iOS',history_rows)
+
+          current_urls={
+              unquote(r['url'])
+              for r in current
+          }
+
+          historical=[
+              r for r in historical
+              if unquote(r['url']) not in current_urls
+          ]
+
+          active_urls={
+              r['url']
+              for r in historical
+          }
+
+          cursor,apple_checked,hidden_now,restored_now=run_checks(
+              'iOS',
+              active_urls,
+              cursor,
+              checks
+          )
+
+          hidden_urls={
+              u for u in active_urls
+              if checks.get(u,{}).get('hidden',False)
+          }
+
+          visible_history=[
+              r for r in historical
+              if r['url'] not in hidden_urls
+          ]
+
+          ios=current+visible_history
+
+          # Google current and historical icons are both checked.
+
+          google_cursor,google_checked,google_hidden_now,google_restored_now=run_checks(
+              'Google Play',
+              [r['url'] for r in google_archive],
+              google_cursor,
+              google_checks
+          )
+
+          google_hidden={
+              r['url']
+              for r in google_archive
+              if google_checks.get(r['url'],{}).get('hidden',False)
+          }
+
+          google_visible=[
+              r for r in google_archive
+              if r['url'] not in google_hidden
+          ]
+
+          google_current=[
+              r for r in google_visible
+              if unquote(r['url']) in google_active
+          ]
+
+          google_history=[
+              r for r in google_visible
+              if unquote(r['url']) not in google_active
+          ]
+
+          google=google_current+google_history
+
+          # Apple first, Google second, other icon sources afterward.
+
+          core=ios+google+core
+
+          # Country and region icons.
+
+          flags=data['KeLee-Flags']+data['Qure-Area']+[
+              r for r in core
+              if r['category'].casefold() in {
+                  'country','region','flag','flags'
+              }
+          ]
+
+          # Streaming and music.
+
+          streaming=re.compile(
+              r'youtube|netflix|disney|hbo|\bmax\b|hulu|prime.?video|amazon.?video|spotify|paramount|\bviu\b|abema|u.?next|bahamut|baha|巴哈|动画疯|動畫瘋|emby|plex|tver|peacock|dazn|bilibili|twitch|crunchyroll|apple.?tv|\badn\b|animation.?digital.?network|kktv|iqiyi|wetv|fox.?one|rakuten.?viki|sling|starz|fubo|espn|discovery|mytv.?super|now.?tv|now.?player',
+              re.I
+          )
+
+          media=data['Qure-Media']+[
+              r for r in core
+              if r['category'].casefold() in {
+                  'media','music','streaming',
+                  'disney','warnerbrosdiscovery',
+                  'nbcuniversal'
+              }
+              or streaming.search(r['name'])
+          ]
+
+          # Artificial intelligence.
+
+          ai_pattern=re.compile(
+              r'chat.?gpt|open.?ai|claude|anthropic|gemini|deep.?seek|grok|copilot|perplexity|midjourney|doubao|豆包|通义|通義|kimi|qwen|mistral|poe|sora',
+              re.I
+          )
+
+          ai=[
+              r for r in core
+              if r['category'].casefold() in {'ai','spacexai'}
+              or ai_pattern.search(r['name'])
+          ]
+
+          # Apple Color Emoji.
+
+          emoji=[]
+
+          for e in fetch(APPLE+'emoji.json'):
+              if not isinstance(e,dict) or e.get('obsoleted_by'):
+                  continue
+
+              name=e.get('name') or e.get('short_name') or e.get('unified') or 'Emoji'
+
+              parts=(e.get('unified') or '').split('-')
+              region=''
+
+              if len(parts)==2 and all(
+                  re.fullmatch(r'1F1[E-F][0-9A-F]',p,re.I)
+                  and 0x1F1E6<=int(p,16)<=0x1F1FF
+                  for p in parts
+              ):
+                  region=''.join(
+                      chr(int(p,16)-0x1F1E6+65)
+                      for p in parts
+                  )
+
+              category='Country' if region or e.get('subcategory') in {
+                  'country-flag',
+                  'subdivision-flag'
+              } else 'Emoji'
+
+              if region:
+                  name=region+' · '+name
+
+              variants=[(e,name)]+[
+                  (v,name+' · '+k)
+                  for k,v in (e.get('skin_variations') or {}).items()
+              ]
+
+              for v,label in variants:
+                  image=v.get('image') or ''
+
+                  if v.get('has_img_apple') is True and re.fullmatch(r'[0-9a-f-]+\.png',image,re.I):
+                      emoji.append({
+                          'name':label,
+                          'url':APPLE+'img/apple/64/'+image,
+                          'category':category
+                      })
+
+          emoji=clean('Apple Emoji',emoji)
+
+          apple_flags=[
+              r for r in emoji
+              if r['category']=='Country'
+          ]
+
+          if len(emoji)<1000 or len(apple_flags)<200:
+              raise ValueError('Incomplete Emoji source')
+
+          # Generate indexes.
+
+          plans=[
+              ('All.json','全部图标',core+emoji+ios+visible_history+google+google_history),
+              ('Flags.json','全球地区',flags+apple_flags),
+              ('Streaming.json','流媒体与音乐',media),
+              ('Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json','个人补充图库',custom_icons),
+              ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json','Apple Emoji 现有图库',emoji),
+              ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json','Apple 国家地区旗帜现有图库',apple_flags),
+              ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json','Apple App Store 现有图库',ios),
+              ('Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json','Apple App Store 历史图库存档',visible_history),
+              ('Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json','Google Play 现有图库',google),
+              ('Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Icon-Library.json','Google Play 历史图库存档',google_history),
+          ]+[
+              (f'Authors-Icon-Libraries/{s}-Icon-Library.json',s,data[s])
+              for s,_ in SOURCES
+          ]
+
+          apple_archive_urls={
+              unquote(u)
+              for versions in history.values()
+              for u in versions
+          }
+
+          google_archive_urls=set(google_by_url)
+
+          aggregate_outputs={
+              'All.json',
+              'Flags.json',
+              'Streaming.json',
+          }
+
+          apple_outputs={
+              'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json',
+              'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json'
+          }
+
+          google_outputs={
+              'Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json',
+              'Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Icon-Library.json'
+          }
+
+          empty_allowed={
+              'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json'
+          }|google_outputs
+
+          def changes(file,icons):
+              if (not icons and file not in empty_allowed) or len(icons)>MAX_ICONS:
+                  raise ValueError('Invalid output count: '+file)
+
+              old=read(file)
+
+              if old is None:
+                  if file=='All.json':
+                      raise ValueError('Missing previous main index')
+                  return
+
+              old_urls={
+                  unquote(r['url'])
+                  for r in old['icons']
+              }
+
+              new_urls={
+                  unquote(r['url'])
+                  for r in icons
+              }
+
+              exempt=set()
+
+              if file in aggregate_outputs|apple_outputs:
+                  exempt|=apple_archive_urls
+
+              if file in aggregate_outputs|google_outputs:
+                  exempt|=google_archive_urls
+
+              old_urls-=exempt
+              new_urls-=exempt
+
+              if len(old_urls-new_urls)>max(10,math.ceil(len(old_urls)*.25)) or len(new_urls-old_urls)>max(20,math.ceil(len(old_urls)*.50)):
+                  raise ValueError('SECURITY BLOCK: abnormal change in '+file)
+
+          prepared={'Source-Cache.json':data}
+
+          for file,title,rows in plans:
+              icons=pack(rows)
+              changes(file,icons)
+
+              prepared[file]={
+                  'name':'AllanRita · '+title,
+                  'description':'Original external image URLs; rights remain with their owners.',
+                  'icons':icons
+              }
+
+          prepared['Apple-iOS-Cache.json']=cache
+
+          prepared['Apple-iOS-History.json']={
+              'apps':history,
+              'checks':checks,
+              'cursor':cursor
+          }
+
+          prepared['Google-Play-History.json']={
+              'icons':[
+                  {
+                      k:r[k]
+                      for k in ('name','url','category')
+                  }
+                  for r in google_archive
+              ],
+              'checks':google_checks,
+              'cursor':google_cursor
+          }
+
+          # Generate README.
+
+          lines=[
+              '# AllanRita Icon Library',
+              '',
+              'Version: V'+VERSION,
+              '',
+              'External icon links only. No image mirroring.',
+              '',
+              '| Index | Icons | Link |',
+              '|---|---:|---|'
+          ]
+
+          for file,title,rows in plans:
+              lines.append(
+                  f'| {file} | {len(prepared[file]["icons"])} | [JSON]({BASE+file}) |'
+              )
+
+          lines+=['','## Directory Structure','','- `Authors-Icon-Libraries/`: selectable icon packs collected from external authors. Filenames end in `-Icon-Library.json`.','- `Personal-Icon-Libraries/Personal-Additions-Icon-Library/`: the project’s manually collected supplementary icons and their registration index.','- `Personal-Icon-Libraries/Apple-Series/`: Apple current icon libraries, historical archive, App Store registration index and SF Symbols reference index.','- `Personal-Icon-Libraries/Google-Series/`: Google Play current icon library, historical archive and registration index.','- Files named `Registration-Index` or `Reference-Index` are not icon packs. Files under `Current-Icon-Libraries` and `History-Archive` are selectable icon packs.','- `All.json` is the only Surge subscription entry point. `Flags.json` and `Streaming.json` are internal category indexes only.','','## Storage Rules','','- Keep external authors’ packs only in `Authors-Icon-Libraries/`; keep project-maintained packs only in `Personal-Icon-Libraries/`.','- Add manual supplementary URLs only to `Personal-Additions-Registration-Index.json`; Apple app IDs only to `Apple-App-Store-Registration-Index.json`; Google Play URLs only to `Google-Play-Registration-Index.json`.','- Apple Emoji, Apple flags and current Apple App Store artwork are current libraries. Previous Apple App Store artwork belongs in the Apple history archive.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork remains in the Google history archive.','- SF Symbols is a name/version reference index only; it contains no artwork and is not a selectable icon pack.','- Deduplicate identical image URLs only. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Preserve the only Surge subscription path, `All.json`; do not add category indexes as separate subscriptions.','- Preserve original external image URLs; do not mirror image binaries.','','## Sources','']+[
+              f'- [{s}]({u})'
+              for s,u in SOURCES+EXTRA
+          ]
+
+          lines+=[
+              '- [Personal additions registration](Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Registration-Index.json)',
+              '- [Apple Emoji](https://github.com/iamcal/emoji-data) — Emoji 16.0',
+              '',
+              '## Apple App Store',
+              ''
+          ]
+
+          for a in apps:
+              lines.append(
+                  f"- [{a['app_id']}](https://apps.apple.com/{a['country']}/app/id{a['app_id']})"
+              )
+
+          lines+=[
+              '',
+              '## Apple icon history',
+              '',
+              f'Current apps: {len(current)}',
+              f'Visible historical URLs: {len(visible_history)}',
+              f'Hidden historical URLs: {len(hidden_urls)}',
+              f'Archived versions: {sum(len(v) for v in history.values())}',
+              '',
+              '## Google Play',
+              '',
+              f'Manual registered URLs: {len(google_active)}',
+              f'Visible current URLs: {len(google_current)}',
+              f'Visible historical URLs: {len(google_history)}',
+              f'Hidden URLs: {len(google_hidden)}',
+              f'Archived URLs: {len(google_archive)}',
+              '',
+              'Google Play icons are registered manually in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. No store scraping. Removing a registered URL makes it historical; the archive is retained.',
+              '',
+              'Three consecutive 404/410 checks on distinct UTC days hide an eligible URL. Successful image HEAD restores it. Temporary errors do not cause hiding. Hidden URLs remain archived. Apple current icons are not hidden. Google current and historical URLs are checked.',
+              '',
+              '## Security',
+              '',
+              'Source cache fallback is revalidated; first-time source failures stop publication. Build and publish permissions are separated.',
+              '',
+              'HTTPS, trusted domains and paths, exact Apple app IDs, blocked redirects, size limits, abnormal non-archive change detection, fixed checkout and restricted staging. Image binaries are not downloaded or virus-scanned.'
+          ]
+
+          encoded={
+              file:(
+                  json.dumps(
+                      obj,
+                      ensure_ascii=False,
+                      indent=2
+                  )+'\n'
+              ).encode('utf-8')
+              for file,obj in prepared.items()
+          }
+
+          encoded['README.md']=(
+              '\n'.join(lines)+'\n'
+          ).encode('utf-8')
+
+          if any(len(b)>MAX_BYTES for b in encoded.values()):
+              raise ValueError('Output exceeds size limit')
+
+          for file,blob in encoded.items():
+              path=safe_path(file)
+
+              path.parent.mkdir(
+                  parents=True,
+                  exist_ok=True
+              )
+
+              path.write_bytes(blob)
+
+          # Update report.
+
+          report=[
+              '## V'+VERSION,
+              '',
+              *[f'- Source fallback: {x}' for x in source_warnings],
+              f'All icons: {len(prepared["All.json"]["icons"])}',
+              f'Current Apple apps: {len(current)}',
+              f'Visible Apple history: {len(visible_history)}',
+              f'Hidden Apple history: {len(hidden_urls)}',
+              f'New Apple versions: {new_versions}',
+              f'Apple HEAD checks: {apple_checked}',
+              f'Apple newly hidden: {hidden_now}',
+              f'Apple restored: {restored_now}',
+              f'Apple fallback used: {len(warnings)}',
+              f'Apple new apps deferred: {len(skipped)}',
+              *[f'- Deferred Apple app ID: {x}' for x in skipped],
+              f'Google registered URLs: {len(google_active)}',
+              f'Visible Google current: {len(google_current)}',
+              f'Visible Google history: {len(google_history)}',
+              f'Hidden Google URLs: {len(google_hidden)}',
+              f'New Google URLs: {google_new}',
+              f'Google HEAD checks: {google_checked}',
+              f'Google newly hidden: {google_hidden_now}',
+              f'Google restored: {google_restored_now}',
+              '',
+              *[f'- Fallback: {x}' for x in warnings],
+              '',
+              'No historical records deleted. No image bodies downloaded.'
+          ]
+
+          print('\n'.join(report))
+
+          if os.environ.get('GITHUB_STEP_SUMMARY'):
+              with open(
+                  os.environ['GITHUB_STEP_SUMMARY'],
+                  'a',
+                  encoding='utf-8'
+              ) as f:
+                  f.write('\n'.join(report)+'\n')
+
+          PY
+
+      - name: Upload validated indexes
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: validated-indexes
+          path: |
+            Icon/All.json
+            Icon/Flags.json
+            Icon/Streaming.json
+            Icon/README.md
+            Icon/Apple-iOS-Cache.json
+            Icon/Apple-iOS-History.json
+            Icon/Google-Play-History.json
+            Icon/Source-Cache.json
+            Icon/Authors-Icon-Libraries/**/*.json
+            Icon/Personal-Icon-Libraries/**/*.json
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: build
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Secure checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Download validated indexes
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: validated-indexes
+          path: Icon
+      - name: Commit validated indexes only
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+          python3 - <<'PY'
+          import subprocess
+
+          files=[
+              'Icon/'+x
+              for x in (
+                  'All.json',
+                  'Flags.json',
+                  'Streaming.json',
+                  'README.md',
+                  'Apple-iOS-Cache.json',
+                  'Apple-iOS-History.json',
+                  'Google-Play-History.json',
+                  'Source-Cache.json'
+              )
+          ]
+
+          personal_packs=[
+              'Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json',
+              'Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json',
+              'Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json',
+              'Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json',
+              'Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json',
+              'Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json',
+              'Google-Series/History-Archive/Google-Play-History-Icon-Library.json'
+          ]
+
+          author_packs=[
+              'KeLee-Flags','KeLee','Lige','Oasisic',
+              'Orz3-Alpha','Orz3-Color','Orz3-ColorPlus','Orz3-Mini','Orz3-MiniPlus',
+              'Qure-Color','Qure-Light','Qure-Mini','Semporia','fmz200'
+          ]
+
+          files+=[
+              'Icon/Personal-Icon-Libraries/'+p
+              for p in personal_packs
+          ]
+
+          files+=[
+              'Icon/Authors-Icon-Libraries/'+p+'-Icon-Library.json'
+              for p in author_packs
+          ]
+
+          subprocess.check_call([
+              'git',
+              'add',
+              '--',
+              *files
+          ])
+
+          staged={
+              p.decode()
+              for p in subprocess.check_output([
+                  'git',
+                  'diff',
+                  '--cached',
+                  '--name-only',
+                  '-z'
+              ]).split(b'\0')
+              if p
+          }
+
+          if not staged.issubset(files):
+              raise SystemExit('Unexpected staged files')
+
+          PY
+
+          if git diff --cached --quiet; then
+
+            echo 'No changes'
+
+          else
+
+            git commit -m 'Update Surge icon library V3.5.0 Smart Build + Enhanced Security'
+
+            auth=$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)
+
+            echo "::add-mask::$auth"
+
+            # The build can finish after another workflow or manual edit has updated main.
+            # Rebase onto the latest main and retry instead of failing with a non-fast-forward push.
+            pushed=false
+            for attempt in 1 2 3 4 5; do
+              git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" fetch origin main
+              git rebase FETCH_HEAD
+              if git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" push origin HEAD:main; then
+                pushed=true
+                break
+              fi
+              echo "Push attempt $attempt failed; retrying after refreshing main."
+              sleep $((attempt * 2))
+            done
+            if [ "$pushed" != true ]; then
+              echo "Unable to publish after 5 attempts; inspect concurrent changes." >&2
+              exit 1
+            fi
+
+          fi
+
+      - name: Failure notice
+        if: failure()
+        run: echo 'Icon update failed; review logs. Previous committed indexes retained unless a push already succeeded.' >> "$GITHUB_STEP_SUMMARY"
+,'',r['name'],flags=re.I).strip()
+              )
+              for r in google_rows
+              if valid_url('Google Play',r['url'])
+          ]
+          if len(google_input)!=len(google_rows):
+              raise ValueError('Google registration index contains a non-Google URL')
+
           google_input=clean('Google Play',google_input)
-          apps=custom['ios_apps']
+          apps=apple_registration['ios_apps']
 
           if not 1<=len(apps)<=MAX_APPS:
               raise ValueError('Invalid iOS app count')
