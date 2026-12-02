@@ -295,7 +295,7 @@ jobs:
               if not set(checks).issubset(archive):
                   raise ValueError('Unexpected history check URL')
 
-          source_cache=read('Source-Cache.json',{})
+          source_cache=read('Workflow-Data/Source-Cache.json',{})
           if not isinstance(source_cache,dict) or not set(source_cache).issubset({s for s,_ in SOURCES+EXTRA}):
               raise ValueError('Invalid source cache')
           data={}
@@ -324,13 +324,13 @@ jobs:
 
           # Apple App Store history
 
-          old_cache=read('Apple-iOS-Cache.json',{})
+          old_cache=read('Workflow-Data/Apple-App-Store-Cache.json',{})
 
           if not isinstance(old_cache,dict) or len(old_cache)>MAX_APPS or not all(re.fullmatch(r'[a-z]{2}:[0-9]{1,20}',k) and valid_url('iOS',v) for k,v in old_cache.items()):
               raise ValueError('Invalid Apple cache')
 
           saved=read(
-              'Apple-iOS-History.json',
+              'Workflow-Data/Apple-App-Store-History-State.json',
               {'apps':{},'checks':{},'cursor':0}
           )
 
@@ -455,7 +455,7 @@ jobs:
           # Removing a URL from the Google Play registration index makes it historical.
 
           google_saved=read(
-              'Google-Play-History.json',
+              'Workflow-Data/Google-Play-History-State.json',
               {'icons':[],'checks':{},'cursor':0}
           )
 
@@ -860,7 +860,7 @@ jobs:
               if len(old_urls-new_urls)>max(10,math.ceil(len(old_urls)*.25)) or len(new_urls-old_urls)>max(20,math.ceil(len(old_urls)*.50)):
                   raise ValueError('SECURITY BLOCK: abnormal change in '+file)
 
-          prepared={'Source-Cache.json':data}
+          prepared={'Workflow-Data/Source-Cache.json':data}
 
           for file,title,rows in plans:
               icons=pack(rows)
@@ -872,15 +872,15 @@ jobs:
                   'icons':icons
               }
 
-          prepared['Apple-iOS-Cache.json']=cache
+          prepared['Workflow-Data/Apple-App-Store-Cache.json']=cache
 
-          prepared['Apple-iOS-History.json']={
+          prepared['Workflow-Data/Apple-App-Store-History-State.json']={
               'apps':history,
               'checks':checks,
               'cursor':cursor
           }
 
-          prepared['Google-Play-History.json']={
+          prepared['Workflow-Data/Google-Play-History-State.json']={
               'icons':[
                   {
                       k:r[k]
@@ -910,7 +910,7 @@ jobs:
                   f'| {file} | {len(prepared[file]["icons"])} | [JSON]({BASE+file}) |'
               )
 
-          lines+=['','## Directory Structure','','- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.','- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.','- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive, App Store registration index and SF Symbols reference index.','- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.','- Current-Icon-Libraries and History-Archive contain selectable icon packs; Registration-Index and Reference-Index contain input/reference data, not icon packs.','- All.json is the only Surge subscription entry point. Flags.json and Streaming.json are internal category indexes only.','','## Storage Rules','','- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.','- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json.','- Apple Emoji, Apple flags and current Apple App Store artwork are current libraries. Previous Apple App Store artwork belongs in the Apple history archive.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork remains in the Google history archive.','- SF Symbols is a name/version reference index only; it contains no artwork and is not a selectable icon pack.','- Deduplicate identical image URLs only. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Preserve original external image URLs; do not mirror image binaries.','','## Sources','']+[
+          lines+=['','## Directory Structure','','- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.','- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.','- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.','- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.','- Current-Icon-Libraries and History-Archive contain selectable icon packs; Registration-Index contains updater input data, not an icon pack.','- All.json is the only Surge subscription entry point. Flags.json and Streaming.json are internal category indexes only.','','## Storage Rules','','- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.','- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json.','- Apple Emoji, Apple flags and current Apple App Store artwork are current libraries. Previous Apple App Store artwork belongs in the Apple history archive.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork remains in the Google history archive.','- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.','- Deduplicate identical image URLs only. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Preserve original external image URLs; do not mirror image binaries.','','## Sources','']+[
               f'- [{s}]({u})'
               for s,u in SOURCES+EXTRA
           ]
@@ -1038,10 +1038,10 @@ jobs:
             Icon/Flags.json
             Icon/Streaming.json
             Icon/README.md
-            Icon/Apple-iOS-Cache.json
-            Icon/Apple-iOS-History.json
-            Icon/Google-Play-History.json
-            Icon/Source-Cache.json
+            Icon/Workflow-Data/Apple-App-Store-Cache.json
+            Icon/Workflow-Data/Apple-App-Store-History-State.json
+            Icon/Workflow-Data/Google-Play-History-State.json
+            Icon/Workflow-Data/Source-Cache.json
             Icon/Authors-Icon-Libraries/**/*.json
             Icon/Personal-Icon-Libraries/**/*.json
           if-no-files-found: error
@@ -1083,10 +1083,10 @@ jobs:
                   'Flags.json',
                   'Streaming.json',
                   'README.md',
-                  'Apple-iOS-Cache.json',
-                  'Apple-iOS-History.json',
-                  'Google-Play-History.json',
-                  'Source-Cache.json'
+                  'Workflow-Data/Apple-App-Store-Cache.json',
+                  'Workflow-Data/Apple-App-Store-History-State.json',
+                  'Workflow-Data/Google-Play-History-State.json',
+                  'Workflow-Data/Source-Cache.json'
               )
           ]
 
