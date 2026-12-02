@@ -1,6 +1,6 @@
 # AllanRita Icon Library
 
-Version: V3.3.0 Smart Build + Enhanced Security
+Version: V3.4.0 Smart Build + Enhanced Security
 
 External icon links only. No image mirroring.
 
@@ -24,7 +24,7 @@ External icon links only. No image mirroring.
 
 ## Author collections
 
-Each JSON in `Authors/` is an independently maintained upstream icon set. Source names are retained for traceability. The build workflow validates and refreshes these sources.
+Each JSON in `Authors/` is an independently maintained upstream icon set. Source names are retained for traceability. The build workflow validates and refreshes these sources. Do not mix these packs into `Personal/`.
 
 ## Generated subscription indexes
 
@@ -48,6 +48,12 @@ The following root-level files are internal workflow state and are not independe
 ## Maintenance rules
 
 - Keep the two main collections separate: upstream authors in `Authors/`, project-collected or manually maintained packs in `Personal/`.
+- Add manual image URLs and Apple App Store registrations only to `Personal/Custom.json` (`icons` and `ios_apps`); do not manually edit generated packs.
+- Apple Color Emoji is already generated into `Personal/Apple-Emoji.json`; do not duplicate the full Emoji set in `Custom.json`. Apple country/region flags are generated into `Personal/Apple-Flags.json`.
+- Apple App Store current artwork and version history are generated from `ios_apps`; Google Play URLs are manually registered in `Custom.json`. Removing a Google URL moves it to the visible history pack while retaining the archive.
+- Deduplicate identical image URLs only. Keep different artwork for the same app, including regional, alternate and seasonal icons; disambiguate display names rather than discarding an image.
+- Keep documentation and reference-only indexes under `Personal/Reference/`; never publish them as selectable icon packs.
+- Preserve the root subscription index paths `All.json`, `Flags.json`, and `Streaming.json`.
 - Do not duplicate Apple Emoji; it is already stored in `Personal/Apple-Emoji.json`.
 - Do not place documentation or name-only indexes among selectable icon packs.
 - Keep original external image URLs; do not mirror image binaries.
