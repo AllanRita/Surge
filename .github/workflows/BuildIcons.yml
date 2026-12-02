@@ -197,7 +197,7 @@ jobs:
           if not isinstance(google_registration,dict) or not isinstance(google_registration.get('icons'),list):
               raise ValueError('Google Play registration index must contain icons')
 
-          custom_icons=clean('Personal Additions',additions_registration['icons'])
+          custom_icons=clean('Personal',additions_registration['icons'])
           if any(valid_url('Google Play',r['url']) for r in custom_icons):
               raise ValueError('Google Play URLs must be stored in the Google registration index')
 
