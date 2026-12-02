@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'Icon/Custom.json'
+      - 'Icon/Personal/Custom.json'
       - '.github/workflows/BuildIcons.yml'
   schedule:
     - cron: '17 2 * * 1'
@@ -179,7 +179,7 @@ jobs:
                   raise ValueError('File too large: '+file)
               return json.loads(p.read_text(encoding='utf-8'),object_pairs_hook=unique_object)
 
-          custom=read('Custom.json')
+          custom=read('Personal/Custom.json')
           if not isinstance(custom,dict) or not isinstance(custom.get('ios_apps'),list):
               raise ValueError('Custom.json must contain ios_apps')
 
@@ -772,14 +772,14 @@ jobs:
               ('Flags.json','全球地区',flags+apple_flags),
               ('Streaming.json','流媒体与音乐',media),
               ('AI.json','人工智能',ai),
-              ('Packs/Apple-Emoji.json','Apple Color Emoji',emoji),
-              ('Packs/Apple-Flags.json','Apple 地区旗帜',apple_flags),
-              ('Packs/Apple-iOS.json','Apple App Store',ios),
-              ('Packs/Apple-iOS-History.json','Apple 历史图标',visible_history),
-              ('Packs/Google-Play.json','Google Play',google),
-              ('Packs/Google-Play-History.json','Google Play 历史图标',google_history),
+              ('Personal/Apple-Emoji.json','Apple Color Emoji',emoji),
+              ('Personal/Apple-Flags.json','Apple 地区旗帜',apple_flags),
+              ('Personal/Apple-iOS.json','Apple App Store',ios),
+              ('Personal/Apple-iOS-History.json','Apple 历史图标',visible_history),
+              ('Personal/Google-Play.json','Google Play',google),
+              ('Personal/Google-Play-History.json','Google Play 历史图标',google_history),
           ]+[
-              (f'Packs/{s}.json',s,data[s])
+              (f'Authors/{s}.json',s,data[s])
               for s,_ in SOURCES
           ]
 
@@ -799,17 +799,17 @@ jobs:
           }
 
           apple_outputs={
-              'Packs/Apple-iOS.json',
-              'Packs/Apple-iOS-History.json'
+              'Personal/Apple-iOS.json',
+              'Personal/Apple-iOS-History.json'
           }
 
           google_outputs={
-              'Packs/Google-Play.json',
-              'Packs/Google-Play-History.json'
+              'Personal/Google-Play.json',
+              'Personal/Google-Play-History.json'
           }
 
           empty_allowed={
-              'Packs/Apple-iOS-History.json'
+              'Personal/Apple-iOS-History.json'
           }|google_outputs
 
           def changes(file,icons):
@@ -897,13 +897,13 @@ jobs:
                   f'| {file} | {len(prepared[file]["icons"])} | [JSON]({BASE+file}) |'
               )
 
-          lines+=['','## Sources','']+[
+          lines+=['','## Directory Structure','','- `Authors/`: icon sets collected from other authors.','- `Personal/`: icon sets and source records collected or maintained by this project.','- Root-level `All.json`, `Flags.json`, `Streaming.json`, and `AI.json` are generated subscription indexes.','','## Sources','']+[
               f'- [{s}]({u})'
               for s,u in SOURCES+EXTRA
           ]
 
           lines+=[
-              '- [Custom.json](Custom.json)',
+              '- [Custom.json](Personal/Custom.json)',
               '- [Apple Emoji](https://github.com/iamcal/emoji-data) — Emoji 16.0',
               '',
               '## Apple App Store',
@@ -932,7 +932,7 @@ jobs:
               f'Hidden URLs: {len(google_hidden)}',
               f'Archived URLs: {len(google_archive)}',
               '',
-              'Google Play icons are registered manually in Custom.json. No store scraping. Removing a registered URL makes it historical; the archive is retained.',
+              'Google Play icons are registered manually in Personal/Custom.json. No store scraping. Removing a registered URL makes it historical; the archive is retained.',
               '',
               'Three consecutive 404/410 checks on distinct UTC days hide an eligible URL. Successful image HEAD restores it. Temporary errors do not cause hiding. Hidden URLs remain archived. Apple current icons are not hidden. Google current and historical URLs are checked.',
               '',
@@ -1028,7 +1028,8 @@ jobs:
             Icon/Apple-iOS-History.json
             Icon/Google-Play-History.json
             Icon/Source-Cache.json
-            Icon/Packs/*.json
+            Icon/Authors/*.json
+            Icon/Personal/*.json
           if-no-files-found: error
           retention-days: 1
 
@@ -1100,7 +1101,7 @@ jobs:
           ]
 
           files+=[
-              'Icon/Packs/'+p+'.json'
+              'Icon/Personal/'+p+'.json'
               for p in packs
           ]
 
