@@ -784,7 +784,7 @@ jobs:
           plans=[
               ('All.json','全部图标',core+emoji),
               ('Flags.json','全球地区',flags+apple_flags),
-              ('Streaming.json','流媒体与音乐',media),
+              ('Streaming.json','流媒体、音乐与人工智能',media+ai),
               ('Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json','个人补充图库',custom_icons),
               ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json','Apple Emoji 现有图库',emoji),
               ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json','Apple 国家地区旗帜现有图库',apple_flags),
