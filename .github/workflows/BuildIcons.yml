@@ -916,7 +916,9 @@ jobs:
           ]
 
           lines+=[
-              '- [Custom.json](Personal/Custom.json)',
+              '- [Personal additions registration](Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Registration-Index.json)',
+              '- [Apple App Store registration](Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json)',
+              '- [Google Play registration](Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json)',
               '- [Apple Emoji](https://github.com/iamcal/emoji-data) — Emoji 16.0',
               '',
               '## Apple App Store',
@@ -945,7 +947,7 @@ jobs:
               f'Hidden URLs: {len(google_hidden)}',
               f'Archived URLs: {len(google_archive)}',
               '',
-              'Google Play icons are registered manually in Personal/Custom.json. No store scraping. Removing a registered URL makes it historical; the archive is retained.',
+              'Google Play icons are registered manually in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. No store scraping. Removing a registered URL makes it historical; the archive is retained.',
               '',
               'Three consecutive 404/410 checks on distinct UTC days hide an eligible URL. Successful image HEAD restores it. Temporary errors do not cause hiding. Hidden URLs remain archived. Apple current icons are not hidden. Google current and historical URLs are checked.',
               '',
@@ -1040,8 +1042,8 @@ jobs:
             Icon/Apple-iOS-History.json
             Icon/Google-Play-History.json
             Icon/Source-Cache.json
-            Icon/Authors/*.json
-            Icon/Personal/*.json
+            Icon/Authors-Icon-Libraries/**/*.json
+            Icon/Personal-Icon-Libraries/**/*.json
           if-no-files-found: error
           retention-days: 1
 
@@ -1089,38 +1091,28 @@ jobs:
           ]
 
           personal_packs=[
-              'Apple-Emoji',
-              'Apple-Flags',
-              'Apple-iOS',
-              'Apple-iOS-History',
-              'Google-Play',
-              'Google-Play-History'
+              'Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json',
+              'Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json',
+              'Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json',
+              'Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json',
+              'Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json',
+              'Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json',
+              'Google-Series/History-Archive/Google-Play-History-Icon-Library.json'
           ]
 
           author_packs=[
-              'Qure-Color',
-              'Qure-Mini',
-              'Qure-Light',
-              'Orz3-Color',
-              'Orz3-Alpha',
-              'Orz3-Mini',
-              'Orz3-ColorPlus',
-              'Orz3-MiniPlus',
-              'Lige',
-              'Semporia',
-              'Oasisic',
-              'KeLee',
-              'fmz200',
-              'KeLee-Flags'
+              'KeLee-Flags','KeLee','Lige','Oasisic',
+              'Orz3-Alpha','Orz3-Color','Orz3-ColorPlus','Orz3-Mini','Orz3-MiniPlus',
+              'Qure-Color','Qure-Light','Qure-Mini','Semporia','fmz200'
           ]
 
           files+=[
-              'Icon/Personal/'+p+'.json'
+              'Icon/Personal-Icon-Libraries/'+p
               for p in personal_packs
           ]
 
           files+=[
-              'Icon/Authors/'+p+'.json'
+              'Icon/Authors-Icon-Libraries/'+p+'-Icon-Library.json'
               for p in author_packs
           ]
 
@@ -1154,7 +1146,7 @@ jobs:
 
           else
 
-            git commit -m 'Update Surge icon library V3.4.0 Smart Build + Enhanced Security'
+            git commit -m 'Update Surge icon library V3.5.0 Smart Build + Enhanced Security'
 
             auth=$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)
 
