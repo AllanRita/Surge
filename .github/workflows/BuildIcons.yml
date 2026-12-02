@@ -35,8 +35,8 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.3.0 Smart Build + Enhanced Security'
-          UA = 'AllanRita-IconIndex/3.3.0'
+          VERSION = '3.4.0 Smart Build + Enhanced Security'
+          UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
           BASE = RAW+'AllanRita/Surge/main/Icon/'
@@ -137,6 +137,8 @@ jobs:
               return out
 
           def pack(rows):
+              # Deduplicate by exact image URL only. Never deduplicate by app name:
+              # the same app may intentionally have alternate, regional or seasonal artwork.
               out=[]
               urls=set()
               names=set()
@@ -895,7 +897,7 @@ jobs:
                   f'| {file} | {len(prepared[file]["icons"])} | [JSON]({BASE+file}) |'
               )
 
-          lines+=['','## Directory Structure','','- `Authors/`: icon sets collected from other authors.','- `Personal/`: icon sets and source records collected or maintained by this project.','- Root-level `All.json`, `Flags.json`, and `Streaming.json` are generated subscription indexes.','','## Sources','']+[
+          lines+=['','## Directory Structure','','- `Authors/`: icon sets collected from other authors; retain upstream pack names for traceability.','- `Personal/`: icons collected or maintained by this project, plus the manual source registration.','- Root-level `All.json`, `Flags.json`, and `Streaming.json` are generated subscription indexes; keep these paths stable.','','## Storage Rules','','- Store third-party author packs only in `Authors/`; do not copy them into `Personal/` unless the project independently collects or maintains that icon.','- Store project-collected and manually maintained packs only in `Personal/`. Add manual URLs and Apple App Store registrations only to `Personal/Custom.json` (`icons` and `ios_apps`).','- Apple Color Emoji is already generated into `Personal/Apple-Emoji.json`; do not duplicate the full Apple Emoji set in `Custom.json`. Apple country/region flags are generated into `Personal/Apple-Flags.json`.','- Apple App Store current artwork and version history are generated from `ios_apps`; Google Play URLs are manually registered in `Custom.json`. Removing a Google URL moves it to the visible history pack; the archive is retained.','- Deduplicate identical image URLs only. Keep different artwork for the same app, including regional, alternate and seasonal icons; disambiguate display names rather than discarding an image.','- Do not manually edit generated packs, root subscription indexes, or root-level workflow state. Do not move, rename, merge or delete them as duplicates.','- Keep documentation and reference-only indexes under `Reference/`; never publish them as selectable icon packs.','- Preserve external image URLs; do not mirror image binaries.','','## Sources','']+[
               f'- [{s}]({u})'
               for s,u in SOURCES+EXTRA
           ]
@@ -1139,7 +1141,7 @@ jobs:
 
           else
 
-            git commit -m 'Update Surge icon library V3.3.0 Smart Build + Enhanced Security'
+            git commit -m 'Update Surge icon library V3.4.0 Smart Build + Enhanced Security'
 
             auth=$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)
 
