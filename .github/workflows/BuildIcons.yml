@@ -771,7 +771,6 @@ jobs:
               ('All.json','全部图标',core+emoji),
               ('Flags.json','全球地区',flags+apple_flags),
               ('Streaming.json','流媒体与音乐',media),
-              ('AI.json','人工智能',ai),
               ('Personal/Apple-Emoji.json','Apple Color Emoji',emoji),
               ('Personal/Apple-Flags.json','Apple 地区旗帜',apple_flags),
               ('Personal/Apple-iOS.json','Apple App Store',ios),
@@ -795,7 +794,6 @@ jobs:
               'All.json',
               'Flags.json',
               'Streaming.json',
-              'AI.json'
           }
 
           apple_outputs={
@@ -897,7 +895,7 @@ jobs:
                   f'| {file} | {len(prepared[file]["icons"])} | [JSON]({BASE+file}) |'
               )
 
-          lines+=['','## Directory Structure','','- `Authors/`: icon sets collected from other authors.','- `Personal/`: icon sets and source records collected or maintained by this project.','- Root-level `All.json`, `Flags.json`, `Streaming.json`, and `AI.json` are generated subscription indexes.','','## Sources','']+[
+          lines+=['','## Directory Structure','','- `Authors/`: icon sets collected from other authors.','- `Personal/`: icon sets and source records collected or maintained by this project.','- Root-level `All.json`, `Flags.json`, and `Streaming.json` are generated subscription indexes.','','## Sources','']+[
               f'- [{s}]({u})'
               for s,u in SOURCES+EXTRA
           ]
