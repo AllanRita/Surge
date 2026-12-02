@@ -26,15 +26,18 @@ External icon links only. No image mirroring.
 
 Each JSON in `Authors/` is an independently maintained upstream icon set. Source names are retained for traceability. The build workflow validates and refreshes these sources. Do not mix these packs into `Personal/`.
 
-## Generated subscription indexes
+## Single Surge subscription
 
-These files remain at the `Icon/` root to preserve existing subscription paths:
+**There is exactly one Surge subscription entry point:**
 
-| Index | Purpose | Link |
-|---|---|---|
-| `All.json` | All icons | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
-| `Flags.json` | Countries and regions | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Flags.json) |
-| `Streaming.json` | Streaming and music | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Streaming.json) |
+- `All.json` — the complete icon collection, combining author packs and the project's Personal collection.
+
+[Open the only subscription JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json)
+
+The following root-level files are internal category indexes only. They are not separate Surge subscriptions and must not be added separately in Surge:
+
+- `Flags.json` — country and region category index.
+- `Streaming.json` — streaming, music and AI category index.
 
 ## Build state
 
@@ -53,7 +56,7 @@ The following root-level files are internal workflow state and are not independe
 - Apple App Store current artwork and version history are generated from `ios_apps`; Google Play URLs are manually registered in `Custom.json`. Removing a Google URL moves it to the visible history pack while retaining the archive.
 - Deduplicate identical image URLs only. Keep different artwork for the same app, including regional, alternate and seasonal icons; disambiguate display names rather than discarding an image.
 - Keep documentation and reference-only indexes under `Personal/Reference/`; never publish them as selectable icon packs.
-- Preserve the root subscription index paths `All.json`, `Flags.json`, and `Streaming.json`.
+- Preserve exactly one Surge subscription entry point: `All.json`. `Flags.json` and `Streaming.json` are internal category indexes only, never additional subscriptions.
 - Do not duplicate Apple Emoji; it is already stored in `Personal/Apple-Emoji.json`.
 - Do not place documentation or name-only indexes among selectable icon packs.
 - Keep original external image URLs; do not mirror image binaries.
