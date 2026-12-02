@@ -35,7 +35,6 @@ These files remain at the `Icon/` root to preserve existing subscription paths:
 | `All.json` | All icons | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
 | `Flags.json` | Countries and regions | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Flags.json) |
 | `Streaming.json` | Streaming and music | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Streaming.json) |
-| `AI.json` | Artificial intelligence | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/AI.json) |
 
 ## Build state
 
