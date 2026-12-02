@@ -1077,13 +1077,16 @@ jobs:
               )
           ]
 
-          packs=[
+          personal_packs=[
               'Apple-Emoji',
               'Apple-Flags',
               'Apple-iOS',
               'Apple-iOS-History',
               'Google-Play',
-              'Google-Play-History',
+              'Google-Play-History'
+          ]
+
+          author_packs=[
               'Qure-Color',
               'Qure-Mini',
               'Qure-Light',
@@ -1102,7 +1105,12 @@ jobs:
 
           files+=[
               'Icon/Personal/'+p+'.json'
-              for p in packs
+              for p in personal_packs
+          ]
+
+          files+=[
+              'Icon/Authors/'+p+'.json'
+              for p in author_packs
           ]
 
           subprocess.check_call([
