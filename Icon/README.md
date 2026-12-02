@@ -1,67 +1,58 @@
-# AllanRita Icon Library
+# Surge Icon Library
 
-Version: V3.4.0 Smart Build + Enhanced Security
+Version: V3.5.0 — organized icon libraries and registration indexes
 
-External icon links only. No image mirroring.
+## Top-level structure
 
-## Two Main Collections
+| Folder / file | Meaning |
+|---|---|
+| `Authors-Icon-Libraries/` | Actual icon libraries collected from external authors. Each pack is a selectable icon collection. |
+| `Personal-Icon-Libraries/` | Actual icon libraries collected or maintained by this project, grouped into Personal Additions, Apple Series and Google Series. |
+| `All.json` | The one and only Surge subscription entry point. |
+| `Flags.json` | Internal country/region category index; not a separate icon pack or subscription. |
+| `Streaming.json` | Internal streaming, music and AI category index; not a separate icon pack or subscription. |
+| `Source-Cache.json`, `Apple-iOS-Cache.json`, root history files | Internal workflow state; not selectable icon libraries. |
 
-| Directory | Purpose | Contents |
-|---|---|---|
-| `Authors/` | Icon sets collected from other authors | Qure, Orz3, Lige, Semporia, Oasisic, KeLee, fmz200 and other upstream packs |
-| `Personal/` | Icon sets and records collected or maintained by this project | Apple Emoji, Apple flags, Apple App Store, Google Play, manual registrations and reference indexes |
+## Personal icon library structure
 
-## Personal collection
+### Personal Additions
 
-- `Personal/Custom.json`: source registration file for manually maintained app icon URLs and Apple App Store app IDs. This is build input, not a direct subscription pack.
-- `Personal/Apple-Emoji.json`: Apple Color Emoji pack.
-- `Personal/Apple-Flags.json`: Apple country/region flag pack.
-- `Personal/Apple-iOS.json`: current Apple App Store app icons.
-- `Personal/Apple-iOS-History.json`: visible Apple historical app icons.
-- `Personal/Google-Play.json`: manually registered Google Play app icons.
-- `Personal/Google-Play-History.json`: Google Play icons removed from the active `Custom.json` registration. It is expected to be empty while all archived Google Play URLs remain active; keep the file so future removals automatically appear here.
-- `Personal/Reference/`: reference-only material, not a selectable icon pack. SF Symbols index contains names/versions only, not artwork.
+- `Personal-Additions-Icon-Library.json`: actual supplementary icon pack.
+- `Personal-Additions-Registration-Index.json`: input list for manually collected additions.
+- `Legacy-Registration-Archive/Legacy-Combined-Custom-Registration-Archive.json`: preserved copy of the former combined registration file for rollback/audit only; not used by the workflow.
 
-## Author collections
+### Apple Series
 
-Each JSON in `Authors/` is an independently maintained upstream icon set. Source names are retained for traceability. The build workflow validates and refreshes these sources. Do not mix these packs into `Personal/`.
+- `Current-Icon-Libraries/Apple-Emoji-Icon-Library.json`: current Apple Color Emoji pack.
+- `Current-Icon-Libraries/Apple-Flags-Icon-Library.json`: current Apple country/region flag pack.
+- `Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json`: current Apple App Store artwork.
+- `History-Archive/Apple-App-Store-History-Icon-Library.json`: selectable historical Apple artwork archive.
+- `Registration-Index/Apple-App-Store-Registration-Index.json`: Apple app IDs, storefronts and fallback URLs used by the updater.
+- `Reference-Index/Apple-SF-Symbols-Reference-Index.json`: SF Symbols name/version reference only; it contains no artwork and is not a Surge icon pack.
 
-## Single Surge subscription
+### Google Series
 
-**There is exactly one Surge subscription entry point:**
+- `Current-Icon-Libraries/Google-Play-Current-Icon-Library.json`: current Google Play icon pack.
+- `History-Archive/Google-Play-History-Icon-Library.json`: selectable historical Google Play artwork archive.
+- `Registration-Index/Google-Play-Registration-Index.json`: manually registered Google Play image URLs. The workflow does not scrape the Google Play Store.
 
-- `All.json` — the complete icon collection, combining author packs and the project's Personal collection.
+## Authors
+
+The external author directory keeps the original source identity in each filename. The 14 packs are Qure (3), Orz3 (5), Lige, Semporia, Oasisic, KeLee, KeLee-Flags and fmz200.
+
+## Indexes and subscription
+
+Only `All.json` is added to Surge. It combines the external author libraries and all selectable personal icon libraries, including current and visible historical Apple/Google icons.
+
+`Flags.json` and `Streaming.json` are internal category indexes for browsing/maintenance. They are not separate subscriptions.
 
 [Open the only subscription JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json)
 
-The following root-level files are internal category indexes only. They are not separate Surge subscriptions and must not be added separately in Surge:
-
-- `Flags.json` — country and region category index.
-- `Streaming.json` — streaming, music and AI category index.
-
-## Build state
-
-The following root-level files are internal workflow state and are not independent icon collections:
-
-- `Source-Cache.json`
-- `Apple-iOS-Cache.json`
-- `Apple-iOS-History.json`: internal append-only Apple app/version history, cache, validation checks and cursor. Not a Surge icon pack.
-- `Google-Play-History.json`: internal append-only Google Play URL archive, availability checks and cursor. Not a Surge icon pack.
-
 ## Maintenance rules
 
-- Keep the two main collections separate: upstream authors in `Authors/`, project-collected or manually maintained packs in `Personal/`.
-- Add manual image URLs and Apple App Store registrations only to `Personal/Custom.json` (`icons` and `ios_apps`); do not manually edit generated packs.
-- Apple Color Emoji is already generated into `Personal/Apple-Emoji.json`; do not duplicate the full Emoji set in `Custom.json`. Apple country/region flags are generated into `Personal/Apple-Flags.json`.
-- Apple App Store current artwork and version history are generated from `ios_apps`; Google Play URLs are manually registered in `Custom.json`. Removing a Google URL moves it to the visible history pack while retaining the archive.
-- Deduplicate identical image URLs only. Keep different artwork for the same app, including regional, alternate and seasonal icons; disambiguate display names rather than discarding an image.
-- Keep documentation and reference-only indexes under `Personal/Reference/`; never publish them as selectable icon packs.
-- Preserve exactly one Surge subscription entry point: `All.json`. `Flags.json` and `Streaming.json` are internal category indexes only, never additional subscriptions.
-- Do not duplicate Apple Emoji; it is already stored in `Personal/Apple-Emoji.json`.
-- Do not place documentation or name-only indexes among selectable icon packs.
-- Keep original external image URLs; do not mirror image binaries.
-- Do not rename generated root indexes because their subscription URLs must remain stable.
-- Root-level history files are workflow state; similarly named files under `Personal/` are user-facing icon packs. They are different data structures and must not be moved, merged, or deleted as duplicates.
-- `Personal/Google-Play-History.json` currently has 0 visible historical icons because all 548 archived Google Play URLs are still active in `Personal/Google-Play.json`. This is a valid empty state, not a failed collection.
-- The build workflow is the source of truth for generated pack paths and publication.
-
+- Keep external author libraries and project-maintained libraries in their two separate top-level folders.
+- Keep current packs, history archives, registration indexes and reference indexes in their named subfolders.
+- Never treat a registration index or reference index as an icon pack.
+- Deduplicate identical image URLs only. Keep different artwork for the same app, including regional, alternate and seasonal icons.
+- Preserve the existing `All.json` URL.
+- Preserve original external image URLs; do not mirror image binaries.
