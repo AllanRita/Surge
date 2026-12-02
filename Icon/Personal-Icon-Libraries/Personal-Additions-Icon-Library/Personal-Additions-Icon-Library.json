@@ -1,16 +1,14 @@
 {
-  "name": "Personal Additions · Icon Library",
-  "description": "Personal-collected supplementary icons; generated from Personal-Additions-Registration-Index.json.",
+  "name": "AllanRita · 个人补充图库",
+  "description": "Original external image URLs; rights remain with their owners.",
   "icons": [
     {
-      "name": "ADN · selfh.st",
-      "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/animation-digital-network.png",
-      "category": "Media"
+      "name": "ADN · selfh.st · Personal",
+      "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/animation-digital-network.png"
     },
     {
-      "name": "Taiwan · TW · Apple Emoji",
-      "url": "https://www.emojiall.com/images/240/apple/1f1f9-1f1fc.png",
-      "category": "Country"
+      "name": "Taiwan · TW · Apple Emoji · Personal",
+      "url": "https://www.emojiall.com/images/240/apple/1f1f9-1f1fc.png"
     }
   ]
 }

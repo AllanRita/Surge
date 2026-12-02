@@ -1,6 +1,6 @@
 {
-  "name": "AllanRita · 流媒体、音乐与人工智能",
-  "description": "Combined streaming, music and AI app icons. Original external image URLs; rights remain with their owners.",
+  "name": "AllanRita · 流媒体与音乐",
+  "description": "Original external image URLs; rights remain with their owners.",
   "icons": [
     {
       "name": "5iTV · Qure-Media",
@@ -55,7 +55,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f0/8b/77/f08b7789-5936-1806-ecef-da03c02782aa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "ADN · selfh.st · Custom",
+      "name": "ADN · selfh.st · Personal",
       "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/animation-digital-network.png"
     },
     {
@@ -92,10 +92,18 @@
     },
     {
       "name": "Amazon Music: Songs & Podcasts · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/70/8b/b4708b67-e828-d56f-1555-3f57f35c7d29/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Amazon Music: Songs & Podcasts · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/35/72/a4/3572a400-de5c-0954-333d-431454be03ea/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Amazon Prime Video · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/58/02/42580242-2a2d-f2d5-e214-c94a1b9a8fcf/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Amazon Prime Video · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/ce/51/0fce51d0-438b-6e58-a389-88d140aca3db/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -116,6 +124,10 @@
     },
     {
       "name": "Angel: Stream TV & Movies · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/1c/f3/901cf379-6dbc-96d9-9104-7add4d6ef111/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Angel: Stream TV & Movies · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/4c/59/664c5956-2474-2697-d09a-fa9bd23359ac/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
@@ -123,20 +135,16 @@
       "url": "https://play-lh.googleusercontent.com/kpYdnyrZWXiDfSJGq3xraMdrEu4MTQPwwT6h-ur3ggNR85CbtmR2cxmRPThXxDuSklZlLQjo72ssV_ZICLFBHQQ=w240-h480"
     },
     {
-      "name": "Anthropic · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/Anthropic/Anthropic.png"
-    },
-    {
       "name": "AnyReel - Good Short & Drama · Google Play",
       "url": "https://play-lh.googleusercontent.com/pYyYMdqnUaaOBFcKnrqUuHc_mhFe9rMvlJ05131TR1iwgjdn7DO1ANyG9rxY9M-77SwpUlxdnPIXoZr36vrVhw=w240-h480"
     },
     {
-      "name": "Apple Music · Google Play",
-      "url": "https://play-lh.googleusercontent.com/KvngbEdIpmKyn-6C1pKfZBBs_3mwS1lUfvZf6LxOg2p4ZLqAdKy9WTGSUIUR5DT4LdMkdwvqzng2rxNpLa5c=w240-h480"
-    },
-    {
       "name": "Apple Music Classical · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/bc/44/8bbc44fd-a002-8eb9-ad68-b52c261f9c64/AppIcon-0-1x_U007epad-0-0-0-1-0-0-85-220-0.png/512x512bb.jpg"
+    },
+    {
+      "name": "Apple Music · Google Play",
+      "url": "https://play-lh.googleusercontent.com/KvngbEdIpmKyn-6C1pKfZBBs_3mwS1lUfvZf6LxOg2p4ZLqAdKy9WTGSUIUR5DT4LdMkdwvqzng2rxNpLa5c=w240-h480"
     },
     {
       "name": "Apple TV: Shows, Movies & More · Google Play",
@@ -303,30 +311,6 @@
       "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/BiliBili.png"
     },
     {
-      "name": "BiliBili_01 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/BiliBili_01.png"
-    },
-    {
-      "name": "bilibili_1 · Qure-Media",
-      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili_1.png"
-    },
-    {
-      "name": "bilibili_2 · Qure-Media",
-      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili_2.png"
-    },
-    {
-      "name": "bilibili_3 · Qure-Media",
-      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili_3.png"
-    },
-    {
-      "name": "bilibili_4 · Qure-Media",
-      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili_4.png"
-    },
-    {
-      "name": "Bilibili_副本 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Bilibili_副本.png"
-    },
-    {
       "name": "bilibili(1) · fmz200",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/bilibili(1).png"
     },
@@ -357,6 +341,30 @@
     {
       "name": "bilibili(4) · Lige",
       "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/bilibili(4).png"
+    },
+    {
+      "name": "BiliBili_01 · fmz200",
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/BiliBili_01.png"
+    },
+    {
+      "name": "bilibili_1 · Qure-Media",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili_1.png"
+    },
+    {
+      "name": "bilibili_2 · Qure-Media",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili_2.png"
+    },
+    {
+      "name": "bilibili_3 · Qure-Media",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili_3.png"
+    },
+    {
+      "name": "bilibili_4 · Qure-Media",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili_4.png"
+    },
+    {
+      "name": "Bilibili_副本 · fmz200",
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Bilibili_副本.png"
     },
     {
       "name": "BiliBiliTV · fmz200",
@@ -391,94 +399,6 @@
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/CcEmby.png"
     },
     {
-      "name": "ChatGPT · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ChatGPT.png"
-    },
-    {
-      "name": "ChatGPT · KeLee",
-      "url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/ChatGPT.png"
-    },
-    {
-      "name": "ChatGPT · Qure-Color",
-      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/ChatGPT.png"
-    },
-    {
-      "name": "ChatGPT-green · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/ChatGPT-green.png"
-    },
-    {
-      "name": "chatgpt(balck) · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/chatgpt(balck).png"
-    },
-    {
-      "name": "chatgpt(white) · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/chatgpt(white).png"
-    },
-    {
-      "name": "chatgpt(white1) · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/chatgpt(white1).png"
-    },
-    {
-      "name": "ChatGPT1 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ChatGPT1.png"
-    },
-    {
-      "name": "ChatGPT2 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ChatGPT2.png"
-    },
-    {
-      "name": "ChatGPT3 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ChatGPT3.png"
-    },
-    {
-      "name": "ChatGPT4 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ChatGPT4.png"
-    },
-    {
-      "name": "chatgpt4.0 · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/chatgpt4.0.png"
-    },
-    {
-      "name": "ChatGPT5 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ChatGPT5.png"
-    },
-    {
-      "name": "ChatGPT6 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ChatGPT6.png"
-    },
-    {
-      "name": "ChatGPT7 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ChatGPT7.png"
-    },
-    {
-      "name": "ChatGPT8 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ChatGPT8.png"
-    },
-    {
-      "name": "ChatGPT9 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ChatGPT9.png"
-    },
-    {
-      "name": "Claude · KeLee",
-      "url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Claude.png"
-    },
-    {
-      "name": "claude · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/claude.png"
-    },
-    {
-      "name": "Claude_01 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Claude_01.png"
-    },
-    {
-      "name": "Claude_02 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Claude_02.png"
-    },
-    {
-      "name": "claude(1) · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/claude(1).png"
-    },
-    {
       "name": "CLIFF: AI Drama · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/64/32/ed643229-c5ed-e598-9446-276eeaa6370f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
@@ -493,22 +413,6 @@
     {
       "name": "CoinShort · Google Play",
       "url": "https://play-lh.googleusercontent.com/oEHvpjXi4YqdOC_lDLruYACo6Q0kD9RLOlwewArZg0zinDpsz-vJ-zf62wMUqCxNvX0cxqyDDPHFAG-lNqeXpkI=w240-h480"
-    },
-    {
-      "name": "Copilot · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/Copilot.png"
-    },
-    {
-      "name": "Copilot · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Microsoft/Copilot/Copilot.png"
-    },
-    {
-      "name": "Copilot · Qure-Color",
-      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Copilot.png"
-    },
-    {
-      "name": "Copilot(1) · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/Copilot(1).png"
     },
     {
       "name": "Crunchyroll · iOS",
@@ -555,22 +459,6 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/DAZN_2.png"
     },
     {
-      "name": "DeepSeek · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/DeepSeek.png"
-    },
-    {
-      "name": "DeepSeek · KeLee",
-      "url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/DeepSeek.png"
-    },
-    {
-      "name": "deepseek · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/deepseek.png"
-    },
-    {
-      "name": "DeepSeek · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/DeepSeek/DeepSeek.png"
-    },
-    {
       "name": "Deezer · Oasisic",
       "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Music/Deezer/Deezer.png"
     },
@@ -579,20 +467,24 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/deezer.png"
     },
     {
+      "name": "Deezer: Music & Podcast Player · Google Play",
+      "url": "https://play-lh.googleusercontent.com/RFBXn4V0H8Zmi3_jViu73GTpQOmGmrvG7mdM1ynStAAYEd2aOLo5G0v9AHSUMwia1lQGI-c5oXMzZJCq0RMlJA=w240-h480"
+    },
+    {
+      "name": "Deezer: Music Player, Podcast · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/7e/10/f67e108c-00b8-c20a-c568-bc9b889ee7c8/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Deezer: Music Player, Podcast · iOS · History 01",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/07/78/b20778ef-8050-1f23-0ba9-9da049b13b56/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "name": "deezer_1 · Qure-Media",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/deezer_1.png"
     },
     {
       "name": "deezer_2 · Qure-Media",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/deezer_2.png"
-    },
-    {
-      "name": "Deezer: Music & Podcast Player · Google Play",
-      "url": "https://play-lh.googleusercontent.com/RFBXn4V0H8Zmi3_jViu73GTpQOmGmrvG7mdM1ynStAAYEd2aOLo5G0v9AHSUMwia1lQGI-c5oXMzZJCq0RMlJA=w240-h480"
-    },
-    {
-      "name": "Deezer: Music Player, Podcast · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/07/78/b20778ef-8050-1f23-0ba9-9da049b13b56/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Demus: Easy Music Streaming · iOS",
@@ -605,6 +497,14 @@
     {
       "name": "DIRECTV: TV & Movie Streaming · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/af/96/d3af96bd-5059-c767-77f0-820ec5436ed0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "discovery+ | Stream TV Shows · Google Play",
+      "url": "https://play-lh.googleusercontent.com/t_Lanic5BWmy8cg0z4lQW0t2LZAHl8v69DIdYR48hzI4p6YwvLn6Z_rHt02tCPccyFc-GGniuGIWiwWzDdwG=w240-h480"
+    },
+    {
+      "name": "discovery+ | Stream TV Shows · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/fc/9b/0efc9b48-2b1d-6597-1c16-d8e63c175b53/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Discovery+ · KeLee",
@@ -629,14 +529,6 @@
     {
       "name": "discovery+ · Qure-Mini",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/discovery+.png"
-    },
-    {
-      "name": "discovery+ | Stream TV Shows · Google Play",
-      "url": "https://play-lh.googleusercontent.com/t_Lanic5BWmy8cg0z4lQW0t2LZAHl8v69DIdYR48hzI4p6YwvLn6Z_rHt02tCPccyFc-GGniuGIWiwWzDdwG=w240-h480"
-    },
-    {
-      "name": "discovery+ | Stream TV Shows · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/fc/9b/0efc9b48-2b1d-6597-1c16-d8e63c175b53/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "name": "discoveryPlus · Oasisic",
@@ -739,10 +631,6 @@
       "url": "https://play-lh.googleusercontent.com/pE_o4iwh3TLbIfoiEZsnUggStQFH2Vemw6B37Ql9swvZWmFPIGLJEaTbqECs4GlvEXvp7hr7speou3MDen5Reg=w240-h480"
     },
     {
-      "name": "Doubao · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/ByteDance/Doubao/Doubao.png"
-    },
-    {
       "name": "Drama Short: Love Reels · Google Play",
       "url": "https://play-lh.googleusercontent.com/sPaMJd29_7ru-6GOX4SnPw2vIereal7iFnq1W8ggisPXmj-XpwLVP8xrWx3uHqFVTVwA63IjpHHwuuniiQbTIeE=w240-h480"
     },
@@ -771,12 +659,12 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/de/f6/3bdef618-7e9d-7dad-cace-1ea999e08e5e/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "DramaBox Lite - Mini Drama TV · Google Play",
-      "url": "https://play-lh.googleusercontent.com/ZD8lnwmovaepfuB_ZhdODzKULsOBTnnUFvqD7PQOO6I0NFG2EdB0trBD2by8ILaP3FLox8DsKY9QS5ODor6WHQ=w240-h480"
-    },
-    {
       "name": "DramaBox Lite - Mini Drama TV · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/d5/75/6fd575c5-e9eb-2cee-042c-0a9bac316122/AppIcon-0-0-1x_U007ephone-0-11-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "DramaBox Lite - Mini Drama TV · Google Play",
+      "url": "https://play-lh.googleusercontent.com/ZD8lnwmovaepfuB_ZhdODzKULsOBTnnUFvqD7PQOO6I0NFG2EdB0trBD2by8ILaP3FLox8DsKY9QS5ODor6WHQ=w240-h480"
     },
     {
       "name": "DramaDaily: Short Dramas · Google Play",
@@ -835,6 +723,10 @@
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/DxzEmby.png"
     },
     {
+      "name": "emby yuchu 予初 · fmz200",
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/emby/yuchu.png"
+    },
+    {
       "name": "Emby · fmz200",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Emby.png"
     },
@@ -871,18 +763,6 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Emby.png"
     },
     {
-      "name": "emby yuchu 予初 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/emby/yuchu.png"
-    },
-    {
-      "name": "emby_副本 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/emby_副本.png"
-    },
-    {
-      "name": "Emby_副本2 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Emby_副本2.png"
-    },
-    {
       "name": "emby(1) · fmz200",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/emby(1).png"
     },
@@ -893,6 +773,14 @@
     {
       "name": "Emby1 · fmz200",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Emby1.png"
+    },
+    {
+      "name": "emby_副本 · fmz200",
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/emby_副本.png"
+    },
+    {
+      "name": "Emby_副本2 · fmz200",
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Emby_副本2.png"
     },
     {
       "name": "EmbyClub · fmz200",
@@ -999,16 +887,16 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/45/44/63454498-4ceb-d532-81a3-23ede2d574b7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "FOX · Qure-Media",
-      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/FOX.png"
-    },
-    {
       "name": "FOX One · Google Play",
       "url": "https://play-lh.googleusercontent.com/ebCaN5awfvgyVRQ2mgjbp1gcoPaMttdHOe-cM1KXEw2jZe2HHbomLpcKjNswM8yKc4qXGtCLNyZnmraY0AZhhCQ=w240-h480"
     },
     {
       "name": "FOX One · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/21/ad/b721adcb-9e98-85a0-4df6-383c84379dfd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "FOX · Qure-Media",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/FOX.png"
     },
     {
       "name": "FPT Play: Phim, Anime, Bóng Đá · Google Play",
@@ -1044,6 +932,10 @@
     },
     {
       "name": "Fubo: Watch Live TV & Sports · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/0b/97/ab0b9724-4fd0-7e95-5676-b1ea9b6b2494/Fubo-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Fubo: Watch Live TV & Sports · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/07/8a/ec078a94-f054-9c24-ce58-5f2d9992a79f/Fubo-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
@@ -1067,31 +959,15 @@
       "url": "https://play-lh.googleusercontent.com/Bq007X0n-nx6Wbowl_0bpG16rhPhcF-TLeQTXPO5HPC7z78LNRmsvdr1yNKLwBDoMCK1paI8ty2Zv3M1_w3Q3Q=w240-h480"
     },
     {
-      "name": "Gemini · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Gemini_01.png"
-    },
-    {
-      "name": "Gemini · fmz200 2",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Gemini_02.png"
-    },
-    {
-      "name": "gemini · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/gemini.png"
-    },
-    {
-      "name": "gemini(1) · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/gemini(1).png"
-    },
-    {
       "name": "Glint Reels · Google Play",
       "url": "https://play-lh.googleusercontent.com/pdaNjUjN6ID15lvjF4QVAiPlHskILlcGtSi28dodN3736eb0colyrTlLqm-vIq5WrWIaSZ-qWUav8P1upzCWVA=w240-h480"
     },
     {
-      "name": "GLM · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/GLM/GLM.png"
+      "name": "Globoplay: Novelas, séries e + · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/1e/ad/fa1ead58-007c-04d2-b9b1-64b88f25c867/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Globoplay: Novelas, séries e + · iOS",
+      "name": "Globoplay: Novelas, séries e + · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/70/0c/b5700c2e-c7dd-7530-3f57-c751f97e4b68/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -1103,10 +979,6 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/08/10/2108100c-f307-a2db-f04f-cdbb1eebf4c8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Google Gemini · KeLee",
-      "url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/GoogleGemini.png"
-    },
-    {
       "name": "Google TV: Watch Movies & TV · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/68/c3/6c68c3d5-2151-af9a-f08b-0ed76ed210ad/logo_google_tv_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-0-0-85-220.png/512x512bb.jpg"
     },
@@ -1115,32 +987,16 @@
       "url": "https://play-lh.googleusercontent.com/mmv8x8wfMGIOo08CTJEdVqKwU3__sAUs91jDVk5IKZ0X6188YUqhBNDzwiAAKtdSNkv9jzTBW4Y4LjfCNCB7=w240-h480"
     },
     {
-      "name": "Grok · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Grok.png"
-    },
-    {
-      "name": "Grok · KeLee",
-      "url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Grok.png"
-    },
-    {
-      "name": "grok · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/grok.png"
-    },
-    {
-      "name": "Grok · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/SpaceXAI/xAI/Grok/Grok.png"
-    },
-    {
       "name": "Hallmark+ · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/67/e6/0d67e663-5f87-f484-233a-ceaceb4d44ae/AppIcon-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg"
     },
     {
-      "name": "Halo Reels · Google Play",
-      "url": "https://play-lh.googleusercontent.com/ca3Y99ZTM4VopyWoq2Chp-JHSZ1Rsji_Zrf7FIDLavB78k9fcR7ZfJkiiGtktU1_aOhJSR28VnhJgSPujx289g=w240-h480"
-    },
-    {
       "name": "Halo Reels Max · Google Play",
       "url": "https://play-lh.googleusercontent.com/n01PhR7-OrCxodKJwzFUdC7Aryt2VWNldpbMQOmaLDMajkwpKG98yht2YsJL3v7JLiqXkxcD0_n9i9OEuWcskA=w240-h480"
+    },
+    {
+      "name": "Halo Reels · Google Play",
+      "url": "https://play-lh.googleusercontent.com/ca3Y99ZTM4VopyWoq2Chp-JHSZ1Rsji_Zrf7FIDLavB78k9fcR7ZfJkiiGtktU1_aOhJSR28VnhJgSPujx289g=w240-h480"
     },
     {
       "name": "HamiVideo · Oasisic",
@@ -1149,6 +1005,18 @@
     {
       "name": "Hanxiaoquan · Oasisic",
       "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Media/Hanxiaoquan/Hanxiaoquan.png"
+    },
+    {
+      "name": "HBO Max: Stream Movies & TV · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/37/3d/1d373d06-a5ce-010f-7d42-308e32bb31ae/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "HBO Max: Stream Movies & TV · iOS · History 01",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/86/2b/b9862b25-4b8a-edee-cc76-0e0d36af480d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "HBO Max: Stream TV & Movies · Google Play",
+      "url": "https://play-lh.googleusercontent.com/wKJ5hN5CmSBWXPBVYYuRENzcEVb7FB6NyibjKqPT4SB0eoZ7Fww2jq-OhUDCxEPGALrSekQaazrHLSBwVb6T4A=w240-h480"
     },
     {
       "name": "HBO · fmz200",
@@ -1177,14 +1045,6 @@
     {
       "name": "HBO · Qure-Mini",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/HBO.png"
-    },
-    {
-      "name": "HBO Max: Stream Movies & TV · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/86/2b/b9862b25-4b8a-edee-cc76-0e0d36af480d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "HBO Max: Stream TV & Movies · Google Play",
-      "url": "https://play-lh.googleusercontent.com/wKJ5hN5CmSBWXPBVYYuRENzcEVb7FB6NyibjKqPT4SB0eoZ7Fww2jq-OhUDCxEPGALrSekQaazrHLSBwVb6T4A=w240-h480"
     },
     {
       "name": "HBO_02 · fmz200",
@@ -1259,6 +1119,10 @@
       "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Media/HOYTV/HOYTV.png"
     },
     {
+      "name": "Hulu / フールー 人気ドラマや映画、アニメなどが見放題 · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/f7/08/5ef708fb-67e7-2b69-3fdd-0386ae7036f0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "name": "Hulu · fmz200",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Hulu.png"
     },
@@ -1287,8 +1151,12 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Hulu.png"
     },
     {
-      "name": "Hulu / フールー 人気ドラマや映画、アニメなどが見放題 · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/f7/08/5ef708fb-67e7-2b69-3fdd-0386ae7036f0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      "name": "Hulu: Stream TV shows & movies · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/77/99/a87799ae-08bd-7e07-5fa8-9d85ee57a436/HuluAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Hulu: Stream TV shows & movies · iOS · History 01",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/c9/99/03c99983-a169-a097-d6a7-f8cad63e2acb/HuluAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Hulu_02 · fmz200",
@@ -1299,15 +1167,15 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hulu_1.png"
     },
     {
-      "name": "Hulu: Stream TV shows & movies · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/c9/99/03c99983-a169-a097-d6a7-f8cad63e2acb/HuluAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
-    },
-    {
       "name": "iDrama – Short Dramas & Reels · Google Play",
       "url": "https://play-lh.googleusercontent.com/LqomedTWm7CiClv74byaU23dlAk4DXEkOXe2S7wQJ7p6KByj91k0-SrySgL4UMBR00MC-9HpirQvqPqfjAd4zA=w240-h480"
     },
     {
       "name": "iDrama – Short Dramas & Reels · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/db/33/8ddb3382-3b83-7f4e-7df0-fdf85d8b5964/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "iDrama – Short Dramas & Reels · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/ae/ab/e7aeab74-0624-836c-6c32-e6347bd22669/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -1320,6 +1188,10 @@
     },
     {
       "name": "Inkitt CandyJar: TV & Shorts · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/3c/ec/1a3cec23-dfbd-cef3-a5c6-e094471874a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Inkitt CandyJar: TV & Shorts · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/ba/86/52ba8695-4ece-71b8-fae3-641297a89ffb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
@@ -1351,14 +1223,6 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/iQIYI.png"
     },
     {
-      "name": "iQIYI_1 · Qure-Color",
-      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/iQIYI_1.png"
-    },
-    {
-      "name": "iQIYI_1 · Qure-Mini",
-      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/iQIYI_1.png"
-    },
-    {
       "name": "iQIYI&bilibili · Qure-Light",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/iQIYI&bilibili.png"
     },
@@ -1369,6 +1233,14 @@
     {
       "name": "iQIYI&bilibili · Qure-Mini",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/iQIYI&bilibili.png"
+    },
+    {
+      "name": "iQIYI_1 · Qure-Color",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/iQIYI_1.png"
+    },
+    {
+      "name": "iQIYI_1 · Qure-Mini",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/iQIYI_1.png"
     },
     {
       "name": "ITV · Qure-Media",
@@ -1408,6 +1280,10 @@
     },
     {
       "name": "JioSaavn – Music & Podcasts · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/29/a3/ed29a35d-300f-198c-0a0a-deb91bf69139/appiconfree-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "JioSaavn – Music & Podcasts · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/3f/f7/103ff716-8f25-34b8-ec7e-44ae15fb138d/appiconfree-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -1433,14 +1309,6 @@
     {
       "name": "KICK: Live Streaming · Google Play",
       "url": "https://play-lh.googleusercontent.com/zEMwKW77990UYUC6aJrJhJmnKdHpr_56Y4W1n7C9xrk2a2gSTT62_Lk1uaLek-cYH4UBl12pc8Au4444oYQK=w240-h480"
-    },
-    {
-      "name": "Kimi · KeLee",
-      "url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Kimi.png"
-    },
-    {
-      "name": "Kimi · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/Kimi/Kimi.png"
     },
     {
       "name": "KKBOX · Oasisic",
@@ -1516,15 +1384,15 @@
     },
     {
       "name": "Lyra: Music Player & eSound · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/b3/86/72b386e8-bd7e-f07c-0e1a-8c64febfa7e3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Lyra: Music Player & eSound · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/e0/3e/92e03ed2-b7e7-235d-6696-dc9fa245e1ec/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "name": "MangoTV · Oasisic",
       "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Media/MangoTV/MangoTV.png"
-    },
-    {
-      "name": "Manus · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/Manus/Manus.png"
     },
     {
       "name": "max · Lige",
@@ -1567,24 +1435,12 @@
       "url": "https://play-lh.googleusercontent.com/KnyC_VhV0x-a52vDFLg0JGlKiTsoR8Qxytjt4GRAAxVk4L46LiZpFr8ht0bHRAeMuEciar87wPmujy2dbUX7=w240-h480"
     },
     {
-      "name": "Microsoft Copilot · KeLee",
-      "url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/MicrosoftCopilot.png"
-    },
-    {
       "name": "Mini Series - Reels Drama · Google Play",
       "url": "https://play-lh.googleusercontent.com/dzky_a87jeKfiSUWNQMBuPGjYVePYsIoACFIdqYiJHhhuBVlZwtPdnNSkVXkTsKzCADJ5DJRhGWdD8-UQyFong=w240-h480"
     },
     {
       "name": "MiniDrama: Stream Drama Shorts · Google Play",
       "url": "https://play-lh.googleusercontent.com/IM5N_ADvZotyqZRqHOplfA-y7sUMDE1Xlo1cuDGvMelQLicdK9TZhZk-khYd3ECmN0AdLZUWIcYrLUarwe2GAw=w240-h480"
-    },
-    {
-      "name": "MiniMax · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/MiniMax/MiniMax.png"
-    },
-    {
-      "name": "Mistral AI · KeLee",
-      "url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/MistralAI.png"
     },
     {
       "name": "MixReels · Google Play",
@@ -1623,10 +1479,6 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/b5/7c/f6b57c62-eb90-8ed8-d132-ae65c6a80a7d/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Muse · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/Muse/Muse.png"
-    },
-    {
       "name": "Music  : Cloud Music Streaming · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/74/20/007420ce-1353-75c6-3e39-9d37f837fe13/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg"
     },
@@ -1663,16 +1515,16 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/bd/08/b5bd08a3-93dc-47a6-2c83-dc93775d1f82/AppIconFree-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
+      "name": "myTV SUPER Official App · Google Play",
+      "url": "https://play-lh.googleusercontent.com/7Mc5CG3ml3zyaDGx6gCAg81Gm8Ygjqvgs4w6cK5rZUeZvBOZvYEjX4Q9TsT46ZsYHRIO1jtJ4RNVpCUi_RB7=w240-h480"
+    },
+    {
       "name": "myTV SUPER · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/c5/94/e1c59466-aa7a-3402-8d75-f8f91e3ef015/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "myTV SUPER · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/98/69/db9869ec-1af2-5e29-d80e-e36efd8c9f7c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "myTV SUPER Official App · Google Play",
-      "url": "https://play-lh.googleusercontent.com/7Mc5CG3ml3zyaDGx6gCAg81Gm8Ygjqvgs4w6cK5rZUeZvBOZvYEjX4Q9TsT46ZsYHRIO1jtJ4RNVpCUi_RB7=w240-h480"
     },
     {
       "name": "myTV_SUPER · Qure-Light",
@@ -1728,6 +1580,10 @@
     },
     {
       "name": "Netflix · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Netflix · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/5d/8d/4d5d8d1d-8455-6c65-a256-f41ac98a2419/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -1763,6 +1619,14 @@
       "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Netflix.png"
     },
     {
+      "name": "netflix(old) · Lige",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/netflix(old).png"
+    },
+    {
+      "name": "netflix(red) · Lige",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/netflix(red).png"
+    },
+    {
       "name": "Netflix_01 · fmz200",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Netflix_01.png"
     },
@@ -1795,14 +1659,6 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Netflix_Letter.png"
     },
     {
-      "name": "netflix(old) · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/netflix(old).png"
-    },
-    {
-      "name": "netflix(red) · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/netflix(red).png"
-    },
-    {
       "name": "NetShort - Popular Dramas & TV · Google Play",
       "url": "https://play-lh.googleusercontent.com/abBbNR-5zthxSLW7YYJTHBB-0gNcb6iJbX7CIGz3p99RBMaabM_ljYlSFuiHS33DTQ3PI2Ye7b2qzuRDmTQ6BzQ=w240-h480"
     },
@@ -1815,12 +1671,12 @@
       "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Media/NHK/NHK.png"
     },
     {
-      "name": "NiceTV · Google Play",
-      "url": "https://play-lh.googleusercontent.com/AwYnrhj11yrw7ZZoFCdcbqUx4YQoIRLiBOhpEvZdt9exOYrkfKefuk6iYt4TTv9s1D0PCa-a2LPYXPGmPLmyUQ=w240-h480"
-    },
-    {
       "name": "NiceTV Max · Google Play",
       "url": "https://play-lh.googleusercontent.com/n6c2x4NUfYwIiGe9qeMjkJgv8YNsoOghR3kZ4zJ2AuRQvzQ-tlsZhxqxjEK97WeK3Gf4XudQipTcUT9HirGNAw=w240-h480"
+    },
+    {
+      "name": "NiceTV · Google Play",
+      "url": "https://play-lh.googleusercontent.com/AwYnrhj11yrw7ZZoFCdcbqUx4YQoIRLiBOhpEvZdt9exOYrkfKefuk6iYt4TTv9s1D0PCa-a2LPYXPGmPLmyUQ=w240-h480"
     },
     {
       "name": "Niconico · Oasisic",
@@ -1843,15 +1699,15 @@
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/NmEmby.png"
     },
     {
-      "name": "NousResearch · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/NousResearch/NousResearch.png"
-    },
-    {
       "name": "NovaDrama:MiniSeries & Reels · Google Play",
       "url": "https://play-lh.googleusercontent.com/qB8_Nq_NBSNvnM6XTduH3Ikgy2l_iy_V7aGq2MRJ8YXwhEj8V_m33xISFmgiK-0Pu1GGsgMOxF6aLai5CR1w=w240-h480"
     },
     {
       "name": "NovelaPlay: Romance Drama & TV · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/87/1e/75871e21-a011-734a-f5eb-7af7df2c12e7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "NovelaPlay: Romance Drama & TV · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/73/58/b7735846-237d-2862-5392-c6df6e6a511e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
@@ -1859,12 +1715,12 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/62/0d/10620daa-9916-2d62-dc2e-213af2d4acc4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Now TV · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/6e/12/286e1259-dc5f-074e-c340-06b580f22b61/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-    },
-    {
       "name": "Now TV Official App · Google Play",
       "url": "https://play-lh.googleusercontent.com/oQsfk5g9HQL0meOU8eJ3gjEojwGkGI8woZresbvo8_XlxrAGrrYXpobA6GzfpFBS7YV3el2u7m9N6BSjUE_Asw=w240-h480"
+    },
+    {
+      "name": "Now TV · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/6e/12/286e1259-dc5f-074e-c340-06b580f22b61/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "NOW: TV, Movies, Live Sport · iOS",
@@ -1877,10 +1733,6 @@
     {
       "name": "nowplayer · Lige",
       "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/nowplayer.png"
-    },
-    {
-      "name": "OpenAI · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/OpenAI/OpenAI.png"
     },
     {
       "name": "Pandora - Music & Podcasts · Google Play",
@@ -1911,6 +1763,18 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Paramount.png"
     },
     {
+      "name": "Paramount+ (GB) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/8a/d9/838ad994-4418-3c1b-ef57-6b8c58224071/P_U002bINTLAppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Paramount+ (US) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/b3/e1/89b3e125-37c6-6ce8-6d9f-83ff00aa6cb6/P_U002bAppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Paramount+ (US) · iOS · History 01",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/37/aa/2737aab5-cbe8-12f5-c496-fb96836dd0df/P_U002bAppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "name": "Paramount+ · Google Play",
       "url": "https://play-lh.googleusercontent.com/yU3omfdofyeO2Zfz1nYNc80-UajN2aR7HHcCZty45mI5dZW1QAz1PUdeI2t67UAldSk0PIyJoUkNIMS8HmdyRQ=w240-h480"
     },
@@ -1919,20 +1783,20 @@
       "url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Paramount+.png"
     },
     {
-      "name": "Paramount+ (GB) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/8a/d9/838ad994-4418-3c1b-ef57-6b8c58224071/P_U002bINTLAppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "Paramount+ (US) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/37/aa/2737aab5-cbe8-12f5-c496-fb96836dd0df/P_U002bAppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
-    },
-    {
       "name": "ParamountPlus · Oasisic",
       "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Media/ParamountPlus/ParamountPlus.png"
     },
     {
       "name": "PBS · Qure-Media",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/PBS.png"
+    },
+    {
+      "name": "Peacock TV: Stream TV & Movies · Google Play",
+      "url": "https://play-lh.googleusercontent.com/FdlQY6tEE0p3FsJT9EbxB0BzKdXB1U84nNzAUl_YCC9HxRO1J82i8-XWuN_BD1zReblXht3-cvUreuogHrPk-A=w240-h480"
+    },
+    {
+      "name": "Peacock TV: Stream TV & Movies · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/c0/0d/cac00d2c-157e-cbe8-becd-413d578aad97/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Peacock · Oasisic",
@@ -1949,14 +1813,6 @@
     {
       "name": "Peacock · Qure-Mini",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Peacock.png"
-    },
-    {
-      "name": "Peacock TV: Stream TV & Movies · Google Play",
-      "url": "https://play-lh.googleusercontent.com/FdlQY6tEE0p3FsJT9EbxB0BzKdXB1U84nNzAUl_YCC9HxRO1J82i8-XWuN_BD1zReblXht3-cvUreuogHrPk-A=w240-h480"
-    },
-    {
-      "name": "Peacock TV: Stream TV & Movies · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/c0/0d/cac00d2c-157e-cbe8-becd-413d578aad97/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Peacock_1 · Qure-Media",
@@ -2019,16 +1875,16 @@
       "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Media/Plex/Plex.png"
     },
     {
+      "name": "Plex1 · fmz200",
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Plex1.png"
+    },
+    {
       "name": "Plex: Find Movies & TV Shows · Google Play",
       "url": "https://play-lh.googleusercontent.com/0-rSvTIYVEveysANiSS5FITkkD-kpe6TG91nJRy7ht2J0BHlPWXiGaMcDRYUOwTVuZsE4-HyI-qSL0KkNEvQ=w240-h480"
     },
     {
       "name": "Plex: Find Movies and TV Shows · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/13/9d/ae139d80-87a3-e52d-89f0-b2318004a974/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "Plex1 · fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Plex1.png"
     },
     {
       "name": "Plusemby · fmz200",
@@ -2040,6 +1896,10 @@
     },
     {
       "name": "Pluto TV: Watch Free Movies/TV · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/f1/05/23f10573-76ae-723e-19bc-62367053cb98/PTVAppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Pluto TV: Watch Free Movies/TV · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/11/26/69112662-0cb0-0b91-d790-3c26fe60eeee/PTVAppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2048,15 +1908,15 @@
     },
     {
       "name": "Pocket FM: Audio Dramas · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/74/b3/2c74b3cd-a834-69b4-a25e-82d9356af315/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Pocket FM: Audio Dramas · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/3a/10/e83a1007-aeb7-ec66-baca-9bd08b48f5aa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Pocket Saga - Short Dramas · Google Play",
       "url": "https://play-lh.googleusercontent.com/c2DoS7Mx8LJJRH601tZ0WgAsTTE91IkJad6WoqneKgpUAlVYxKReLK0VMMHd4Y-mYU3q-G9xmGLozo7HzVfF=w240-h480"
-    },
-    {
-      "name": "Poe · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/Poe/Poe.png"
     },
     {
       "name": "PornEmby · fmz200",
@@ -2148,11 +2008,11 @@
     },
     {
       "name": "Quinn - Audio Stories · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/6b/d9/b96bd954-d796-3512-0896-e3d175b388c4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/83/a1/e183a114-d1f7-684b-3f80-5b45cc0b9238/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Qwen · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Alibaba/Qwen/Qwen.png"
+      "name": "Quinn - Audio Stories · iOS · History 01",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/6b/d9/b96bd954-d796-3512-0896-e3d175b388c4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Radiko · Oasisic",
@@ -2163,10 +2023,6 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/65/bb/2265bb70-39a1-5dff-15ac-9ef7ceefadd7/AppIcon-0-0-1x_U007ephone-0-0-0-11-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Radio‎‎ App · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/b7/d6/e8b7d620-ee4b-41b9-6cc6-7e630084fc22/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-    },
-    {
       "name": "Radio Brazil - radio online · Google Play",
       "url": "https://play-lh.googleusercontent.com/KVkdJaqa54YtmlOZWSBHLeBmcn2a8aMQQ6LFrOSIA4o6AzQo87k_tskZEVsOXuFcXqn6_-Y3-M6sJMsS1mGt=w240-h480"
     },
@@ -2175,12 +2031,16 @@
       "url": "https://play-lh.googleusercontent.com/2rlLPxL05gj03pSzNX-Sq8EwDptnUfh_-Pd-rRub_dcrIBBhYU35Iyk7zSbD_hn5F0fMEHwI6QQIbbk1pyts604=w240-h480"
     },
     {
-      "name": "Radio Garden · Google Play",
-      "url": "https://play-lh.googleusercontent.com/KnbcH0TNHQ3K-rJqn68qlnBmfBoPDGl_aEx0j_ki45kJRdFfB8PeGWQS-fQdNTX8unUwArYW9z3JCa9rVNlG=w240-h480"
+      "name": "Radio Garden Live · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/9c/0d/a29c0d48-ffa3-e89e-1d73-e60a5216dc29/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Radio Garden Live · iOS",
+      "name": "Radio Garden Live · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/3d/d8/9f/3dd89f28-9baa-a7ca-f326-d8a51e29ec76/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Radio Garden · Google Play",
+      "url": "https://play-lh.googleusercontent.com/KnbcH0TNHQ3K-rJqn68qlnBmfBoPDGl_aEx0j_ki45kJRdFfB8PeGWQS-fQdNTX8unUwArYW9z3JCa9rVNlG=w240-h480"
     },
     {
       "name": "Radio Stations – FM Player App · iOS",
@@ -2189,6 +2049,10 @@
     {
       "name": "RadioApp - A Simple Radio App · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/1f/04/431f045f-937f-c59f-851d-f464df3eaef0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Radio‎‎ App · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/b7/d6/e8b7d620-ee4b-41b9-6cc6-7e630084fc22/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Rakuten Viki · Google Play",
@@ -2256,6 +2120,10 @@
     },
     {
       "name": "Scoopz: Your People Your Video · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/9b/a4/569ba47c-abc5-7567-bd0d-9bf37680d710/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Scoopz: Your People Your Video · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/1a/96/f71a96e7-40e4-b2d7-5e89-9cd39d834eca/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2316,6 +2184,10 @@
     },
     {
       "name": "Shudder: Horror & Thrillers · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/02/65/1d026565-8f7e-68a9-a708-1b2a7694f7af/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Shudder: Horror & Thrillers · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/a2/18/1fa218f3-e24c-6eed-4a63-e41104c87bd8/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2328,6 +2200,10 @@
     },
     {
       "name": "SiriusXM: Music, Sports & News · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/8f/66/128f666f-d134-78c8-d460-302889f095a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "SiriusXM: Music, Sports & News · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/45/31/50453126-6ce7-5fe8-3629-64cac511e114/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2384,11 +2260,11 @@
     },
     {
       "name": "SoundCloud: Discover New Music · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/a8/61/cca86124-c8f7-cd96-91c9-122ae8d29f1b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/d1/a8/87d1a80b-eae9-ed78-b385-c291feb8a0ed/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "SpaceXAI · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/SpaceXAI/SpaceXAI/SpaceXAI.png"
+      "name": "SoundCloud: Discover New Music · iOS · History 01",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/a8/61/cca86124-c8f7-cd96-91c9-122ae8d29f1b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Spark Dramas – Trending Series · iOS",
@@ -2435,6 +2311,30 @@
       "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Spotify.png"
     },
     {
+      "name": "spotify(green) · Lige",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/spotify(green).png"
+    },
+    {
+      "name": "spotify(green)(1) · Lige",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/spotify(green)(1).png"
+    },
+    {
+      "name": "Spotify: Music & Podcasts · Google Play",
+      "url": "https://play-lh.googleusercontent.com/7ghCqs4kKYrQpTECddnejlSeAXgpdiiKlIghuDR869MpF5msXdPsd3gqjC6lstD_NfJkmP0LAUJTty7UACcrLw=w240-h480"
+    },
+    {
+      "name": "Spotify: Music and Podcasts · Google Play",
+      "url": "https://play-lh.googleusercontent.com/IzQgYCcnCFCD08GR-3bdtcT8xzOvrNkC84avGT5CwTX2VIqmTmKKJcP_Cd4JoBOdmCMlTndlOzV6hrthg2fOWA=w240-h480"
+    },
+    {
+      "name": "Spotify: Music and Podcasts · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/df/5e/76df5eff-d126-1510-5157-995180675613/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Spotify: Music and Podcasts · iOS · History 01",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/b5/1c/ceb51c33-0a63-56fb-db99-5d345728ae9e/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "name": "Spotify_01 · fmz200",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Spotify_01.png"
     },
@@ -2455,26 +2355,6 @@
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Spotify_05.png"
     },
     {
-      "name": "Spotify: Music & Podcasts · Google Play",
-      "url": "https://play-lh.googleusercontent.com/7ghCqs4kKYrQpTECddnejlSeAXgpdiiKlIghuDR869MpF5msXdPsd3gqjC6lstD_NfJkmP0LAUJTty7UACcrLw=w240-h480"
-    },
-    {
-      "name": "Spotify: Music and Podcasts · Google Play",
-      "url": "https://play-lh.googleusercontent.com/IzQgYCcnCFCD08GR-3bdtcT8xzOvrNkC84avGT5CwTX2VIqmTmKKJcP_Cd4JoBOdmCMlTndlOzV6hrthg2fOWA=w240-h480"
-    },
-    {
-      "name": "Spotify: Music and Podcasts · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/b5/1c/ceb51c33-0a63-56fb-db99-5d345728ae9e/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "spotify(green) · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/spotify(green).png"
-    },
-    {
-      "name": "spotify(green)(1) · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/spotify(green)(1).png"
-    },
-    {
       "name": "SpotTV: Watch Live TV & Movies · Google Play",
       "url": "https://play-lh.googleusercontent.com/CvdGS06D9ycqT4JlFziG9aXB4H208jfzE9nVKaSoVUW_NfVgLA1WaeXgyoTs19-jNmvdM0vZKlx1b3A4UxPv=w240-h480"
     },
@@ -2483,12 +2363,12 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/90/66/749066e2-7668-d2ec-e8f7-8aa109b285a6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Star_1 · Qure-Media",
-      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Star_1.png"
-    },
-    {
       "name": "Star+ · Qure-Media",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Star+.png"
+    },
+    {
+      "name": "Star_1 · Qure-Media",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Star_1.png"
     },
     {
       "name": "StardustTV - Movies & Dramas · Google Play",
@@ -2503,7 +2383,15 @@
       "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Media/StarPlus/StarPlus.png"
     },
     {
+      "name": "STARZ Official App · Google Play",
+      "url": "https://play-lh.googleusercontent.com/TQRIRBXk3GFDHxa8FTNKbxFT_Qn7Xa89HkeJRCQugyuoBJLKyP4e_3UUl9SbLnJicB69Jpxaj_n286GMp7Vu=w240-h480"
+    },
+    {
       "name": "STARZ · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/20/8f/fa208f7d-a24c-e5c3-4647-3d33cf0abedb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "STARZ · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/c1/d7/39c1d7da-30df-cf0d-d896-8c36327f87f5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2513,10 +2401,6 @@
     {
       "name": "STARZ · Qure-Color",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/STARZ.png"
-    },
-    {
-      "name": "STARZ Official App · Google Play",
-      "url": "https://play-lh.googleusercontent.com/TQRIRBXk3GFDHxa8FTNKbxFT_Qn7Xa89HkeJRCQugyuoBJLKyP4e_3UUl9SbLnJicB69Jpxaj_n286GMp7Vu=w240-h480"
     },
     {
       "name": "StoRizz: Binge-Worthy Shows · Google Play",
@@ -2559,16 +2443,16 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/0a/90/570a908a-febe-a698-f509-090fa0de63ef/AppIcon-Branded-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg"
     },
     {
+      "name": "TIDAL Music: HiFi Sound · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/1c/b1/e51cb19c-ffcb-993a-feac-099737b35b29/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "name": "TIDAL · Oasisic",
       "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Music/TIDAL/TIDAL.png"
     },
     {
       "name": "TIDAL · Qure-Media",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TIDAL.png"
-    },
-    {
-      "name": "TIDAL Music: HiFi Sound · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/1c/b1/e51cb19c-ffcb-993a-feac-099737b35b29/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "TIDAL_1 · Qure-Media",
@@ -2580,15 +2464,31 @@
     },
     {
       "name": "TikTok - Videos, Shop & LIVE · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/77/89/e67789c8-c97f-af69-019c-499f2f0454be/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "TikTok - Videos, Shop & LIVE · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/a9/be/7ba9be57-1bd4-5534-bb8d-50f707ca521e/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "TikTok Lite · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/89/74/fe8974df-c754-efc6-ebc8-151162467fb1/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "TikTok Lite · iOS · History 01",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/05/d6/9505d652-10a2-642c-1d78-e13be7781942/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "TikTok · Qure-Media",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png"
     },
     {
-      "name": "TikTok Lite · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/05/d6/9505d652-10a2-642c-1d78-e13be7781942/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      "name": "TikTok-Global Video Community · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/5c/d9/2e5cd96c-d4d2-2928-dd6e-f7f7e48f57a2/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "TikTok-Global Video Community · iOS · History 01",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/b4/04/7ab4042d-087e-ce9b-6a29-87a8b039eaa5/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "TikTok_1 · Qure-Media",
@@ -2597,10 +2497,6 @@
     {
       "name": "TikTok_2 · Qure-Media",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok_2.png"
-    },
-    {
-      "name": "TikTok-Global Video Community · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/b4/04/7ab4042d-087e-ce9b-6a29-87a8b039eaa5/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "TMDB · Oasisic",
@@ -2640,6 +2536,10 @@
     },
     {
       "name": "Tubi: Movies & Live TV · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/6f/5b/a06f5bd2-8f0a-ec25-892a-5f9867058192/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Tubi: Movies & Live TV · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/23/f1/2523f1ff-3c4f-a030-d64d-9e099d415124/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
@@ -2687,15 +2587,19 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/Twitch.png"
     },
     {
-      "name": "Twitch: Live Streaming · Google Play",
-      "url": "https://play-lh.googleusercontent.com/JHCM4AIyomRp6Lo2-5ugoznlGdsZmNnejVN8DLvtWFHShcz8YRgUE170f1CyOfrleYbtFL2g8tQ3VqlQNAgqoA=w240-h480"
-    },
-    {
       "name": "twitch(1) · Lige",
       "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/twitch(1).png"
     },
     {
+      "name": "Twitch: Live Streaming · Google Play",
+      "url": "https://play-lh.googleusercontent.com/JHCM4AIyomRp6Lo2-5ugoznlGdsZmNnejVN8DLvtWFHShcz8YRgUE170f1CyOfrleYbtFL2g8tQ3VqlQNAgqoA=w240-h480"
+    },
+    {
       "name": "U-NEXT - 映画やドラマ、アニメなどの動画が見放題 · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/fe/4f/07fe4fdf-488c-58c5-1536-577271adf392/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "U-NEXT - 映画やドラマ、アニメなどの動画が見放題 · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/8c/b0/958cb09a-3003-3c01-b82c-30431618a424/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2711,12 +2615,12 @@
       "url": "https://play-lh.googleusercontent.com/zogCeTdEbqJNdVSBsFs0SvbuaFGXUZFCYMIF46BhpeyECs02VGYuE4zPhd7lX5Z6NsZ34P3gUM0Hi68Scv0m9m0=w240-h480"
     },
     {
-      "name": "Vela Reels · Google Play",
-      "url": "https://play-lh.googleusercontent.com/xICKGI4krGtOayPtk-wl9hbEsrbyE2vvG3DlYTbMbPBb3NKEoX6I0AS6YkQWpdDaOJJkm3y8A1aM4AyxuMmxVHg=w240-h480"
-    },
-    {
       "name": "Vela Reels Pro · Google Play",
       "url": "https://play-lh.googleusercontent.com/km7ZLrJCcA5W1C_PH167zh-Ys95TzC4H71wbjmCm4ppG2T8iaqRe7NhhPH0r2fxBoYf-Hnl8KPWeh8gWF5B-=w240-h480"
+    },
+    {
+      "name": "Vela Reels · Google Play",
+      "url": "https://play-lh.googleusercontent.com/xICKGI4krGtOayPtk-wl9hbEsrbyE2vvG3DlYTbMbPBb3NKEoX6I0AS6YkQWpdDaOJJkm3y8A1aM4AyxuMmxVHg=w240-h480"
     },
     {
       "name": "Vemus未音-酷狗先锋版 · iOS",
@@ -2744,6 +2648,10 @@
     },
     {
       "name": "Vigloo - Premier Short Dramas · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/e7/6a/f1e76aeb-d6dd-7d5f-583f-1132585e2b67/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Vigloo - Premier Short Dramas · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/20/18/b4201878-c170-1eaa-609c-aaa8a221b773/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
@@ -2807,6 +2715,10 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/WeTV.png"
     },
     {
+      "name": "WeTV: Asian & Local Drama · Google Play",
+      "url": "https://play-lh.googleusercontent.com/5JLdeSShdqWgjwNk1Abeof3jjlSQghP3BM_5W-y0WBMtMI0AZYe2GnXwKVFUWqdX2ZwlQ4LkRAnWbnRM7Dcg=w240-h480"
+    },
+    {
       "name": "WeTV_Letter · Qure-Light",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/WeTV_Letter.png"
     },
@@ -2819,10 +2731,6 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/WeTV_Letter.png"
     },
     {
-      "name": "WeTV: Asian & Local Drama · Google Play",
-      "url": "https://play-lh.googleusercontent.com/5JLdeSShdqWgjwNk1Abeof3jjlSQghP3BM_5W-y0WBMtMI0AZYe2GnXwKVFUWqdX2ZwlQ4LkRAnWbnRM7Dcg=w240-h480"
-    },
-    {
       "name": "WinDrama · Google Play",
       "url": "https://play-lh.googleusercontent.com/QjwAHH0GEAZe34kCYdhVFCYmIaCKP8Xo5h_P7QscBtwJWxovtEiCYN4tWKqFwEWpa7eQ4gL3N5WMvi8tad2n=w240-h480"
     },
@@ -2833,14 +2741,6 @@
     {
       "name": "WOWOW · Oasisic",
       "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Media/WOWOW/WOWOW.png"
-    },
-    {
-      "name": "X · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/SpaceXAI/X/X.png"
-    },
-    {
-      "name": "xAI · Oasisic",
-      "url": "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/SpaceXAI/xAI/xAI.png"
     },
     {
       "name": "XfEmby · fmz200",
@@ -2872,7 +2772,35 @@
     },
     {
       "name": "Youtify - Music & Playlists · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/0e/70/ef0e70c1-131e-9801-a022-50db34987653/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Youtify - Music & Playlists · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/c4/6b/6cc46b9d-b0d6-a84e-5c68-6f6a897752c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "YouTube Kids · Google Play",
+      "url": "https://play-lh.googleusercontent.com/XmNSJLiwxfeoGwofbTZ37le-jDNAdZmHbVo7un7y2g-d-A3iD0LKUm1FMAgdURw8PFEiFh4Vv14u7q_nvET-=w240-h480"
+    },
+    {
+      "name": "YouTube Kids · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/a7/f2/89a7f2a5-7760-a497-6b26-0f969a2ba015/logo_youtube_kids_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "YouTube Music · Google Play",
+      "url": "https://play-lh.googleusercontent.com/MyptZXmcCyF59phIWPsNCfHq6zSO_ojEdw_4rMYYWPOGdikSjqeOXcoszBZ053VYpINe5K7ZR9KV1nkFWgxdOw=w240-h480"
+    },
+    {
+      "name": "YouTube Music · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/ae/84/bbae8447-05ac-1058-54d4-306f9073d8ec/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "YouTube Music · KeLee",
+      "url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/YouTubeMusic.png"
+    },
+    {
+      "name": "YouTube TV · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/0c/cb/830ccb40-d023-9dcb-071a-7c53bfffd907/logo_youtube_television_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "YouTube · KeLee",
@@ -2915,28 +2843,20 @@
       "url": "https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/YouTube.png"
     },
     {
-      "name": "YouTube Kids · Google Play",
-      "url": "https://play-lh.googleusercontent.com/XmNSJLiwxfeoGwofbTZ37le-jDNAdZmHbVo7un7y2g-d-A3iD0LKUm1FMAgdURw8PFEiFh4Vv14u7q_nvET-=w240-h480"
+      "name": "youtube(1) · Lige",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/youtube(1).png"
     },
     {
-      "name": "YouTube Kids · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/a7/f2/89a7f2a5-7760-a497-6b26-0f969a2ba015/logo_youtube_kids_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
+      "name": "youtube(2) · Lige",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/youtube(2).png"
     },
     {
-      "name": "YouTube Music · Google Play",
-      "url": "https://play-lh.googleusercontent.com/MyptZXmcCyF59phIWPsNCfHq6zSO_ojEdw_4rMYYWPOGdikSjqeOXcoszBZ053VYpINe5K7ZR9KV1nkFWgxdOw=w240-h480"
+      "name": "youtube(3) · Lige",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/youtube(3).png"
     },
     {
-      "name": "YouTube Music · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/ae/84/bbae8447-05ac-1058-54d4-306f9073d8ec/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "YouTube Music · KeLee",
-      "url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/YouTubeMusic.png"
-    },
-    {
-      "name": "YouTube TV · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/0c/cb/830ccb40-d023-9dcb-071a-7c53bfffd907/logo_youtube_television_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
+      "name": "youtube(4) · Lige",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/youtube(4).png"
     },
     {
       "name": "YouTube_01 · fmz200",
@@ -2987,22 +2907,6 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/mini/YouTube_Music.png"
     },
     {
-      "name": "youtube(1) · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/youtube(1).png"
-    },
-    {
-      "name": "youtube(2) · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/youtube(2).png"
-    },
-    {
-      "name": "youtube(3) · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/youtube(3).png"
-    },
-    {
-      "name": "youtube(4) · Lige",
-      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/youtube(4).png"
-    },
-    {
       "name": "YouTubeMusic · fmz200",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/YouTubeMusic.png"
     },
@@ -3020,11 +2924,11 @@
     },
     {
       "name": "Иви: фильмы и сериалы · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/c0/4b/38c04bc5-f0bd-5cb1-5195-30fcac341a17/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/07/2a/1f072a6e-abd4-c633-cdc4-f2b748bcd210/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "쿠팡플레이 · Google Play",
-      "url": "https://play-lh.googleusercontent.com/MZTNRT1f0JCQyaHzR_INhwDTtedWE-rGO8BSi4ivIwxDCh56GsfFgy0DaQpIARkH7byiHK63brvDNQ1vMmCb=w240-h480"
+      "name": "Иви: фильмы и сериалы · iOS · History 01",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/c0/4b/38c04bc5-f0bd-5cb1-5195-30fcac341a17/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "ふわっち · Google Play",
@@ -3052,6 +2956,10 @@
     },
     {
       "name": "喜番短剧 · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/25/89/ab25895f-9b74-3b80-f279-8be95345209d/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/512x512bb.jpg"
+    },
+    {
+      "name": "喜番短剧 · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/27/19/ff27199b-595f-40ac-e6d3-3718c6e34d6b/AppIcon-1x_U007emarketing-0-7-0-85-220-0.png/512x512bb.jpg"
     },
     {
@@ -3064,6 +2972,10 @@
     },
     {
       "name": "小宇宙·一起听播客 · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/ed/0f/98ed0fc8-6e63-e90b-2225-1897a7bfa8e9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "小宇宙·一起听播客 · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/16/79/8f167901-80af-3ca0-7ee3-035417e828fc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
@@ -3084,10 +2996,18 @@
     },
     {
       "name": "抖音精选-精挑细选独家好视频 · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/9c/4e/5e9c4e01-d02d-220c-34a4-87a3b17b6cc5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "抖音精选-精挑细选独家好视频 · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/5c/9a/cf5c9af5-ec76-2ea2-03ab-65b105936273/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "斗鱼直播-直播热门电子竞技平台 · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/56/77/a8567772-826c-0dc3-6649-0d68de636d9a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "斗鱼直播-直播热门电子竞技平台 · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/5b/37/275b3757-6fc8-1306-1642-f28c063856ef/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
@@ -3140,6 +3060,10 @@
     },
     {
       "name": "番茄音乐（原畅听音乐） · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/42/fa/8242fafa-ab9b-3e1c-f473-eee4f81706d2/AppIcon-0-0-1x_U007ephone-0-6-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "番茄音乐（原畅听音乐） · iOS · History 01",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/af/e6/41afe634-de2d-b974-6011-b85dbf4080cc/AppIcon-0-0-1x_U007ephone-0-6-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -3188,11 +3112,11 @@
     },
     {
       "name": "追番社-热门AI短剧抢先看 · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/3b/cb/e33bcb1b-92e0-fee7-b9c9-3307439e1fb6/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/54/a1/6354a102-f48f-10b5-d260-5ebfa74e53fa/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "通义 · KeLee",
-      "url": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/TongYi.png"
+      "name": "追番社-热门AI短剧抢先看 · iOS · History 01",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/3b/cb/e33bcb1b-92e0-fee7-b9c9-3307439e1fb6/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "酷我音乐-好音质用酷我 · iOS",
@@ -3213,6 +3137,10 @@
     {
       "name": "音楽 LINE MUSIC 最新の歌や曲・ミュージック多数！ · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/6e/24/c46e248e-fdfe-9895-9729-955d915e63b7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "쿠팡플레이 · Google Play",
+      "url": "https://play-lh.googleusercontent.com/MZTNRT1f0JCQyaHzR_INhwDTtedWE-rGO8BSi4ivIwxDCh56GsfFgy0DaQpIARkH7byiHK63brvDNQ1vMmCb=w240-h480"
     }
   ]
 }
