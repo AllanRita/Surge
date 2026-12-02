@@ -1,6 +1,6 @@
 {
   "name": "SF Symbols Name Index",
-  "description": "Reference index of SF Symbols identifiers and source-reported release versions. This is a name catalog only, not Apple-renderable artwork or a Surge custom icon set. Actual glyphs are provided by Apple system frameworks and should be selected natively in Surge.",
+  "description": "Community-maintained SF Symbols identifier catalog. Contains symbol names and reported introduction versions only; it does not contain Apple glyph artwork, font files, or a distributable icon pack. Apple states SF Symbols is a library of 7,000+ symbols and distributes the official SF Symbols app through Apple Developer resources. This community index reports 9,476 identifiers across SF Symbols 1.0–8.0 beta; verify availability against the installed Apple OS/SF Symbols app before use.",
   "source": "https://github.com/pat-in-a-hat/sf-symbols-reference",
   "source_file": "symbols.json",
   "retrieved_at": "2026-12-02",
@@ -37910,5 +37910,8 @@
       "name": "zzz",
       "version": "SF Symbols 1.0"
     }
-  ]
+  ],
+  "official_reference": "https://developer.apple.com/sf-symbols/",
+  "official_download_page": "https://developer.apple.com/design/resources/",
+  "source_claimed_version": "SF Symbols 8.0 beta"
 }
