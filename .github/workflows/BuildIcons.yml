@@ -1,8 +1,5 @@
 name: Build Icon Library
 
-concurrency:
-  group: surge-icon-library-main
-  cancel-in-progress: false
 on:
   workflow_dispatch:
   push:
@@ -15,7 +12,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: build-icon-library
+  group: surge-icon-library-main
   cancel-in-progress: false
 jobs:
   build:
