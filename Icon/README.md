@@ -59,8 +59,11 @@ Only `All.json` is added to Surge. It combines the external author libraries and
 ## Maintenance rules
 
 - Keep external author libraries and project-maintained libraries in their two separate top-level folders.
-- Keep current packs, history archives, registration indexes and reference indexes in their named subfolders.
-- Never treat a registration index or reference index as an icon pack.
+- Keep selectable current and historical icon packs under Personal-Icon-Libraries; keep editable registration inputs under each platform's Registration-Index; keep updater state only under Workflow-Data.
+- Registration indexes and workflow state are not icon packs and must never be included as selectable icons.
 - Deduplicate identical image URLs only. Keep different artwork for the same app, including regional, alternate and seasonal icons.
 - Preserve the existing `All.json` URL.
+- Apple uses a storefront-and-app-ID keyed current-artwork URL cache plus a separate history-state file.
+- Google Play uses manually registered image URLs and its history-state file (archive, checks and cursor); it intentionally has no separate current-artwork cache file. Do not create one merely to mirror Apple's structure.
+- Do not delete or rename Workflow-Data files unless every workflow read, write, artifact-upload and publish path is migrated and verified.
 - Preserve original external image URLs; do not mirror image binaries.
