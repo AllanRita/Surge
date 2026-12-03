@@ -1150,7 +1150,16 @@ jobs:
             pushed=false
             for attempt in 1 2 3 4 5; do
               git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" fetch origin main
-              git rebase FETCH_HEAD
+              # Never publish stale artifacts over newer icon inputs or outputs.
+              if ! git diff --quiet "$GITHUB_SHA" FETCH_HEAD -- Icon .github/workflows/BuildIcons.yml; then
+                echo "Icon inputs or outputs changed during build; rebuild from latest main." >&2
+                exit 1
+              fi
+              if ! git rebase FETCH_HEAD; then
+                git rebase --abort
+                echo "Concurrent changes conflict; rebuild from latest main." >&2
+                exit 1
+              fi
               if git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" push origin HEAD:main; then
                 pushed=true
                 break
