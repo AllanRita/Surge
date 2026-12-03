@@ -20,7 +20,7 @@ jobs:
   build:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     steps:
       - name: Secure checkout
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -38,7 +38,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.5.0 Smart Build + Enhanced Security'
+          VERSION = '3.5.1 Apple Capacity Expansion'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -46,7 +46,7 @@ jobs:
 
           MAX_BYTES = 12*1024*1024
           MAX_ICONS = 30000
-          MAX_APPS = 540
+          MAX_APPS = 1000
           MAX_HISTORY = 10000
           CHECK_LIMIT = 20
           FAIL_LIMIT = 3
@@ -372,6 +372,7 @@ jobs:
           skipped=[]
           new_versions=0
 
+          apple_deadline=time.monotonic()+90*60
           for a in apps:
               key=a['country']+':'+str(a['app_id'])
               versions=history.setdefault(key,[])
@@ -380,6 +381,8 @@ jobs:
               remember(versions,old_cache.get(key))
 
               try:
+                  if time.monotonic()>=apple_deadline:
+                      raise TimeoutError('Apple lookup time budget exhausted')
                   response=fetch(
                       lookup(a),
                       attempts=1,
@@ -446,7 +449,8 @@ jobs:
                   if unquote(u)!=unquote(artwork)
               )
 
-              time.sleep(3.2)
+              if time.monotonic()<apple_deadline:
+                  time.sleep(3.2)
 
           if sum(len(v) for v in history.values())>MAX_HISTORY:
               raise ValueError('History capacity exceeded')
