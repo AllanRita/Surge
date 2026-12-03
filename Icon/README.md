@@ -7,7 +7,6 @@ External icon links only. No image mirroring.
 | Index | Icons | Link |
 |---|---:|---|
 | All.json | 9830 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
-| Flags.json | 602 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Flags.json) |
 | Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json | 2 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json | 3587 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json | 262 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) |
@@ -37,7 +36,7 @@ External icon links only. No image mirroring.
 - Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.
 - Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.
 - Current-Icon-Libraries and History-Archive contain selectable icon packs; Registration-Index contains updater input data, not an icon pack.
-- All.json is the only Surge subscription entry point. Flags.json remains a supplementary country/region category pack. AI, streaming and music icons are retained in All.json; no separate category file is maintained.
+- All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.
 
 ## Storage Rules
 
