@@ -38,7 +38,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.5.2 Current and History Separation'
+          VERSION = '3.5.3 Additive HD Flag Pilot'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -82,7 +82,7 @@ jobs:
               'KeLee': [RAW+'luestr/IconResource/main/'+p+'/' for p in ('App_icon','Other_icon','Website_icon')],
               'KeLee-Flags': ['https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/'],
               'fmz200': [RAW+'fmz200/wool_scripts/main/icons/'],
-              'Apple Emoji': [APPLE+'img/apple/64/'],
+              'Apple Emoji': [APPLE+'img/apple/64/','https://www.emojiall.com/images/240/apple/'],
               'Personal': ['https://cdn.jsdelivr.net/gh/selfhst/icons/png/','https://www.emojiall.com/images/240/apple/'],
           }
 
@@ -773,7 +773,36 @@ jobs:
                           'category':category
                       })
 
-          emoji=clean('Apple Emoji',emoji)
+          # Additive high-resolution flag pilot. Third-party Apple-style artwork,
+          # not an assertion of official Apple provenance or native rendering.
+          hd_prefix='https://www.emojiall.com/images/240/apple/'
+          hd_pilot={'1f1fa-1f1f8.png','1f1e8-1f1f3.png','1f1ef-1f1f5.png'}
+          hd_rows=[]
+          for row in emoji:
+              image=row['url'].rsplit('/',1)[-1]
+              if row['category']!='Country' or image not in hd_pilot:
+                  continue
+              url=hd_prefix+image
+              try:
+                  if not valid_url('Apple Emoji',url):
+                      raise ValueError('Untrusted HD URL')
+                  req=Request(url,headers={'User-Agent':UA,'Accept':'image/png','Range':'bytes=0-32'})
+                  with opener.open(req,timeout=15) as res:
+                      if res.geturl()!=url or res.status not in (200,206) or res.headers.get_content_type()!='image/png':
+                          raise ValueError('Unexpected image response')
+                      header=res.read(33)
+                  if len(header)!=33 or header[:8]!=bytes.fromhex('89504e470d0a1a0a') or header[8:16]!=bytes.fromhex('0000000d49484452'):
+                      raise ValueError('Invalid PNG header')
+                  width=int.from_bytes(header[16:20],'big')
+                  height=int.from_bytes(header[20:24],'big')
+                  if min(width,height)<128 or max(width,height)>1024 or header[25] not in (4,6):
+                      raise ValueError('Unexpected size or missing alpha channel')
+                  hd_rows.append({'name':row['name']+f' · HD {width}x{height} · Third-party','url':url,'category':'Country'})
+                  print('HD pilot header verified:',image,width,height)
+              except Exception as exc:
+                  print('HD pilot skipped:',image,type(exc).__name__,str(exc)[:160])
+          print('HD pilot accepted:',len(hd_rows))
+          emoji=clean('Apple Emoji',emoji+hd_rows)
 
           apple_flags=[
               r for r in emoji
@@ -956,7 +985,7 @@ jobs:
               '',
               'Source cache fallback is revalidated; first-time source failures stop publication. Build and publish permissions are separated.',
               '',
-              'HTTPS, trusted domains and paths, exact Apple app IDs, blocked redirects, size limits, abnormal non-archive change detection, fixed checkout and restricted staging. Image binaries are not downloaded or virus-scanned.'
+              'HTTPS, trusted domains and paths, exact Apple app IDs, blocked redirects, size limits, abnormal non-archive change detection, fixed checkout and restricted staging. HD flag pilot reads only PNG headers to check dimensions and alpha-channel metadata; image bodies are not virus-scanned.'
           ]
 
           encoded={
@@ -1015,7 +1044,7 @@ jobs:
               '',
               *[f'- Fallback: {x}' for x in warnings],
               '',
-              'No historical records deleted. No image bodies downloaded.'
+              'No historical records deleted. HD pilot reads PNG headers only; no full image bodies downloaded.'
           ]
 
           print('\n'.join(report))
