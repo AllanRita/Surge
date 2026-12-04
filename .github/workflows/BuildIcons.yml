@@ -38,7 +38,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.5.3 Additive HD Flag Pilot'
+          VERSION = '3.5.4 Additive HD Flag Expansion'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -776,13 +776,26 @@ jobs:
           # Additive high-resolution flag pilot. Third-party Apple-style artwork,
           # not an assertion of official Apple provenance or native rendering.
           hd_prefix='https://www.emojiall.com/images/240/apple/'
-          hd_pilot={'1f1fa-1f1f8.png','1f1e8-1f1f3.png','1f1ef-1f1f5.png'}
+          # Preserve published HD entries on transient upstream failures.
+          hd_previous=read('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json') or {'icons':[]}
+          hd_saved={r['url']:r['name'] for r in hd_previous['icons'] if r['url'].startswith(hd_prefix)}
           hd_rows=[]
+          hd_added=0
+          hd_limit=100
           for row in emoji:
               image=row['url'].rsplit('/',1)[-1]
-              if row['category']!='Country' or image not in hd_pilot:
+              if row['category']!='Country':
                   continue
               url=hd_prefix+image
+              if url in hd_saved:
+                  suffix=' · Apple Emoji'
+                  label=hd_saved[url]
+                  if label.endswith(suffix):
+                      label=label[:-len(suffix)]
+                  hd_rows.append({'name':label,'url':url,'category':'Country'})
+                  continue
+              if hd_added>=hd_limit:
+                  continue
               try:
                   if not valid_url('Apple Emoji',url):
                       raise ValueError('Untrusted HD URL')
@@ -798,10 +811,13 @@ jobs:
                   if min(width,height)<128 or max(width,height)>1024 or header[25] not in (4,6):
                       raise ValueError('Unexpected size or missing alpha channel')
                   hd_rows.append({'name':row['name']+f' · HD {width}x{height} · Third-party','url':url,'category':'Country'})
-                  print('HD pilot header verified:',image,width,height)
+                  hd_added+=1
+                  print('HD flag header verified:',image,width,height)
               except Exception as exc:
                   print('HD pilot skipped:',image,type(exc).__name__,str(exc)[:160])
-          print('HD pilot accepted:',len(hd_rows))
+          if not set(hd_saved).issubset({r['url'] for r in hd_rows}):
+              raise ValueError('SECURITY BLOCK: previously published HD flags missing')
+          print('HD flags retained and added:',len(hd_rows),'new:',hd_added)
           emoji=clean('Apple Emoji',emoji+hd_rows)
 
           apple_flags=[
