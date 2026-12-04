@@ -38,7 +38,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.5.6 Additive HD Emoji Pilot'
+          VERSION = '3.5.7 Apple Flag Coverage Audit'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -781,8 +781,39 @@ jobs:
           hd_saved={r['url']:r['name'] for r in hd_previous['icons'] if r['url'].startswith(hd_prefix)}
           hd_rows=[]
           hd_added=0
-          hd_limit=100
+          hd_limit=0
           hd_attempts=0
+          # Flag coverage takes priority; existing Emoji URLs remain untouched.
+          flag_audit=[]
+          from concurrent.futures import ThreadPoolExecutor
+          def audit_flag(row):
+              image=row['url'].rsplit('/',1)[-1]
+              url=hd_prefix+image
+              result={'image':image,'name':row['name'],'url':url,'registered':url in hd_saved}
+              try:
+                  if not valid_url('Apple Emoji',url):
+                      raise ValueError('Untrusted flag URL')
+                  req=Request(url,headers={'User-Agent':UA,'Accept':'image/png','Range':'bytes=0-32'})
+                  with opener.open(req,timeout=12) as res:
+                      if res.geturl()!=url or res.status not in (200,206) or res.headers.get_content_type()!='image/png':
+                          raise ValueError('Unexpected image response')
+                      h=res.read(33)
+                  if len(h)!=33 or h[:16]!=bytes.fromhex('89504e470d0a1a0a0000000d49484452'):
+                      raise ValueError('Invalid PNG header')
+                  w=int.from_bytes(h[16:20],'big')
+                  z=int.from_bytes(h[20:24],'big')
+                  result.update(width=w,height=z,alpha_channel=h[25] in (4,6))
+                  result['status']='verified' if min(w,z)>=128 and max(w,z)<=1024 and result['alpha_channel'] else 'unsuitable'
+              except Exception as exc:
+                  result.update(status='unverified',error=type(exc).__name__+': '+str(exc)[:120])
+              return result
+          flag_candidates=[r for r in emoji if r['category']=='Country']
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              flag_audit=list(pool.map(audit_flag,flag_candidates))
+          flag_verified={r['url']:r for r in flag_audit if r['status']=='verified'}
+          print('Flag audit:',len(flag_audit),'verified:',len(flag_verified),'unregistered:',sum(not r['registered'] for r in flag_audit))
+          for result in flag_audit:
+              print('Flag audit record:',json.dumps(result,ensure_ascii=True))
           for row in emoji:
               image=row['url'].rsplit('/',1)[-1]
               url=hd_prefix+image
@@ -793,7 +824,13 @@ jobs:
                       label=label[:-len(suffix)]
                   hd_rows.append({'name':label,'url':url,'category':row['category']})
                   continue
-              if row['category']=='Country' or hd_attempts>=hd_limit:
+              if row['category']=='Country':
+                  if url in flag_verified:
+                      f=flag_verified[url]
+                      hd_rows.append({'name':row['name']+f" · HD {f['width']}x{f['height']} · Third-party",'url':url,'category':row['category']})
+                      hd_added+=1
+                  continue
+              if hd_attempts>=hd_limit:
                   continue
               hd_attempts+=1
               try:
