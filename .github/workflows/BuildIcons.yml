@@ -807,7 +807,13 @@ jobs:
               except Exception as exc:
                   result.update(status='unverified',error=type(exc).__name__+': '+str(exc)[:120])
               return result
+          # Include every Apple-supported flag, including generic and ZWJ flags.
+          special_flag_images={'1f3c1.png','1f6a9.png','1f38c.png','1f3f4.png','1f3f3-fe0f.png','1f3f3.png','1f3f3-fe0f-200d-1f308.png','1f3f3-fe0f-200d-26a7-fe0f.png','1f3f4-200d-2620-fe0f.png'}
+          for row in emoji:
+              if row['url'].rsplit('/',1)[-1] in special_flag_images:
+                  row['category']='Country'
           flag_candidates=[r for r in emoji if r['category']=='Country']
+          print('Apple supported flag inventory:',json.dumps([{'name':r['name'],'image':r['url'].rsplit('/',1)[-1]} for r in flag_candidates],ensure_ascii=True))
           print('Special flag candidates:',[r['name'] for r in flag_candidates if not re.fullmatch(r'1f1[ef][0-9a-f]-1f1[ef][0-9a-f]\\.png',r['url'].rsplit('/',1)[-1])])
           # Independent Unicode 16 RGI flag sequence reference, not the Apple dataset.
           unicode_url='https://www.unicode.org/Public/emoji/16.0/emoji-sequences.txt'
@@ -879,6 +885,9 @@ jobs:
                   print('HD pilot skipped:',image,type(exc).__name__,str(exc)[:160])
           if not set(hd_saved).issubset({r['url'] for r in hd_rows}):
               raise ValueError('SECURITY BLOCK: previously published HD Emoji missing')
+          flag_hd_urls={r['url'] for r in hd_rows if r['category']=='Country'}
+          print('Apple flags missing HD:',json.dumps([r['name'] for r in flag_candidates if hd_prefix+r['url'].rsplit('/',1)[-1] not in flag_hd_urls],ensure_ascii=True))
+          print('Apple flags below 256 or unverified:',json.dumps([r['name'] for r in flag_audit if r.get('status')!='verified' or min(r.get('width',0),r.get('height',0))<256],ensure_ascii=True))
           print('HD Emoji retained and added:',len(hd_rows),'new:',hd_added)
           emoji=clean('Apple Emoji',emoji+hd_rows)
 
