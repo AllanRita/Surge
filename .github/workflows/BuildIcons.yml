@@ -750,7 +750,7 @@ jobs:
                       for p in parts
                   )
 
-              category='Country' if region or e.get('subcategory') in {
+              category='Country' if region or e.get('category','').casefold()=='flags' or e.get('subcategory') in {
                   'country-flag',
                   'subdivision-flag'
               } else 'Emoji'
@@ -808,6 +808,7 @@ jobs:
                   result.update(status='unverified',error=type(exc).__name__+': '+str(exc)[:120])
               return result
           flag_candidates=[r for r in emoji if r['category']=='Country']
+          print('Special flag candidates:',[r['name'] for r in flag_candidates if not re.fullmatch(r'1f1[ef][0-9a-f]-1f1[ef][0-9a-f]\\.png',r['url'].rsplit('/',1)[-1])])
           # Independent Unicode 16 RGI flag sequence reference, not the Apple dataset.
           unicode_url='https://www.unicode.org/Public/emoji/16.0/emoji-sequences.txt'
           try:
