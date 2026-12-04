@@ -38,7 +38,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.5.7 Apple Flag Coverage Audit'
+          VERSION = '3.5.8 Unicode Flag Coverage Audit'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -808,6 +808,30 @@ jobs:
                   result.update(status='unverified',error=type(exc).__name__+': '+str(exc)[:120])
               return result
           flag_candidates=[r for r in emoji if r['category']=='Country']
+          # Independent Unicode 16 RGI flag sequence reference, not the Apple dataset.
+          unicode_url='https://www.unicode.org/Public/emoji/16.0/emoji-sequences.txt'
+          try:
+              req=Request(unicode_url,headers={'User-Agent':UA,'Accept':'text/plain'})
+              with opener.open(req,timeout=25) as res:
+                  if res.geturl()!=unicode_url:
+                      raise ValueError('Unicode redirect blocked')
+                  raw=res.read(2*1024*1024+1)
+              if len(raw)>2*1024*1024:
+                  raise ValueError('Unicode reference too large')
+              expected=set()
+              for line in raw.decode('utf-8').splitlines():
+                  fields=line.split('#',1)[0].split(';')
+                  if len(fields)>=2 and fields[1].strip() in {'RGI_Emoji_Flag_Sequence','RGI_Emoji_Tag_Sequence'}:
+                      seq=fields[0].strip().lower().split()
+                      if all(re.fullmatch(r'[0-9a-f]{4,6}',x) for x in seq):
+                          expected.add('-'.join(seq)+'.png')
+              if not 250<=len(expected)<=300:
+                  raise ValueError('Unexpected Unicode flag reference count')
+              actual={r['url'].rsplit('/',1)[-1] for r in flag_candidates}
+              print('Unicode flag coverage:',len(expected),'Apple:',len(actual),'missing:',sorted(expected-actual),'extra:',sorted(actual-expected))
+          except Exception as exc:
+              print('Unicode flag coverage UNVERIFIED:',type(exc).__name__,str(exc)[:160])
+
           with ThreadPoolExecutor(max_workers=4) as pool:
               flag_audit=list(pool.map(audit_flag,flag_candidates))
           flag_verified={r['url']:r for r in flag_audit if r['status']=='verified'}
