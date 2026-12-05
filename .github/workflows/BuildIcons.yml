@@ -38,7 +38,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.1 Exact Unicode HD Alias Recovery'
+          VERSION = '3.6.1 Alternative Resolution Diagnostics'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -855,6 +855,30 @@ jobs:
               except Exception as exc:
                   result.update(status='unverified',error=type(exc).__name__+': '+str(exc)[:120])
               return result
+          # Probe alternative resolution endpoints for unresolved Emoji and flags.
+          # Diagnostics only: no unverified source is added to any subscription.
+          def audit_resolution(row):
+              image=row['url'].rsplit('/',1)[-1]
+              results=[]
+              for size in (320,480):
+                  url=f'https://www.emojiall.com/images/{size}/apple/{image}'
+                  result={'name':row['name'],'url':url,'requested_size':size}
+                  try:
+                      req=Request(url,headers={'User-Agent':UA,'Accept':'image/png','Range':'bytes=0-32'})
+                      with opener.open(req,timeout=8) as res:
+                          if res.geturl()!=url or res.status not in (200,206) or res.headers.get_content_type()!='image/png':
+                              raise ValueError('Unexpected response')
+                          h=res.read(33)
+                      if len(h)!=33 or h[:16]!=bytes.fromhex('89504e470d0a1a0a0000000d49484452'):
+                          raise ValueError('Invalid PNG header')
+                      w=int.from_bytes(h[16:20],'big')
+                      z=int.from_bytes(h[20:24],'big')
+                      result.update(width=w,height=z,alpha_channel=h[25] in (4,6))
+                      result['status']='candidate' if min(w,z)>=256 and max(w,z)<=1024 and result['alpha_channel'] else 'unsuitable'
+                  except Exception as exc:
+                      result.update(status='unverified',error=type(exc).__name__+': '+str(exc)[:120])
+                  results.append(result)
+              return results
           # Include every Apple-supported flag, including generic and ZWJ flags.
           special_flag_images={'1f3c1.png','1f6a9.png','1f38c.png','1f3f4.png','1f3f3-fe0f.png','1f3f3.png','1f3f3-fe0f-200d-1f308.png','1f3f3-fe0f-200d-26a7-fe0f.png','1f3f4-200d-2620-fe0f.png'}
           for row in emoji:
@@ -894,6 +918,12 @@ jobs:
           for result in flag_audit:
               print('Flag audit record:',json.dumps(result,ensure_ascii=True))
           # Diagnose alternative filename conventions without publishing unverified aliases.
+          resolution_sample=[r for r in emoji if hd_prefix+r['url'].rsplit('/',1)[-1] in retry_state]
+          resolution_sample+=flag_candidates[:4]
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              for results in pool.map(audit_resolution,resolution_sample):
+                  for result in results:
+                      print('HD resolution diagnostic:',json.dumps(result,ensure_ascii=True))
           alias_diagnostics=[]
           def diagnose_alias(row):
               image=row['url'].rsplit('/',1)[-1]
