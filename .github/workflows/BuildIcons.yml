@@ -38,7 +38,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.1 Full HD Emoji Sweep'
+          VERSION = '3.6.1 HD Emoji Alias Diagnostics'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -893,6 +893,26 @@ jobs:
           print('Flag audit:',len(flag_audit),'verified:',len(flag_verified),'unregistered:',sum(not r['registered'] for r in flag_audit))
           for result in flag_audit:
               print('Flag audit record:',json.dumps(result,ensure_ascii=True))
+          # Diagnose alternative filename conventions without publishing unverified aliases.
+          alias_diagnostics=[]
+          def diagnose_alias(row):
+              image=row['url'].rsplit('/',1)[-1]
+              original=hd_prefix+image
+              if retry_state.get(original,{}).get('kind')!='404':
+                  return []
+              variants={image.replace('-fe0f',''),re.sub(r'(^|-)0+([0-9a-f]+)',r'\1\2',image)}
+              variants|={v.replace('-fe0f','') for v in list(variants)}
+              results=[]
+              for variant in sorted(variants-{image}):
+                  candidate=dict(row,url=row['url'].rsplit('/',1)[0]+'/'+variant)
+                  result=audit_flag(candidate)
+                  results.append({'original':original,'candidate':result})
+              return results
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              for results in pool.map(diagnose_alias,[r for r in emoji if hd_prefix+r['url'].rsplit('/',1)[-1] in retry_state]):
+                  alias_diagnostics.extend(results)
+          for item in alias_diagnostics:
+              print('HD alias diagnostic:',json.dumps(item,ensure_ascii=True))
           hd_pending=[]
           hd_unresolved=[]
           for row in emoji:
