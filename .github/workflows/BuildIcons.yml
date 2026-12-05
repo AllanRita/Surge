@@ -2,6 +2,10 @@ name: Build Icon Library
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/BuildIcons.yml'
 permissions:
   contents: read
 concurrency:
@@ -29,7 +33,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.2-rc1 Coverage Reporting and Efficient Maintenance'
+          VERSION = '3.6.2-rc2 HD-only acceptance candidate'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -922,6 +926,8 @@ jobs:
           def diagnose_alias(row):
               image=row['url'].rsplit('/',1)[-1]
               original=hd_prefix+image
+              if original in retry_state:
+                  return []
               if retry_state.get(original,{}).get('kind')!='404':
                   return []
               variants={image.replace('-fe0f',''),re.sub(r'(^|-)0+([0-9a-f]+)',r'\1\2',image)}
@@ -982,7 +988,7 @@ jobs:
                       hd_rows.append({'name':row['name']+f" · HD {f['width']}x{f['height']} · Third-party",'url':url,'category':row['category']})
                       hd_added+=1
                   continue
-              if retry_wait(retry_state,url,retry_day):
+              if url in retry_state or retry_wait(retry_state,url,retry_day):
                   hd_deferred+=1
                   hd_unresolved.append({'name':row['name'],'url':url,'status':'cooldown','until':retry_state[url]['until']})
                   continue
@@ -1031,6 +1037,7 @@ jobs:
           print('Apple flags missing HD:',json.dumps([r['name'] for r in flag_candidates if hd_prefix+r['url'].rsplit('/',1)[-1] not in flag_hd_urls],ensure_ascii=True))
           print('Apple flags below 256 or unverified:',json.dumps([r['name'] for r in flag_audit if r.get('status')!='verified' or min(r.get('width',0),r.get('height',0))<256],ensure_ascii=True))
           print('HD Emoji retained and added:',len(hd_rows),'new:',hd_added)
+          original_emoji_count=len(emoji)
           emoji=clean('Apple Emoji',hd_rows)
 
           apple_flags=[
@@ -1121,7 +1128,7 @@ jobs:
           prepared={'Workflow-Data/Source-Cache.json':data,retry_file:retry_state}
           prepared['Workflow-Data/HD-Coverage-Report.json']={
               'version':VERSION,
-              'original_emoji_count':len(emoji)+len(hd_unresolved),
+              'original_emoji_count':original_emoji_count,
               'hd_count':len(hd_rows),
               'unresolved':hd_unresolved,
               'flags_below_256_or_unverified':[r for r in flag_audit if r.get('status')!='verified' or min(r.get('width',0),r.get('height',0))<256],
@@ -1130,6 +1137,12 @@ jobs:
 
           for file,title,rows in plans:
               icons=pack(rows)
+              if file in {'All.json','Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json','Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json'}:
+                  if any('/img/apple/64/' in r['url'] for r in icons):
+                      raise ValueError('Legacy low resolution Apple icon blocked')
+                  previous=read(file)
+                  if previous and not {r['url'] for r in previous['icons'] if '/img/apple/64/' not in r['url']}.issubset({r['url'] for r in icons}):
+                      raise ValueError('Acceptance blocked: existing icon URL missing in '+file)
               changes(file,icons)
 
               prepared[file]={
