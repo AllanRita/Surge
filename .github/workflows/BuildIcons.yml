@@ -38,7 +38,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.1 Alternative Resolution Diagnostics'
+          VERSION = '3.6.2-rc1 Coverage Reporting and Efficient Maintenance'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -918,12 +918,14 @@ jobs:
           for result in flag_audit:
               print('Flag audit record:',json.dumps(result,ensure_ascii=True))
           # Diagnose alternative filename conventions without publishing unverified aliases.
-          resolution_sample=[r for r in emoji if hd_prefix+r['url'].rsplit('/',1)[-1] in retry_state]
-          resolution_sample+=flag_candidates[:4]
-          with ThreadPoolExecutor(max_workers=4) as pool:
-              for results in pool.map(audit_resolution,resolution_sample):
-                  for result in results:
-                      print('HD resolution diagnostic:',json.dumps(result,ensure_ascii=True))
+          # Explicitly opt in to experimental resolution probes; routine builds avoid known dead endpoints.
+          if os.environ.get('PROBE_HD_RESOLUTION')=='1':
+              resolution_sample=[r for r in emoji if hd_prefix+r['url'].rsplit('/',1)[-1] in retry_state]
+              resolution_sample+=flag_candidates[:4]
+              with ThreadPoolExecutor(max_workers=4) as pool:
+                  for results in pool.map(audit_resolution,resolution_sample):
+                      for result in results:
+                          print('HD resolution diagnostic:',json.dumps(result,ensure_ascii=True))
           alias_diagnostics=[]
           def diagnose_alias(row):
               image=row['url'].rsplit('/',1)[-1]
@@ -1125,6 +1127,14 @@ jobs:
                   raise ValueError('SECURITY BLOCK: abnormal change in '+file)
 
           prepared={'Workflow-Data/Source-Cache.json':data,retry_file:retry_state}
+          prepared['Workflow-Data/HD-Coverage-Report.json']={
+              'version':VERSION,
+              'original_emoji_count':len(emoji)-len(hd_rows),
+              'hd_count':len(hd_rows),
+              'unresolved':hd_unresolved,
+              'flags_below_256_or_unverified':[r for r in flag_audit if r.get('status')!='verified' or min(r.get('width',0),r.get('height',0))<256],
+              'note':'Third-party PNG header verification does not establish native Apple resolution.'
+          }
 
           for file,title,rows in plans:
               icons=pack(rows)
