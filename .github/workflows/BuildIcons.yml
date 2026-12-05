@@ -38,7 +38,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.1 Bounded Parallel Verification and Emoji Retry'
+          VERSION = '3.6.1 Apple Rotating Refresh and Emoji Retry'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -373,7 +373,16 @@ jobs:
           skipped=[]
           new_versions=0
 
-          apple_deadline=time.monotonic()+90*60
+          # Prioritize uncached registrations, then rotate cached refreshes daily.
+          # Keep Apple's request pacing unchanged and retain cached artwork.
+          apple_deadline=time.monotonic()+75*60
+          apple_new=[a for a in apps if a['country']+':'+str(a['app_id']) not in old_cache]
+          apple_cached=[a for a in apps if a['country']+':'+str(a['app_id']) in old_cache]
+          if apple_cached:
+              offset=(int(time.time()//86400)*240)%len(apple_cached)
+              apple_cached=apple_cached[offset:]+apple_cached[:offset]
+          apple_refresh_keys={a['country']+':'+str(a['app_id']) for a in apple_new+apple_cached[:240]}
+          print('Apple lookup plan:',len(apple_new),'new;',min(240,len(apple_cached)),'cached refresh;',len(apps),'registered')
           for a in apps:
               key=a['country']+':'+str(a['app_id'])
               versions=history.setdefault(key,[])
@@ -382,6 +391,8 @@ jobs:
               remember(versions,old_cache.get(key))
 
               try:
+                  if key not in apple_refresh_keys:
+                      raise TimeoutError('Deferred cached refresh')
                   if time.monotonic()>=apple_deadline:
                       raise TimeoutError('Apple lookup time budget exhausted')
                   response=fetch(
@@ -426,7 +437,8 @@ jobs:
                           continue
                       raise ValueError('No trusted fallback for '+a['name']) from None
 
-                  warnings.append(a['name'])
+                  if key in apple_refresh_keys:
+                      warnings.append(a['name'])
 
               before=len(versions)
               remember(versions,artwork)
@@ -450,7 +462,7 @@ jobs:
                   if unquote(u)!=unquote(artwork)
               )
 
-              if time.monotonic()<apple_deadline:
+              if key in apple_refresh_keys and time.monotonic()<apple_deadline:
                   time.sleep(3.2)
 
           if sum(len(v) for v in history.values())>MAX_HISTORY:
