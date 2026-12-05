@@ -38,7 +38,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.5.9 Flag Audit and Emoji Expansion'
+          VERSION = '3.6.0 Bounded HD Emoji Expansion'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -781,8 +781,9 @@ jobs:
           hd_saved={r['url']:r['name'] for r in hd_previous['icons'] if r['url'].startswith(hd_prefix)}
           hd_rows=[]
           hd_added=0
-          hd_limit=100
+          hd_limit=400
           hd_attempts=0
+          hd_deadline=time.monotonic()+12*60
           # Flag coverage takes priority; existing Emoji URLs remain untouched.
           flag_audit=[]
           from concurrent.futures import ThreadPoolExecutor
@@ -861,7 +862,7 @@ jobs:
                       hd_rows.append({'name':row['name']+f" · HD {f['width']}x{f['height']} · Third-party",'url':url,'category':row['category']})
                       hd_added+=1
                   continue
-              if hd_attempts>=hd_limit:
+              if hd_attempts>=hd_limit or time.monotonic()>=hd_deadline:
                   continue
               hd_attempts+=1
               try:
