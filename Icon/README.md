@@ -1,6 +1,6 @@
 # AllanRita Icon Library
 
-Version: V3.6.1 (manual HD-only cleanup; automatic builds paused)
+Version: V3.6.2-rc3 HD-only acceptance candidate
 
 External icon links only. No image mirroring.
 
