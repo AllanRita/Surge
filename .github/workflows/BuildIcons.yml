@@ -38,7 +38,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.0 Bounded HD Emoji Expansion'
+          VERSION = '3.6.1 Bounded Parallel Icon Verification'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -48,7 +48,8 @@ jobs:
           MAX_ICONS = 30000
           MAX_APPS = 1000
           MAX_HISTORY = 10000
-          CHECK_LIMIT = 20
+          CHECK_LIMIT = 60
+          CHECK_WORKERS = 4
           FAIL_LIMIT = 3
 
           SOURCES = [
@@ -504,6 +505,8 @@ jobs:
           if len(google_archive)>MAX_HISTORY:
               raise ValueError('Google history capacity exceeded')
 
+          from concurrent.futures import ThreadPoolExecutor
+
           # HEAD checks only; block redirects and never download image bodies.
 
           def probe(source,url):
@@ -585,7 +588,10 @@ jobs:
 
               hidden_now=restored_now=0
 
-              for u in batch:
+              # Network checks run concurrently; state updates remain serial.
+              with ThreadPoolExecutor(max_workers=CHECK_WORKERS) as pool:
+                  statuses=list(pool.map(lambda u: probe(source,u),batch))
+              for u,status in zip(batch,statuses):
                   prev=checks.get(u,{})
 
                   stamp=datetime.now(
@@ -594,7 +600,7 @@ jobs:
 
                   result=update_check(
                       prev,
-                      probe(source,u),
+                      status,
                       stamp
                   )
 
@@ -609,7 +615,6 @@ jobs:
                   )
 
                   checks[u]=result
-                  time.sleep(0.3)
 
               return cursor,len(batch),hidden_now,restored_now
 
@@ -786,7 +791,6 @@ jobs:
           hd_deadline=time.monotonic()+12*60
           # Flag coverage takes priority; existing Emoji URLs remain untouched.
           flag_audit=[]
-          from concurrent.futures import ThreadPoolExecutor
           def audit_flag(row):
               image=row['url'].rsplit('/',1)[-1]
               url=hd_prefix+image
@@ -1067,7 +1071,7 @@ jobs:
               '',
               'Google Play icons are registered manually in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. No store scraping. Removing a registered URL makes it historical; the archive is retained.',
               '',
-              'Three consecutive 404/410 checks on distinct UTC days hide an eligible URL. Successful image HEAD restores it. Temporary errors do not cause hiding. Hidden URLs remain archived. Apple current icons are not hidden. Google current and historical URLs are checked.',
+              'Up to 60 eligible URLs per source are checked per run using four bounded workers; state updates are serial. Three consecutive 404/410 checks on distinct UTC days hide an eligible URL. Successful image HEAD restores it. Temporary errors do not cause hiding. Hidden URLs remain archived. Apple current icons are not hidden. Google current and historical URLs are checked.',
               '',
               '## Security',
               '',
