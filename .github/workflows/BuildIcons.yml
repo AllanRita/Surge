@@ -38,7 +38,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.1 Apple Rotating Refresh and Emoji Retry'
+          VERSION = '3.6.1 Apple Registration Capacity and Priority'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -46,7 +46,7 @@ jobs:
 
           MAX_BYTES = 12*1024*1024
           MAX_ICONS = 30000
-          MAX_APPS = 1000
+          MAX_APPS = 2000
           MAX_HISTORY = 10000
           CHECK_LIMIT = 60
           CHECK_WORKERS = 4
@@ -383,7 +383,7 @@ jobs:
               apple_cached=apple_cached[offset:]+apple_cached[:offset]
           apple_refresh_keys={a['country']+':'+str(a['app_id']) for a in apple_new+apple_cached[:240]}
           print('Apple lookup plan:',len(apple_new),'new;',min(240,len(apple_cached)),'cached refresh;',len(apps),'registered')
-          for a in apps:
+          for a in apple_new+apple_cached:
               key=a['country']+':'+str(a['app_id'])
               versions=history.setdefault(key,[])
 
