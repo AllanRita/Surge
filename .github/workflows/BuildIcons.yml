@@ -32,13 +32,13 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, re, time, os, math, unicodedata
-          from datetime import datetime, timezone
+          from datetime import datetime, timezone, timedelta
           from pathlib import Path
           from urllib.request import Request, build_opener, HTTPRedirectHandler
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.1 Bounded Parallel Icon Verification'
+          VERSION = '3.6.1 Bounded Parallel Verification and Emoji Retry'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -788,6 +788,39 @@ jobs:
           hd_added=0
           hd_limit=400
           hd_attempts=0
+          hd_deferred=0
+          retry_file='Workflow-Data/Emoji-Retry-State.json'
+          retry_day=datetime.now(timezone.utc).date()
+          retry_state=read(retry_file,{})
+          if not isinstance(retry_state,dict) or len(retry_state)>10000:
+              raise ValueError('Invalid Emoji retry state')
+          def retry_valid(url,record):
+              try:
+                  return (url.startswith(hd_prefix) and valid_url('Apple Emoji',url) and
+                      record['kind'] in ('404','410','dimensions') and
+                      type(record['count']) is int and 1<=record['count']<=2 and
+                      datetime.fromisoformat(record['until']).date()<=retry_day+timedelta(days=14))
+              except (KeyError,TypeError,ValueError,AttributeError):
+                  return False
+          retry_state={u:v for u,v in retry_state.items() if retry_valid(u,v) and u not in hd_saved}
+          def retry_failure(state,url,kind,day):
+              if kind not in ('404','410','dimensions'):
+                  return
+              old=state.get(url,{})
+              count=min(2,old.get('count',0)+1) if old.get('kind')==kind else 1
+              state[url]={'kind':kind,'count':count,'until':str(day+timedelta(days=14 if count==2 else 0))}
+          def retry_wait(state,url,day):
+              return url in state and state[url]['until']>str(day)
+          test={}
+          retry_failure(test,'test','404',retry_day)
+          assert not retry_wait(test,'test',retry_day)
+          retry_failure(test,'test','404',retry_day)
+          assert retry_wait(test,'test',retry_day)
+          assert not retry_wait(test,'test',retry_day+timedelta(days=14))
+          retry_failure(test,'other','timeout',retry_day)
+          assert 'other' not in test
+          test.pop('test',None)
+          assert not retry_wait(test,'test',retry_day)
           hd_deadline=time.monotonic()+12*60
           # Flag coverage takes priority; existing Emoji URLs remain untouched.
           flag_audit=[]
@@ -866,6 +899,9 @@ jobs:
                       hd_rows.append({'name':row['name']+f" · HD {f['width']}x{f['height']} · Third-party",'url':url,'category':row['category']})
                       hd_added+=1
                   continue
+              if retry_wait(retry_state,url,retry_day):
+                  hd_deferred+=1
+                  continue
               if hd_attempts>=hd_limit or time.monotonic()>=hd_deadline:
                   continue
               hd_attempts+=1
@@ -882,12 +918,18 @@ jobs:
                   width=int.from_bytes(header[16:20],'big')
                   height=int.from_bytes(header[20:24],'big')
                   if min(width,height)<128 or max(width,height)>1024 or header[25] not in (4,6):
+                      retry_failure(retry_state,url,'dimensions',retry_day)
                       raise ValueError('Unexpected size or missing alpha channel')
                   hd_rows.append({'name':row['name']+f' · HD {width}x{height} · Third-party','url':url,'category':row['category']})
                   hd_added+=1
+                  retry_state.pop(url,None)
                   print('HD Emoji header verified:',image,width,height)
               except Exception as exc:
+                  if isinstance(exc,HTTPError) and exc.code in (404,410):
+                      retry_failure(retry_state,url,str(exc.code),retry_day)
                   print('HD pilot skipped:',image,type(exc).__name__,str(exc)[:160])
+          retry_state={u:v for u,v in retry_state.items() if u in {hd_prefix+r['url'].rsplit('/',1)[-1] for r in emoji if r['category']!='Country'}}
+          print('HD Emoji retry deferred:',hd_deferred,'attempted:',hd_attempts,'state:',len(retry_state))
           if not set(hd_saved).issubset({r['url'] for r in hd_rows}):
               raise ValueError('SECURITY BLOCK: previously published HD Emoji missing')
           flag_hd_urls={r['url'] for r in hd_rows if r['category']=='Country'}
@@ -981,7 +1023,7 @@ jobs:
               if len(old_urls-new_urls)>max(10,math.ceil(len(old_urls)*.25)) or len(new_urls-old_urls)>max(20,math.ceil(len(old_urls)*.50)):
                   raise ValueError('SECURITY BLOCK: abnormal change in '+file)
 
-          prepared={'Workflow-Data/Source-Cache.json':data}
+          prepared={'Workflow-Data/Source-Cache.json':data,retry_file:retry_state}
 
           for file,title,rows in plans:
               icons=pack(rows)
@@ -1162,6 +1204,7 @@ jobs:
             Icon/Workflow-Data/Apple-App-Store-History-State.json
             Icon/Workflow-Data/Google-Play-History-State.json
             Icon/Workflow-Data/Source-Cache.json
+            Icon/Workflow-Data/Emoji-Retry-State.json
             Icon/Authors-Icon-Libraries/**/*.json
             Icon/Personal-Icon-Libraries/**/*.json
           if-no-files-found: error
@@ -1204,7 +1247,8 @@ jobs:
                   'Workflow-Data/Apple-App-Store-Cache.json',
                   'Workflow-Data/Apple-App-Store-History-State.json',
                   'Workflow-Data/Google-Play-History-State.json',
-                  'Workflow-Data/Source-Cache.json'
+                  'Workflow-Data/Source-Cache.json',
+                  'Workflow-Data/Emoji-Retry-State.json'
               )
           ]
 
