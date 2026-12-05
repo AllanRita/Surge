@@ -38,7 +38,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.1 Apple Registration Capacity and Priority'
+          VERSION = '3.6.1 Full HD Emoji Sweep'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -798,7 +798,6 @@ jobs:
           hd_saved={r['url']:r['name'] for r in hd_previous['icons'] if r['url'].startswith(hd_prefix)}
           hd_rows=[]
           hd_added=0
-          hd_limit=400
           hd_attempts=0
           hd_deferred=0
           retry_file='Workflow-Data/Emoji-Retry-State.json'
@@ -833,7 +832,6 @@ jobs:
           assert 'other' not in test
           test.pop('test',None)
           assert not retry_wait(test,'test',retry_day)
-          hd_deadline=time.monotonic()+12*60
           # Flag coverage takes priority; existing Emoji URLs remain untouched.
           flag_audit=[]
           def audit_flag(row):
@@ -895,6 +893,8 @@ jobs:
           print('Flag audit:',len(flag_audit),'verified:',len(flag_verified),'unregistered:',sum(not r['registered'] for r in flag_audit))
           for result in flag_audit:
               print('Flag audit record:',json.dumps(result,ensure_ascii=True))
+          hd_pending=[]
+          hd_unresolved=[]
           for row in emoji:
               image=row['url'].rsplit('/',1)[-1]
               url=hd_prefix+image
@@ -913,33 +913,45 @@ jobs:
                   continue
               if retry_wait(retry_state,url,retry_day):
                   hd_deferred+=1
+                  hd_unresolved.append({'name':row['name'],'url':url,'status':'cooldown','until':retry_state[url]['until']})
                   continue
-              if hd_attempts>=hd_limit or time.monotonic()>=hd_deadline:
-                  continue
-              hd_attempts+=1
-              try:
-                  if not valid_url('Apple Emoji',url):
-                      raise ValueError('Untrusted HD URL')
-                  req=Request(url,headers={'User-Agent':UA,'Accept':'image/png','Range':'bytes=0-32'})
-                  with opener.open(req,timeout=15) as res:
-                      if res.geturl()!=url or res.status not in (200,206) or res.headers.get_content_type()!='image/png':
-                          raise ValueError('Unexpected image response')
-                      header=res.read(33)
-                  if len(header)!=33 or header[:8]!=bytes.fromhex('89504e470d0a1a0a') or header[8:16]!=bytes.fromhex('0000000d49484452'):
-                      raise ValueError('Invalid PNG header')
-                  width=int.from_bytes(header[16:20],'big')
-                  height=int.from_bytes(header[20:24],'big')
-                  if min(width,height)<128 or max(width,height)>1024 or header[25] not in (4,6):
-                      retry_failure(retry_state,url,'dimensions',retry_day)
-                      raise ValueError('Unexpected size or missing alpha channel')
-                  hd_rows.append({'name':row['name']+f' · HD {width}x{height} · Third-party','url':url,'category':row['category']})
-                  hd_added+=1
-                  retry_state.pop(url,None)
-                  print('HD Emoji header verified:',image,width,height)
-              except Exception as exc:
-                  if isinstance(exc,HTTPError) and exc.code in (404,410):
-                      retry_failure(retry_state,url,str(exc.code),retry_day)
-                  print('HD pilot skipped:',image,type(exc).__name__,str(exc)[:160])
+              hd_pending.append(row)
+
+          def probe_hd(row):
+              image=row['url'].rsplit('/',1)[-1]
+              url=hd_prefix+image
+              if time.monotonic()>=hd_deadline:
+                  return row,url,None,'budget'
+              for attempt in range(2):
+                  result=audit_flag(row)
+                  if result['status']=='verified':
+                      return row,url,result,None
+                  error=result.get('error','dimensions')
+                  if result['status']=='unsuitable':
+                      return row,url,None,'dimensions'
+                  if '404' in error or '410' in error:
+                      return row,url,None,'404' if '404' in error else '410'
+                  if attempt==0 and time.monotonic()+2<hd_deadline:
+                      time.sleep(2)
+                  else:
+                      return row,url,None,error
+              return row,url,None,'unverified'
+
+          hd_deadline=time.monotonic()+55*60
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              for row,url,result,error in pool.map(probe_hd,hd_pending):
+                  if error!='budget':
+                      hd_attempts+=1
+                  if result:
+                      hd_rows.append({'name':row['name']+f" · HD {result['width']}x{result['height']} · Third-party",'url':url,'category':row['category']})
+                      hd_added+=1
+                      retry_state.pop(url,None)
+                  else:
+                      retry_failure(retry_state,url,error,retry_day)
+                      hd_unresolved.append({'name':row['name'],'url':url,'status':error})
+          print('HD full sweep candidates:',len(hd_pending),'cooldown:',hd_deferred)
+          for item in hd_unresolved:
+              print('HD unresolved:',json.dumps(item,ensure_ascii=True))
           retry_state={u:v for u,v in retry_state.items() if u in {hd_prefix+r['url'].rsplit('/',1)[-1] for r in emoji if r['category']!='Country'}}
           print('HD Emoji retry deferred:',hd_deferred,'attempted:',hd_attempts,'state:',len(retry_state))
           if not set(hd_saved).issubset({r['url'] for r in hd_rows}):
