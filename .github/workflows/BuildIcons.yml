@@ -33,7 +33,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.2-rc2 HD-only acceptance candidate'
+          VERSION = '3.6.2-rc3 HD-only acceptance candidate'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -795,8 +795,7 @@ jobs:
           hd_added=0
           hd_attempts=0
           hd_deferred=0
-          retry_file='Workflow-Data/Emoji-Retry-State.json',
-                  'Workflow-Data/HD-Coverage-Report.json'
+          retry_file='Workflow-Data/Emoji-Retry-State.json'
           retry_day=datetime.now(timezone.utc).date()
           retry_state=read(retry_file,{})
           if not isinstance(retry_state,dict) or len(retry_state)>10000:
@@ -1365,7 +1364,8 @@ jobs:
                   'Workflow-Data/Apple-App-Store-History-State.json',
                   'Workflow-Data/Google-Play-History-State.json',
                   'Workflow-Data/Source-Cache.json',
-                  'Workflow-Data/Emoji-Retry-State.json'
+                  'Workflow-Data/Emoji-Retry-State.json',
+                  'Workflow-Data/HD-Coverage-Report.json'
               )
           ]
 
