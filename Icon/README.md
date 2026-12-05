@@ -1,6 +1,6 @@
 # AllanRita Icon Library
 
-Version: V3.6.1 Exact Unicode HD Alias Recovery
+Version: V3.6.1 Alternative Resolution Diagnostics
 
 External icon links only. No image mirroring.
 
