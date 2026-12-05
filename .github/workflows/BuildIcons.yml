@@ -2,15 +2,6 @@ name: Build Icon Library
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Registration-Index.json'
-      - 'Icon/Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json'
-      - 'Icon/Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json'
-      - '.github/workflows/BuildIcons.yml'
-  schedule:
-    - cron: '17 2 * * 1'
 permissions:
   contents: read
 concurrency:
@@ -800,7 +791,8 @@ jobs:
           hd_added=0
           hd_attempts=0
           hd_deferred=0
-          retry_file='Workflow-Data/Emoji-Retry-State.json'
+          retry_file='Workflow-Data/Emoji-Retry-State.json',
+                  'Workflow-Data/HD-Coverage-Report.json'
           retry_day=datetime.now(timezone.utc).date()
           retry_state=read(retry_file,{})
           if not isinstance(retry_state,dict) or len(retry_state)>10000:
@@ -1039,7 +1031,7 @@ jobs:
           print('Apple flags missing HD:',json.dumps([r['name'] for r in flag_candidates if hd_prefix+r['url'].rsplit('/',1)[-1] not in flag_hd_urls],ensure_ascii=True))
           print('Apple flags below 256 or unverified:',json.dumps([r['name'] for r in flag_audit if r.get('status')!='verified' or min(r.get('width',0),r.get('height',0))<256],ensure_ascii=True))
           print('HD Emoji retained and added:',len(hd_rows),'new:',hd_added)
-          emoji=clean('Apple Emoji',emoji+hd_rows)
+          emoji=clean('Apple Emoji',hd_rows)
 
           apple_flags=[
               r for r in emoji
@@ -1129,7 +1121,7 @@ jobs:
           prepared={'Workflow-Data/Source-Cache.json':data,retry_file:retry_state}
           prepared['Workflow-Data/HD-Coverage-Report.json']={
               'version':VERSION,
-              'original_emoji_count':len(emoji)-len(hd_rows),
+              'original_emoji_count':len(emoji)+len(hd_unresolved),
               'hd_count':len(hd_rows),
               'unresolved':hd_unresolved,
               'flags_below_256_or_unverified':[r for r in flag_audit if r.get('status')!='verified' or min(r.get('width',0),r.get('height',0))<256],
@@ -1316,6 +1308,7 @@ jobs:
             Icon/Workflow-Data/Google-Play-History-State.json
             Icon/Workflow-Data/Source-Cache.json
             Icon/Workflow-Data/Emoji-Retry-State.json
+            Icon/Workflow-Data/HD-Coverage-Report.json
             Icon/Authors-Icon-Libraries/**/*.json
             Icon/Personal-Icon-Libraries/**/*.json
           if-no-files-found: error
