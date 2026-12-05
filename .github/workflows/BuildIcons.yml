@@ -38,7 +38,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.1 HD Emoji Alias Diagnostics'
+          VERSION = '3.6.1 Exact Unicode HD Alias Recovery'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -913,6 +913,20 @@ jobs:
                   alias_diagnostics.extend(results)
           for item in alias_diagnostics:
               print('HD alias diagnostic:',json.dumps(item,ensure_ascii=True))
+          # Only accept aliases that preserve every Unicode code point exactly.
+          def codepoints(filename):
+              return tuple(int(part,16) for part in filename.removesuffix('.png').split('-'))
+          exact_aliases={}
+          for row in emoji:
+              image=row['url'].rsplit('/',1)[-1]
+              if not re.fullmatch(r'[0-9a-f]+(?:-[0-9a-f]+)*\.png',image):
+                  continue
+              alias='-'.join(format(n,'x') for n in codepoints(image))+'.png'
+              if alias!=image and codepoints(alias)==codepoints(image):
+                  exact_aliases[hd_prefix+image]=hd_prefix+alias
+          verified_aliases={item['original']:item['candidate'] for item in alias_diagnostics
+                            if item['candidate']['status']=='verified' and
+                            exact_aliases.get(item['original'])==item['candidate']['url']}
           hd_pending=[]
           hd_unresolved=[]
           for row in emoji:
@@ -924,6 +938,19 @@ jobs:
                   if label.endswith(suffix):
                       label=label[:-len(suffix)]
                   hd_rows.append({'name':label,'url':url,'category':row['category']})
+                  continue
+              alias=exact_aliases.get(url)
+              if alias and alias in hd_saved:
+                  label=hd_saved[alias].removesuffix(' · Apple Emoji')
+                  hd_rows.append({'name':label,'url':alias,'category':row['category']})
+                  retry_state.pop(url,None)
+                  continue
+              if url in verified_aliases:
+                  f=verified_aliases[url]
+                  hd_rows.append({'name':row['name']+f" · HD {f['width']}x{f['height']} · Third-party",'url':f['url'],'category':row['category']})
+                  hd_added+=1
+                  retry_state.pop(url,None)
+                  print('HD exact Unicode alias accepted:',url,f['url'])
                   continue
               if row['category']=='Country':
                   if url in flag_verified:
