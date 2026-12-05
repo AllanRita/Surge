@@ -3780,6 +3780,24 @@
       "country": "cn",
       "category": "Lifestyle",
       "fallback_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/16/a4/8216a409-a600-4ae5-8734-a6d251945373/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "My Telstra",
+      "app_id": 543829966,
+      "country": "au",
+      "category": "Lifestyle"
+    },
+    {
+      "name": "My Optus",
+      "app_id": 503716230,
+      "country": "au",
+      "category": "Lifestyle"
+    },
+    {
+      "name": "mewatch",
+      "app_id": 566561555,
+      "country": "sg",
+      "category": "Media"
     }
   ]
 }
