@@ -497,19 +497,27 @@ jobs:
           # they are NOT auto-published until app identity and artwork are verified.
           from html.parser import HTMLParser
           from urllib.parse import urlencode, parse_qs
+          import html
           class PlaySearchParser(HTMLParser):
               def __init__(self):
                   super().__init__()
                   self.anchor=None
-                  self.rows=[]
+                  self.apps=[]
+                  self.images=[]
               def handle_starttag(self,tag,attrs):
                   a=dict(attrs)
-                  if tag=='a' and self.anchor is None:
-                      self.anchor={'href':a.get('href',''),'label':a.get('aria-label',''),'text':[],'image':''}
-                  elif tag=='img' and self.anchor is not None:
-                      self.anchor['image']=a.get('src') or a.get('data-src') or a.get('data-original') or ''
-                      if not self.anchor['label']:
-                          self.anchor['label']=a.get('alt','')
+                  if tag=='a':
+                      href=html.unescape(a.get('href','')).replace('&amp;','&')
+                      query=parse_qs(urlsplit(href).query)
+                      package=(query.get('id') or [''])[0]
+                      if re.fullmatch(r'[A-Za-z0-9_]+(?:\\.[A-Za-z0-9_]+)+',package):
+                          self.anchor={'package':package,'label':a.get('aria-label') or a.get('title') or '', 'text':[]}
+                  elif tag=='img':
+                      image=html.unescape(a.get('src') or a.get('data-src') or a.get('data-original') or '').replace('&amp;','&')
+                      if image.startswith('//'):
+                          image='https:'+image
+                      if valid_url('Google Play',image):
+                          self.images.append({'url':image,'alt':a.get('alt') or a.get('title') or ''})
               def handle_data(self,data):
                   if self.anchor is not None:
                       self.anchor['text'].append(data)
@@ -517,26 +525,10 @@ jobs:
                   if tag=='a' and self.anchor is not None:
                       row=self.anchor
                       self.anchor=None
-                      href=html.unescape(row['href']).replace('&amp;','&')
-                      query=parse_qs(urlsplit(href).query)
-                      package=(query.get('id') or [''])[0]
                       title=(row['label'] or ' '.join(row['text'])).strip()
-                      image=html.unescape(row['image']).replace('&amp;','&')
-                      if image.startswith('//'):
-                          image='https:'+image
-                      if (re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',package)
-                          and name_ok(title) and valid_url('Google Play',image)):
-                          self.rows.append({'package':package,'name':title,'url':image})
-          import html
-          discovery_regions=['us','gb','ca','au','in','sg','my','th','ph','id','za','ng','ke','ae','sa','br','mx','jp','kr','tw','hk','de','fr','es']
-          discovery_queries=[
-              ('streaming','Media'),
-              ('music streaming','Music'),
-              ('shopping','Shopping'),
-              ('food delivery','Lifestyle'),
-              ('travel','Travel'),
-              ('telecom','Lifestyle')
-          ]
+                      self.apps.append({'package':row['package'],'name':title or row['package']})
+          discovery_regions=['us','gb','ca','au','in','sg','my','th','ph','id','za','ng','ke','ae','sa','br','mx','jp','kr','tw','hk','de','fr']
+          discovery_queries=[('streaming','Media'),('music streaming','Music'),('shopping','Shopping'),('food delivery','Lifestyle'),('travel','Travel'),('telecom','Lifestyle')]
           day_number=int(time.time()//86400)
           region_offset=(day_number*4)%len(discovery_regions)
           selected_regions=(discovery_regions[region_offset:]+discovery_regions[:region_offset])[:8]
@@ -544,8 +536,14 @@ jobs:
           candidate_saved=read(candidate_file,{'candidates':[]})
           if not isinstance(candidate_saved,dict) or not isinstance(candidate_saved.get('candidates'),list) or len(candidate_saved['candidates'])>5000:
               raise ValueError('Invalid Google discovery candidate state')
-          candidate_map={(r.get('package'),r.get('url')):r for r in candidate_saved['candidates']
-                         if isinstance(r,dict) and isinstance(r.get('package'),str) and valid_url('Google Play',r.get('url'))}
+          candidate_map={}
+          for old in candidate_saved['candidates']:
+              if not isinstance(old,dict) or not re.fullmatch(r'[A-Za-z0-9_]+(?:\\.[A-Za-z0-9_]+)+',str(old.get('package',''))):
+                  continue
+              image=old.get('url','')
+              if image and not valid_url('Google Play',image):
+                  continue
+              candidate_map[(old['package'],image)]=old
           google_discovery_pages=0
           google_discovery_found=0
           for country in selected_regions:
@@ -562,23 +560,18 @@ jobs:
                       parser=PlaySearchParser()
                       parser.feed(page.decode('utf-8','replace'))
                       google_discovery_pages+=1
-                      for row in parser.rows[:30]:
-                          key=(row['package'],row['url'])
+                      image_pool=parser.images
+                      for app in parser.apps[:60]:
+                          matching=[im for im in image_pool if im.get('alt','').casefold()==app['name'].casefold()]
+                          image=(matching[0]['url'] if matching else '')
+                          key=(app['package'],image)
                           if key not in candidate_map:
-                              candidate_map[key]={
-                                  'package':row['package'],
-                                  'name':row['name'],
-                                  'url':row['url'],
-                                  'category':category,
-                                  'country':country,
-                                  'source_query':term,
-                                  'status':'identity_unverified',
-                                  'discovered_at':datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-                              }
+                              candidate_map[key]={'package':app['package'],'name':app['name'],'store_url':'https://play.google.com/store/apps/details?id='+app['package'],'url':image,'category':category,'country':country,'source_query':term,'status':'identity_unverified','discovered_at':datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
                               google_discovery_found+=1
                   except Exception as exc:
                       print('Google Play discovery unavailable:',country,term,type(exc).__name__)
                   time.sleep(0.25)
+          google_candidates=sorted(candidate_map.values(),key=lambda r:(r.get('country',''),r.get('package',''),r.get('url','')))[:5000]
           google_candidates=sorted(candidate_map.values(),key=lambda r:(r.get('country',''),r.get('package',''),r.get('url','')))[:5000]
           print('Google Play discovery pages:',google_discovery_pages,'new candidates:',google_discovery_found,'pending identity verification:',len(google_candidates))
 
