@@ -696,8 +696,17 @@ jobs:
           if promoted_google:
               google_registration['icons'].extend(promoted_google)
               google_rows=clean('Google Play',google_registration['icons'])
-              google_input=[dict(r,name=re.sub(r'\\s*·\\s*Google Play
-
+              google_input=[]
+              for r in google_rows:
+                  if not valid_url('Google Play',r['url']):
+                      continue
+                  name=r['name']
+                  if name.endswith(' · Google Play'):
+                      name=name[:-len(' · Google Play')]
+                  google_input.append(dict(r,name=name))
+              if len(google_input)!=len(google_rows):
+                  raise ValueError('Promoted Google registration contains non-Google URL')
+              google_input=clean('Google Play',google_input)
           # Google Play: registered URL input; append-only archive.
           # Removing a URL from the Google Play registration index makes it historical.
 
