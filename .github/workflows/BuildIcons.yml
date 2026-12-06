@@ -33,7 +33,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.2-rc5 Regional App Discovery'
+          VERSION = '3.6.2-rc6 Google Play Discovery Queue'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -524,7 +524,7 @@ jobs:
                       image=html.unescape(row['image']).replace('&amp;','&')
                       if image.startswith('//'):
                           image='https:'+image
-                      if (re.fullmatch(r'[A-Za-z0-9_]+(?:\\.[A-Za-z0-9_]+)+',package)
+                      if (re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',package)
                           and name_ok(title) and valid_url('Google Play',image)):
                           self.rows.append({'package':package,'name':title,'url':image})
           import html
@@ -1351,7 +1351,7 @@ jobs:
               f'Hidden URLs: {len(google_hidden)}',
               f'Archived URLs: {len(google_archive)}',
               '',
-              'Google Play icons are registered manually in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. No store scraping. Removing a registered URL makes it historical; the archive is retained.',
+              'Google Play search discovery writes unverified candidates to Workflow-Data/Google-Play-Discovery-Candidates.json. Candidates are not published into the selectable icon library until app identity and artwork are verified. Verified artwork is then registered in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. Removing a registered URL makes it historical; the archive is retained.',
               '',
               'Up to 60 eligible URLs per source are checked per run using four bounded workers; state updates are serial. Three consecutive 404/410 checks on distinct UTC days hide an eligible URL. Successful image HEAD restores it. Temporary errors do not cause hiding. Hidden URLs remain archived. Apple current icons are not hidden. Google current and historical URLs are checked.',
               '',
