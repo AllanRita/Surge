@@ -572,49 +572,72 @@ jobs:
                       print('Google Play discovery unavailable:',country,term,type(exc).__name__)
                   time.sleep(0.25)
           google_candidates=sorted(candidate_map.values(),key=lambda r:(r.get('country',''),r.get('package',''),r.get('url','')))[:5000]
-          # Resolve artwork from each candidate's official Play Store detail page.
-          # Keep developer identity pending; never auto-publish unverified candidates.
+          # Parse Play Store metadata independent of HTML attribute order.
+          class PlayDetailParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.images=[]
+                  self.title=''
+                  self.developer_reference=''
+              def handle_starttag(self,tag,attrs):
+                  a={k.lower():v for k,v in attrs}
+                  if tag=='meta':
+                      key=(a.get('property') or a.get('name') or a.get('itemprop') or '').casefold()
+                      value=html.unescape(a.get('content') or '').strip()
+                      if key in {'og:image','twitter:image','twitter:image:src','image'} and value:
+                          self.images.append(value)
+                      if key in {'og:title','twitter:title'} and value and not self.title:
+                          self.title=value
+                  if tag=='link' and (a.get('itemprop') or '').casefold()=='image':
+                      value=html.unescape(a.get('href') or '').strip()
+                      if value: self.images.append(value)
+                  if tag=='a':
+                      href=html.unescape(a.get('href') or '')
+                      if href.startswith('/store/apps/dev?') and not self.developer_reference:
+                          self.developer_reference='https://play.google.com'+href
           detail_checked=0
           artwork_resolved=0
           for candidate in google_candidates:
               if detail_checked>=60:
                   break
-              if candidate.get('url') and valid_url('Google Play',candidate['url']):
-                  continue
               package=candidate.get('package','')
-              if not re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',package):
+              if not re.fullmatch(r'[A-Za-z0-9_]+(?:\\.[A-Za-z0-9_]+)+',package):
                   continue
               detail_url='https://play.google.com/store/apps/details?id='+package+'&hl=en'
               try:
-                  req=Request(detail_url,headers={'User-Agent':'Mozilla/5.0 (compatible; AllanRita-IconIndex/3.6.2)','Accept':'text/html'})
-                  with opener.open(req,timeout=15) as response:
+                  req=Request(detail_url,headers={'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36','Accept':'text/html,application/xhtml+xml'})
+                  with opener.open(req,timeout=20) as response:
                       if response.geturl()!=detail_url or response.status!=200:
                           raise ValueError('Play Store detail redirect or status mismatch')
-                      raw=response.read(2*1024*1024+1)
-                  if len(raw)>2*1024*1024:
+                      raw=response.read(3*1024*1024+1)
+                  if len(raw)>3*1024*1024:
                       raise ValueError('Play Store detail page too large')
-                  page=raw.decode('utf-8','replace')
+                  parser=PlayDetailParser()
+                  parser.feed(raw.decode('utf-8','replace'))
                   detail_checked+=1
-                  canonical=re.search(r'<link[^>]+rel=[\"\']canonical[\"\'][^>]+href=[\"\']([^\"\']+)',page,re.I)
-                  canonical_url=html.unescape(canonical.group(1)) if canonical else ''
-                  canonical_id=(parse_qs(urlsplit(canonical_url).query).get('id') or [''])[0]
-                  if canonical_id and canonical_id!=package:
-                      raise ValueError('Play Store canonical package mismatch')
-                  title_match=re.search(r'<meta[^>]+property=[\"\']og:title[\"\'][^>]+content=[\"\']([^\"\']+)',page,re.I)
-                  image_match=re.search(r'<meta[^>]+property=[\"\']og:image[\"\'][^>]+content=[\"\']([^\"\']+)',page,re.I)
-                  dev_match=re.search(r'href=[\"\'](/store/apps/dev\?id=[^\"\']+)',page,re.I)
-                  if title_match:
-                      candidate['name']=html.unescape(title_match.group(1)).strip()[:240]
-                  if image_match:
-                      image=html.unescape(image_match.group(1)).replace('&amp;','&')
-                      if valid_url('Google Play',image):
-                          candidate['url']=image
+                  canonical_match=re.search(r'<link\\b(?=[^>]*rel=[\\\"\\\']canonical[\\\"\\\'])(?=[^>]*href=[\\\"\\\']([^\\\"\\\']+))[^>]*>',raw.decode('utf-8','replace'),re.I)
+                  if canonical_match:
+                      canonical_url=html.unescape(canonical_match.group(1))
+                      canonical_id=(parse_qs(urlsplit(canonical_url).query).get('id') or [''])[0]
+                      if canonical_id and canonical_id!=package:
+                          raise ValueError('Play Store canonical package mismatch')
+                  if parser.title:
+                      candidate['name']=parser.title[:240]
+                  candidate['developer_reference']=parser.developer_reference
+                  for value in parser.images:
+                      if value.startswith('//'): value='https:'+value
+                      if value.startswith('/'): value='https://play.google.com'+value
+                      if valid_url('Google Play',value):
+                          candidate['url']=value
+                          candidate['status']='artwork_resolved_identity_pending'
                           artwork_resolved+=1
-                  candidate['developer_reference']=('https://play.google.com'+dev_match.group(1)) if dev_match else ''
-                  candidate['status']='artwork_resolved_identity_pending' if candidate.get('url') else 'identity_unverified'
+                          break
+                  if not candidate.get('url'):
+                      candidate['status']='identity_unverified'
               except Exception as exc:
                   print('Google Play detail unavailable:',package,type(exc).__name__)
               time.sleep(0.2)
+          print('Google Play detail pages checked:',detail_checked,'artwork resolved:',artwork_resolved,'identity still pending:',sum(1 for r in google_candidates if r.get('status')!='verified'))
           print('Google Play detail pages checked:',detail_checked,'artwork resolved:',artwork_resolved,'identity still pending:',sum(1 for r in google_candidates if r.get('status')!='verified'))
           google_candidates=sorted(candidate_map.values(),key=lambda r:(r.get('country',''),r.get('package',''),r.get('url','')))[:5000]
           print('Google Play discovery pages:',google_discovery_pages,'new candidates:',google_discovery_found,'pending identity verification:',len(google_candidates))
