@@ -33,7 +33,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.2-rc16 Stable Acceptance Build'
+          VERSION = '3.6.2-rc17 Google Registration Closure'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -677,6 +677,38 @@ jobs:
               if developer: row['developer_reference']='https://play.google.com'+developer
           print('Google official identity checks:',len(identity_queue),'listing matched:',sum(1 for x in identity_results if x[0]=='store_listing_matched'))
           # Listing match alone does not establish genuine brand ownership; retain pending review.
+
+          # Promote candidates only after official listing and exact artwork match.
+          verified_google=[r for r in google_candidates if r.get('artwork_status')=='available' and r.get('identity_status')=='store_listing_matched' and r.get('official_title') and r.get('developer_reference') and r.get('url')]
+          existing_google_tokens={urlsplit(r['url']).path.split('=')[0] for r in google_input}
+          promoted_google=[]
+          for row in verified_google:
+              token=urlsplit(row['url']).path.split('=')[0]
+              if token in existing_google_tokens:
+                  continue
+              title=row['official_title'].strip()
+              for suffix in (' - Apps on Google Play',' – Apps on Google Play',' | Apps on Google Play',' Apps on Google Play'):
+                  if title.endswith(suffix):
+                      title=title[:-len(suffix)].strip()
+              if not name_ok(title):
+                  continue
+              promoted_google.append({'name':title+' · Google Play','url':row['url'],'category':row.get('category') or 'Lifestyle'})
+              existing_google_tokens.add(token)
+          if promoted_google:
+              google_registration['icons'].extend(promoted_google)
+              google_rows=clean('Google Play',google_registration['icons'])
+              google_input=[]
+              for r in google_rows:
+                  if not valid_url('Google Play',r['url']):
+                      continue
+                  name=r['name']
+                  if name.endswith(' · Google Play'):
+                      name=name[:-len(' · Google Play')]
+                  google_input.append(dict(r,name=name))
+              if len(google_input)!=len(google_rows):
+                  raise ValueError('Promoted Google registration contains non-Google URL')
+              google_input=clean('Google Play',google_input)
+          print('Google Play verified candidates promoted:',len(promoted_google))
 
           # Google Play: registered URL input; append-only archive.
           # Removing a URL from the Google Play registration index makes it historical.
@@ -1378,6 +1410,7 @@ jobs:
           }
 
           prepared['Workflow-Data/Google-Play-Discovery-Candidates.json']={'candidates':google_candidates}
+          prepared['Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json']=google_registration
 
           prepared['Workflow-Data/Google-Play-History-State.json']={
               'icons':[
