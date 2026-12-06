@@ -601,7 +601,7 @@ jobs:
               if detail_checked>=60:
                   break
               package=candidate.get('package','')
-              if not re.fullmatch(r'[A-Za-z0-9_]+(?:\\.[A-Za-z0-9_]+)+',package):
+              if not re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',package):
                   continue
               detail_url='https://play.google.com/store/apps/details?id='+package+'&hl=en'
               try:
