@@ -1636,6 +1636,7 @@ jobs:
               'Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json',
               'Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json',
               'Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json',
+              'Google-Series/Registration-Index/Google-Play-Registration-Index.json',
               'Google-Series/History-Archive/Google-Play-History-Icon-Library.json'
           ]
 
