@@ -493,7 +493,96 @@ jobs:
           if sum(len(v) for v in history.values())>MAX_HISTORY:
               raise ValueError('History capacity exceeded')
 
-          # Google Play: manual URL registration; append-only archive.
+          # Google Play public-store discovery. Results enter a review queue only;
+          # they are NOT auto-published until app identity and artwork are verified.
+          from html.parser import HTMLParser
+          from urllib.parse import urlencode, parse_qs
+          class PlaySearchParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.anchor=None
+                  self.rows=[]
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if tag=='a' and self.anchor is None:
+                      self.anchor={'href':a.get('href',''),'label':a.get('aria-label',''),'text':[],'image':''}
+                  elif tag=='img' and self.anchor is not None:
+                      self.anchor['image']=a.get('src') or a.get('data-src') or a.get('data-original') or ''
+                      if not self.anchor['label']:
+                          self.anchor['label']=a.get('alt','')
+              def handle_data(self,data):
+                  if self.anchor is not None:
+                      self.anchor['text'].append(data)
+              def handle_endtag(self,tag):
+                  if tag=='a' and self.anchor is not None:
+                      row=self.anchor
+                      self.anchor=None
+                      href=html.unescape(row['href']).replace('&amp;','&')
+                      query=parse_qs(urlsplit(href).query)
+                      package=(query.get('id') or [''])[0]
+                      title=(row['label'] or ' '.join(row['text'])).strip()
+                      image=html.unescape(row['image']).replace('&amp;','&')
+                      if image.startswith('//'):
+                          image='https:'+image
+                      if (re.fullmatch(r'[A-Za-z0-9_]+(?:\\.[A-Za-z0-9_]+)+',package)
+                          and name_ok(title) and valid_url('Google Play',image)):
+                          self.rows.append({'package':package,'name':title,'url':image})
+          import html
+          discovery_regions=['us','gb','ca','au','in','sg','my','th','ph','id','za','ng','ke','ae','sa','br','mx','jp','kr','tw','hk','de','fr','es']
+          discovery_queries=[
+              ('streaming','Media'),
+              ('music streaming','Music'),
+              ('shopping','Shopping'),
+              ('food delivery','Lifestyle'),
+              ('travel','Travel'),
+              ('telecom','Lifestyle')
+          ]
+          day_number=int(time.time()//86400)
+          region_offset=(day_number*4)%len(discovery_regions)
+          selected_regions=(discovery_regions[region_offset:]+discovery_regions[:region_offset])[:8]
+          candidate_file='Workflow-Data/Google-Play-Discovery-Candidates.json'
+          candidate_saved=read(candidate_file,{'candidates':[]})
+          if not isinstance(candidate_saved,dict) or not isinstance(candidate_saved.get('candidates'),list) or len(candidate_saved['candidates'])>5000:
+              raise ValueError('Invalid Google discovery candidate state')
+          candidate_map={(r.get('package'),r.get('url')):r for r in candidate_saved['candidates']
+                         if isinstance(r,dict) and isinstance(r.get('package'),str) and valid_url('Google Play',r.get('url'))}
+          google_discovery_pages=0
+          google_discovery_found=0
+          for country in selected_regions:
+              for term,category in discovery_queries:
+                  search_url='https://play.google.com/store/search?'+urlencode({'q':term,'c':'apps','hl':'en','gl':country})
+                  try:
+                      req=Request(search_url,headers={'User-Agent':'Mozilla/5.0 (compatible; AllanRita-IconIndex/3.6.2)','Accept':'text/html'})
+                      with opener.open(req,timeout=18) as response:
+                          if response.geturl()!=search_url or response.status!=200:
+                              raise ValueError('Google Play search redirect or status mismatch')
+                          page=response.read(4*1024*1024+1)
+                      if len(page)>4*1024*1024:
+                          raise ValueError('Google Play search page too large')
+                      parser=PlaySearchParser()
+                      parser.feed(page.decode('utf-8','replace'))
+                      google_discovery_pages+=1
+                      for row in parser.rows[:30]:
+                          key=(row['package'],row['url'])
+                          if key not in candidate_map:
+                              candidate_map[key]={
+                                  'package':row['package'],
+                                  'name':row['name'],
+                                  'url':row['url'],
+                                  'category':category,
+                                  'country':country,
+                                  'source_query':term,
+                                  'status':'identity_unverified',
+                                  'discovered_at':datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+                              }
+                              google_discovery_found+=1
+                  except Exception as exc:
+                      print('Google Play discovery unavailable:',country,term,type(exc).__name__)
+                  time.sleep(0.25)
+          google_candidates=sorted(candidate_map.values(),key=lambda r:(r.get('country',''),r.get('package',''),r.get('url','')))[:5000]
+          print('Google Play discovery pages:',google_discovery_pages,'new candidates:',google_discovery_found,'pending identity verification:',len(google_candidates))
+
+          # Google Play: registered URL input; append-only archive.
           # Removing a URL from the Google Play registration index makes it historical.
 
           google_saved=read(
@@ -1192,6 +1281,8 @@ jobs:
               'cursor':cursor
           }
 
+          prepared['Workflow-Data/Google-Play-Discovery-Candidates.json']={'candidates':google_candidates}
+
           prepared['Workflow-Data/Google-Play-History-State.json']={
               'icons':[
                   {
@@ -1316,6 +1407,9 @@ jobs:
               f'Apple fallback used: {len(warnings)}',
               f'Apple new apps deferred: {len(skipped)}',
               *[f'- Deferred Apple app ID: {x}' for x in skipped],
+              f'Google Play discovery pages: {google_discovery_pages}',
+              f'Google Play new discovery candidates: {google_discovery_found}',
+              f'Google Play pending identity verification: {len(google_candidates)}',
               f'Google registered URLs: {len(google_active)}',
               f'Visible Google current: {len(google_current)}',
               f'Visible Google history: {len(google_history)}',
@@ -1352,6 +1446,7 @@ jobs:
             Icon/Workflow-Data/Apple-App-Store-Cache.json
             Icon/Workflow-Data/Apple-App-Store-History-State.json
             Icon/Workflow-Data/Google-Play-History-State.json
+            Icon/Workflow-Data/Google-Play-Discovery-Candidates.json
             Icon/Workflow-Data/Source-Cache.json
             Icon/Workflow-Data/Emoji-Retry-State.json
             Icon/Workflow-Data/HD-Coverage-Report.json
@@ -1397,6 +1492,7 @@ jobs:
                   'Workflow-Data/Apple-App-Store-Cache.json',
                   'Workflow-Data/Apple-App-Store-History-State.json',
                   'Workflow-Data/Google-Play-History-State.json',
+                  'Workflow-Data/Google-Play-Discovery-Candidates.json',
                   'Workflow-Data/Source-Cache.json',
                   'Workflow-Data/Emoji-Retry-State.json',
                   'Workflow-Data/HD-Coverage-Report.json'
