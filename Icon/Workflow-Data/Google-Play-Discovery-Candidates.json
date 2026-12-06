@@ -3591,7 +3591,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "br.com.appfactory.movida",
@@ -3602,7 +3604,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "br.com.queropassagem",
@@ -3613,7 +3617,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "br.com.turbi.turbi",
@@ -3624,7 +3630,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "cl.sodimac",
@@ -3635,7 +3643,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.accor.appli.hybrid",
@@ -3646,7 +3656,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.adidas.app",
@@ -3657,7 +3669,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.aeromexico.aeromexico.app",
@@ -3668,7 +3682,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.agoda.mobile.consumer",
@@ -3679,7 +3695,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.airasia.mobile",
@@ -3690,7 +3708,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.airbnb.android",
@@ -3701,7 +3721,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.alibaba.aliexpresshd",
@@ -3712,7 +3734,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.alibaba.intl.android.apps.poseidon",
@@ -3723,7 +3747,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.alibaba.wireless",
@@ -3734,7 +3760,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.amazon.mShop.android.shopping",
@@ -3745,7 +3773,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.app.abhibus",
@@ -3756,7 +3786,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.auctionnow",
@@ -3767,7 +3799,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.bigbasket.mobileapp",
@@ -3778,7 +3812,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.boc.ovss",
@@ -3789,7 +3825,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.booking",
@@ -3800,7 +3838,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.buyhatke.assistant",
@@ -3811,7 +3851,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.clickbus.mobile",
@@ -3822,7 +3864,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.coffye.cgriao",
@@ -3833,7 +3877,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.comuto",
@@ -3844,7 +3890,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.confirmtkt.lite",
@@ -3855,7 +3903,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.daraz.android",
@@ -3866,7 +3916,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.derekr.NoteCam",
@@ -3877,7 +3929,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.deutschebahn.bahnbonus",
@@ -3888,7 +3942,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.dhgate.buyermob",
@@ -3899,7 +3955,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.dslr.aramya.customer",
@@ -3910,7 +3968,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.easypath.maproute.drivingdirection.streetview",
@@ -3921,7 +3981,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.ebay.mobile",
@@ -3932,7 +3994,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.einnovation.temu",
@@ -3943,7 +4007,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.elfster.elfdroid",
@@ -3954,7 +4020,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.emirates.ek.android",
@@ -3965,7 +4033,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.etsy.android",
@@ -3976,7 +4046,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.expedia.bookings",
@@ -3987,7 +4059,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.flightradar24free",
@@ -3998,7 +4072,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.flipkart.android",
@@ -4009,7 +4085,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.flipshopeApp",
@@ -4020,7 +4098,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.fsn.nds",
@@ -4031,7 +4111,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.fsn.nykaa",
@@ -4042,7 +4124,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.fsn.nykaa.man",
@@ -4053,7 +4137,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.fuaark",
@@ -4064,7 +4150,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.getyourguide.android",
@@ -4075,7 +4163,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.gm.decolar",
@@ -4086,7 +4176,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.gojek.app",
@@ -4097,7 +4189,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.gonext.gpsphotolocation",
@@ -4108,7 +4202,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.google.android.apps.maps",
@@ -4119,7 +4215,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.google.earth",
@@ -4130,7 +4228,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.grabtaxi.passenger",
@@ -4141,7 +4241,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.gsm.customer",
@@ -4152,7 +4254,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.gsrtc.mobileweb",
@@ -4163,7 +4267,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.hm.goe",
@@ -4174,7 +4280,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.hoiconsumer",
@@ -4185,7 +4293,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.ilocatemobile.navigation",
@@ -4196,7 +4306,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.ilyabogdanovich.geotracker",
@@ -4207,7 +4319,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.inditex.zara",
@@ -4218,7 +4332,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.ixigo.train.ixitrain",
@@ -4229,7 +4345,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.jpl.jiomart",
@@ -4240,7 +4358,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.katyayani.krishisevakendra",
@@ -4251,7 +4371,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.kayak.android",
@@ -4262,7 +4384,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.klook",
@@ -4273,7 +4397,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.kouponai",
@@ -4284,7 +4410,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.latam.pass",
@@ -4295,7 +4423,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.lazada.android",
@@ -4306,7 +4436,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.lego.membership",
@@ -4317,7 +4449,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.lenskart.app",
@@ -4328,7 +4462,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.lidl.eci.lidlplus",
@@ -4339,7 +4475,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.live.earth.map.cam.street.view",
@@ -4350,7 +4488,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.madeinchina.b2b.trade",
@@ -4361,7 +4501,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.makemytrip",
@@ -4372,7 +4514,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.mamaearthapp",
@@ -4383,7 +4527,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.manash.purplle",
@@ -4394,7 +4540,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.marriott.mrt",
@@ -4405,7 +4553,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.meesho.supply",
@@ -4416,7 +4566,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.mercadolibre",
@@ -4427,7 +4579,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.mobillium.airalo",
@@ -4438,7 +4592,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.moh.nusukapp",
@@ -4449,7 +4605,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.myntra.android",
@@ -4460,7 +4618,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.ninebot.segway",
@@ -4471,7 +4631,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.noon.buyerapp",
@@ -4482,7 +4644,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.olx.southasia",
@@ -4493,7 +4657,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.oyo.consumer",
@@ -4504,7 +4670,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.palmonas",
@@ -4515,7 +4683,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.quickcompare.app",
@@ -4526,7 +4696,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.relayrides.android.relayrides",
@@ -4537,7 +4709,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.ril.ajio",
@@ -4548,7 +4722,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.ryanair.cheapflights",
@@ -4559,7 +4735,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.sas.gps.easypath.routeplanner.navigation.direction.route.map",
@@ -4570,7 +4748,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.satellitemap.finder.navigation.earthmap.world.voice.livetraffic.direction",
@@ -4581,7 +4761,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.savana.in",
@@ -4592,7 +4774,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.shop.mova",
@@ -4603,7 +4787,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.shopback.app",
@@ -4614,7 +4800,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.shopee.br",
@@ -4625,7 +4813,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.shopee.id",
@@ -4636,7 +4826,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.shopee.ph",
@@ -4647,7 +4839,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.shopee.th",
@@ -4658,7 +4852,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.shopify.arrive",
@@ -4669,7 +4865,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.shopping.compareprices.app2023",
@@ -4680,7 +4878,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.shopping.limeroad",
@@ -4691,7 +4891,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.sittsy.app",
@@ -4702,7 +4904,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.snapdeal.main",
@@ -4713,7 +4917,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.southwestairlines.mobile",
@@ -4724,7 +4930,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.sygic.familywhere.android",
@@ -4735,7 +4943,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.taobao.coupon",
@@ -4746,7 +4956,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.taobao.taobao",
@@ -4757,7 +4969,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.tatkal.train.ticket",
@@ -4768,7 +4982,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.tiktokshop.seller",
@@ -4779,7 +4995,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.translate.translator.text.voice.camera.offline",
@@ -4790,7 +5008,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.traveloka.android",
@@ -4801,7 +5021,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.trivago",
@@ -4812,7 +5034,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.ttdapp",
@@ -4823,7 +5047,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.usebounce",
@@ -4834,7 +5060,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.vrbo.android",
@@ -4845,7 +5073,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.whatnot_mobile",
@@ -4856,7 +5086,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.whereismytrain.android",
@@ -4867,7 +5099,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.zave.penny",
@@ -4878,7 +5112,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "com.zzkko",
@@ -4889,7 +5125,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "cris.org.in.prs.ima",
@@ -4900,7 +5138,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "ctrip.english",
@@ -4911,7 +5151,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "de.flixbus.app",
@@ -4922,7 +5164,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "fc.admin.fcexpressadmin",
@@ -4933,7 +5177,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "fr.vinted",
@@ -4944,7 +5190,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "hk.easyvan.app.client",
@@ -4955,7 +5203,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "id.app.guardian",
@@ -4966,7 +5216,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "in.amazon.mShop.android.shopping",
@@ -4977,7 +5229,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "in.redbus.android",
@@ -4988,7 +5242,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "in.swiggy.android.instamart",
@@ -4999,7 +5255,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "io.wifimap.wifimap",
@@ -5010,7 +5268,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "net.skyscanner.android.main",
@@ -5021,7 +5281,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "org.cris.aikyam",
@@ -5032,7 +5294,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "ru.ozon.app.android",
@@ -5043,7 +5307,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "ru.tutu.tutu_emp",
@@ -5054,7 +5320,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:44Z"
+      "discovered_at": "2026-12-06T18:25:44Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "trendyol.com",
@@ -5065,7 +5333,9 @@
       "country": "ww",
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
-      "discovered_at": "2026-12-06T18:25:41Z"
+      "discovered_at": "2026-12-06T18:25:41Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-06T20:04:30Z"
     },
     {
       "package": "app.adtelecoms.com.ng",

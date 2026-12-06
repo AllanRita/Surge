@@ -7146,6 +7146,348 @@
       "app_id": 1462636376,
       "country": "nl",
       "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Uber: Rides, eats, and more (SG)",
+      "app_id": 368677368,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "TikTok Shop (SG)",
+      "app_id": 6801139069,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Klook: Travel & Activities (SG)",
+      "app_id": 961850126,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Taobao - Online Shopping App (SG)",
+      "app_id": 387682726,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Anywheel - Bike sharing (SG)",
+      "app_id": 1453812982,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Maps (MY)",
+      "app_id": 585027354,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "MyUMobile (MY)",
+      "app_id": 986248783,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Netflix (MY)",
+      "app_id": 363590051,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Airbnb (MY)",
+      "app_id": 401626263,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "PineDrama - Short Dramas (MY)",
+      "app_id": 6754134922,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "TikTok-Global Video Community (TH)",
+      "app_id": 1235601864,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Messenger (TH)",
+      "app_id": 454638411,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Instagram (TH)",
+      "app_id": 389801252,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "YouTube (TH)",
+      "app_id": 544007664,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Facebook (TH)",
+      "app_id": 284882215,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "inDrive: rides at your price (PH)",
+      "app_id": 780125801,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Instagram (PH)",
+      "app_id": 389801252,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "YouTube (PH)",
+      "app_id": 544007664,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Messenger (PH)",
+      "app_id": 454638411,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Gmail - Email by Google (PH)",
+      "app_id": 422689480,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "DARB - Urban mobility (AE)",
+      "app_id": 6752485055,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "FlickReels - AI Story & Drama (AE)",
+      "app_id": 6514312894,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "du (AE)",
+      "app_id": 521545878,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "imo-International Calls & Chat (AE)",
+      "app_id": 336435697,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Tamara | Own your Dream (AE)",
+      "app_id": 1533512531,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "سبل أون لاين | SPL Online (SA)",
+      "app_id": 494312967,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "SHEIN-Shopping Online (SA)",
+      "app_id": 878577184,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "تنزيلات - Tanzilat (SA)",
+      "app_id": 6837883595,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "حراج (SA)",
+      "app_id": 662557215,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "النهدي - Nahdi (SA)",
+      "app_id": 868704084,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "YouTube Music: Songs, Podcasts (KE)",
+      "app_id": 1017492454,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "DramaWave - Dramas & Reels (KE)",
+      "app_id": 6670430706,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "My Airtel Africa (KE)",
+      "app_id": 1462268018,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "SHEIN-Shopping Online (KE)",
+      "app_id": 878577184,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "PayPal - Send, Manage, Pay (KE)",
+      "app_id": 283646709,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "SHEIN-Shopping Online (NG)",
+      "app_id": 878577184,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "CardSale - We buy gift cards (NG)",
+      "app_id": 6755528973,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Truecaller: Premium Caller ID (NG)",
+      "app_id": 448142450,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "My Airtel Africa (NG)",
+      "app_id": 1462268018,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Gemini (NG)",
+      "app_id": 6477489729,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Springboks (ZA)",
+      "app_id": 6760295918,
+      "country": "za",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Netflix (ZA)",
+      "app_id": 363590051,
+      "country": "za",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "SHEIN-Shopping Online (ZA)",
+      "app_id": 878577184,
+      "country": "za",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Takealot - Mobile Shopping App (ZA)",
+      "app_id": 606927881,
+      "country": "za",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "YouTube Music: Songs, Podcasts (ZA)",
+      "app_id": 1017492454,
+      "country": "za",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Swedbank plånbok (SE)",
+      "app_id": 1392894304,
+      "country": "se",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Connect IQ™ Store (NO)",
+      "app_id": 1317652970,
+      "country": "no",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google - More ways to search (NO)",
+      "app_id": 284815942,
+      "country": "no",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Gemini (NO)",
+      "app_id": 6477489729,
+      "country": "no",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "UK ETA (NO)",
+      "app_id": 6444912481,
+      "country": "no",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "SmartThings (NO)",
+      "app_id": 1222822904,
+      "country": "no",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Liv & Simones Køkken (DK)",
+      "app_id": 6808349594,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "MobilePay (DK)",
+      "app_id": 624499138,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Sweetdeal - The best deals (DK)",
+      "app_id": 6777929884,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "UK ETA (DK)",
+      "app_id": 6444912481,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Tivoli Gardens (DK)",
+      "app_id": 843256738,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Airbnb (NL)",
+      "app_id": 401626263,
+      "country": "nl",
+      "category": "Lifestyle / Entertainment"
     }
   ]
 }
