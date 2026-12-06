@@ -2,652 +2,723 @@
   "candidates": [
     {
       "package": "air.com.cititrans.birdev02",
-      "name": "Cititrans PT. Blue Bird Tbk. 4.0 star",
+      "name": "Cititrans - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=air.com.cititrans.birdev02",
       "url": "",
       "category": "Travel",
       "country": "id",
       "source_query": "travel",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:09Z"
+      "discovered_at": "2026-12-06T05:12:09Z",
+      "developer_reference": ""
     },
     {
       "package": "amrserver.userclient.nttcom",
-      "name": "MyGp Offer Telecom TEJ Intelligence Ltd",
+      "name": "MyGp Offer Telecom - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=amrserver.userclient.nttcom",
       "url": "",
       "category": "Lifestyle",
       "country": "id",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:09Z"
+      "discovered_at": "2026-12-06T05:12:09Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5192287479580781421"
     },
     {
       "package": "blibli.mobile.commerce",
-      "name": "Blibli blibli.com 4.7 star",
+      "name": "Blibli - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=blibli.mobile.commerce",
       "url": "",
       "category": "Shopping",
       "country": "id",
       "source_query": "shopping",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:08Z"
+      "discovered_at": "2026-12-06T05:12:08Z",
+      "developer_reference": ""
     },
     {
       "package": "com.bangladeshtelboss.user",
-      "name": "Bangladesh Telecom Bangladesh Telecom",
+      "name": "Bangladesh Telecom - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.bangladeshtelboss.user",
       "url": "",
       "category": "Lifestyle",
       "country": "id",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:09Z"
+      "discovered_at": "2026-12-06T05:12:09Z",
+      "developer_reference": ""
     },
     {
       "package": "com.beekgames.freshtoday",
-      "name": "Fresh Today: Cozy Supermarket Beek Game Studio 4.9 star",
+      "name": "Fresh Today: Cozy Supermarket - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.beekgames.freshtoday",
       "url": "",
       "category": "Shopping",
       "country": "id",
       "source_query": "shopping",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:08Z"
+      "discovered_at": "2026-12-06T05:12:08Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=9064829299583589079"
     },
     {
       "package": "com.bukalapak.android",
-      "name": "Bukalapak PT Bukalapak.com 4.5 star",
+      "name": "Bukalapak - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.bukalapak.android",
       "url": "",
       "category": "Shopping",
       "country": "id",
       "source_query": "shopping",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:08Z"
+      "discovered_at": "2026-12-06T05:12:08Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=6662932770376260061"
     },
     {
       "package": "com.extechleb.extech",
-      "name": "Nova Telecom Dev of Beirut",
+      "name": "Nova Telecom - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.extechleb.extech",
       "url": "",
       "category": "Lifestyle",
       "country": "id",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:09Z"
+      "discovered_at": "2026-12-06T05:12:09Z",
+      "developer_reference": ""
     },
     {
       "package": "com.gojek.app",
-      "name": "Gojek - Food & Transportation PT. GoTo Gojek Tokopedia Tbk 4.7 star",
+      "name": "Gojek - Food & Transportation - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.gojek.app",
       "url": "",
       "category": "Lifestyle",
       "country": "id",
       "source_query": "food delivery",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:08Z"
+      "discovered_at": "2026-12-06T05:12:08Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=4853785597837765677"
     },
     {
       "package": "com.islamitelecom.app",
-      "name": "Islami Telecom Hostzem Technologies",
+      "name": "Islami Telecom - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.islamitelecom.app",
       "url": "",
       "category": "Lifestyle",
       "country": "id",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:09Z"
+      "discovered_at": "2026-12-06T05:12:09Z",
+      "developer_reference": ""
     },
     {
       "package": "com.latifdigitalstudio.user",
-      "name": "Bellal Telecom Flexisoftwarebd",
+      "name": "Bellal Telecom - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.latifdigitalstudio.user",
       "url": "",
       "category": "Lifestyle",
       "country": "id",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:09Z"
+      "discovered_at": "2026-12-06T05:12:09Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5420543630084758250"
     },
     {
       "package": "com.m1.softphone",
-      "name": "M1 Telecom Mobile One Ltd",
+      "name": "M1 Telecom - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.m1.softphone",
       "url": "",
       "category": "Lifestyle",
       "country": "id",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:09Z"
+      "discovered_at": "2026-12-06T05:12:09Z",
+      "developer_reference": ""
     },
     {
       "package": "com.mmssaybtelecom.user",
-      "name": "Alif Telecom Flexisoftwarebd",
+      "name": "Alif Telecom - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.mmssaybtelecom.user",
       "url": "",
       "category": "Lifestyle",
       "country": "id",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:09Z"
+      "discovered_at": "2026-12-06T05:12:09Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5420543630084758250"
     },
     {
       "package": "com.motherstelecombd.user",
-      "name": "Telecom Plus Flexisoftwarebd",
+      "name": "Telecom Plus - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.motherstelecombd.user",
       "url": "",
       "category": "Lifestyle",
       "country": "id",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:09Z"
+      "discovered_at": "2026-12-06T05:12:09Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5420543630084758250"
     },
     {
       "package": "com.nesaritelecombd.user",
-      "name": "Nesari Telecom Flexisoftwarebd",
+      "name": "Nesari Telecom - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.nesaritelecombd.user",
       "url": "",
       "category": "Lifestyle",
       "country": "id",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:09Z"
+      "discovered_at": "2026-12-06T05:12:09Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5420543630084758250"
     },
     {
       "package": "com.nitv.crm",
-      "name": "NITV Telecom NITV Software Studio",
+      "name": "NITV Telecom - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.nitv.crm",
       "url": "",
       "category": "Lifestyle",
       "country": "id",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:09Z"
+      "discovered_at": "2026-12-06T05:12:09Z",
+      "developer_reference": ""
     },
     {
       "package": "com.otoreport.apktelecom",
-      "name": "TELECOM RELOAD telecom server 4.0 star",
+      "name": "TELECOM RELOAD - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.otoreport.apktelecom",
       "url": "",
       "category": "Lifestyle",
       "country": "id",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:09Z"
+      "discovered_at": "2026-12-06T05:12:09Z",
+      "developer_reference": ""
     },
     {
       "package": "com.shopee.id",
-      "name": "Shopee Indonesia Shopee Indonesia 4.5 star",
+      "name": "Shopee Indonesia - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.shopee.id",
       "url": "",
       "category": "Shopping",
       "country": "id",
       "source_query": "shopping",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:08Z"
+      "discovered_at": "2026-12-06T05:12:08Z",
+      "developer_reference": ""
     },
     {
       "package": "com.shopee.lite.id",
-      "name": "Shopee Lite: Shop Online Shopee 4.4 star",
+      "name": "Shopee Lite: Shop Online - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.shopee.lite.id",
       "url": "",
       "category": "Shopping",
       "country": "id",
       "source_query": "shopping",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:08Z"
+      "discovered_at": "2026-12-06T05:12:08Z",
+      "developer_reference": ""
+    },
+    {
+      "package": "com.sohagapps.telecomkhata",
+      "name": "Telecom Khata - Apps on Google Play",
+      "store_url": "https://play.google.com/store/apps/details?id=com.sohagapps.telecomkhata",
+      "url": "",
+      "category": "Lifestyle",
+      "country": "id",
+      "source_query": "telecom",
+      "status": "identity_unverified",
+      "discovered_at": "2026-12-06T05:36:19Z",
+      "developer_reference": ""
     },
     {
       "package": "com.telecomhire.partner",
-      "name": "Telecom Hire Telecom Hire",
+      "name": "Telecom Hire - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.telecomhire.partner",
       "url": "",
       "category": "Lifestyle",
       "country": "id",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:09Z"
+      "discovered_at": "2026-12-06T05:12:09Z",
+      "developer_reference": ""
     },
     {
       "package": "com.telkomsel.telkomselcm",
-      "name": "MyTelkomsel – Buy Internet Telkomsel 4.4 star",
+      "name": "MyTelkomsel – Buy Internet - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.telkomsel.telkomselcm",
       "url": "",
       "category": "Lifestyle",
       "country": "id",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:09Z"
+      "discovered_at": "2026-12-06T05:12:09Z",
+      "developer_reference": ""
     },
     {
       "package": "tv.monacotelecom.play",
-      "name": "Monaco Telecom TV Monaco Telecom - IT Factory",
+      "name": "Monaco Telecom TV - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=tv.monacotelecom.play",
       "url": "",
       "category": "Lifestyle",
       "country": "id",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:12:09Z"
+      "discovered_at": "2026-12-06T05:12:09Z",
+      "developer_reference": ""
     },
     {
       "package": "ad.andorratelecom.my_andorra_telecom",
-      "name": "Andorra Telecom Andorra Telecom",
+      "name": "Andorra Telecom - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=ad.andorratelecom.my_andorra_telecom",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:54Z"
+      "discovered_at": "2026-12-06T05:11:54Z",
+      "developer_reference": ""
     },
     {
       "package": "br.com.brainweb.ifood",
-      "name": "iFood comida e mercado em casa iFood Delivery de Comida e Mercado 4.5 star",
+      "name": "iFood comida e mercado em casa - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=br.com.brainweb.ifood",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "food delivery",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:52Z"
+      "discovered_at": "2026-12-06T05:11:52Z",
+      "developer_reference": ""
     },
     {
       "package": "com.Dominos",
-      "name": "Domino's Pizza - Food Delivery Jubilant Foodworks 4.6 star",
+      "name": "Domino's Pizza - Food Delivery - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.Dominos",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "food delivery",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:52Z"
+      "discovered_at": "2026-12-06T05:11:52Z",
+      "developer_reference": ""
     },
     {
       "package": "com.agoda.mobile.consumer",
-      "name": "Agoda: Cheap Flights & Hotels agoda.com 4.1 star",
+      "name": "Agoda: Cheap Flights & Hotels - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.agoda.mobile.consumer",
       "url": "",
       "category": "Travel",
       "country": "in",
       "source_query": "travel",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:53Z"
+      "discovered_at": "2026-12-06T05:11:53Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=6238151696356560844"
     },
     {
       "package": "com.airbnb.android",
-      "name": "Airbnb Airbnb 4.3 star",
+      "name": "Airbnb - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.airbnb.android",
       "url": "",
       "category": "Travel",
       "country": "in",
       "source_query": "travel",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:53Z"
+      "discovered_at": "2026-12-06T05:11:53Z",
+      "developer_reference": ""
     },
     {
       "package": "com.alibaba.intl.android.apps.poseidon",
-      "name": "Alibaba.com - B2B marketplace Alibaba Mobile 4.4 star",
+      "name": "Alibaba.com - B2B marketplace - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon",
       "url": "",
       "category": "Shopping",
       "country": "in",
       "source_query": "shopping",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:52Z"
+      "discovered_at": "2026-12-06T05:11:52Z",
+      "developer_reference": ""
     },
     {
       "package": "com.amazon.avod.thirdpartyclient",
-      "name": "Prime Video Amazon Mobile LLC 4.4 star",
+      "name": "Prime Video - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.amazon.avod.thirdpartyclient",
       "url": "",
       "category": "Media",
       "country": "in",
       "source_query": "streaming",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:51Z"
+      "discovered_at": "2026-12-06T05:11:51Z",
+      "developer_reference": ""
     },
     {
       "package": "com.amazon.mp3",
-      "name": "Amazon Music: Songs & Podcasts Amazon Mobile LLC 4.6 star",
+      "name": "Amazon Music: Songs & Podcasts - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.amazon.mp3",
       "url": "",
       "category": "Music",
       "country": "in",
       "source_query": "music streaming",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:51Z"
+      "discovered_at": "2026-12-06T05:11:51Z",
+      "developer_reference": ""
     },
     {
       "package": "com.app.abhibus",
-      "name": "AbhiBus: Book Bus Tickets AbhiBus -Online Bus, Train & Flight Ticket Booking 4.8 star",
+      "name": "AbhiBus: Book Bus Tickets - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.app.abhibus",
       "url": "",
       "category": "Travel",
       "country": "in",
       "source_query": "travel",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:53Z"
+      "discovered_at": "2026-12-06T05:11:53Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5976987748629540922"
     },
     {
       "package": "com.app.uengage.lapinoz",
-      "name": "La Pino'z - Order Pizza Online uEngage 4.3 star",
+      "name": "La Pino'z - Order Pizza Online - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.app.uengage.lapinoz",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "food delivery",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:52Z"
+      "discovered_at": "2026-12-06T05:11:52Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=9085682832727652542"
     },
     {
       "package": "com.apple.android.music",
-      "name": "Apple Music Apple 4.1 star",
+      "name": "Apple Music - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.apple.android.music",
       "url": "",
       "category": "Music",
       "country": "in",
       "source_query": "music streaming",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:51Z"
+      "discovered_at": "2026-12-06T05:11:51Z",
+      "developer_reference": ""
     },
     {
       "package": "com.apple.atve.androidtv.appletv",
-      "name": "Apple TV: Shows, Movies & More Apple 4.1 star",
+      "name": "Apple TV: Shows, Movies & More - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.apple.atve.androidtv.appletv",
       "url": "",
       "category": "Media",
       "country": "in",
       "source_query": "streaming",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:51Z"
+      "discovered_at": "2026-12-06T05:11:51Z",
+      "developer_reference": ""
     },
     {
       "package": "com.application.zomato",
-      "name": "Zomato: Food Delivery & Dining Zomato 4.6 star",
+      "name": "Zomato: Food Delivery & Dining - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.application.zomato",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "food delivery",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:52Z"
+      "discovered_at": "2026-12-06T05:11:52Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7812834815367511165"
     },
     {
       "package": "com.apps2you.alfa",
-      "name": "Alfa Telecom Alfa telecom 3.5 star",
+      "name": "Alfa Telecom - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.apps2you.alfa",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:54Z"
+      "discovered_at": "2026-12-06T05:11:54Z",
+      "developer_reference": ""
     },
     {
       "package": "com.atttelecombd.user",
-      "name": "ATT Telecom Flexisoftwarebd",
+      "name": "ATT Telecom - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.atttelecombd.user",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:54Z"
+      "discovered_at": "2026-12-06T05:11:54Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5420543630084758250"
     },
     {
       "package": "com.audiomack",
-      "name": "Audiomack: Music Downloader Audiomack Music Apps 4.7 star",
+      "name": "Audiomack: Music Downloader - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.audiomack",
       "url": "",
       "category": "Music",
       "country": "in",
       "source_query": "music streaming",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:51Z"
+      "discovered_at": "2026-12-06T05:11:51Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=6125644571795195171"
     },
     {
       "package": "com.bandlab.bandlab",
-      "name": "BandLab – Music Making Studio BandLab Technologies 4.4 star",
+      "name": "BandLab: Music Maker & Studio - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.bandlab.bandlab",
       "url": "",
       "category": "Music",
       "country": "in",
       "source_query": "music streaming",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:51Z"
+      "discovered_at": "2026-12-06T05:11:51Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=8375301961782396369"
     },
     {
       "package": "com.belltechinteractive.telecomempire",
-      "name": "Telecom Empire: Pocket Network BellTech Interactive ₹550.00",
+      "name": "Telecom Empire: Pocket Network - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.belltechinteractive.telecomempire",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:54Z"
+      "discovered_at": "2026-12-06T05:11:54Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=6067338436174904840"
     },
     {
       "package": "com.bigbasket.mobileapp",
-      "name": "bigbasket: Groceries and more Bigbasket.com 4.7 star",
+      "name": "bigbasket: Groceries and more - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.bigbasket.mobileapp",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "food delivery",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:52Z"
+      "discovered_at": "2026-12-06T05:11:52Z",
+      "developer_reference": ""
     },
     {
       "package": "com.blinkit.bistro",
-      "name": "Bistro: Food in minutes Blinkit 4.7 star",
+      "name": "Bistro: Food in minutes - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.blinkit.bistro",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "food delivery",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:52Z"
+      "discovered_at": "2026-12-06T05:11:52Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7650048150730203407"
     },
     {
       "package": "com.bloomtelecom",
-      "name": "Bloom Telecom: Calls & Data FLEXY GROUP",
+      "name": "Bloom Telecom: Calls & Data - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.bloomtelecom",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:54Z"
+      "discovered_at": "2026-12-06T05:11:54Z",
+      "developer_reference": ""
     },
     {
       "package": "com.bluetonemedia.hometelecom",
-      "name": "Home Telecom Home Telecom",
+      "name": "Home Telecom - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.bluetonemedia.hometelecom",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:54Z"
+      "discovered_at": "2026-12-06T05:11:54Z",
+      "developer_reference": ""
     },
     {
       "package": "com.bolt.deliveryclient",
-      "name": "Bolt Food: Delivery & Takeaway Bolt Technology 4.5 star",
+      "name": "Bolt Food: Delivery & Takeaway - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.bolt.deliveryclient",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "food delivery",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:52Z"
+      "discovered_at": "2026-12-06T05:11:52Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=8420210619522248974"
     },
     {
       "package": "com.booking",
-      "name": "Booking.com: Hotels and more Booking.com Hotels & Vacation Rentals 4.7 star",
+      "name": "Booking.com: Hotels & Travel - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.booking",
       "url": "",
       "category": "Travel",
       "country": "in",
       "source_query": "travel",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:53Z"
+      "discovered_at": "2026-12-06T05:11:53Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=8601716327451933581"
     },
     {
       "package": "com.bsbportal.music",
-      "name": "Wynk Music: Hellotunes Airtel 4.2 star",
+      "name": "Wynk Music: Hellotunes - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.bsbportal.music",
       "url": "",
       "category": "Music",
       "country": "in",
       "source_query": "music streaming",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:51Z"
+      "discovered_at": "2026-12-06T05:11:51Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5602309161373665584"
     },
     {
       "package": "com.cf.flightsearch",
-      "name": "Cheapflights: Flights & Hotels KAYAK.com 4.7 star",
+      "name": "Cheapflights: Flights & Hotels - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.cf.flightsearch",
       "url": "",
       "category": "Travel",
       "country": "in",
       "source_query": "travel",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:53Z"
+      "discovered_at": "2026-12-06T05:11:53Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5306964836620635204"
     },
     {
       "package": "com.chowdeck.com",
-      "name": "Chowdeck | Food Delivery Chowdeck Logistics 3.8 star",
+      "name": "Chowdeck | Food Delivery - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.chowdeck.com",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "food delivery",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:52Z"
+      "discovered_at": "2026-12-06T05:11:52Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=8275055673732338992"
     },
     {
       "package": "com.comuto",
-      "name": "BlaBlaCar: Carpooling and Bus BlaBlaCar 4.7 star",
+      "name": "BlaBlaCar: Carpooling and Bus - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.comuto",
       "url": "",
       "category": "Travel",
       "country": "in",
       "source_query": "travel",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:53Z"
+      "discovered_at": "2026-12-06T05:11:53Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=6206618813943963783"
     },
     {
       "package": "com.crunchyroll.crunchyroid",
-      "name": "Crunchyroll: Anime Streaming Crunchyroll, LLC 4.4 star",
+      "name": "Crunchyroll: Anime Streaming - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.crunchyroll.crunchyroid",
       "url": "",
       "category": "Media",
       "country": "in",
       "source_query": "streaming",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:51Z"
+      "discovered_at": "2026-12-06T05:11:51Z",
+      "developer_reference": ""
     },
     {
       "package": "com.dazn",
-      "name": "DAZN - Watch Live Sports DAZN 4.6 star",
+      "name": "DAZN - Watch Live Sports - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.dazn",
       "url": "",
       "category": "Media",
       "country": "in",
       "source_query": "streaming",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:51Z"
+      "discovered_at": "2026-12-06T05:11:51Z",
+      "developer_reference": ""
     },
     {
       "package": "com.dd.doordash",
-      "name": "DoorDash: Food, Grocery, More DoorDash 4.8 star",
+      "name": "DoorDash: Food, Grocery, More - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.dd.doordash",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "food delivery",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:52Z"
+      "discovered_at": "2026-12-06T05:11:52Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=4672508238093661894"
     },
     {
       "package": "com.deliveroo.orderapp",
-      "name": "Deliveroo: Food & Shopping Deliveroo 4.7 star",
+      "name": "Deliveroo: Food & Shopping - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.deliveroo.orderapp",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "food delivery",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:52Z"
+      "discovered_at": "2026-12-06T05:11:52Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=8634534336203114021"
     },
     {
       "package": "com.done.faasos",
-      "name": "EatSure Food Delivery Rebel Marketplace Private Limited 4.0 star",
+      "name": "EatSure Food Delivery - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.done.faasos",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "food delivery",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:52Z"
+      "discovered_at": "2026-12-06T05:11:52Z",
+      "developer_reference": ""
     },
     {
       "package": "com.dot.app.sancharsaathi",
-      "name": "Sanchar Saathi Department of Telecommunications, Govt of India 4.5 star",
+      "name": "Sanchar Saathi - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.dot.app.sancharsaathi",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:54Z"
+      "discovered_at": "2026-12-06T05:11:54Z",
+      "developer_reference": ""
     },
     {
       "package": "com.doteservices",
-      "name": "Telecom eServices (Beta) Department of Telecommunications, Govt of India 4.3 star",
+      "name": "Telecom eServices (Beta) - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.doteservices",
       "url": "",
       "category": "Lifestyle",
       "country": "in",
       "source_query": "telecom",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:54Z"
+      "discovered_at": "2026-12-06T05:11:54Z",
+      "developer_reference": ""
     },
     {
       "package": "com.dywx.larkplayer",
-      "name": "Lark Player:Music Player & MP3 Lark Player Studio - Music, MP3 & Video Player 4.4 star",
+      "name": "Lark Player:Music Player & MP3 - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.dywx.larkplayer",
       "url": "",
       "category": "Music",
       "country": "in",
       "source_query": "music streaming",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:51Z"
+      "discovered_at": "2026-12-06T05:11:51Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5414176583434836864"
     },
     {
       "package": "com.ebay.mobile",
-      "name": "eBay online shopping & selling eBay Mobile 3.9 star",
+      "name": "eBay online shopping & selling - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.ebay.mobile",
       "url": "",
       "category": "Shopping",
       "country": "in",
       "source_query": "shopping",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:52Z"
+      "discovered_at": "2026-12-06T05:11:52Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=6005619443614255030"
     },
     {
       "package": "com.einnovation.temu",
-      "name": "Temu: Shop Like a Billionaire Temu 3.8 star",
+      "name": "Temu: Shop Like a Billionaire - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.einnovation.temu",
       "url": "",
       "category": "Shopping",
       "country": "in",
       "source_query": "shopping",
       "status": "identity_unverified",
-      "discovered_at": "2026-12-06T05:11:52Z"
+      "discovered_at": "2026-12-06T05:11:52Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=6891936352065498609"
     },
     {
       "package": "com.ericalltelecom.app.android",
@@ -2234,6 +2305,17 @@
       "discovered_at": "2026-12-06T05:12:15Z"
     },
     {
+      "package": "com.smartspeedtelecom",
+      "name": "smartspeed telecom Loja Data Solution 3.9 star",
+      "store_url": "https://play.google.com/store/apps/details?id=com.smartspeedtelecom",
+      "url": "",
+      "category": "Lifestyle",
+      "country": "ng",
+      "source_query": "telecom",
+      "status": "identity_unverified",
+      "discovered_at": "2026-12-06T05:36:25Z"
+    },
+    {
       "package": "com.tech.ayosdata",
       "name": "AYOSDATA TELECOM O-TECH NOVA SOLUTIONS LIMITED 5.0 star",
       "store_url": "https://play.google.com/store/apps/details?id=com.tech.ayosdata",
@@ -3444,6 +3526,17 @@
       "discovered_at": "2026-12-06T05:12:10Z"
     },
     {
+      "package": "com.at.dz",
+      "name": "My IDOOM Algérie Télécom",
+      "store_url": "https://play.google.com/store/apps/details?id=com.at.dz",
+      "url": "",
+      "category": "Lifestyle",
+      "country": "za",
+      "source_query": "telecom",
+      "status": "identity_unverified",
+      "discovered_at": "2026-12-06T05:36:22Z"
+    },
+    {
       "package": "com.bash.prod",
       "name": "bash The Foschini Group 4.7 star",
       "store_url": "https://play.google.com/store/apps/details?id=com.bash.prod",
@@ -3521,6 +3614,17 @@
       "discovered_at": "2026-12-06T05:12:11Z"
     },
     {
+      "package": "com.tconnect.tconnect",
+      "name": "My T-connect T-CONNECT K.K",
+      "store_url": "https://play.google.com/store/apps/details?id=com.tconnect.tconnect",
+      "url": "",
+      "category": "Lifestyle",
+      "country": "za",
+      "source_query": "telecom",
+      "status": "identity_unverified",
+      "discovered_at": "2026-12-06T05:36:22Z"
+    },
+    {
       "package": "com.travelplanner.plotline",
       "name": "PlotTripLine: Travel Planner Smart App LLC",
       "store_url": "https://play.google.com/store/apps/details?id=com.travelplanner.plotline",
@@ -3541,6 +3645,17 @@
       "source_query": "food delivery",
       "status": "identity_unverified",
       "discovered_at": "2026-12-06T05:12:12Z"
+    },
+    {
+      "package": "com.tunisietelecom.selfcare",
+      "name": "My TT TUNISIE TELECOM",
+      "store_url": "https://play.google.com/store/apps/details?id=com.tunisietelecom.selfcare",
+      "url": "",
+      "category": "Lifestyle",
+      "country": "za",
+      "source_query": "telecom",
+      "status": "identity_unverified",
+      "discovered_at": "2026-12-06T05:36:22Z"
     },
     {
       "package": "com.vidangel.thechosen",
