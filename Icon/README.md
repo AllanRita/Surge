@@ -1,16 +1,16 @@
 # AllanRita Icon Library
 
-Version: V3.6.2-rc15 Official Listing Verification
+Version: V3.6.2-rc16 Stable Acceptance Build
 
 External icon links only. No image mirroring.
 
 | Index | Icons | Link |
 |---|---:|---|
-| All.json | 10267 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
+| All.json | 10300 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
 | Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json | 1 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json | 3558 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json | 270 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 883 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
+| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 916 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json | 283 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json) |
 | Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json | 548 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) |
 | Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Icon-Library.json | 0 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Icon-Library.json) |
@@ -1303,13 +1303,83 @@ External icon links only. No image mirroring.
 - [429047995](https://apps.apple.com/ch/app/id429047995)
 - [394685685](https://apps.apple.com/ch/app/id394685685)
 - [1004381470](https://apps.apple.com/ch/app/id1004381470)
+- [367003839](https://apps.apple.com/au/app/id367003839)
+- [401626263](https://apps.apple.com/au/app/id401626263)
+- [1105300599](https://apps.apple.com/au/app/id1105300599)
+- [1397699449](https://apps.apple.com/au/app/id1397699449)
+- [377842707](https://apps.apple.com/au/app/id377842707)
+- [1344696702](https://apps.apple.com/sg/app/id1344696702)
+- [758103884](https://apps.apple.com/sg/app/id758103884)
+- [1412329684](https://apps.apple.com/sg/app/id1412329684)
+- [333903271](https://apps.apple.com/sg/app/id333903271)
+- [6673905322](https://apps.apple.com/sg/app/id6673905322)
+- [6454673510](https://apps.apple.com/my/app/id6454673510)
+- [1112796292](https://apps.apple.com/my/app/id1112796292)
+- [429047995](https://apps.apple.com/my/app/id429047995)
+- [1371474291](https://apps.apple.com/my/app/id1371474291)
+- [6749936320](https://apps.apple.com/my/app/id6749936320)
+- [592331499](https://apps.apple.com/th/app/id592331499)
+- [6670430706](https://apps.apple.com/th/app/id6670430706)
+- [1611538620](https://apps.apple.com/th/app/id1611538620)
+- [985746746](https://apps.apple.com/th/app/id985746746)
+- [686449807](https://apps.apple.com/th/app/id686449807)
+- [6466241694](https://apps.apple.com/in/app/id6466241694)
+- [6738619733](https://apps.apple.com/in/app/id6738619733)
+- [405894842](https://apps.apple.com/in/app/id405894842)
+- [1636235979](https://apps.apple.com/in/app/id1636235979)
+- [1017492454](https://apps.apple.com/in/app/id1017492454)
+- [6448973319](https://apps.apple.com/ae/app/id6448973319)
+- [6670430706](https://apps.apple.com/ae/app/id6670430706)
+- [1532694353](https://apps.apple.com/ae/app/id1532694353)
+- [1365309175](https://apps.apple.com/ae/app/id1365309175)
+- [503451073](https://apps.apple.com/ae/app/id503451073)
+- [535777677](https://apps.apple.com/sa/app/id535777677)
+- [6468667896](https://apps.apple.com/sa/app/id6468667896)
+- [6739617555](https://apps.apple.com/sa/app/id6739617555)
+- [368677368](https://apps.apple.com/sa/app/id368677368)
+- [429047995](https://apps.apple.com/sa/app/id429047995)
+- [323229106](https://apps.apple.com/ke/app/id323229106)
+- [6447160980](https://apps.apple.com/ke/app/id6447160980)
+- [1058959277](https://apps.apple.com/ke/app/id1058959277)
+- [6470137287](https://apps.apple.com/ke/app/id6470137287)
+- [436672029](https://apps.apple.com/ke/app/id436672029)
+- [514643583](https://apps.apple.com/ng/app/id514643583)
+- [6755376484](https://apps.apple.com/ng/app/id6755376484)
+- [6670324846](https://apps.apple.com/ng/app/id6670324846)
+- [1077137248](https://apps.apple.com/ng/app/id1077137248)
+- [388497605](https://apps.apple.com/ng/app/id388497605)
+- [297606951](https://apps.apple.com/za/app/id297606951)
+- [6755577400](https://apps.apple.com/za/app/id6755577400)
+- [942895216](https://apps.apple.com/za/app/id942895216)
+- [6446901002](https://apps.apple.com/za/app/id6446901002)
+- [472968645](https://apps.apple.com/za/app/id472968645)
+- [675033630](https://apps.apple.com/nz/app/id675033630)
+- [544007664](https://apps.apple.com/nz/app/id544007664)
+- [494168017](https://apps.apple.com/nz/app/id494168017)
+- [503451073](https://apps.apple.com/nz/app/id503451073)
+- [6477489729](https://apps.apple.com/nz/app/id6477489729)
+- [1446075923](https://apps.apple.com/fi/app/id1446075923)
+- [740514933](https://apps.apple.com/fi/app/id740514933)
+- [6477489729](https://apps.apple.com/fi/app/id6477489729)
+- [768172577](https://apps.apple.com/fi/app/id768172577)
+- [6446901002](https://apps.apple.com/fi/app/id6446901002)
+- [310633997](https://apps.apple.com/dk/app/id310633997)
+- [324684580](https://apps.apple.com/dk/app/id324684580)
+- [583713833](https://apps.apple.com/dk/app/id583713833)
+- [284815942](https://apps.apple.com/dk/app/id284815942)
+- [1506727482](https://apps.apple.com/dk/app/id1506727482)
+- [545519333](https://apps.apple.com/ch/app/id545519333)
+- [503451073](https://apps.apple.com/ch/app/id503451073)
+- [367003839](https://apps.apple.com/ch/app/id367003839)
+- [985244644](https://apps.apple.com/ch/app/id985244644)
+- [436672029](https://apps.apple.com/ch/app/id436672029)
 
 ## Apple icon history
 
-Current apps: 1228
+Current apps: 1298
 Visible historical URLs: 284
 Hidden historical URLs: 0
-Archived versions: 1512
+Archived versions: 1585
 
 ## Google Play
 

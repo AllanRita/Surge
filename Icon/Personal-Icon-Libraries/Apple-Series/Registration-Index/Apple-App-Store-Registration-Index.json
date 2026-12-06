@@ -7908,6 +7908,426 @@
       "app_id": 1004381470,
       "country": "ch",
       "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Booking.com Travel Deals (AU)",
+      "app_id": 367003839,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Airbnb (AU)",
+      "app_id": 401626263,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "MyMacca's (AU)",
+      "app_id": 1105300599,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "myID - Australian Government (AU)",
+      "app_id": 1397699449,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Flybuys (AU)",
+      "app_id": 377842707,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Touch ‘n Go eWallet (SG)",
+      "app_id": 1344696702,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "foodpanda: Food & Groceries (SG)",
+      "app_id": 758103884,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "TADA – Ride Hailing (SG)",
+      "app_id": 1412329684,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "X (SG)",
+      "app_id": 333903271,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "SuperVPN Fast VPN Client (SG)",
+      "app_id": 6673905322,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "GXBank (MY)",
+      "app_id": 6454673510,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Watsons MY (MY)",
+      "app_id": 1112796292,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Pinterest: Lifestyle Ideas (MY)",
+      "app_id": 429047995,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AEON Wallet Malaysia (MY)",
+      "app_id": 1371474291,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ReelyGo - Stream Short Dramas (MY)",
+      "app_id": 6749936320,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "BeautyCam-Digicam&Photo Editor (TH)",
+      "app_id": 592331499,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "DramaWave - Dramas & Reels (TH)",
+      "app_id": 6670430706,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "HelloRide-Enjoy your ride (TH)",
+      "app_id": 1611538620,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Discord – Talk, Play, Hang Out (TH)",
+      "app_id": 985746746,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Telegram Messenger (TH)",
+      "app_id": 686449807,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Themie: Widget & Wallpaper (IN)",
+      "app_id": 6466241694,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Instamart: Groceries & more (IN)",
+      "app_id": 6738619733,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "BookMyShow | Movies & Events (IN)",
+      "app_id": 405894842,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ReelShort - Stream Drama & TV (IN)",
+      "app_id": 1636235979,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "YouTube Music: Songs, Podcasts (IN)",
+      "app_id": 1017492454,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "LICENSE DXB APP (AE)",
+      "app_id": 6448973319,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "DramaWave - Dramas & Reels (AE)",
+      "app_id": 6670430706,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Aura Rewards MENA (AE)",
+      "app_id": 1532694353,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Turbo VPN Private Browser (AE)",
+      "app_id": 1365309175,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Alibaba.com B2B Trade App (AE)",
+      "app_id": 503451073,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Jarir Bookstore (SA)",
+      "app_id": 535777677,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "webook.com – fun things to do (SA)",
+      "app_id": 6468667896,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "الديوان – التقِ بشطرك المفقود (SA)",
+      "app_id": 6739617555,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Uber: Rides, eats, and more (SA)",
+      "app_id": 368677368,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Pinterest: Lifestyle Ideas (SA)",
+      "app_id": 429047995,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Waze Navigation & Live Traffic (KE)",
+      "app_id": 323229106,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "TikTok Lite (KE)",
+      "app_id": 6447160980,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Uber Eats: Food & Groceries (KE)",
+      "app_id": 1058959277,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Kilimall - Affordable Shopping (KE)",
+      "app_id": 6470137287,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AliExpress Shopping App (KE)",
+      "app_id": 436672029,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Meta Business Suite (NG)",
+      "app_id": 514643583,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Spark Dramas – Trending Series (NG)",
+      "app_id": 6755376484,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Grok - AI Assistant (NG)",
+      "app_id": 6670324846,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "BIGO LIVE-Live Stream, Go Live (NG)",
+      "app_id": 1077137248,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Authenticator (NG)",
+      "app_id": 388497605,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Amazon - Shopping made easy (ZA)",
+      "app_id": 297606951,
+      "country": "za",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Dual Camera: Shot Front & Back (ZA)",
+      "app_id": 6755577400,
+      "country": "za",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Spur Family Club (ZA)",
+      "app_id": 942895216,
+      "country": "za",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Threads (ZA)",
+      "app_id": 6446901002,
+      "country": "za",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Woolworths (Pty) Ltd (ZA)",
+      "app_id": 472968645,
+      "country": "za",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Bolt: Request a Ride (NZ)",
+      "app_id": 675033630,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "YouTube (NZ)",
+      "app_id": 544007664,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Twilio Authy (NZ)",
+      "app_id": 494168017,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Alibaba.com B2B Trade App (NZ)",
+      "app_id": 503451073,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Gemini (NZ)",
+      "app_id": 6477489729,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Disney+ (FI)",
+      "app_id": 1446075923,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "S-mobiili (FI)",
+      "app_id": 740514933,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Gemini (FI)",
+      "app_id": 6477489729,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "MobilePay (FI)",
+      "app_id": 768172577,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Threads (FI)",
+      "app_id": 6446901002,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "WhatsApp (DK)",
+      "app_id": 310633997,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Spotify: Music and Podcasts (DK)",
+      "app_id": 324684580,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "CEWE: Photo Book & Photo Print (DK)",
+      "app_id": 583713833,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google - More ways to search (DK)",
+      "app_id": 284815942,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Kørekort (DK)",
+      "app_id": 1506727482,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Amazon Prime Video (CH)",
+      "app_id": 545519333,
+      "country": "ch",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Alibaba.com B2B-Handel-App (CH)",
+      "app_id": 503451073,
+      "country": "ch",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Booking.com: Hotel Angebote (CH)",
+      "app_id": 367003839,
+      "country": "ch",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ABOUT YOU Mode Online Shop (CH)",
+      "app_id": 985244644,
+      "country": "ch",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AliExpress Shopping App (CH)",
+      "app_id": 436672029,
+      "country": "ch",
+      "category": "Lifestyle / Entertainment"
     }
   ]
 }
