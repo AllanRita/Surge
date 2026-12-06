@@ -33,7 +33,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.2-rc3 HD-only acceptance candidate'
+          VERSION = '3.6.2-rc4 Regional App Discovery'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -273,6 +273,36 @@ jobs:
                       if i+1==attempts:
                           raise
                       time.sleep(2**i)
+
+          # Discover bounded candidates from Apple's public regional charts.
+          discovered=[]
+          regions=['au','sg','kr','tw','my','th','ph','in','mx','ar','cl','co','ae','sa','ke','ng','za','nz','se','no','fi','dk','nl','ch']
+          offset=(int(time.time()//86400)*8)%len(regions)
+          for country in (regions[offset:]+regions[:offset])[:8]:
+              chart=f'https://rss.marketingtools.apple.com/api/v2/{country}/apps/top-free/100/apps.json'
+              allowed.add(chart)
+              try:
+                  entries=fetch(chart,attempts=1,timeout=15)['feed']['results']
+                  for item in entries:
+                      if len([a for a in discovered if a['country']==country])>=5 or len(apps)>=MAX_APPS:
+                          break
+                      genres={g.get('name','').casefold() for g in item.get('genres',[]) if isinstance(g,dict)}
+                      if not genres.intersection({'lifestyle','entertainment','music','travel','shopping','food & drink','utilities','social networking'}):
+                          continue
+                      app_id=int(item['id'])
+                      name=str(item['name']).strip()+' ('+country.upper()+')'
+                      key=country+':'+str(app_id)
+                      if key in keys or name.casefold() in labels or not name_ok(name) or not 1<=app_id<10**20:
+                          continue
+                      a={'name':name,'app_id':app_id,'country':country,'category':'Lifestyle / Entertainment'}
+                      apps.append(a)
+                      discovered.append(a)
+                      keys.add(key)
+                      labels.add(name.casefold())
+                      allowed.add(lookup(a))
+              except Exception as exc:
+                  print('Regional chart unavailable:',country,type(exc).__name__)
+          print('Regional chart candidates:',len(discovered))
 
           def validate_checks(source,checks,cursor,archive):
               if not isinstance(checks,dict) or len(checks)>MAX_HISTORY or type(cursor) is not int or cursor<0:
@@ -1150,6 +1180,10 @@ jobs:
                   'icons':icons
               }
 
+          verified_discovered=[a for a in discovered if a['country']+':'+str(a['app_id']) in cache]
+          apple_registration['ios_apps']=[a for a in apps if a not in discovered or a in verified_discovered]
+          prepared['Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json']=apple_registration
+          print('Regional chart verified registrations:',len(verified_discovered))
           prepared['Workflow-Data/Apple-App-Store-Cache.json']=cache
 
           prepared['Workflow-Data/Apple-App-Store-History-State.json']={
@@ -1370,6 +1404,7 @@ jobs:
           ]
 
           personal_packs=[
+              'Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json',
               'Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json',
               'Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json',
               'Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json',
