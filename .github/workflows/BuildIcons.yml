@@ -33,7 +33,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.2-rc6 Google Play Discovery Queue'
+          VERSION = '3.6.2-rc11 Google Play Artwork Recovery'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -615,6 +615,10 @@ jobs:
                   parser=PlayDetailParser()
                   parser.feed(raw.decode('utf-8','replace'))
                   detail_checked+=1
+                  page_text=raw.decode('utf-8','replace')
+                  # Google serves artwork URLs in embedded JSON as well as meta tags.
+                  embedded_images=re.findall(r'https?://play-lh\\.googleusercontent\\.com/[A-Za-z0-9_-]+(?:=w[0-9]{1,4}-h[0-9]{1,4})?',page_text)
+                  parser.images.extend(embedded_images)
                   canonical_match=re.search(r'<link\\b(?=[^>]*rel=[\\\"\\\']canonical[\\\"\\\'])(?=[^>]*href=[\\\"\\\']([^\\\"\\\']+))[^>]*>',raw.decode('utf-8','replace'),re.I)
                   if canonical_match:
                       canonical_url=html.unescape(canonical_match.group(1))
@@ -639,6 +643,10 @@ jobs:
               time.sleep(0.2)
           print('Google Play detail pages checked:',detail_checked,'artwork resolved:',artwork_resolved,'identity still pending:',sum(1 for r in google_candidates if r.get('status')!='verified'))
           print('Google Play detail pages checked:',detail_checked,'artwork resolved:',artwork_resolved,'identity still pending:',sum(1 for r in google_candidates if r.get('status')!='verified'))
+          # Persist enriched candidate records back into the durable queue.
+          for candidate in google_candidates:
+              key=(candidate.get('package'),candidate.get('url',''))
+              candidate_map[key]=candidate
           google_candidates=sorted(candidate_map.values(),key=lambda r:(r.get('country',''),r.get('package',''),r.get('url','')))[:5000]
           print('Google Play discovery pages:',google_discovery_pages,'new candidates:',google_discovery_found,'pending identity verification:',len(google_candidates))
 
