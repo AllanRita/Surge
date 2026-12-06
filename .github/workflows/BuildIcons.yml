@@ -510,7 +510,7 @@ jobs:
                       href=html.unescape(a.get('href','')).replace('&amp;','&')
                       query=parse_qs(urlsplit(href).query)
                       package=(query.get('id') or [''])[0]
-                      if re.fullmatch(r'[A-Za-z0-9_]+(?:\\.[A-Za-z0-9_]+)+',package):
+                      if re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',package):
                           self.anchor={'package':package,'label':a.get('aria-label') or a.get('title') or '', 'text':[]}
                   elif tag=='img':
                       image=html.unescape(a.get('src') or a.get('data-src') or a.get('data-original') or '').replace('&amp;','&')
@@ -538,7 +538,7 @@ jobs:
               raise ValueError('Invalid Google discovery candidate state')
           candidate_map={}
           for old in candidate_saved['candidates']:
-              if not isinstance(old,dict) or not re.fullmatch(r'[A-Za-z0-9_]+(?:\\.[A-Za-z0-9_]+)+',str(old.get('package',''))):
+              if not isinstance(old,dict) or not re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',str(old.get('package',''))):
                   continue
               image=old.get('url','')
               if image and not valid_url('Google Play',image):
@@ -993,7 +993,7 @@ jobs:
                   row['category']='Country'
           flag_candidates=[r for r in emoji if r['category']=='Country']
           print('Apple supported flag inventory:',json.dumps([{'name':r['name'],'image':r['url'].rsplit('/',1)[-1]} for r in flag_candidates],ensure_ascii=True))
-          print('Special flag candidates:',[r['name'] for r in flag_candidates if not re.fullmatch(r'1f1[ef][0-9a-f]-1f1[ef][0-9a-f]\\.png',r['url'].rsplit('/',1)[-1])])
+          print('Special flag candidates:',[r['name'] for r in flag_candidates if not re.fullmatch(r'1f1[ef][0-9a-f]-1f1[ef][0-9a-f]\.png',r['url'].rsplit('/',1)[-1])])
           # Independent Unicode 16 RGI flag sequence reference, not the Apple dataset.
           unicode_url='https://www.unicode.org/Public/emoji/16.0/emoji-sequences.txt'
           try:
