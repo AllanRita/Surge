@@ -33,7 +33,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.2-rc11 Google Play Artwork Recovery'
+          VERSION = '3.6.2-rc12 AppWinners Chart Discovery'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -544,111 +544,64 @@ jobs:
               if image and not valid_url('Google Play',image):
                   continue
               candidate_map[(old['package'],image)]=old
-          google_discovery_pages=0
-          google_discovery_found=0
-          for country in selected_regions:
-              for term,category in discovery_queries:
-                  search_url='https://play.google.com/store/search?'+urlencode({'q':term,'c':'apps','hl':'en','gl':country})
-                  try:
-                      req=Request(search_url,headers={'User-Agent':'Mozilla/5.0 (compatible; AllanRita-IconIndex/3.6.2)','Accept':'text/html'})
-                      with opener.open(req,timeout=18) as response:
-                          if response.geturl()!=search_url or response.status!=200:
-                              raise ValueError('Google Play search redirect or status mismatch')
-                          page=response.read(4*1024*1024+1)
-                      if len(page)>4*1024*1024:
-                          raise ValueError('Google Play search page too large')
-                      parser=PlaySearchParser()
-                      parser.feed(page.decode('utf-8','replace'))
-                      google_discovery_pages+=1
-                      image_pool=parser.images
-                      for app in parser.apps[:60]:
-                          matching=[im for im in image_pool if im.get('alt','').casefold()==app['name'].casefold()]
-                          image=(matching[0]['url'] if matching else '')
-                          key=(app['package'],image)
-                          if key not in candidate_map:
-                              candidate_map[key]={'package':app['package'],'name':app['name'],'store_url':'https://play.google.com/store/apps/details?id='+app['package'],'url':image,'category':category,'country':country,'source_query':term,'status':'identity_unverified','discovered_at':datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
-                              google_discovery_found+=1
-                  except Exception as exc:
-                      print('Google Play discovery unavailable:',country,term,type(exc).__name__)
-                  time.sleep(0.25)
-          google_candidates=sorted(candidate_map.values(),key=lambda r:(r.get('country',''),r.get('package',''),r.get('url','')))[:5000]
-          # Parse Play Store metadata independent of HTML attribute order.
-          class PlayDetailParser(HTMLParser):
+          # Restore the historically successful AppWinners chart discovery route.
+          # Public charts are estimates; artwork and identity remain pending verification.
+          class ChartParser(HTMLParser):
               def __init__(self):
                   super().__init__()
-                  self.images=[]
-                  self.title=''
-                  self.developer_reference=''
+                  self.rows=[]
+                  self.row=None
               def handle_starttag(self,tag,attrs):
-                  a={k.lower():v for k,v in attrs}
-                  if tag=='meta':
-                      key=(a.get('property') or a.get('name') or a.get('itemprop') or '').casefold()
-                      value=html.unescape(a.get('content') or '').strip()
-                      if key in {'og:image','twitter:image','twitter:image:src','image'} and value:
-                          self.images.append(value)
-                      if key in {'og:title','twitter:title'} and value and not self.title:
-                          self.title=value
-                  if tag=='link' and (a.get('itemprop') or '').casefold()=='image':
-                      value=html.unescape(a.get('href') or '').strip()
-                      if value: self.images.append(value)
+                  a=dict(attrs)
                   if tag=='a':
-                      href=html.unescape(a.get('href') or '')
-                      if href.startswith('/store/apps/dev?') and not self.developer_reference:
-                          self.developer_reference='https://play.google.com'+href
-          detail_checked=0
+                      href=a.get('href') or ''
+                      if '/apps/android/' in href or '/app/android/' in href or '/store/apps/details' in href:
+                          self.row={'href':href,'text':[],'images':[]}
+                  if tag=='img' and self.row is not None:
+                      for k in ('src','data-src'):
+                          if a.get(k): self.row['images'].append(a[k])
+              def handle_data(self,data):
+                  if self.row is not None: self.row['text'].append(data)
+              def handle_endtag(self,tag):
+                  if tag=='a' and self.row is not None:
+                      self.rows.append(self.row)
+                      self.row=None
+          google_discovery_pages=0
+          google_discovery_found=0
           artwork_resolved=0
-          for candidate in google_candidates:
-              if detail_checked>=60:
-                  break
-              package=candidate.get('package','')
-              if not re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',package):
-                  continue
-              detail_url='https://play.google.com/store/apps/details?id='+package+'&hl=en'
+          chart_categories=[('entertainment','Media'),('music-and-audio','Music'),('lifestyle','Lifestyle'),('shopping','Shopping'),('travel-and-local','Travel'),('food-and-drink','Lifestyle')]
+          # Limit requests to two public chart pages per run, rotating daily.
+          offset=day_number%len(chart_categories)
+          for slug,category in (chart_categories[offset:]+chart_categories[:offset])[:2]:
+              chart_url='https://appwinners.eu/charts/android/ww/free/'+slug
               try:
-                  req=Request(detail_url,headers={'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36','Accept':'text/html,application/xhtml+xml'})
+                  req=Request(chart_url,headers={'User-Agent':UA,'Accept':'text/html'})
                   with opener.open(req,timeout=20) as response:
-                      if response.geturl()!=detail_url or response.status!=200:
-                          raise ValueError('Play Store detail redirect or status mismatch')
-                      raw=response.read(3*1024*1024+1)
-                  if len(raw)>3*1024*1024:
-                      raise ValueError('Play Store detail page too large')
-                  parser=PlayDetailParser()
+                      if response.geturl()!=chart_url or response.status!=200: raise ValueError('Chart response mismatch')
+                      raw=response.read(5*1024*1024+1)
+                  if len(raw)>5*1024*1024: raise ValueError('Chart response too large')
+                  parser=ChartParser()
                   parser.feed(raw.decode('utf-8','replace'))
-                  detail_checked+=1
-                  page_text=raw.decode('utf-8','replace')
-                  # Google serves artwork URLs in embedded JSON as well as meta tags.
-                  embedded_images=re.findall(r'https?://play-lh\\.googleusercontent\\.com/[A-Za-z0-9_-]+(?:=w[0-9]{1,4}-h[0-9]{1,4})?',page_text)
-                  parser.images.extend(embedded_images)
-                  canonical_match=re.search(r'<link\\b(?=[^>]*rel=[\\\"\\\']canonical[\\\"\\\'])(?=[^>]*href=[\\\"\\\']([^\\\"\\\']+))[^>]*>',raw.decode('utf-8','replace'),re.I)
-                  if canonical_match:
-                      canonical_url=html.unescape(canonical_match.group(1))
-                      canonical_id=(parse_qs(urlsplit(canonical_url).query).get('id') or [''])[0]
-                      if canonical_id and canonical_id!=package:
-                          raise ValueError('Play Store canonical package mismatch')
-                  if parser.title:
-                      candidate['name']=parser.title[:240]
-                  candidate['developer_reference']=parser.developer_reference
-                  for value in parser.images:
-                      if value.startswith('//'): value='https:'+value
-                      if value.startswith('/'): value='https://play.google.com'+value
-                      if valid_url('Google Play',value):
-                          candidate['url']=value
-                          candidate['status']='artwork_resolved_identity_pending'
-                          artwork_resolved+=1
-                          break
-                  if not candidate.get('url'):
-                      candidate['status']='identity_unverified'
+                  google_discovery_pages+=1
+                  print('AppWinners chart rows:',slug,len(parser.rows))
+                  for row in parser.rows[:200]:
+                      href=row['href']
+                      package=(parse_qs(urlsplit(href).query).get('id') or [urlsplit(href).path.rstrip('/').split('/')[-1]])[0]
+                      if not re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',package): continue
+                      name=' '.join(' '.join(row['text']).split())[:240] or package
+                      for image in row['images']:
+                          if not valid_url('Google Play',image): continue
+                          key=(package,image)
+                          if key not in candidate_map:
+                              candidate_map[key]={'package':package,'name':name,'url':image,'store_url':'https://play.google.com/store/apps/details?id='+package,'category':category,'country':'ww','source_url':chart_url,'status':'artwork_resolved_identity_pending','discovered_at':datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
+                              google_discovery_found+=1
+                              artwork_resolved+=1
               except Exception as exc:
-                  print('Google Play detail unavailable:',package,type(exc).__name__)
-              time.sleep(0.2)
-          print('Google Play detail pages checked:',detail_checked,'artwork resolved:',artwork_resolved,'identity still pending:',sum(1 for r in google_candidates if r.get('status')!='verified'))
-          print('Google Play detail pages checked:',detail_checked,'artwork resolved:',artwork_resolved,'identity still pending:',sum(1 for r in google_candidates if r.get('status')!='verified'))
-          # Persist enriched candidate records back into the durable queue.
-          for candidate in google_candidates:
-              key=(candidate.get('package'),candidate.get('url',''))
-              candidate_map[key]=candidate
+                  print('AppWinners chart unavailable:',slug,type(exc).__name__)
+              time.sleep(2)
           google_candidates=sorted(candidate_map.values(),key=lambda r:(r.get('country',''),r.get('package',''),r.get('url','')))[:5000]
           print('Google Play discovery pages:',google_discovery_pages,'new candidates:',google_discovery_found,'pending identity verification:',len(google_candidates))
+          print('AppWinners artwork candidates:',artwork_resolved)
 
           # Google Play: registered URL input; append-only archive.
           # Removing a URL from the Google Play registration index makes it historical.
