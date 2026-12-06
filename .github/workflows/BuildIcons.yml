@@ -33,7 +33,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.2-rc12 AppWinners Chart Discovery'
+          VERSION = '3.6.2-rc13 AppWinners Package Mapping'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -586,10 +586,13 @@ jobs:
                   print('AppWinners chart rows:',slug,len(parser.rows))
                   for row in parser.rows[:200]:
                       href=row['href']
-                      package=(parse_qs(urlsplit(href).query).get('id') or [urlsplit(href).path.rstrip('/').split('/')[-1]])[0]
+                      package=(parse_qs(urlsplit(href).query).get('id') or [(urlsplit(href).path.split('/')[3] if urlsplit(href).path.startswith('/app/android/') and len(urlsplit(href).path.split('/'))>=4 else '')])[0]
                       if not re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',package): continue
                       name=' '.join(' '.join(row['text']).split())[:240] or package
                       for image in row['images']:
+                          image=html.unescape(image)
+                          match=re.fullmatch(r'https://play-lh\.googleusercontent\.com/([A-Za-z0-9_-]+)(?:=(?:s[0-9]{1,4}|w[0-9]{1,4}-h[0-9]{1,4})(?:-rw)?)?',image)
+                          if match and not valid_url('Google Play',image): image='https://play-lh.googleusercontent.com/'+match.group(1)+'=w512-h512'
                           if not valid_url('Google Play',image): continue
                           key=(package,image)
                           if key not in candidate_map:
