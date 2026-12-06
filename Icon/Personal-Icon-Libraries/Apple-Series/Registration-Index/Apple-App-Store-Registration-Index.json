@@ -7488,6 +7488,426 @@
       "app_id": 401626263,
       "country": "nl",
       "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Instagram (AU)",
+      "app_id": 389801252,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "YouTube (AU)",
+      "app_id": 544007664,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Telegram Messenger (AU)",
+      "app_id": 686449807,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Amazon Prime Video (AU)",
+      "app_id": 545519333,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "BIG W (AU)",
+      "app_id": 1589874371,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Snapchat: Chat with friends (SG)",
+      "app_id": 447188370,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "UNIQLO Singapore (SG)",
+      "app_id": 867431795,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "bilibili - Anime · Video HD (SG)",
+      "app_id": 1517062289,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Yo-Chi Singapore (SG)",
+      "app_id": 6747689854,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "NAVER Maps, Navigation (SG)",
+      "app_id": 311867728,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Setel: BUDI MADANI (MY)",
+      "app_id": 1441424081,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Temu: Shop Like a Billionaire (MY)",
+      "app_id": 1641486558,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Klook: Travel & Activities (MY)",
+      "app_id": 961850126,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Golden Screen Cinemas (MY)",
+      "app_id": 413024972,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "JustGO Malaysia (MY)",
+      "app_id": 6742439153,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Anywheel - Bike sharing (TH)",
+      "app_id": 1453812982,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "LINE (TH)",
+      "app_id": 443904275,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Netflix (TH)",
+      "app_id": 363590051,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "WhatsApp (TH)",
+      "app_id": 310633997,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Lazada | All Shipping On Us (TH)",
+      "app_id": 785385147,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Facebook (PH)",
+      "app_id": 284882215,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Chrome (PH)",
+      "app_id": 535886823,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "(Not Boring) Camera (PH)",
+      "app_id": 6737783441,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Starbucks Philippines (PH)",
+      "app_id": 6789261788,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "UNIQLO PH (PH)",
+      "app_id": 867580595,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Amazon Prime Video (IN)",
+      "app_id": 545519333,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Netflix (IN)",
+      "app_id": 363590051,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "bigbasket: Groceries and more (IN)",
+      "app_id": 660683603,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Savana - UK Fashion (IN)",
+      "app_id": 6476902707,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Pinterest: Lifestyle Ideas (IN)",
+      "app_id": 429047995,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Pinterest: Lifestyle Ideas (AE)",
+      "app_id": 429047995,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AIVI - Online Fashion Store (AE)",
+      "app_id": 1370217070,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Careem: rides, food, grocery (AE)",
+      "app_id": 592978487,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Yango: taxi, food, delivery (AE)",
+      "app_id": 1437157286,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Messenger (AE)",
+      "app_id": 454638411,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "VOX Cinemas App (SA)",
+      "app_id": 669495038,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "محلي | Mahally (SA)",
+      "app_id": 6443902847,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Facebook (SA)",
+      "app_id": 284882215,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "sard - ترجمة الألعاب (SA)",
+      "app_id": 6836876321,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ReelShort - Stream Drama & TV (SA)",
+      "app_id": 1636235979,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ReelShort - Stream Drama & TV (NG)",
+      "app_id": 1636235979,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Gorogoro- Short Drama & Reels (NG)",
+      "app_id": 6786505825,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "K.J.V. Holy Bible (NG)",
+      "app_id": 391514185,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Shazam: Find Music & Concerts (NG)",
+      "app_id": 284993459,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "VPN by Private Internet Access (NG)",
+      "app_id": 955626407,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Uber Eats: Food & Groceries (ZA)",
+      "app_id": 1058959277,
+      "country": "za",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ReelyGo - Stream Short Dramas (ZA)",
+      "app_id": 6749936320,
+      "country": "za",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "VodaPay (ZA)",
+      "app_id": 1544702651,
+      "country": "za",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Disney+ (ZA)",
+      "app_id": 1446075923,
+      "country": "za",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Pinterest: Lifestyle Ideas (ZA)",
+      "app_id": 429047995,
+      "country": "za",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Instagram (NZ)",
+      "app_id": 389801252,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Gmail – email by Google (NZ)",
+      "app_id": 422689480,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Threads (NZ)",
+      "app_id": 6446901002,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Uber Eats: Food Delivery (NZ)",
+      "app_id": 1058959277,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AliExpress Shopping App (NZ)",
+      "app_id": 436672029,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Bolt: Request a Ride (FI)",
+      "app_id": 675033630,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Yle (FI)",
+      "app_id": 1288002378,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Yle Areena (FI)",
+      "app_id": 542317657,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "OmaPosti (FI)",
+      "app_id": 410789057,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "VR Matkalla (FI)",
+      "app_id": 1410647394,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Pixum Photo Book and calendar (DK)",
+      "app_id": 1319898516,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Gemini (DK)",
+      "app_id": 6477489729,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Reverse Audio (DK)",
+      "app_id": 1254981556,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "REMA 1000 Scan Selv (DK)",
+      "app_id": 1562076454,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "IKEA (DK)",
+      "app_id": 1452164827,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Amazon (CH)",
+      "app_id": 348712880,
+      "country": "ch",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Ricardo: Secondhand Marktplatz (CH)",
+      "app_id": 429185033,
+      "country": "ch",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Pinterest (CH)",
+      "app_id": 429047995,
+      "country": "ch",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Douglas - Beauty & Parfüm (CH)",
+      "app_id": 394685685,
+      "country": "ch",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Lounge by Zalando | Outlet (CH)",
+      "app_id": 1004381470,
+      "country": "ch",
+      "category": "Lifestyle / Entertainment"
     }
   ]
 }

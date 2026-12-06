@@ -3593,7 +3593,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Malaysia Airlines - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=9175869323303769606"
     },
     {
       "package": "br.com.appfactory.movida",
@@ -3606,7 +3610,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Movida: Aluguel de Carros - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Movida+Dev"
     },
     {
       "package": "br.com.queropassagem",
@@ -3619,7 +3627,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "artwork_match_pending",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Quero Passagem: Ônibus e Hotel - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Quero+Passagem+Lta"
     },
     {
       "package": "br.com.turbi.turbi",
@@ -3632,7 +3644,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Turbi - Aluguel de Carros - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Turbi+-+Locadora+de+Ve%C3%ADculos"
     },
     {
       "package": "cl.sodimac",
@@ -3645,7 +3661,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "artwork_match_pending",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Sodimac: Hogar y Construcción - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Sodimac+SA"
     },
     {
       "package": "com.accor.appli.hybrid",
@@ -3658,7 +3678,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.adidas.app",
@@ -3671,7 +3691,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.aeromexico.aeromexico.app",
@@ -3684,7 +3704,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Aeroméxico - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Aerov%C3%ADas+de+M%C3%A9xico+S.A.+de+C.V"
     },
     {
       "package": "com.agoda.mobile.consumer",
@@ -3697,7 +3721,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.airasia.mobile",
@@ -3710,7 +3734,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "AirAsia MOVE: Flights & Hotels - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Move+Travel+Sdn.+Bhd."
     },
     {
       "package": "com.airbnb.android",
@@ -3723,7 +3751,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.alibaba.aliexpresshd",
@@ -3736,7 +3764,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.alibaba.intl.android.apps.poseidon",
@@ -3749,7 +3777,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.alibaba.wireless",
@@ -3762,7 +3790,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "1688: Factory Direct - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=1688.com"
     },
     {
       "package": "com.amazon.mShop.android.shopping",
@@ -3775,7 +3807,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.app.abhibus",
@@ -3788,7 +3820,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.auctionnow",
@@ -3801,7 +3833,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "AuctionNow Reverse Marketplace - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Auction+Now+Private+Limited"
     },
     {
       "package": "com.bigbasket.mobileapp",
@@ -3814,7 +3850,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.boc.ovss",
@@ -3827,7 +3863,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "BOC Compass - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Bank+of+China"
     },
     {
       "package": "com.booking",
@@ -3840,7 +3880,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.buyhatke.assistant",
@@ -3853,7 +3893,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Buyhatke:AI Shopping assistant - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=6898023254694664110"
     },
     {
       "package": "com.clickbus.mobile",
@@ -3866,7 +3910,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "ClickBus - Bus Tickets - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=9183546028942206366"
     },
     {
       "package": "com.coffye.cgriao",
@@ -3879,7 +3927,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Ghar Soaps - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Ghar+soaps"
     },
     {
       "package": "com.comuto",
@@ -3892,7 +3944,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.confirmtkt.lite",
@@ -3905,7 +3957,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.daraz.android",
@@ -3918,7 +3970,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.derekr.NoteCam",
@@ -3931,7 +3983,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "NoteCam Lite - GPS memo camera - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=NoteCam+Lab."
     },
     {
       "package": "com.deutschebahn.bahnbonus",
@@ -3944,7 +4000,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "BahnBonus - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Deutsche+Bahn"
     },
     {
       "package": "com.dhgate.buyermob",
@@ -3957,7 +4017,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "DHgate-online wholesale stores - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=dhgate.com"
     },
     {
       "package": "com.dslr.aramya.customer",
@@ -3970,7 +4034,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Aramya - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=DSLR+Technologies+Pvt+Ltd"
     },
     {
       "package": "com.easypath.maproute.drivingdirection.streetview",
@@ -3983,7 +4051,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.ebay.mobile",
@@ -3996,7 +4064,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.einnovation.temu",
@@ -4009,7 +4077,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.elfster.elfdroid",
@@ -4022,7 +4090,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Elfster: The Secret Santa App - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Elfster"
     },
     {
       "package": "com.emirates.ek.android",
@@ -4035,7 +4107,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Emirates - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Emirates-Group"
     },
     {
       "package": "com.etsy.android",
@@ -4048,7 +4124,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.expedia.bookings",
@@ -4061,7 +4137,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Expedia: Hotels, Flights, Cars - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=9168645875493882147"
     },
     {
       "package": "com.flightradar24free",
@@ -4074,7 +4154,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.flipkart.android",
@@ -4087,7 +4167,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.flipshopeApp",
@@ -4100,7 +4180,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Flipshope: Price Tracker - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Technosense+Media"
     },
     {
       "package": "com.fsn.nds",
@@ -4113,7 +4197,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Nykaa Fashion – Shopping App - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7268060619270196997"
     },
     {
       "package": "com.fsn.nykaa",
@@ -4126,7 +4214,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.fsn.nykaa.man",
@@ -4139,7 +4227,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Nykaa Man - Men's Shopping App - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7268060619270196997"
     },
     {
       "package": "com.fuaark",
@@ -4152,7 +4244,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Fuaark - Gym Wear Shopping App - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Fuaark"
     },
     {
       "package": "com.getyourguide.android",
@@ -4165,7 +4261,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "GetYourGuide: Travel & Tickets - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=GetYourGuide"
     },
     {
       "package": "com.gm.decolar",
@@ -4178,7 +4278,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Decolar: Voos e Hotéis - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7902160209701444436"
     },
     {
       "package": "com.gojek.app",
@@ -4191,7 +4295,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Gojek - Food & Transportation - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=4853785597837765677"
     },
     {
       "package": "com.gonext.gpsphotolocation",
@@ -4204,7 +4312,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.google.android.apps.maps",
@@ -4217,7 +4325,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.google.earth",
@@ -4230,7 +4338,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.grabtaxi.passenger",
@@ -4243,7 +4351,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.gsm.customer",
@@ -4256,7 +4364,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.gsrtc.mobileweb",
@@ -4269,7 +4377,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "GSRTC - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5143413755524121934"
     },
     {
       "package": "com.hm.goe",
@@ -4282,7 +4394,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.hoiconsumer",
@@ -4295,7 +4407,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Hoi: Your Travel Companion - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=PAX+Innovation+ICT+Services+Private+Limited"
     },
     {
       "package": "com.ilocatemobile.navigation",
@@ -4308,7 +4424,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Track Any Phone - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=8051404109374643352"
     },
     {
       "package": "com.ilyabogdanovich.geotracker",
@@ -4321,7 +4441,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Geo Tracker - GPS tracker - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Ilya+Bogdanovich"
     },
     {
       "package": "com.inditex.zara",
@@ -4334,7 +4458,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.ixigo.train.ixitrain",
@@ -4347,7 +4471,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.jpl.jiomart",
@@ -4360,7 +4484,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "JioMart Online Shopping App - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=8426036374624640337"
     },
     {
       "package": "com.katyayani.krishisevakendra",
@@ -4373,7 +4501,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Katyayani Krishi Direct - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Katyayani+Organics"
     },
     {
       "package": "com.kayak.android",
@@ -4386,7 +4518,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "KAYAK: Flights, Hotels & Cars - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5306964836620635204"
     },
     {
       "package": "com.klook",
@@ -4399,7 +4535,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Klook: Travel & Activities - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Klook+Travel+Technology+Ltd."
     },
     {
       "package": "com.kouponai",
@@ -4412,7 +4552,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Koupon: Real Deals & Codes - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Koupon"
     },
     {
       "package": "com.latam.pass",
@@ -4425,7 +4569,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "LATAM Pass - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=LATAM+Airlines+Group+S.A."
     },
     {
       "package": "com.lazada.android",
@@ -4438,7 +4586,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "artwork_match_pending",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Lazada 12.12 Sale - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=6910719627384765267"
     },
     {
       "package": "com.lego.membership",
@@ -4451,7 +4603,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "LEGO® Insiders: Shop & Rewards - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5382307214726356149"
     },
     {
       "package": "com.lenskart.app",
@@ -4464,7 +4620,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Lenskart : Eyeglasses & More - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Lenskart"
     },
     {
       "package": "com.lidl.eci.lidlplus",
@@ -4477,7 +4637,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Lidl Plus - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7666509303365930182"
     },
     {
       "package": "com.live.earth.map.cam.street.view",
@@ -4490,7 +4654,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Live Earth Map: Street View 3D - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7337695826739966257"
     },
     {
       "package": "com.madeinchina.b2b.trade",
@@ -4503,7 +4671,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.makemytrip",
@@ -4516,7 +4684,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.mamaearthapp",
@@ -4529,7 +4697,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "artwork_match_pending",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Mamaearth: Beauty Skincare App - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Honasa+Consumer+Limited"
     },
     {
       "package": "com.manash.purplle",
@@ -4542,7 +4714,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Purplle Online Beauty Shopping - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Purplle.com"
     },
     {
       "package": "com.marriott.mrt",
@@ -4555,7 +4731,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.meesho.supply",
@@ -4568,7 +4744,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.mercadolibre",
@@ -4581,7 +4757,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.mobillium.airalo",
@@ -4594,7 +4770,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.moh.nusukapp",
@@ -4607,7 +4783,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.myntra.android",
@@ -4620,7 +4796,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.ninebot.segway",
@@ -4633,7 +4809,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Segway Mobility - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7136625974997811569"
     },
     {
       "package": "com.noon.buyerapp",
@@ -4646,7 +4826,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.olx.southasia",
@@ -4659,7 +4839,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "OLX: Buy & Sell Near You - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Sobek+Auto+India+Private+Limited"
     },
     {
       "package": "com.oyo.consumer",
@@ -4672,7 +4856,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.palmonas",
@@ -4685,7 +4869,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Palmonas - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=PALMONAS"
     },
     {
       "package": "com.quickcompare.app",
@@ -4698,7 +4886,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Quick Compare: Grocery Prices - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Mobinet+Innovations+Pvt.+Ltd."
     },
     {
       "package": "com.relayrides.android.relayrides",
@@ -4711,7 +4903,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Turo — Better car rental - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Turo+Inc."
     },
     {
       "package": "com.ril.ajio",
@@ -4724,7 +4920,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.ryanair.cheapflights",
@@ -4737,7 +4933,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Ryanair - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Ryanair+Limited"
     },
     {
       "package": "com.sas.gps.easypath.routeplanner.navigation.direction.route.map",
@@ -4750,7 +4950,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Easy Route Map: GPS Navigation - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Shine+Apps+Solution"
     },
     {
       "package": "com.satellitemap.finder.navigation.earthmap.world.voice.livetraffic.direction",
@@ -4763,7 +4967,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.savana.in",
@@ -4776,7 +4980,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.shop.mova",
@@ -4789,7 +4993,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.shopback.app",
@@ -4802,7 +5006,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "ShopBack: Cashback & Rewards - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=ShopBack"
     },
     {
       "package": "com.shopee.br",
@@ -4815,7 +5023,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.shopee.id",
@@ -4828,7 +5036,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.shopee.ph",
@@ -4841,7 +5049,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "artwork_match_pending",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Shopee PH: 12.12 Sale - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Shopee+PH"
     },
     {
       "package": "com.shopee.th",
@@ -4854,7 +5066,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "artwork_match_pending",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Shopee 12.12 Birthday Sale - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Shopee+TH"
     },
     {
       "package": "com.shopify.arrive",
@@ -4867,7 +5083,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.shopping.compareprices.app2023",
@@ -4880,7 +5096,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Shopping All-in-one: Compare - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7199647554506214412"
     },
     {
       "package": "com.shopping.limeroad",
@@ -4893,7 +5113,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "LimeRoad: Online Fashion Shop - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5642470574468122749"
     },
     {
       "package": "com.sittsy.app",
@@ -4906,7 +5130,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Sittsy - Trusted Pet Sitters - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Sittsy,+LLC"
     },
     {
       "package": "com.snapdeal.main",
@@ -4919,7 +5147,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.southwestairlines.mobile",
@@ -4932,7 +5160,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Southwest Airlines: Travel App - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Southwest+Airlines"
     },
     {
       "package": "com.sygic.familywhere.android",
@@ -4945,7 +5177,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.taobao.coupon",
@@ -4958,7 +5190,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "优惠券 - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=zmm"
     },
     {
       "package": "com.taobao.taobao",
@@ -4971,7 +5207,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Taobao - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Taobao"
     },
     {
       "package": "com.tatkal.train.ticket",
@@ -4984,7 +5224,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Auto Train Ticket Booking - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=8109118806261349144"
     },
     {
       "package": "com.tiktokshop.seller",
@@ -4997,7 +5241,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.translate.translator.text.voice.camera.offline",
@@ -5010,7 +5254,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.traveloka.android",
@@ -5023,7 +5267,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Traveloka: Book Hotel & Flight - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7715819387061407285"
     },
     {
       "package": "com.trivago",
@@ -5036,7 +5284,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.ttdapp",
@@ -5049,7 +5297,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "TTDevasthanams - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=TTD+Official"
     },
     {
       "package": "com.usebounce",
@@ -5062,7 +5314,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Bounce: Luggage Storage Nearby - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Bounce,+Inc."
     },
     {
       "package": "com.vrbo.android",
@@ -5075,7 +5331,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Vrbo: Vacation Rentals - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7789388429871382475"
     },
     {
       "package": "com.whatnot_mobile",
@@ -5088,7 +5348,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.whereismytrain.android",
@@ -5101,7 +5361,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "com.zave.penny",
@@ -5114,7 +5374,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Zave: AI Shopping Assistant - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Zave+Shopping+Tech+Pvt+Ltd."
     },
     {
       "package": "com.zzkko",
@@ -5127,7 +5391,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "cris.org.in.prs.ima",
@@ -5140,7 +5404,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "IRCTC Rail Connect - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=IRCTC+Official"
     },
     {
       "package": "ctrip.english",
@@ -5153,7 +5421,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "de.flixbus.app",
@@ -5166,7 +5434,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "fc.admin.fcexpressadmin",
@@ -5179,7 +5447,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "artwork_match_pending",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "FirstCry India - Baby & Kids - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=FirstCry.com"
     },
     {
       "package": "fr.vinted",
@@ -5192,7 +5464,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "hk.easyvan.app.client",
@@ -5205,7 +5477,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "id.app.guardian",
@@ -5218,7 +5490,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Guardian ID - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Guardian+Health+%26+Beauty"
     },
     {
       "package": "in.amazon.mShop.android.shopping",
@@ -5231,7 +5507,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Amazon India Shop, Pay, miniTV - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Amazon+Mobile+LLC"
     },
     {
       "package": "in.redbus.android",
@@ -5244,7 +5524,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "in.swiggy.android.instamart",
@@ -5257,7 +5537,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "io.wifimap.wifimap",
@@ -5270,7 +5550,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "net.skyscanner.android.main",
@@ -5283,7 +5563,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "org.cris.aikyam",
@@ -5296,7 +5576,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "ru.ozon.app.android",
@@ -5309,7 +5589,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "OZON: товары, одежда, билеты - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=6341061843515923110"
     },
     {
       "package": "ru.tutu.tutu_emp",
@@ -5322,7 +5606,11 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-06T20:33:22Z",
+      "official_title": "Flights, railways, hotels - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=8624234617617281862"
     },
     {
       "package": "trendyol.com",
@@ -5335,7 +5623,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T20:04:30Z"
+      "artwork_checked_at": "2026-12-06T20:33:19Z"
     },
     {
       "package": "app.adtelecoms.com.ng",
