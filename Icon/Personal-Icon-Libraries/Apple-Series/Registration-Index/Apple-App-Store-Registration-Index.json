@@ -3798,6 +3798,186 @@
       "app_id": 566561555,
       "country": "sg",
       "category": "Media"
+    },
+    {
+      "name": "Ticketmaster－Buy, Sell Tickets (AU)",
+      "app_id": 500003565,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Australia Post (AU)",
+      "app_id": 380897313,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "myGov (AU)",
+      "app_id": 938033081,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Waze Navigation & Live Traffic (AU)",
+      "app_id": 323229106,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Spotify: Get music & podcasts (AU)",
+      "app_id": 324684580,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "IKEA – Home furnishings (SG)",
+      "app_id": 1622334309,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AMap Global (SG)",
+      "app_id": 461703208,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Priority Pass+ (SG)",
+      "app_id": 6739207531,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Meituan-Eat Better,Live Better (SG)",
+      "app_id": 423084029,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "TikTok-Global Video Community (SG)",
+      "app_id": 1235601864,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ChatGPT (MY)",
+      "app_id": 6448311069,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "CHAGEE (MY)",
+      "app_id": 6502439682,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Grab: Food Delivery, Taxi Ride (MY)",
+      "app_id": 647268330,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "CelcomDigi (MY)",
+      "app_id": 6482219793,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Shopee MY: 12.12 Birthday Sale (MY)",
+      "app_id": 959841113,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Shopee 12.12 ลดใหญ่วันเกิด (TH)",
+      "app_id": 959841453,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "True (TH)",
+      "app_id": 394602822,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Maps (TH)",
+      "app_id": 585027354,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Grab: Food Delivery, Taxi Ride (TH)",
+      "app_id": 647268330,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Pure Tuber: Music & Video (TH)",
+      "app_id": 6743516502,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Angkas: Motorcycle Taxi PH (PH)",
+      "app_id": 6464280697,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "JoyRide: Book Moto Taxi & Car (PH)",
+      "app_id": 1482083123,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Threads (PH)",
+      "app_id": 6446901002,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "foodpanda: Food & Groceries (PH)",
+      "app_id": 758103884,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Spotify: Music and Podcasts (PH)",
+      "app_id": 324684580,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Flipkart - Online Shopping App (IN)",
+      "app_id": 742044692,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Amazon India Shop, Pay, miniTV (IN)",
+      "app_id": 1478350915,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Zomato: Food Delivery & Dining (IN)",
+      "app_id": 434613896,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Nykaa Fashion - Shopping App (IN)",
+      "app_id": 1439872423,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Uber: Rides, eats, and more (IN)",
+      "app_id": 368677368,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
     }
   ]
 }
