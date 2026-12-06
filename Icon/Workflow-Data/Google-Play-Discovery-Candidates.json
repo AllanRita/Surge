@@ -565,6 +565,18 @@
       "developer_reference": "https://play.google.com/store/apps/dev?id=5602309161373665584"
     },
     {
+      "package": "com.buyhatke.assistant",
+      "name": "Buyhatke:AI Shopping assistant - Apps on Google Play",
+      "store_url": "https://play.google.com/store/apps/details?id=com.buyhatke.assistant",
+      "url": "",
+      "category": "Shopping",
+      "country": "in",
+      "source_query": "shopping",
+      "status": "identity_unverified",
+      "discovered_at": "2026-12-06T09:26:34Z",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=6898023254694664110"
+    },
+    {
       "package": "com.cf.flightsearch",
       "name": "Cheapflights: Flights & Hotels - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=com.cf.flightsearch",
@@ -1788,6 +1800,17 @@
       "discovered_at": "2026-12-06T05:11:53Z"
     },
     {
+      "package": "de.telekom.magentatv.mobile",
+      "name": "MagentaTV: TV & Streaming Telekom Deutschland GmbH 4.5 star",
+      "store_url": "https://play.google.com/store/apps/details?id=de.telekom.magentatv.mobile",
+      "url": "",
+      "category": "Media",
+      "country": "in",
+      "source_query": "streaming",
+      "status": "identity_unverified",
+      "discovered_at": "2026-12-06T09:26:33Z"
+    },
+    {
       "package": "eu.tatemtelecom",
       "name": "TATEM TELECOM Tatemcongo",
       "store_url": "https://play.google.com/store/apps/details?id=eu.tatemtelecom",
@@ -1841,6 +1864,17 @@
       "source_query": "food delivery",
       "status": "identity_unverified",
       "discovered_at": "2026-12-06T05:11:52Z"
+    },
+    {
+      "package": "in.swiggy.android.instamart",
+      "name": "Instamart: Groceries & more Swiggy Instamart 4.6 star",
+      "store_url": "https://play.google.com/store/apps/details?id=in.swiggy.android.instamart",
+      "url": "",
+      "category": "Shopping",
+      "country": "in",
+      "source_query": "shopping",
+      "status": "identity_unverified",
+      "discovered_at": "2026-12-06T09:26:34Z"
     },
     {
       "package": "in.swiggy.android.toing",
@@ -2184,6 +2218,17 @@
       "discovered_at": "2026-12-06T05:12:16Z"
     },
     {
+      "package": "co.ke.buscar",
+      "name": "Buscar Voltic",
+      "store_url": "https://play.google.com/store/apps/details?id=co.ke.buscar",
+      "url": "",
+      "category": "Travel",
+      "country": "ng",
+      "source_query": "travel",
+      "status": "identity_unverified",
+      "discovered_at": "2026-12-06T09:26:58Z"
+    },
+    {
       "package": "com.alibaba.wireless",
       "name": "1688: Factory Direct 1688.com 3.9 star",
       "store_url": "https://play.google.com/store/apps/details?id=com.alibaba.wireless",
@@ -2468,6 +2513,17 @@
       "source_query": "telecom",
       "status": "identity_unverified",
       "discovered_at": "2026-12-06T05:12:06Z"
+    },
+    {
+      "package": "com.nintendo.znba",
+      "name": "Nintendo Music Nintendo Co., Ltd. 4.9 star",
+      "store_url": "https://play.google.com/store/apps/details?id=com.nintendo.znba",
+      "url": "",
+      "category": "Music",
+      "country": "ph",
+      "source_query": "music streaming",
+      "status": "identity_unverified",
+      "discovered_at": "2026-12-06T09:26:47Z"
     },
     {
       "package": "com.shopback.app",
