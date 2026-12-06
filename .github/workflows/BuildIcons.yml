@@ -33,7 +33,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.2-rc4 Regional App Discovery'
+          VERSION = '3.6.2-rc5 Regional App Discovery'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -278,7 +278,7 @@ jobs:
           discovered=[]
           regions=['au','sg','kr','tw','my','th','ph','in','mx','ar','cl','co','ae','sa','ke','ng','za','nz','se','no','fi','dk','nl','ch']
           offset=(int(time.time()//86400)*8)%len(regions)
-          for country in (regions[offset:]+regions[:offset])[:8]:
+          for country in (regions[offset:]+regions[:offset])[:24]:
               chart=f'https://rss.marketingtools.apple.com/api/v2/{country}/apps/top-free/100/apps.json'
               allowed.add(chart)
               try:
