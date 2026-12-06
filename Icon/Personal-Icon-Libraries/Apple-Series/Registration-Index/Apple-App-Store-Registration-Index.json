@@ -5448,6 +5448,456 @@
       "app_id": 335187483,
       "country": "nl",
       "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "WhatsApp (AU)",
+      "app_id": 310633997,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "DoorDash - Food Delivery (AU)",
+      "app_id": 719972451,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Gemini (AU)",
+      "app_id": 6477489729,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Uber Eats: Food Delivery (AU)",
+      "app_id": 1058959277,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "TikTok (AU)",
+      "app_id": 835599320,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Threads (SG)",
+      "app_id": 6446901002,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Telegram Messenger (SG)",
+      "app_id": 686449807,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Trip.com: Flight, Hotel, Train (SG)",
+      "app_id": 681752345,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google - More ways to search (SG)",
+      "app_id": 284815942,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Gmail - Email by Google (SG)",
+      "app_id": 422689480,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Luckin Coffee (MY)",
+      "app_id": 1670047297,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Gemini (MY)",
+      "app_id": 6477489729,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "YouTube (MY)",
+      "app_id": 544007664,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Life360: Family Safety & GPS (MY)",
+      "app_id": 384830320,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "(Not Boring) Camera (MY)",
+      "app_id": 6737783441,
+      "country": "my",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Meitu: AI Photo & Video Editor (TH)",
+      "app_id": 416048305,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "X (TH)",
+      "app_id": 333903271,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Chrome (TH)",
+      "app_id": 535886823,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Major Cineplex (TH)",
+      "app_id": 465350288,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Thailand Post (TH)",
+      "app_id": 6754161167,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Telegram Messenger (PH)",
+      "app_id": 686449807,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ChatGPT (PH)",
+      "app_id": 6448311069,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ReelyGo - Stream Short Dramas (PH)",
+      "app_id": 6749936320,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Move It: Book a Moto Taxi (PH)",
+      "app_id": 1481198245,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "TikTok-Global Video Community (PH)",
+      "app_id": 1235601864,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Zepto: Groceries in minutes (IN)",
+      "app_id": 1575323645,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "(Not Boring) Camera (IN)",
+      "app_id": 6737783441,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AJIO Online Shopping App (IN)",
+      "app_id": 1113425372,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "RailOne (IN)",
+      "app_id": 6473384334,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ReelyGo - Stream Short Dramas (IN)",
+      "app_id": 6749936320,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Threads (AE)",
+      "app_id": 6446901002,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "talabat: Food, grocery & more (AE)",
+      "app_id": 451001072,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Amazon - Shopping made easy (AE)",
+      "app_id": 297606951,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "BEANZ - بينز (AE)",
+      "app_id": 1532652635,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "VPN Proxy Master - Unlimited (AE)",
+      "app_id": 1025707485,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Trendyol: Online Shopping (SA)",
+      "app_id": 524362642,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "نفاذ | NAFATH (SA)",
+      "app_id": 1598909871,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "mystc KSA (SA)",
+      "app_id": 808807355,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "WhatsApp (SA)",
+      "app_id": 310633997,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Telegram Messenger (SA)",
+      "app_id": 686449807,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Gemini (KE)",
+      "app_id": 6477489729,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Truecaller: Premium Caller ID (KE)",
+      "app_id": 448142450,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Cricfy TV : Live Sports (KE)",
+      "app_id": 6762036100,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Atlas Capture: Earn Money (KE)",
+      "app_id": 6755671397,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ReelShort - Stream Drama & TV (KE)",
+      "app_id": 1636235979,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Maps (NG)",
+      "app_id": 585027354,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google - More ways to search (NG)",
+      "app_id": 284815942,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "CDcare Pay Small Small App (NG)",
+      "app_id": 1500264724,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Bolt: Request a Ride (NG)",
+      "app_id": 675033630,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "NJ Gift Card:sell gift cards (NG)",
+      "app_id": 6755986190,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ReelShort - Stream Drama & TV (NZ)",
+      "app_id": 1636235979,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "2degrees NZ (NZ)",
+      "app_id": 1644982218,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Everyday Rewards (NZ)",
+      "app_id": 1489403660,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "FlickReels - AI Story & Drama (NZ)",
+      "app_id": 6514312894,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Maps (NZ)",
+      "app_id": 585027354,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Roborock (NO)",
+      "app_id": 1462875428,
+      "country": "no",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "DIGG Pizza (NO)",
+      "app_id": 1522202208,
+      "country": "no",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ReelShort - Stream Drama & TV (NO)",
+      "app_id": 1636235979,
+      "country": "no",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "(Not Boring) Camera (NO)",
+      "app_id": 6737783441,
+      "country": "no",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "McDonald's (NO)",
+      "app_id": 1217507712,
+      "country": "no",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "K-Ruoka (FI)",
+      "app_id": 1012903895,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "St1 Way (FI)",
+      "app_id": 1258639491,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Ticketmaster－Buy, Sell Tickets (FI)",
+      "app_id": 500003565,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Cluby (FI)",
+      "app_id": 1220424273,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ChatGPT (FI)",
+      "app_id": 6448311069,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Amazon Prime Video (DK)",
+      "app_id": 545519333,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Magasin Goodie (DK)",
+      "app_id": 1240273612,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Elpriser.dk: Electricity Price (DK)",
+      "app_id": 6819040731,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "McDonald's (DK)",
+      "app_id": 1217507712,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Suno: Songs & Music Maker (DK)",
+      "app_id": 6480136315,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Anker eufy (NL)",
+      "app_id": 1424956516,
+      "country": "nl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "HEMA (NL)",
+      "app_id": 660294353,
+      "country": "nl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Pinterest (NL)",
+      "app_id": 429047995,
+      "country": "nl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Intratuin: Planten & Wonen (NL)",
+      "app_id": 1479674177,
+      "country": "nl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Lime - #RideGreen (NL)",
+      "app_id": 1199780189,
+      "country": "nl",
+      "category": "Lifestyle / Entertainment"
     }
   ]
 }
