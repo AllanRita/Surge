@@ -33,7 +33,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.2-rc13 AppWinners Package Mapping'
+          VERSION = '3.6.2-rc14 Candidate Artwork Validation'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -605,6 +605,29 @@ jobs:
           google_candidates=sorted(candidate_map.values(),key=lambda r:(r.get('country',''),r.get('package',''),r.get('url','')))[:5000]
           print('Google Play discovery pages:',google_discovery_pages,'new candidates:',google_discovery_found,'pending identity verification:',len(google_candidates))
           print('AppWinners artwork candidates:',artwork_resolved)
+
+          # Validate candidate image availability without promoting unverified identities.
+          from concurrent.futures import ThreadPoolExecutor
+          registered_tokens={urlsplit(r['url']).path.split('=')[0] for r in google_input}
+          def check_candidate_artwork(row):
+              url=row.get('url','')
+              if not valid_url('Google Play',url): return 'invalid'
+              if urlsplit(url).path.split('=')[0] in registered_tokens: return 'already_registered'
+              try:
+                  req=Request(url,method='HEAD',headers={'User-Agent':UA,'Accept':'image/*'})
+                  with opener.open(req,timeout=8) as res:
+                      if res.geturl()==url and res.status==200 and res.headers.get_content_type() in {'image/png','image/jpeg','image/webp'}:
+                          return 'available'
+              except Exception:
+                  pass
+              return 'unverified'
+          artwork_queue=sorted([r for r in google_candidates if r.get('url')],key=lambda r:(r.get('artwork_checked_at',''),r.get('package','')))[:200]
+          with ThreadPoolExecutor(max_workers=8) as pool:
+              artwork_results=list(pool.map(check_candidate_artwork,artwork_queue))
+          for row,result in zip(artwork_queue,artwork_results):
+              row['artwork_status']=result
+              row['artwork_checked_at']=datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+          print('Google candidate artwork checks:',len(artwork_queue),'available:',artwork_results.count('available'),'already registered:',artwork_results.count('already_registered'),'unverified:',artwork_results.count('unverified'))
 
           # Google Play: registered URL input; append-only archive.
           # Removing a URL from the Google Play registration index makes it historical.
