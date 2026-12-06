@@ -1,18 +1,18 @@
 # AllanRita Icon Library
 
-Version: V3.6.2-rc16 Stable Acceptance Build
+Version: V3.6.2-rc17 Google Registration Closure
 
 External icon links only. No image mirroring.
 
 | Index | Icons | Link |
 |---|---:|---|
-| All.json | 10339 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
+| All.json | 10438 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
 | Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json | 1 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json | 3558 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json | 270 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 955 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json | 283 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json) |
-| Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json | 548 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) |
+| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 987 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
+| Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json | 285 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json) |
+| Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json | 613 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) |
 | Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Icon-Library.json | 0 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Icon-Library.json) |
 | Authors-Icon-Libraries/Qure-Color-Icon-Library.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Qure-Color-Icon-Library.json) |
 | Authors-Icon-Libraries/Qure-Mini-Icon-Library.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Qure-Mini-Icon-Library.json) |
@@ -1447,21 +1447,84 @@ External icon links only. No image mirroring.
 - [595287172](https://apps.apple.com/ch/app/id595287172)
 - [401626263](https://apps.apple.com/ch/app/id401626263)
 - [6475111359](https://apps.apple.com/ch/app/id6475111359)
+- [333903271](https://apps.apple.com/au/app/id333903271)
+- [681752345](https://apps.apple.com/au/app/id681752345)
+- [518684914](https://apps.apple.com/au/app/id518684914)
+- [6777471316](https://apps.apple.com/au/app/id6777471316)
+- [363590051](https://apps.apple.com/au/app/id363590051)
+- [6749936320](https://apps.apple.com/th/app/id6749936320)
+- [429047995](https://apps.apple.com/th/app/id429047995)
+- [1574436604](https://apps.apple.com/th/app/id1574436604)
+- [1086505626](https://apps.apple.com/th/app/id1086505626)
+- [1017492454](https://apps.apple.com/th/app/id1017492454)
+- [6670430706](https://apps.apple.com/ph/app/id6670430706)
+- [6737513497](https://apps.apple.com/ph/app/id6737513497)
+- [785385147](https://apps.apple.com/ph/app/id785385147)
+- [6670533913](https://apps.apple.com/ph/app/id6670533913)
+- [6596771144](https://apps.apple.com/ph/app/id6596771144)
+- [1450835575](https://apps.apple.com/ae/app/id1450835575)
+- [1374301965](https://apps.apple.com/ae/app/id1374301965)
+- [1161312751](https://apps.apple.com/ae/app/id1161312751)
+- [1199780189](https://apps.apple.com/ae/app/id1199780189)
+- [6504849169](https://apps.apple.com/ae/app/id6504849169)
+- [1490487307](https://apps.apple.com/sa/app/id1490487307)
+- [6827984338](https://apps.apple.com/sa/app/id6827984338)
+- [1434401416](https://apps.apple.com/sa/app/id1434401416)
+- [1545109647](https://apps.apple.com/sa/app/id1545109647)
+- [681487514](https://apps.apple.com/sa/app/id681487514)
+- [1436799971](https://apps.apple.com/ke/app/id1436799971)
+- [1370293473](https://apps.apple.com/ke/app/id1370293473)
+- [367003839](https://apps.apple.com/ke/app/id367003839)
+- [6475184213](https://apps.apple.com/ke/app/id6475184213)
+- [6473276045](https://apps.apple.com/ke/app/id6473276045)
+- [324684580](https://apps.apple.com/ng/app/id324684580)
+- [6670604854](https://apps.apple.com/ng/app/id6670604854)
+- [545519333](https://apps.apple.com/ng/app/id545519333)
+- [886492891](https://apps.apple.com/ng/app/id886492891)
+- [367003839](https://apps.apple.com/za/app/id367003839)
+- [1035303848](https://apps.apple.com/za/app/id1035303848)
+- [467168196](https://apps.apple.com/za/app/id467168196)
+- [6793054307](https://apps.apple.com/za/app/id6793054307)
+- [1261357517](https://apps.apple.com/za/app/id1261357517)
+- [1446388027](https://apps.apple.com/nz/app/id1446388027)
+- [6737783441](https://apps.apple.com/nz/app/id6737783441)
+- [1476031964](https://apps.apple.com/nz/app/id1476031964)
+- [545519333](https://apps.apple.com/nz/app/id545519333)
+- [520400855](https://apps.apple.com/nz/app/id520400855)
+- [545519333](https://apps.apple.com/no/app/id545519333)
+- [310633997](https://apps.apple.com/no/app/id310633997)
+- [1115120118](https://apps.apple.com/no/app/id1115120118)
+- [436672029](https://apps.apple.com/no/app/id436672029)
+- [1117424833](https://apps.apple.com/no/app/id1117424833)
+- [284815942](https://apps.apple.com/fi/app/id284815942)
+- [983156458](https://apps.apple.com/fi/app/id983156458)
+- [932493382](https://apps.apple.com/fi/app/id932493382)
+- [324684580](https://apps.apple.com/fi/app/id324684580)
+- [6739207531](https://apps.apple.com/fi/app/id6739207531)
+- [6815147326](https://apps.apple.com/dk/app/id6815147326)
+- [943438893](https://apps.apple.com/dk/app/id943438893)
+- [1447353892](https://apps.apple.com/dk/app/id1447353892)
+- [515236434](https://apps.apple.com/dk/app/id515236434)
+- [1502217102](https://apps.apple.com/dk/app/id1502217102)
+- [1605170923](https://apps.apple.com/nl/app/id1605170923)
+- [482401785](https://apps.apple.com/ch/app/id482401785)
+- [480599198](https://apps.apple.com/ch/app/id480599198)
+- [1261812151](https://apps.apple.com/ch/app/id1261812151)
 
 ## Apple icon history
 
-Current apps: 1372
-Visible historical URLs: 284
+Current apps: 1435
+Visible historical URLs: 286
 Hidden historical URLs: 0
-Archived versions: 1660
+Archived versions: 1726
 
 ## Google Play
 
-Manual registered URLs: 548
-Visible current URLs: 548
+Manual registered URLs: 613
+Visible current URLs: 613
 Visible historical URLs: 0
 Hidden URLs: 0
-Archived URLs: 548
+Archived URLs: 613
 
 Google Play search discovery writes unverified candidates to Workflow-Data/Google-Play-Discovery-Candidates.json. Candidates are not published into the selectable icon library until app identity and artwork are verified. Verified artwork is then registered in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. Removing a registered URL makes it historical; the archive is retained.
 
