@@ -253,6 +253,18 @@
       "developer_reference": ""
     },
     {
+      "package": "com.tgis.mobileapp",
+      "name": "Telecom GIS - Apps on Google Play",
+      "store_url": "https://play.google.com/store/apps/details?id=com.tgis.mobileapp",
+      "url": "",
+      "category": "Lifestyle",
+      "country": "id",
+      "source_query": "telecom",
+      "status": "identity_unverified",
+      "discovered_at": "2026-12-06T12:21:35Z",
+      "developer_reference": ""
+    },
+    {
       "package": "tv.monacotelecom.play",
       "name": "Monaco Telecom TV - Apps on Google Play",
       "store_url": "https://play.google.com/store/apps/details?id=tv.monacotelecom.play",
@@ -2304,6 +2316,17 @@
       "source_query": "shopping",
       "status": "identity_unverified",
       "discovered_at": "2026-12-06T05:12:14Z"
+    },
+    {
+      "package": "com.konga.androida",
+      "name": "Konga Online Marketplace Konga Online Shopping Limited 4.4 star",
+      "store_url": "https://play.google.com/store/apps/details?id=com.konga.androida",
+      "url": "",
+      "category": "Shopping",
+      "country": "ng",
+      "source_query": "shopping",
+      "status": "identity_unverified",
+      "discovered_at": "2026-12-06T12:21:46Z"
     },
     {
       "package": "com.lenskart.app",
