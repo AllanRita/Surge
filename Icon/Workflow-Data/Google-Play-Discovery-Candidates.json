@@ -3592,12 +3592,42 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Malaysia Airlines - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=9175869323303769606"
+    },
+    {
+      "package": "app.blinkit.onboarding",
+      "name": "30 3 Blinkit Delivery Partner Blinkit 1",
+      "url": "https://play-lh.googleusercontent.com/aofpsPtZzJvwd15ONLZYGOKFoopiwc_6J9lG-hXQR1J_YFP7Rn7QsN8j-9eUVm_EsAdjVp1GWdxdpE8mce2www=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=app.blinkit.onboarding",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "app.plantee",
+      "name": "Plantee: Go Plant-based & Earn # 118 73",
+      "url": "https://play-lh.googleusercontent.com/0KTGu4yh0lnoqOW9qdhrbhz1NRIUJam7RbLArE7XZ031Jr0SWUj_NpaAYsneRX_MZ1DHAsff7kxhZ7PeZqMbJlQ=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=app.plantee",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Plantee: Easy Climate Action - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Plantee"
     },
     {
       "package": "br.com.appfactory.movida",
@@ -3609,12 +3639,42 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Movida: Aluguel de Carros - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Movida+Dev"
+    },
+    {
+      "package": "br.com.brainweb.ifood",
+      "name": "10 1 iFood comida e mercado em casa iFood Delivery de Comida e Mercado 148",
+      "url": "https://play-lh.googleusercontent.com/u4lHkK2PQF0RuCCS_5NFWtmXjZ0UnMrFN13RbiWo8LF4Aw5nlXTw_7berzgkyayOi-PE0lkZhjsqZXaFngFyXw=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=br.com.brainweb.ifood",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "br.com.ifood.ailo",
+      "name": "Ailo: IA delivery iFood # 141 30",
+      "url": "https://play-lh.googleusercontent.com/a5VXClyBZsmm0X8r4WQFqtK9q_4PJTi25Xz5zzumgwxFEAq5d5EFm3WOkOBtBaUHrigyUT9XLWysAplOoW7H=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=br.com.ifood.ailo",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "artwork_match_pending",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Ailo: IA delivery iFood - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=iFood+Delivery+de+Comida+e+Mercado"
     },
     {
       "package": "br.com.queropassagem",
@@ -3627,9 +3687,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-06T23:36:41Z",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "Quero Passagem: Ônibus e Hotel - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Quero+Passagem+Lta"
     },
@@ -3643,8 +3703,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Turbi - Aluguel de Carros - Apps on Google Play",
@@ -3661,11 +3721,24 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-06T23:36:41Z",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "Sodimac: Hogar y Construcción - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Sodimac+SA"
+    },
+    {
+      "package": "com.Dominos",
+      "name": "25 4 Domino's Pizza - Food Delivery Jubilant Foodworks 1",
+      "url": "https://play-lh.googleusercontent.com/O8YSXi4yJeyKCzV45RMFK7oChDB8qIBCUWq4Yt_dfcqByFy27sTGe7sU9ucex8W_zButZ7-RmqiXUSN1lk9s=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.Dominos",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.accor.appli.hybrid",
@@ -3678,7 +3751,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.adidas.app",
@@ -3691,7 +3764,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.aeromexico.aeromexico.app",
@@ -3703,8 +3776,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Aeroméxico - Apps on Google Play",
@@ -3721,7 +3794,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.airasia.mobile",
@@ -3733,8 +3806,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "AirAsia MOVE: Flights & Hotels - Apps on Google Play",
@@ -3751,7 +3824,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.alibaba.aliexpresshd",
@@ -3764,7 +3837,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.alibaba.intl.android.apps.poseidon",
@@ -3777,7 +3850,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.alibaba.wireless",
@@ -3789,8 +3862,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "1688: Factory Direct - Apps on Google Play",
@@ -3807,7 +3880,24 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.ananinja.lava",
+      "name": "50 3 Ninja - نينجا Ana Ninja 148",
+      "url": "https://play-lh.googleusercontent.com/QISFZUUc_pkBBKjhn7oGQkSZd9ynTSHgJ-tJoVDVWBPCExzm9viEGGGUkpDCdNJEFG2xCvoEOZ_5fLdkZAMg=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.ananinja.lava",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Ninja - نينجا - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Ana+Ninja"
     },
     {
       "package": "com.app.abhibus",
@@ -3820,7 +3910,67 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.app.tgtg",
+      "name": "20 4 Too Good To Go: End Food Waste Too Good To Go Aps · Food & Drink 33",
+      "url": "https://play-lh.googleusercontent.com/SKnwpZGNeXk8dSPNH2l3tDkpweSu8WWZ-UfC576vhK5d0RQKeYyPGCqsaM1b_7HoZdzjHvutaA6xqcqvBwcEtA=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.app.tgtg",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.application.zomato",
+      "name": "3 1 Zomato: Food Delivery & Dining Zomato · Food & Drink 154",
+      "url": "https://play-lh.googleusercontent.com/A1_fnBW1GHf4v957UIb-gjsTFcMT7dSbW9kh9YKdWo3kq90RhfCiv8RUBLtHvfUSZYXA3ZSXkS9mQ4Rr83g3_Q=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.application.zomato",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.arammeem.android.apps.toyou",
+      "name": "ToYou. Food & Grocery Delivery # 138 NEW",
+      "url": "https://play-lh.googleusercontent.com/h402V7tSkPCeIPJZLP4cOe_hXEo7Hvf4WIzup-gp5caZY-KMkX4I73GgXbL6BXosDMtmOGD_vr_ZDdzf2HKP=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.arammeem.android.apps.toyou",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "ToYou. Food & Grocery Delivery - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=ToYou.io"
+    },
+    {
+      "package": "com.astro.shop",
+      "name": "47 5 ASTRO - Groceries in Minutes PT Astro Technologies Indonesia 138",
+      "url": "https://play-lh.googleusercontent.com/fvwYPaQPrxjF1L_qI052drdMrhsBJibXdS0Y7mg8QfkJdSPExnZnAK14mK7X29r4CdIVNKKw8fz00LoGc7sO=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.astro.shop",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "artwork_match_pending",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "ASTRO - Groceries in Minutes - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=8748606328908976177"
     },
     {
       "package": "com.auctionnow",
@@ -3832,8 +3982,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "AuctionNow Reverse Marketplace - Apps on Google Play",
@@ -3850,7 +4000,24 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.blinkit.bistro",
+      "name": "34 12 Bistro: Food in minutes Blinkit 138",
+      "url": "https://play-lh.googleusercontent.com/hg_1f2ZpUQo_1FMvP_uS3tIhl9f_-Py9QXo3qMuZPO9HJo4wuBrD8D4tkhROi44t4F4F3zlfVHXVkTIPMjNgew=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.blinkit.bistro",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Bistro: Food in minutes - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7650048150730203407"
     },
     {
       "package": "com.boc.ovss",
@@ -3862,12 +4029,25 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "BOC Compass - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Bank+of+China"
+    },
+    {
+      "package": "com.bolt.deliveryclient",
+      "name": "23 3 Bolt Food: Delivery & Takeaway Bolt Technology 169",
+      "url": "https://play-lh.googleusercontent.com/sKs-ie_fs4ctGMKnmwYlC-boy0GqrGD2t7eiR9AXLPvXyJPbMcXemGxubvb_T43cutXPFNOta7rmFcJPsB3I=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.bolt.deliveryclient",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.booking",
@@ -3880,7 +4060,24 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.breadfast",
+      "name": "Breadfast: Groceries And More # 177 41",
+      "url": "https://play-lh.googleusercontent.com/p3v-d7nHy_6IPlTMlvqefD5JfWSo-HBxZX-hqdByV0cJqH-H5o7KuMuYGMyKcLOCuzt3Lb1TD2-_i3n_eG1l=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.breadfast",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Breadfast: Groceries And More - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Breadfast,+Inc."
     },
     {
       "package": "com.buyhatke.assistant",
@@ -3892,8 +4089,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Buyhatke:AI Shopping assistant - Apps on Google Play",
@@ -3909,8 +4106,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "ClickBus - Bus Tickets - Apps on Google Play",
@@ -3926,8 +4123,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Ghar Soaps - Apps on Google Play",
@@ -3944,7 +4141,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.confirmtkt.lite",
@@ -3957,7 +4154,24 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.coupang.mobile.eats",
+      "name": "Coupang Eats - Food Delivery # 195 37",
+      "url": "https://play-lh.googleusercontent.com/CBkhhaayZnh_KbjEcNjUwicICY8BPhzkpM_FTEinbFTPuE8L4ptnYBNCKjbTw6f34KSgvKyhI99BclOkhy0R=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.coupang.mobile.eats",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Coupang Eats - Food Delivery - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5181405714792170109"
     },
     {
       "package": "com.daraz.android",
@@ -3970,7 +4184,33 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.dd.doordash",
+      "name": "8 4 DoorDash: Food, Grocery, More DoorDash · Food & Drink 165",
+      "url": "https://play-lh.googleusercontent.com/daqnb5FdirTUewbv81mzwbnhD6_d1ITPYjM-XBFykk3QXRebKeaZLwWjyIbFKzLaEm6c12_wqVEHQhVrX3kO=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.dd.doordash",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.deliveroo.orderapp",
+      "name": "18 10 Deliveroo: Food & Shopping Deliveroo 169",
+      "url": "https://play-lh.googleusercontent.com/5B5-F3S-7qYzGSCwXdllQFu7WHy_yuBKLaoU0L3V9VUzpCjGAURVDqbMJJh2SSEirHW5tjo6smehsrjI6lARGQ=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.deliveroo.orderapp",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.derekr.NoteCam",
@@ -3982,8 +4222,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "NoteCam Lite - GPS memo camera - Apps on Google Play",
@@ -3999,8 +4239,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "BahnBonus - Apps on Google Play",
@@ -4016,12 +4256,29 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "DHgate-online wholesale stores - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=dhgate.com"
+    },
+    {
+      "package": "com.done.faasos",
+      "name": "29 2 EatSure Food Delivery Rebel Marketplace Private Limited 136",
+      "url": "https://play-lh.googleusercontent.com/rge1TD1xUvaa32NNReRUFkAFWW9rqnpbRFt3_LfwKy--H26l29b236FUM4TCIF5mqTDA0-LDOmyln-r4rvQZmDk=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.done.faasos",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "EatSure Food Delivery - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Rebel+Marketplace+Private+Limited"
     },
     {
       "package": "com.dslr.aramya.customer",
@@ -4033,8 +4290,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Aramya - Apps on Google Play",
@@ -4051,7 +4308,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.ebay.mobile",
@@ -4064,7 +4321,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.einnovation.temu",
@@ -4077,7 +4334,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.elfster.elfdroid",
@@ -4089,8 +4346,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Elfster: The Secret Santa App - Apps on Google Play",
@@ -4106,12 +4363,72 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Emirates - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Emirates-Group"
+    },
+    {
+      "package": "com.emn8.mobilem8.nativeapp.bk",
+      "name": "49 22 BURGER KING® App Burger King, Inc. · Food & Drink 3",
+      "url": "https://play-lh.googleusercontent.com/o3D9bdrSDrNK-ln-VvKpJpSMAdnzVkn4ZqpW5YC2Ja1DeNBm08fCeJ4HVD8xo2iTdgJUa7OfXU72kJrl1lbM=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.emn8.mobilem8.nativeapp.bk",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "BURGER KING® App - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Burger+King,+Inc."
+    },
+    {
+      "package": "com.endless.cookbook",
+      "name": "Daily Recipes Cookbook App # 88 43",
+      "url": "https://play-lh.googleusercontent.com/3torD-RXjedvXdNKBbM6ISlg2ssc6o2SlaSiHhzQ4l0yKmQE9KBFgHDI5tGXfLvNjZB_j-hrNRi49F4olLqV=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.endless.cookbook",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.endless.kitchenbook",
+      "name": "41 9 Kitchen Book Recipes TarrySoft 157",
+      "url": "https://play-lh.googleusercontent.com/Idf33yRzo5QidnoEduVYskHemxmK4zOwHOoNoQeG8bhjUX36q_yt3hY6zxansA81HENbf7t2-JiDBhMUMy0LCw=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.endless.kitchenbook",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.enoc.yesrewards",
+      "name": "Yes Rewards by ENOC # 186 BACK",
+      "url": "https://play-lh.googleusercontent.com/PPwXAtbm4-7QbAsx4WUgALT9NhxAmkegLGteD1u3tScqffvjX1aaJkVwd5ZrIju_QZJogsuMukqTfrRtryNTcrA=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.enoc.yesrewards",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Yes Rewards by ENOC - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Emirates+National+Oil+Company+Limited+%28ENOC%29+L.L.C"
     },
     {
       "package": "com.etsy.android",
@@ -4124,7 +4441,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.expedia.bookings",
@@ -4136,8 +4453,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Expedia: Hotels, Flights, Cars - Apps on Google Play",
@@ -4154,7 +4471,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.flipkart.android",
@@ -4167,7 +4484,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.flipshopeApp",
@@ -4179,12 +4496,25 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Flipshope: Price Tracker - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Technosense+Media"
+    },
+    {
+      "package": "com.forkcast890.app",
+      "name": "13 = NeatEat: Meal & Recipe Planner Neat Builds · Food & Drink 187",
+      "url": "https://play-lh.googleusercontent.com/5lSgud58ZseSLF4638-K17edI3ezZQjuYrJrRAa0AbhGSGczFHHOFKD6WeHFlez8-o3IeMMuxP7vG_VwBEQ=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.forkcast890.app",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.fsn.nds",
@@ -4196,8 +4526,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Nykaa Fashion – Shopping App - Apps on Google Play",
@@ -4214,7 +4544,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.fsn.nykaa.man",
@@ -4226,8 +4556,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Nykaa Man - Men's Shopping App - Apps on Google Play",
@@ -4243,8 +4573,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Fuaark - Gym Wear Shopping App - Apps on Google Play",
@@ -4260,12 +4590,25 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "GetYourGuide: Travel & Tickets - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=GetYourGuide"
+    },
+    {
+      "package": "com.global.foodpanda.android",
+      "name": "5 = foodpanda: food & groceries Foodpanda GmbH a subsidiary of Delivery Hero SE · Food & Drink 164",
+      "url": "https://play-lh.googleusercontent.com/AGKMvrcaU1-dQpoKzFltAXyB9cA5BE7kJ9lsKbQwOLPXJvvDUfYuETUyZCjDViASYkkWAu326waQq2IHBHGwvww=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.global.foodpanda.android",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.gm.decolar",
@@ -4277,8 +4620,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Decolar: Voos e Hotéis - Apps on Google Play",
@@ -4294,8 +4637,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Gojek - Food & Transportation - Apps on Google Play",
@@ -4312,7 +4655,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.google.android.apps.maps",
@@ -4325,7 +4668,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.google.earth",
@@ -4338,7 +4681,33 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.grab.merchant",
+      "name": "15 = GrabMerchant Grab Holdings 138",
+      "url": "https://play-lh.googleusercontent.com/j5H9URvg-Zjaa6kW7bIcyqpXwKTFX_r_OYOaiBK4ynXp5afRYPmz-q0cbjojm1WbgaqMPL2gRojcGZlMT9UDIA=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.grab.merchant",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.grability.rappi",
+      "name": "17 = Rappi: Food Delivery, Grocery Rappi, Inc - Delivery · Food & Drink 145",
+      "url": "https://play-lh.googleusercontent.com/DRMEjQMXvGZ_0HueMefpvG2ARfcXvPHe7nFAXoOnfT72wdGuB87102ekj5jErWwI4XXAWSkBSR2-b1hrMmeX=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.grability.rappi",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.grabtaxi.passenger",
@@ -4351,7 +4720,20 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.grofers.customerapp",
+      "name": "1 = Blinkit: Groceries & more Blinkit · Food & Drink 163",
+      "url": "https://play-lh.googleusercontent.com/dY1ryTjOaVsnslxvNamNvSBulmDUkvW5f5FJ_HDApMfecSOIxjCafpNAv4LTG8TJVyp0XR9tAAaRI4K77Eiqfg=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.gsm.customer",
@@ -4364,7 +4746,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.gsrtc.mobileweb",
@@ -4376,8 +4758,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "GSRTC - Apps on Google Play",
@@ -4394,7 +4776,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.hoiconsumer",
@@ -4406,12 +4788,25 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Hoi: Your Travel Companion - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=PAX+Innovation+ICT+Services+Private+Limited"
+    },
+    {
+      "package": "com.hungerstation.android.web",
+      "name": "28 4 HungerStation - Food Delivery HungerStation Care 153",
+      "url": "https://play-lh.googleusercontent.com/Jw4F1UfeZgjr2HPMmeEodlYm-oEU0caS0Ju5JenW26eu3XnEp4SpWVHfogd5_hdu13OHuBfFgvLW7epgao_A=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.hungerstation.android.web",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.ilocatemobile.navigation",
@@ -4423,8 +4818,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Track Any Phone - Apps on Google Play",
@@ -4440,8 +4835,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Geo Tracker - GPS tracker - Apps on Google Play",
@@ -4458,7 +4853,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.ixigo.train.ixitrain",
@@ -4471,7 +4866,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.jpl.jiomart",
@@ -4483,12 +4878,29 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "JioMart Online Shopping App - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=8426036374624640337"
+    },
+    {
+      "package": "com.kakaku.tabelog.tourists",
+      "name": "44 1 Tabelog - Food Guide in Japan Kakaku.com, Inc. · Food & Drink 158",
+      "url": "https://play-lh.googleusercontent.com/Uww41fD-Ygt1qD7Mq2QTbMiWUzfN1bfqEBHuEALuJ7Fboq8Xb3o0I-gs1KgGdydq59SI8UeYjm8Zov5d_zUWDQ=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.kakaku.tabelog.tourists",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Tabelog - Food Guide in Japan - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Kakaku.com,+Inc."
     },
     {
       "package": "com.katyayani.krishisevakendra",
@@ -4500,8 +4912,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Katyayani Krishi Direct - Apps on Google Play",
@@ -4517,12 +4929,29 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "KAYAK: Flights, Hotels & Cars - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=5306964836620635204"
+    },
+    {
+      "package": "com.kfc.mexico",
+      "name": "42 2 KFC México KFC México 1",
+      "url": "https://play-lh.googleusercontent.com/-XR12KUGSLueZFzj1AVunbGZsErAUlvO_h9fHbbSYkewHfgOAnAqnf1-GsKopBSx7x51dlivArYb451XeXVqRw=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.kfc.mexico",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "KFC México - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=KFC+M%C3%A9xico"
     },
     {
       "package": "com.klook",
@@ -4534,12 +4963,25 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Klook: Travel & Activities - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Klook+Travel+Technology+Ltd."
+    },
+    {
+      "package": "com.kopikenangan",
+      "name": "16 2 Kopi Kenangan - Asli Indonesia PT Bumi Berkah Boga 138",
+      "url": "https://play-lh.googleusercontent.com/dhY9w6UegZfDYDEVIupdcDd9Gqdn_eHp1JG3w8f8kzBnPh06czP6PMPbBgIDGo9IRVNM0psW5w8MaWmaWsx79g=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.kopikenangan",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.kouponai",
@@ -4551,8 +4993,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Koupon: Real Deals & Codes - Apps on Google Play",
@@ -4568,8 +5010,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "LATAM Pass - Apps on Google Play",
@@ -4586,9 +5028,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-06T23:36:41Z",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "Lazada 12.12 Sale - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=6910719627384765267"
     },
@@ -4602,8 +5044,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "LEGO® Insiders: Shop & Rewards - Apps on Google Play",
@@ -4619,8 +5061,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Lenskart : Eyeglasses & More - Apps on Google Play",
@@ -4636,8 +5078,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Lidl Plus - Apps on Google Play",
@@ -4653,8 +5095,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Live Earth Map: Street View 3D - Apps on Google Play",
@@ -4671,7 +5113,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.makemytrip",
@@ -4684,7 +5126,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.mamaearthapp",
@@ -4697,9 +5139,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-06T23:36:41Z",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "Mamaearth: Beauty Skincare App - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Honasa+Consumer+Limited"
     },
@@ -4713,8 +5155,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Purplle Online Beauty Shopping - Apps on Google Play",
@@ -4731,7 +5173,50 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.mcdo.mcdonalds",
+      "name": "14 = McDonald’s: Cupons e Delivery Arcos Dorados · Food & Drink 48",
+      "url": "https://play-lh.googleusercontent.com/SUc2UKYeeaw88w8s9GWUiCTcuAdgGUgN-dU1OQj3LN8sYk5wOlvEpkA2pdwJ5ulN-1tUWyTplH1cGShBdab3=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.mcdo.mcdonalds",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.mcdonalds.app",
+      "name": "McDonald's # 69 44",
+      "url": "https://play-lh.googleusercontent.com/-i1ieydxNBltLJ5TFmDLaz5SXTVwgbk6-K4CIad28TmU8mPeYx4IjDHy6UMnp9AEqjTJMo7rBhjQC0OT4tGV-WM=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.mcdonalds.app",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "McDonald's - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=McDonalds+USA,+LLC"
+    },
+    {
+      "package": "com.mcdonalds.mobileapp",
+      "name": "4 = McDonald's McDonald's Apps · Food & Drink 115",
+      "url": "https://play-lh.googleusercontent.com/3h8gQNsOyBFPLotarZymUM6PJaHXLjZkn8JhaOwVDE1lDsJhlbTt5uf3o5kvj7g1B3S76FpksR12ISeGw-eJ_LQ=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.mcdonalds.mobileapp",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.meesho.supply",
@@ -4744,7 +5229,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.mercadolibre",
@@ -4757,7 +5242,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.mobillium.airalo",
@@ -4770,7 +5255,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.moh.nusukapp",
@@ -4783,7 +5268,20 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.mufumbo.android.recipe.search",
+      "name": "22 1 Cookpad recipes, homemade food Cookpad Inc (UK) 185",
+      "url": "https://play-lh.googleusercontent.com/JLr4HZ8OedYAP-DvlfwQKLgmP_oBP-6FiV6oDXnQSCjAqMJu6EOoTyrWgHj6tA3YaqqiJi6GgOMPGA8Vdswqxg=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.mufumbo.android.recipe.search",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.myntra.android",
@@ -4796,7 +5294,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.ninebot.segway",
@@ -4808,8 +5306,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Segway Mobility - Apps on Google Play",
@@ -4826,7 +5324,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.olx.southasia",
@@ -4838,12 +5336,25 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "OLX: Buy & Sell Near You - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Sobek+Auto+India+Private+Limited"
+    },
+    {
+      "package": "com.ownly.customer",
+      "name": "27 4 Ownly By Rapido: Food Delivery Ownly Food Delivery 1",
+      "url": "https://play-lh.googleusercontent.com/NiY8pMN3pr_gtKHXrYFee7NHJyXwclagpd_U3EAHC9bJnmTBDBCoj1X3MI9JPoBpoi1KzeMrRwWMyob-HJCEmA=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.ownly.customer",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.oyo.consumer",
@@ -4856,7 +5367,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.palmonas",
@@ -4868,12 +5379,76 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Palmonas - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=PALMONAS"
+    },
+    {
+      "package": "com.pedidosya",
+      "name": "21 1 PedidosYa - Delivery Online PedidosYa S.A · Food & Drink 146",
+      "url": "https://play-lh.googleusercontent.com/Oggb68IFAY8GzfzxjimTm1c3U9Vid75tUsvHyKDLhiopuObh9TuQ9V0uyjgx3cjBr9APDCwR982tpUET-b7kQQ=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.pedidosya",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.pickupcoffee.pickupcoffee",
+      "name": "PICKUP COFFEE # 133 43",
+      "url": "https://play-lh.googleusercontent.com/x51xGKlNILntq_O2KBz95U3k5jjCZZrkmXMfztac1tVzLkmKUsi9bFwHAYoryKQ0EUOjFmirCHAOxSptq2A_=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.pickupcoffee.pickupcoffee",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "artwork_match_pending",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "PICKUP COFFEE - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=PICKUP+COFFEE"
+    },
+    {
+      "package": "com.poncho.eatclub",
+      "name": "36 = EatClub: Food Delivery App PHPL 138",
+      "url": "https://play-lh.googleusercontent.com/-wppQNW-mjS95NAFcmW667ZSWCV9YGP3Qqd2vk8S1flv4OlDObk-rvB-w0NTbP2eqyvSAuI0vCY_-ocUwYMenHM=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.poncho.eatclub",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "EatClub: Food Delivery App - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=PHPL"
+    },
+    {
+      "package": "com.qatarat.app",
+      "name": "39 1 Qatarat - قطرات Qatarat - قطرات 146",
+      "url": "https://play-lh.googleusercontent.com/rWhT865J0_IUA_8LYoGJ8IC0RiprVGhryU-LTNdv5TkxAXUmZ2pEFCgoZuSTd8ZedCYshTtCcCN_kKX681R5sw=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.qatarat.app",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Qatarat - قطرات - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Qatarat+-+%D9%82%D8%B7%D8%B1%D8%A7%D8%AA"
     },
     {
       "package": "com.quickcompare.app",
@@ -4885,12 +5460,38 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Quick Compare: Grocery Prices - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Mobinet+Innovations+Pvt.+Ltd."
+    },
+    {
+      "package": "com.recime.app",
+      "name": "37 7 ReciMe: Recipes & Meal Planner ReciMe · Food & Drink 190",
+      "url": "https://play-lh.googleusercontent.com/cmtQy_j_cu11XE_h-r6hKthvvPiEKmRF2f_hdX0lhGA9Sjyd4JPwnBwKTZI_T3VTz_A9iSyiRZZNQOP-kFCMeA=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.recime.app",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.recipebook.cake_recipes",
+      "name": "24 4 Cake recipes - Baking Cakes One Music Player 160",
+      "url": "https://play-lh.googleusercontent.com/NxeI-sFZNBklrmGxRNN6KvX4i3ZMzuJwtBZjhyknRvchyDEr1mddga9erBlDvCeePd7vmVpf7KiVvkXfdpE9Jg=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.recipebook.cake_recipes",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.relayrides.android.relayrides",
@@ -4902,8 +5503,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Turo — Better car rental - Apps on Google Play",
@@ -4920,7 +5521,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.ryanair.cheapflights",
@@ -4932,12 +5533,38 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Ryanair - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Ryanair+Limited"
+    },
+    {
+      "package": "com.saltrecipeapp",
+      "name": "31 = Osta Osta Ltd. · Food & Drink 188",
+      "url": "https://play-lh.googleusercontent.com/3PQcrnJuLYQKKX708Mx58qBuomztGv6fXnnyLaJP1VyZ_8My37xwzX5LHTgw68oDMG2YxgRneC4Q9QFZoKGy=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.saltrecipeapp",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.sankuai.sailor.afooddelivery",
+      "name": "6 1 Keeta - Food Delivery KANGAROO LIMITED 164",
+      "url": "https://play-lh.googleusercontent.com/hu-fDD8dvJ2j6cDa0CQ7l8FHcfOPP0YGqk6C4DfabkZV5GRNDWNuRtCkgOtkfpCAd2v9QW3CdmXrxc9rlqo-pxw=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.sankuai.sailor.afooddelivery",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.sas.gps.easypath.routeplanner.navigation.direction.route.map",
@@ -4949,8 +5576,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Easy Route Map: GPS Navigation - Apps on Google Play",
@@ -4967,7 +5594,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.savana.in",
@@ -4980,7 +5607,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.shop.mova",
@@ -4993,7 +5620,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.shopback.app",
@@ -5005,8 +5632,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "ShopBack: Cashback & Rewards - Apps on Google Play",
@@ -5023,7 +5650,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.shopee.id",
@@ -5036,7 +5663,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.shopee.ph",
@@ -5049,9 +5676,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-06T23:36:41Z",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "Shopee PH: 12.12 Sale - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Shopee+PH"
     },
@@ -5066,9 +5693,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-06T23:36:41Z",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "Shopee 12.12 Birthday Sale - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Shopee+TH"
     },
@@ -5083,7 +5710,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.shopping.compareprices.app2023",
@@ -5095,8 +5722,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Shopping All-in-one: Compare - Apps on Google Play",
@@ -5112,8 +5739,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "LimeRoad: Online Fashion Shop - Apps on Google Play",
@@ -5129,8 +5756,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Sittsy - Trusted Pet Sitters - Apps on Google Play",
@@ -5147,7 +5774,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.southwestairlines.mobile",
@@ -5159,12 +5786,29 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Southwest Airlines: Travel App - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Southwest+Airlines"
+    },
+    {
+      "package": "com.subway.mobile.subwayapp03",
+      "name": "Subway® # 198 BACK",
+      "url": "https://play-lh.googleusercontent.com/s3Dsgl-cxs38Og36Mfm99nraKrvLjD-0ET_iOPoaLerhKQV6On9DqWKJXKuOqisawrvm8vaweQXNqN6DZb3Z=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.subway.mobile.subwayapp03",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Subway® - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=SUBWAY+Restaurants"
     },
     {
       "package": "com.sygic.familywhere.android",
@@ -5177,7 +5821,37 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.tacobell.ordering",
+      "name": "Taco Bell Fast Food & Delivery # 164 36",
+      "url": "https://play-lh.googleusercontent.com/ZTEchgfy3VtUz1cTAEvD-S4tfpzE_qvrTp6Xi0EyokF5xQM2hV_ga2jHeSSNyxXXbcTwNNuvmYKxlepUstGSaw=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.tacobell.ordering",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Taco Bell Fast Food & Delivery - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Taco+Bell+Mobile"
+    },
+    {
+      "package": "com.talabat",
+      "name": "12 2 talabat: Food, grocery & more Talabat · Food & Drink 168",
+      "url": "https://play-lh.googleusercontent.com/nD0re9w0xooeHz4164msxISjwsrKwVGTss_klx7ZUQo4QEVK0XGRhkwLj1BWzwJbSa4E-l_FgkmLCNoI7e84zQ=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.talabat",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.taobao.coupon",
@@ -5189,8 +5863,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "优惠券 - Apps on Google Play",
@@ -5206,8 +5880,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Taobao - Apps on Google Play",
@@ -5223,8 +5897,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Auto Train Ticket Booking - Apps on Google Play",
@@ -5241,7 +5915,24 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.toters.customer",
+      "name": "Toters: Food Delivery & More # 123 33",
+      "url": "https://play-lh.googleusercontent.com/YatRBFK98VKWfJ_bbZLVV2B52v6ttTGAsNz-KSfX5q8F1lexDUXegZQTnJRiFtRIC4GNCZ4s0TBnnj0IGGCxbQ=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.toters.customer",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Toters: Food Delivery & More - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=TOTERapp+LLC"
     },
     {
       "package": "com.translate.translator.text.voice.camera.offline",
@@ -5254,7 +5945,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.traveloka.android",
@@ -5266,12 +5957,29 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Traveloka: Book Hotel & Flight - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=7715819387061407285"
+    },
+    {
+      "package": "com.trendyol.go",
+      "name": "32 2 Trendyol Go: Food & Groceries Trendyol Go 144",
+      "url": "https://play-lh.googleusercontent.com/ysKX-r8mvOLrKRqiOY5DDp3GAfC9rr-VDYIJlkaatOJO-hs1WCL6uBB6p5EFK1GOKY74PwjTMRq9PzXwMdVd5Q=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.trendyol.go",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Trendyol Go: Food & Groceries - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Trendyol+Go"
     },
     {
       "package": "com.trivago",
@@ -5284,7 +5992,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.ttdapp",
@@ -5296,12 +6004,25 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "TTDevasthanams - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=TTD+Official"
+    },
+    {
+      "package": "com.ubercab.eats",
+      "name": "2 1 Uber Eats: Food and Grocery Uber Technologies, Inc. · Food & Drink 186",
+      "url": "https://play-lh.googleusercontent.com/nQpl8xd3y1dpvHp-VcZrQ7H8ikP5jDYi0tYdS-FzqKyb0qqBb-0FVzuC3eepETxYECADHSitC89yhvWkXxcy=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.ubercab.eats",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.usebounce",
@@ -5313,8 +6034,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Bounce: Luggage Storage Nearby - Apps on Google Play",
@@ -5330,8 +6051,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Vrbo: Vacation Rentals - Apps on Google Play",
@@ -5348,7 +6069,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "com.whereismytrain.android",
@@ -5361,7 +6082,88 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.wingscorp.wingsstore",
+      "name": "WINGS Store # 187 BACK",
+      "url": "https://play-lh.googleusercontent.com/T6hThJegb7Ec9wdUiUC_yFpRdvDUyQMNFxJCf_17qfEBgjF5CdgVpl_IBDFDatDoE3VZPgt3LBczBkxsALvwpQ=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.wingscorp.wingsstore",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "WINGS Store - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=PT+Sayap+Mas+Utama"
+    },
+    {
+      "package": "com.wolt.android",
+      "name": "19 = Wolt Delivery: Food and more Wolt Oy · Food & Drink 175",
+      "url": "https://play-lh.googleusercontent.com/ZwT4QDphpEcWtG4t8qL5yw5vKbLwQZLbd9KWs0YnIQYlhkO-VJVdBDkStoD0Fq8JjvK3uFlc9SMu99fYmdyqTw=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.wolt.android",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.xiaojukeji.didi.global.customer",
+      "name": "48 20 DiDi Food: Express Delivery DiDi Global 125",
+      "url": "https://play-lh.googleusercontent.com/FRhz4yLO6oRjrxTJ7gBmHfNvTWgnslugnMeE4mm0yj2SdlaeoRUXC86xU1J5XKCzZMfDot-d9Lu9uW38ZCfWjw=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.xiaojukeji.didi.global.customer",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "DiDi Food: Express Delivery - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=6381455972553483049"
+    },
+    {
+      "package": "com.yelp.android",
+      "name": "35 4 Yelp: Food, Delivery & Reviews Yelp, Inc · Food & Drink 143",
+      "url": "https://play-lh.googleusercontent.com/fzo5OUOBZ9zLGMyGH5HPaTTaCIf5LiNEgUHQkVYXniH_Q-Gn10Fa_n1We3osTzMy6YF9wl6PBjWLLlrJ-SWb_A=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.yelp.android",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Yelp: Food, Delivery & Reviews - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Yelp,+Inc"
+    },
+    {
+      "package": "com.yummy.customer",
+      "name": "Yummy Delivery # 194 BACK",
+      "url": "https://play-lh.googleusercontent.com/ErYzEKS_-DGuVu_d4uLWv7rt9YGt-Wq1LnqYdJzemtqQot3bBZjJP_aDlqn2TeDilIW4se3dCvsDBSMfVFZVNg=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.yummy.customer",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Yummy Delivery - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7478244858191536560"
     },
     {
       "package": "com.zave.penny",
@@ -5373,12 +6175,42 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Zave: AI Shopping Assistant - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Zave+Shopping+Tech+Pvt+Ltd."
+    },
+    {
+      "package": "com.zeptoconsumerapp",
+      "name": "11 = Zepto: Groceries in minutes Zepto Marketplace Private Limited 147",
+      "url": "https://play-lh.googleusercontent.com/jrtmMFv4qjtgMPQeaQzUFZ3EYBkHd_8OFYl6O1Ngt5Pey52RJAR4u8K4IoPILkJz76a7s5U3DNaY3r3xnl7t8X4=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.zeptoconsumerapp",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "com.zomato.delivery",
+      "name": "33 4 Zomato Delivery Partner Zomato Logistics 1",
+      "url": "https://play-lh.googleusercontent.com/WYguiGoh65TV3UonFtAkcCtZCePPdfhym_ZgKgbXRB5QpB1Hq8FMSdZFg0I6PFjqDJEK5vHtFhWE04dOjWPz5Q=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.zomato.delivery",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Zomato Delivery Partner - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Zomato+Logistics"
     },
     {
       "package": "com.zzkko",
@@ -5391,7 +6223,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "cris.org.in.prs.ima",
@@ -5403,8 +6235,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/travel-and-local",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "IRCTC Rail Connect - Apps on Google Play",
@@ -5421,7 +6253,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "de.flixbus.app",
@@ -5434,7 +6266,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "fc.admin.fcexpressadmin",
@@ -5447,11 +6279,28 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-06T23:36:41Z",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "FirstCry India - Baby & Kids - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=FirstCry.com"
+    },
+    {
+      "package": "fr.damien_aubrun.myfreezer",
+      "name": "43 3 My Freezer Damien Aubrun 144",
+      "url": "https://play-lh.googleusercontent.com/huEaSVdEI4TTYb6Gi3e6EXIimBj4WVzikby4UoMSF0qFvl1OswJ_oXMMnJ3dD95vCwbDMZ7m9uHnrQ3o5lkX8Co=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=fr.damien_aubrun.myfreezer",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "My Freezer - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Damien+Aubrun"
     },
     {
       "package": "fr.vinted",
@@ -5464,7 +6313,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "hk.easyvan.app.client",
@@ -5477,7 +6326,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "id.app.guardian",
@@ -5489,8 +6338,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Guardian ID - Apps on Google Play",
@@ -5506,12 +6355,25 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Amazon India Shop, Pay, miniTV - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Amazon+Mobile+LLC"
+    },
+    {
+      "package": "in.burgerking.android",
+      "name": "26 9 Burger King India Restaurant Brands Asia Limited 137",
+      "url": "https://play-lh.googleusercontent.com/8UzUcLd4fRHr3ETbQjm8VWjQgO_ltN7PRv9sS3akHjimLxH6jmgwNU7uT5BDiBIL7ewKbrSoPY44RywlI0Ik=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=in.burgerking.android",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "in.redbus.android",
@@ -5524,7 +6386,20 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "in.swiggy.android",
+      "name": "7 1 Swiggy: Food Instamart Dineout Swiggy 127",
+      "url": "https://play-lh.googleusercontent.com/FJ5W5ygiN-DYfpd2-3LqyN5F-OxDtQ7z_9v5nAeD4vOrN8kQitoOwULactKgKvktXowVEM491wE-unmGmnt8OWM=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=in.swiggy.android",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "in.swiggy.android.instamart",
@@ -5537,7 +6412,54 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "in.swiggy.android.toing",
+      "name": "9 3 toing - Food Delivery Swiggy 143",
+      "url": "https://play-lh.googleusercontent.com/Xn7ZGxLDyXvckEjvDzflHj3Qh1eFhj5zD4Pp5F3WVml2YKRAXMVWhvwuIAZkcHkuRciZKBd78bD_F50onO2l3Mk=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=in.swiggy.android.toing",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "in.swiggy.deliveryapp",
+      "name": "38 4 Swiggy Delivery Partner App Swiggy 1",
+      "url": "https://play-lh.googleusercontent.com/tknFnX0d0qK3lD8zufFzjjlWHFxjZGBRDh9CGGBwMZ9suvef5cqYz66s18XeBUcz2eigykrRpM5rBT9S_sSCpA=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=in.swiggy.deliveryapp",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Swiggy Delivery Partner App - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Swiggy"
+    },
+    {
+      "package": "in.swiggy.deliveryapp.instamart",
+      "name": "45 13 Instamart Delivery Partner App Swiggy Instamart 1",
+      "url": "https://play-lh.googleusercontent.com/lopNo9WQM8rM3xTcsI3mvLYgIR4Pj1B0YKFOnOjeeVMiaPLWBOtwT_z0KZGtSFDDD6S9HxGEQSOCsq4aOpMUmg=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=in.swiggy.deliveryapp.instamart",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Instamart Delivery Partner App - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Swiggy+Instamart"
     },
     {
       "package": "io.wifimap.wifimap",
@@ -5550,7 +6472,58 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "jp.co.recruit.mtl.android.hotpepper",
+      "name": "Hot Pepper Gourmet # 178 45",
+      "url": "https://play-lh.googleusercontent.com/dTPwzGdjNDNSs19XCDXIlp56bRh758tTBVoTAZGRH8wIOVwKXZip0v85ikHK1CFTCCsDu-5AhiqC2PUzhENT9g=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=jp.co.recruit.mtl.android.hotpepper",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Hot Pepper Gourmet - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7318129576372072658"
+    },
+    {
+      "package": "jp.co.skylark.app.gusto",
+      "name": "すかいらーくアプリ # 121 NEW",
+      "url": "https://play-lh.googleusercontent.com/T3BMJHphjtOCGx_2A89Sxr_Bc2eWHmoRzppEWYaljSb_trVj_jDN3h_g6nXJpxICd0BlvtOudG-_Gvwrad8Rmw=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=jp.co.skylark.app.gusto",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "すかいらーくアプリ - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Skylark+CO.,+LTD."
+    },
+    {
+      "package": "meal.planner",
+      "name": "46 4 Meal Planner & Macro Tracker youmealplan.com 166",
+      "url": "https://play-lh.googleusercontent.com/PyhHaZ0sKZNPEt_tjgN_TK8HJuxQMxNc2Ax3McxCDGxnX5VuUg1RxuTP1syo97AsunaCLWep4vhFCOyBy6dS=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=meal.planner",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Meal Planner & Macro Tracker - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7306826056911212794"
     },
     {
       "package": "net.skyscanner.android.main",
@@ -5563,7 +6536,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
     },
     {
       "package": "org.cris.aikyam",
@@ -5576,7 +6549,24 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-06T23:36:37Z"
+      "artwork_checked_at": "2026-12-07T02:37:03Z"
+    },
+    {
+      "package": "ru.foodfox.client",
+      "name": "Яндекс Еда: доставка еды # 101 51",
+      "url": "https://play-lh.googleusercontent.com/bMDuKEp-5H4WuPsnpU1le-5yfWm0namaDZJPPEhvTySARe2fgQBfcWuDSFhZ0A7Nx-wkrRE8UhJrD9lNMTJqpw=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=ru.foodfox.client",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Яндекс Еда: доставка еды - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Mikromobilnost+LLC+Belgrade"
     },
     {
       "package": "ru.ozon.app.android",
@@ -5588,12 +6578,29 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/shopping",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-06T23:36:37Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "OZON: товары, одежда, билеты - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=6341061843515923110"
+    },
+    {
+      "package": "ru.pyaterochka.app.browser",
+      "name": "40 1 Пятёрочка: доставка продуктов Пятёрочка · Food & Drink 151",
+      "url": "https://play-lh.googleusercontent.com/n_yJL6NanXEcupxhb15vRba4lSBcVf4fYtEKwr-ufQZG5buLnxgOo90R6O6pRK_wgA2mtLj8yChfRF17lYBr=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=ru.pyaterochka.app.browser",
+      "category": "Lifestyle",
+      "country": "ww",
+      "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-07T02:37:01Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
+      "official_title": "Пятёрочка: доставка продуктов - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=%D0%9F%D1%8F%D1%82%D1%91%D1%80%D0%BE%D1%87%D0%BA%D0%B0"
     },
     {
       "package": "ru.tutu.tutu_emp",
@@ -5608,7 +6615,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-06T23:36:37Z",
       "identity_status": "store_listing_matched",
-      "identity_checked_at": "2026-12-06T23:36:41Z",
+      "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "Flights, railways, hotels - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=8624234617617281862"
     },
