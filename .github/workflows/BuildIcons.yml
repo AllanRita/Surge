@@ -33,7 +33,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.2-rc18 Published Count Reconciliation'
+          VERSION = '3.6.2-rc19 Regional Chart Rotation'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -570,10 +570,12 @@ jobs:
           google_discovery_found=0
           artwork_resolved=0
           chart_categories=[('entertainment','Media'),('music-and-audio','Music'),('lifestyle','Lifestyle'),('shopping','Shopping'),('travel-and-local','Travel'),('food-and-drink','Lifestyle')]
-          # Limit requests to two public chart pages per run, rotating daily.
-          offset=day_number%len(chart_categories)
-          for slug,category in (chart_categories[offset:]+chart_categories[:offset])[:2]:
-              chart_url='https://appwinners.eu/charts/android/ww/free/'+slug
+          # Rotate country/category pairs on each successful publication.
+          chart_regions=['ww','us','gb','de','fr','jp','kr','in','id','br','mx','za','ng','ke','au','sg','hk','tw','ae','sa','ca','es','it','my','th','ph']
+          chart_tasks=[(region,slug,category) for region in chart_regions for slug,category in chart_categories]
+          offset=int(candidate_saved.get('chart_cursor',0))%len(chart_tasks)
+          for region,slug,category in (chart_tasks[offset:]+chart_tasks[:offset])[:2]:
+              chart_url='https://appwinners.eu/charts/android/'+region+'/free/'+slug
               try:
                   req=Request(chart_url,headers={'User-Agent':UA,'Accept':'text/html'})
                   with opener.open(req,timeout=20) as response:
@@ -596,7 +598,7 @@ jobs:
                           if not valid_url('Google Play',image): continue
                           key=(package,image)
                           if key not in candidate_map:
-                              candidate_map[key]={'package':package,'name':name,'url':image,'store_url':'https://play.google.com/store/apps/details?id='+package,'category':category,'country':'ww','source_url':chart_url,'status':'artwork_resolved_identity_pending','discovered_at':datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
+                              candidate_map[key]={'package':package,'name':name,'url':image,'store_url':'https://play.google.com/store/apps/details?id='+package,'category':category,'country':region,'source_url':chart_url,'status':'artwork_resolved_identity_pending','discovered_at':datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
                               google_discovery_found+=1
                               artwork_resolved+=1
               except Exception as exc:
@@ -1409,7 +1411,7 @@ jobs:
               'cursor':cursor
           }
 
-          prepared['Workflow-Data/Google-Play-Discovery-Candidates.json']={'candidates':google_candidates}
+          prepared['Workflow-Data/Google-Play-Discovery-Candidates.json']={'candidates':google_candidates,'chart_cursor':(offset+2)%len(chart_tasks)}
           prepared['Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json']=google_registration
 
           prepared['Workflow-Data/Google-Play-History-State.json']={
