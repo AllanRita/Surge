@@ -3593,7 +3593,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Malaysia Airlines - Apps on Google Play",
@@ -3609,8 +3609,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Moises: The Musician's AI App - Apps on Google Play",
@@ -3639,8 +3639,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Tyvix - AI Song Generator - Apps on Google Play",
@@ -3670,7 +3670,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "app.plantee",
@@ -3683,7 +3683,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "Plantee: Easy Climate Action - Apps on Google Play",
@@ -3699,8 +3699,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Audio Editor & Music Editor - Apps on Google Play",
@@ -3717,7 +3717,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Movida: Aluguel de Carros - Apps on Google Play",
@@ -3734,7 +3734,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "br.com.ifood.ailo",
@@ -3747,9 +3747,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Ailo: IA delivery iFood - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=iFood+Delivery+de+Comida+e+Mercado"
     },
@@ -3764,9 +3764,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Quero Passagem: Ônibus e Hotel - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Quero+Passagem+Lta"
     },
@@ -3781,7 +3781,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Turbi - Aluguel de Carros - Apps on Google Play",
@@ -3797,8 +3797,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Sekai: Create · Remix · Play - Apps on Google Play",
@@ -3815,9 +3815,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Sodimac: Hogar y Construcción - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Sodimac+SA"
     },
@@ -3845,7 +3845,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "colorwidgets.ios.widget.topwidgets",
@@ -3871,7 +3871,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.LoveMaker.TrueLoveTest",
@@ -3883,8 +3883,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Love Test - Compatibility Test - Apps on Google Play",
@@ -3901,7 +3901,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.accor.appli.hybrid",
@@ -3914,7 +3914,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.adidas.app",
@@ -3927,7 +3927,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.aeromexico.aeromexico.app",
@@ -3940,7 +3940,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Aeroméxico - Apps on Google Play",
@@ -3957,7 +3957,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.ai.palmreading.scanpalmistry.horoscope",
@@ -3982,8 +3982,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Donna AI Song & Music Maker - Apps on Google Play",
@@ -4000,7 +4000,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "AirAsia MOVE: Flights & Hotels - Apps on Google Play",
@@ -4017,7 +4017,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.alibaba.aliexpresshd",
@@ -4030,7 +4030,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.alibaba.intl.android.apps.poseidon",
@@ -4043,7 +4043,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.alibaba.wireless",
@@ -4056,7 +4056,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "1688: Factory Direct - Apps on Google Play",
@@ -4073,7 +4073,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.amazon.dee.app",
@@ -4099,7 +4099,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.amazon.mp3",
@@ -4112,7 +4112,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.ananinja.lava",
@@ -4125,7 +4125,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "Ninja - نينجا - Apps on Google Play",
@@ -4142,7 +4142,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.app.screenplus",
@@ -4168,7 +4168,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.apple.android.music",
@@ -4181,7 +4181,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.apple.atve.androidtv.appletv",
@@ -4194,7 +4194,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.application.zomato",
@@ -4207,7 +4207,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.appmind.radios.in",
@@ -4219,8 +4219,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "FM Radio - all India radio - Apps on Google Play",
@@ -4237,7 +4237,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "ToYou. Food & Grocery Delivery - Apps on Google Play",
@@ -4253,8 +4253,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "TIDAL Music: HiFi sound - Apps on Google Play",
@@ -4271,9 +4271,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "ASTRO - Groceries in Minutes - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=8748606328908976177"
     },
@@ -4327,7 +4327,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "AuctionNow Reverse Marketplace - Apps on Google Play",
@@ -4344,7 +4344,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.bandlab.bandlab",
@@ -4356,8 +4356,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "BandLab: Music Maker & Studio - Apps on Google Play",
@@ -4373,8 +4373,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Draw Music: Sketch to Sound - Apps on Google Play",
@@ -4390,8 +4390,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Easy Piano Keyboard - Piano88 - Apps on Google Play",
@@ -4407,8 +4407,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Boom Chip Challenge: 2 Player - Apps on Google Play",
@@ -4425,7 +4425,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.blink.drama.player",
@@ -4438,7 +4438,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.blinkit.bistro",
@@ -4451,7 +4451,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "Bistro: Food in minutes - Apps on Google Play",
@@ -4468,7 +4468,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "BOC Compass - Apps on Google Play",
@@ -4485,7 +4485,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.booking",
@@ -4498,7 +4498,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.breadfast",
@@ -4511,7 +4511,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "Breadfast: Groceries And More - Apps on Google Play",
@@ -4528,7 +4528,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Buyhatke:AI Shopping assistant - Apps on Google Play",
@@ -4570,8 +4570,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Shanti Club - Apps on Google Play",
@@ -4601,7 +4601,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "ClickBus - Bus Tickets - Apps on Google Play",
@@ -4631,7 +4631,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Ghar Soaps - Apps on Google Play",
@@ -4648,7 +4648,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.confirmtkt.lite",
@@ -4661,7 +4661,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.coupang.mobile.eats",
@@ -4674,7 +4674,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "Coupang Eats - Food Delivery - Apps on Google Play",
@@ -4690,8 +4690,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "CrispTone: Offline Music - Apps on Google Play",
@@ -4708,7 +4708,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.dance.photo.rhythm.animation.creator",
@@ -4720,8 +4720,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "AI Dance: Dance Video Maker - Apps on Google Play",
@@ -4738,7 +4738,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.dd.doordash",
@@ -4751,7 +4751,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.deliveroo.orderapp",
@@ -4764,7 +4764,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.derekr.NoteCam",
@@ -4777,7 +4777,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "NoteCam Lite - GPS memo camera - Apps on Google Play",
@@ -4793,8 +4793,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Leaked - Detective Story - Apps on Google Play",
@@ -4811,7 +4811,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "BahnBonus - Apps on Google Play",
@@ -4828,7 +4828,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "DHgate-online wholesale stores - Apps on Google Play",
@@ -4845,7 +4845,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.djmixer.djmusicmix.studioeditor",
@@ -4858,9 +4858,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "DJ Mixer - DJ Music Studio - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=6816615380285202076"
     },
@@ -4875,7 +4875,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "EatSure Food Delivery - Apps on Google Play",
@@ -4891,8 +4891,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "DownSave - Apps on Google Play",
@@ -4909,7 +4909,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.drama.movatv",
@@ -4922,7 +4922,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.drama.short.lovereels",
@@ -4935,7 +4935,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.dramaon.dramatv.reels",
@@ -4947,8 +4947,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "DramaOn+: Drama Shorts - Apps on Google Play",
@@ -4965,7 +4965,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.dramawave.app",
@@ -4978,7 +4978,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.dslr.aramya.customer",
@@ -4991,7 +4991,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Aramya - Apps on Google Play",
@@ -5020,8 +5020,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Lark Player:Music Player & MP3 - Apps on Google Play",
@@ -5038,7 +5038,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.ebay.mobile",
@@ -5051,7 +5051,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.edjing.edjingdjturntable",
@@ -5063,8 +5063,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "edjing Mix - Music DJ app - Apps on Google Play",
@@ -5081,7 +5081,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.elfster.elfdroid",
@@ -5094,7 +5094,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Elfster: The Secret Santa App - Apps on Google Play",
@@ -5110,8 +5110,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "ORG Music Keyboard Simulator - Apps on Google Play",
@@ -5128,7 +5128,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Emirates - Apps on Google Play",
@@ -5145,7 +5145,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "BURGER KING® App - Apps on Google Play",
@@ -5162,7 +5162,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.endless.kitchenbook",
@@ -5175,7 +5175,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.enoc.yesrewards",
@@ -5188,7 +5188,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T02:37:06Z",
       "official_title": "Yes Rewards by ENOC - Apps on Google Play",
@@ -5204,8 +5204,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Epic Games - Apps on Google Play",
@@ -5221,8 +5221,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "MP3 Player: Music & Equalizer - Apps on Google Play",
@@ -5239,7 +5239,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.expedia.bookings",
@@ -5252,7 +5252,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "Expedia: Hotels, Flights, Cars - Apps on Google Play",
@@ -5269,7 +5269,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.flightradar24free",
@@ -5282,7 +5282,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.flipkart.android",
@@ -5295,7 +5295,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.flipshopeApp",
@@ -5324,8 +5324,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Emochi: Chat With Character - Apps on Google Play",
@@ -5355,7 +5355,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.fsn.nds",
@@ -5414,8 +5414,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "FTools: Skin Collection Hub - Apps on Google Play",
@@ -5448,8 +5448,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Perfect Piano - Apps on Google Play",
@@ -5483,7 +5483,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.glintreels.shortdrama.max",
@@ -5495,8 +5495,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Glint Reels Max - Apps on Google Play",
@@ -5512,8 +5512,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Glint Reels Pro - Apps on Google Play",
@@ -5545,7 +5545,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "store_listing_matched",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "GlowLight: Screen Light - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=TRAENCO+JOINT+STOCK+COMPANY"
     },
@@ -5619,8 +5619,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Google Flow Music: AI Studio - Apps on Google Play",
@@ -5650,7 +5650,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.google.android.apps.youtube.music",
@@ -5663,7 +5663,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.google.earth",
@@ -5770,8 +5770,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "GoTune: MP3 Music - Apps on Google Play",
@@ -5801,7 +5801,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.hiiclub.live",
@@ -5859,7 +5859,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "store_listing_matched",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Astro Chart: Daily Horoscope - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=GAMERZDOJO"
     },
@@ -5962,7 +5962,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Muslim Prayer Times & Qibla - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Sapphire+Global+Tech+Ltd"
     },
@@ -6003,7 +6003,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.joy.litgo",
@@ -6016,9 +6016,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Litgo - Live video chat - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Litgo+Team"
     },
@@ -6067,7 +6067,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.katyayani.krishisevakendra",
@@ -6131,7 +6131,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.klook",
@@ -6190,8 +6190,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Deka - Video Calls&Match - Apps on Google Play",
@@ -6227,7 +6227,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Lazada 12.12 Sale - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=6910719627384765267"
     },
@@ -6241,8 +6241,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Real Guzheng: Learn & Play - Apps on Google Play",
@@ -6335,8 +6335,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Rigi TV: Short Drama App - Apps on Google Play",
@@ -6398,7 +6398,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Mamaearth: Beauty Skincare App - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Honasa+Consumer+Limited"
     },
@@ -6485,8 +6485,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Music player - Apps on Google Play",
@@ -6515,8 +6515,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Guitar Tuner - Simple Tuners - Apps on Google Play",
@@ -6637,9 +6637,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "ORG: Real Music Keyboard - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Tokii+Apps"
     },
@@ -6653,8 +6653,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Lyra: Music & Playlists - Apps on Google Play",
@@ -6671,9 +6671,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Music Downloader & MP3 Player - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=AppsTool+Inc"
     },
@@ -6687,8 +6687,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Music Player & MP3 - MMusic - Apps on Google Play",
@@ -6704,8 +6704,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Music Player: offline music - Apps on Google Play",
@@ -6721,8 +6721,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Offline Music Mp3 Player- Muso - Apps on Google Play",
@@ -6738,8 +6738,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Piano - music & songs games - Apps on Google Play",
@@ -6755,8 +6755,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Beat Maker Pro - DJ Drum Pad - Apps on Google Play",
@@ -6799,7 +6799,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.netshort.abroad",
@@ -6812,7 +6812,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.newleaf.app.android.victor",
@@ -6825,7 +6825,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.newreading.goodreels",
@@ -6838,7 +6838,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.nicetv.stream",
@@ -6851,7 +6851,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.ninebot.segway",
@@ -6910,8 +6910,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "ORG Keyboard: Pro Music Studio - Apps on Google Play",
@@ -6956,7 +6956,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "AI Astro :Palm Reader Future - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=7908525715418047234"
     },
@@ -7000,8 +7000,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Learn Piano - Real Keyboard - Apps on Google Play",
@@ -7020,7 +7020,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "PICKUP COFFEE - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=PICKUP+COFFEE"
     },
@@ -7061,9 +7061,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "ReelEarn: Watch & Cash - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Kam+Hung+Development+Limited"
     },
@@ -7110,7 +7110,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Toqi - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=MIH+AI+BV"
     },
@@ -7124,8 +7124,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "PureTune: Offline Music - Apps on Google Play",
@@ -7176,7 +7176,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.radio.pocketfm",
@@ -7189,7 +7189,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.rapid.short.video",
@@ -7202,7 +7202,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.real.taser.prank.stun.gun",
@@ -7227,8 +7227,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Learn Drum - Pad & Beat Maker - Apps on Google Play",
@@ -7313,8 +7313,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Reverse Song & Voice Challenge - Apps on Google Play",
@@ -7330,8 +7330,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Rhythm Music - Offline Player - Apps on Google Play",
@@ -7360,8 +7360,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Phone Ringtones & HD Wallpaper - Apps on Google Play",
@@ -7502,8 +7502,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Samsung Music - Apps on Google Play",
@@ -7522,7 +7522,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "store_listing_matched",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Bikini & Bra AI Outfit Changer - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=5967087164125419817"
     },
@@ -7536,8 +7536,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Shazam: Find Music & Concerts - Apps on Google Play",
@@ -7554,7 +7554,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.shop.mova",
@@ -7625,7 +7625,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Shopee PH: 12.12 Sale - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Shopee+PH"
     },
@@ -7642,7 +7642,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Shopee 12.12 Birthday Sale - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Shopee+TH"
     },
@@ -7704,7 +7704,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.sittsy.app",
@@ -7760,7 +7760,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.southwestairlines.mobile",
@@ -7792,7 +7792,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "store_listing_matched",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Souvia: AI Soulmate Sketch - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=6338332810075622503"
     },
@@ -7806,8 +7806,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "MeraTune: Name Ringtone & Song - Apps on Google Play",
@@ -7823,8 +7823,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Voice Recorder Pro - Apps on Google Play",
@@ -7841,7 +7841,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.spotify.tv.android",
@@ -7854,7 +7854,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.ss.android.ttmd.video",
@@ -7867,7 +7867,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.ss.android.ugc.tiktok.pro",
@@ -7879,8 +7879,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "TikTok Pro - Events - Apps on Google Play",
@@ -7896,8 +7896,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "StarMaker: Sing Karaoke Songs - Apps on Google Play",
@@ -7914,7 +7914,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.subway.mobile.subwayapp03",
@@ -7943,8 +7943,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Suno - AI Music & Songs Maker - Apps on Google Play",
@@ -8054,8 +8054,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Love Test Hub: Couple Match - Apps on Google Play",
@@ -8071,8 +8071,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Audio Stickers for WhatsApp - Apps on Google Play",
@@ -8101,8 +8101,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Timbuktu - Apps on Google Play",
@@ -8131,8 +8131,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Music Player - Video Player - Apps on Google Play",
@@ -8148,8 +8148,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Music Player - MP3 Player - Apps on Google Play",
@@ -8168,7 +8168,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "store_listing_matched",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Flashlight: Torch Pro LED - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=NEXTECH+ECOLIFE+JOINT+STOCK+COMPANY"
     },
@@ -8275,7 +8275,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "store_listing_matched",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "TrulyMadly: Indian Matchmaking - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=TrulyMadly.com"
     },
@@ -8306,8 +8306,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "TuneCarry: Offline Music - Apps on Google Play",
@@ -8393,7 +8393,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.videodownloader.mks",
@@ -8405,8 +8405,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Video Downloader - VDownloader - Apps on Google Play",
@@ -8423,7 +8423,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.vrbo.android",
@@ -8466,7 +8466,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.wejoy.weplay.ar",
@@ -8479,9 +8479,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T03:57:09Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "WePlay(ويبلاي) - Game & Chat - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=5129658753235517501"
     },
@@ -8552,7 +8552,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.xiaojukeji.didi.global.customer",
@@ -8689,7 +8689,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.zyhwplatform.shortplay",
@@ -8702,7 +8702,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "com.zzkko",
@@ -8783,8 +8783,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "DJ Music mixer - DJ Mix Studio - Apps on Google Play",
@@ -8816,7 +8816,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "FirstCry India - Baby & Kids - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=FirstCry.com"
     },
@@ -8863,7 +8863,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T04:37:13Z",
       "identity_status": "store_listing_matched",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Tarjeta Rosa - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=COORDINACION+DE+FIRMA+ELECTR%C3%93NICA,+NORMAS+Y+PROCED"
     },
@@ -8920,8 +8920,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "TIX ID - Apps on Google Play",
@@ -8967,8 +8967,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Musicolet Music Player - Apps on Google Play",
@@ -8985,7 +8985,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "in.mohalla.quicktv",
@@ -8998,7 +8998,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "in.mohalla.reva",
@@ -9037,7 +9037,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "in.startv.hotstar",
@@ -9050,7 +9050,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "in.swiggy.android",
@@ -9118,8 +9118,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Instamart Delivery Partner App - Apps on Google Play",
@@ -9148,8 +9148,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "ElevenLabs: AI Voice Generator - Apps on Google Play",
@@ -9179,7 +9179,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T02:37:03Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "jbl.stc.com",
@@ -9191,8 +9191,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "JBL Headphones - Apps on Google Play",
@@ -9208,8 +9208,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Hot Pepper Gourmet - Apps on Google Play",
@@ -9225,8 +9225,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "すかいらーくアプリ - Apps on Google Play",
@@ -9269,7 +9269,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T03:57:04Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "meal.planner",
@@ -9281,8 +9281,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Meal Planner & Macro Tracker - Apps on Google Play",
@@ -9299,9 +9299,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T03:57:09Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "DJ Music Mixer - 3D DJ Player - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Easyelife"
     },
@@ -9315,8 +9315,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Music Player Offline & MP3 - Apps on Google Play",
@@ -9332,8 +9332,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Music Player & MP3 Player - Apps on Google Play",
@@ -9350,9 +9350,9 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T03:57:09Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Music Player & MP3 - DDMusic - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Hitchhike+Tech"
     },
@@ -9379,8 +9379,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Offline Music Player: Play MP3 - Apps on Google Play",
@@ -9410,7 +9410,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T02:37:03Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "org.cris.aikyam",
@@ -9423,7 +9423,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T02:37:03Z"
+      "artwork_checked_at": "2026-12-07T05:15:15Z"
     },
     {
       "package": "pl.netigen.guitarstuner",
@@ -9435,8 +9435,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/music-and-audio",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Perfect Guitar Tuner - Apps on Google Play",
@@ -9452,8 +9452,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/entertainment",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:56:58Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T03:57:04Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T03:57:09Z",
       "official_title": "Funny Prank Sounds: Fart, Horn - Apps on Google Play",
@@ -9485,7 +9485,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T03:57:04Z",
       "identity_status": "store_listing_matched",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "TTStickers: Animated WASticker - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Luis+Carbajal+Saldana"
     },
@@ -9502,7 +9502,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T03:57:04Z",
       "identity_status": "store_listing_matched",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Ringtones for Android Phone - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=QR+Code+Scanner."
     },
@@ -9516,8 +9516,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Яндекс Еда: доставка еды - Apps on Google Play",
@@ -9534,7 +9534,7 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:41Z",
       "artwork_status": "already_registered",
-      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-06T23:36:41Z",
       "official_title": "OZON: товары, одежда, билеты - Apps on Google Play",
@@ -9550,8 +9550,8 @@
       "source_url": "https://appwinners.eu/charts/android/ww/free/food-and-drink",
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T02:37:01Z",
-      "artwork_status": "available",
-      "artwork_checked_at": "2026-12-07T02:37:03Z",
+      "artwork_status": "already_registered",
+      "artwork_checked_at": "2026-12-07T05:15:15Z",
       "identity_status": "store_listing_matched",
       "identity_checked_at": "2026-12-07T04:37:18Z",
       "official_title": "Пятёрочка: доставка продуктов - Apps on Google Play",
@@ -9626,7 +9626,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T03:57:04Z",
       "identity_status": "store_listing_matched",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Equalizer- Bass Booster&Volume - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Easyelife"
     },
@@ -9656,7 +9656,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T03:57:04Z",
       "identity_status": "store_listing_matched",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Game Mode - Game Launcher - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=5686822613464257191"
     },
@@ -9686,7 +9686,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T03:57:04Z",
       "identity_status": "store_listing_matched",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Volume Booster - Sound Booster - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=360+Tool"
     },
@@ -9716,7 +9716,7 @@
       "artwork_status": "available",
       "artwork_checked_at": "2026-12-07T03:57:04Z",
       "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-07T04:37:18Z",
+      "identity_checked_at": "2026-12-07T05:15:16Z",
       "official_title": "Unlimited MP3 Music Downloader - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Whim+Music"
     },
@@ -9974,5 +9974,17 @@
       "discovered_at": "2026-12-06T05:12:11Z"
     }
   ],
-  "chart_cursor": 4
+  "chart_cursor": 6,
+  "chart_results": {
+    "ww/travel-and-local": {
+      "status": "zero_new",
+      "new_candidates": 0,
+      "checked_at": "2026-12-07T05:15:10Z"
+    },
+    "ww/food-and-drink": {
+      "status": "zero_new",
+      "new_candidates": 0,
+      "checked_at": "2026-12-07T05:15:12Z"
+    }
+  }
 }
