@@ -2,6 +2,8 @@ name: Build Icon Library
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
   push:
     branches: [main]
     paths:
@@ -1724,7 +1726,7 @@ jobs:
 
           else
 
-            git commit -m 'Update Surge icon library V3.5.0 Smart Build + Enhanced Security'
+            git commit -m 'Update Surge icon library validated indexes'
 
             auth=$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)
 
