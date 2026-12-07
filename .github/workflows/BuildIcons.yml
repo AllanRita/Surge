@@ -622,12 +622,14 @@ jobs:
               print('Regional chart outcome:',chart_key,chart_results[chart_key])
               time.sleep(2)
           google_candidates=sorted(candidate_map.values(),key=lambda r:(r.get('country',''),r.get('package',''),r.get('url','')))[:50000]
-          print('Google Play discovery pages:',google_discovery_pages,'new candidates:',google_discovery_found,'pending identity verification:',len(google_candidates))
+          print('Google Play discovery pages:',google_discovery_pages,'new candidates:',google_discovery_found,'retained candidate records:',len(google_candidates))
           print('AppWinners artwork candidates:',artwork_resolved)
 
           # Validate candidate image availability without promoting unverified identities.
           from concurrent.futures import ThreadPoolExecutor
           registered_tokens={urlsplit(r['url']).path.split('=')[0] for r in google_input}
+          archived_tokens={urlsplit(r['url']).path.split('=')[0] for r in clean('Google Play',read('Workflow-Data/Google-Play-History-State.json',{'icons':[]})['icons'])}
+          registered_tokens.update(archived_tokens)
           def check_candidate_artwork(row):
               url=row.get('url','')
               if not valid_url('Google Play',url): return 'invalid'
@@ -731,6 +733,9 @@ jobs:
                   raise ValueError('Promoted Google registration contains non-Google URL')
               google_input=clean('Google Play',google_input)
           print('Google Play verified candidates promoted:',len(promoted_google))
+          completed_tokens=existing_google_tokens
+          pending_google=sum(1 for r in google_candidates if valid_url('Google Play',r.get('url','')) and urlsplit(r['url']).path.split('=')[0] not in completed_tokens)
+          print('Google Play remaining unregistered candidate records:',pending_google)
 
           # Google Play: registered URL input; append-only archive.
           # Removing a URL from the Google Play registration index makes it historical.
@@ -1578,7 +1583,8 @@ jobs:
               *[f'- Deferred Apple app ID: {x}' for x in skipped],
               f'Google Play discovery pages: {google_discovery_pages}',
               f'Google Play new discovery candidates: {google_discovery_found}',
-              f'Google Play pending identity verification: {len(google_candidates)}',
+              f'Google Play retained candidate records: {len(google_candidates)}',
+              f'Google Play remaining unregistered candidate records: {pending_google}',
               f'Google registered URLs: {len(google_active)}',
               f'Visible Google current: {len(google_current)}',
               f'Visible Google history: {len(google_history)}',
