@@ -9600,6 +9600,288 @@
       "app_id": 6749636760,
       "country": "ph",
       "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ADNOC Dist (AE)",
+      "app_id": 1015371099,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Uber: Rides, eats, and more (AE)",
+      "app_id": 368677368,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Smiles: Food, Groceries & More (AE)",
+      "app_id": 1225034537,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "KFC UAE - Order Food Online (AE)",
+      "app_id": 1498929827,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Trendyol: Online Shopping (AE)",
+      "app_id": 524362642,
+      "country": "ae",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Alibaba.com B2B Trade App (SA)",
+      "app_id": 503451073,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "FamSpace: Safety & Moments (SA)",
+      "app_id": 6791508204,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AliExpress Shopping App (SA)",
+      "app_id": 436672029,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Mobily - موبايلي (SA)",
+      "app_id": 375539359,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "MBC Shahid (SA)",
+      "app_id": 879915134,
+      "country": "sa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "iQR Scanner Pro (KE)",
+      "app_id": 6745494895,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Buna: AI Voice Typing Keyboard (KE)",
+      "app_id": 6770693850,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Zyra VPN (KE)",
+      "app_id": 6782164452,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "KAPS APP (KE)",
+      "app_id": 6766829393,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Amazon - Shopping made easy (KE)",
+      "app_id": 297606951,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Life360: Family Safety & GPS (NZ)",
+      "app_id": 384830320,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Drawnames | Kris Kringle app (NZ)",
+      "app_id": 932002377,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ParkMate (NZ) (NZ)",
+      "app_id": 950420961,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "NZ Post (NZ)",
+      "app_id": 352814700,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Airbnb (NZ)",
+      "app_id": 401626263,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Instagram (FI)",
+      "app_id": 389801252,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Gmail - Email by Google (FI)",
+      "app_id": 422689480,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "NORMAL Stores (FI)",
+      "app_id": 1371967496,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "FlickReels - AI Story & Drama (FI)",
+      "app_id": 6514312894,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ResQ Club (FI)",
+      "app_id": 1069744707,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Trip.com: Vluchten,Hotel,Trein (NL)",
+      "app_id": 681752345,
+      "country": "nl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Locatie delen met Life360 (NL)",
+      "app_id": 384830320,
+      "country": "nl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "9Now (AU)",
+      "app_id": 542088539,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "SEEK: Jobs & Work Finder (AU)",
+      "app_id": 520400855,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Authenticator (AU)",
+      "app_id": 388497605,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "CommBank (AU)",
+      "app_id": 310251202,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "PayPal - Send, Manage, Pay (AU)",
+      "app_id": 283646709,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "(Not Boring) Camera (SG)",
+      "app_id": 6737783441,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Microsoft Authenticator (SG)",
+      "app_id": 983156458,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "DramaWave - Dramas & Reels (SG)",
+      "app_id": 6670430706,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Shanghai Disney Resort (SG)",
+      "app_id": 1073826118,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Translate (SG)",
+      "app_id": 414706506,
+      "country": "sg",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "GO by Krungsri Auto (TH)",
+      "app_id": 1489440875,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "WeChat (TH)",
+      "app_id": 414478124,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "QueQ - No more Queue line (TH)",
+      "app_id": 876343584,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Central X (TH)",
+      "app_id": 6736965712,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Alipay - Simplify Your Life (TH)",
+      "app_id": 333206289,
+      "country": "th",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Rakuten Viber Messenger (PH)",
+      "app_id": 382617920,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Cebu Pacific Air: Book Flights (PH)",
+      "app_id": 6755435186,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "X (PH)",
+      "app_id": 333903271,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "McDonald's (PH)",
+      "app_id": 1217507712,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Snapchat: Chat with friends (PH)",
+      "app_id": 447188370,
+      "country": "ph",
+      "category": "Lifestyle / Entertainment"
     }
   ]
 }
