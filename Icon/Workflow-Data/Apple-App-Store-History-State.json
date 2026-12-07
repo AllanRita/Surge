@@ -527,7 +527,8 @@
     ],
     "us:951812684": [
       "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/50/13/715013fe-2421-8c43-d614-3db3df2ebdb1/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/6b/41/6b6b419a-0d52-483c-97bf-52337cf595b7/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/6b/41/6b6b419a-0d52-483c-97bf-52337cf595b7/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/a3/f6/75a3f62b-2bdd-4a03-e780-062118da3847/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
     ],
     "us:723961236": [
       "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/b1/fb/4bb1fb4a-8c33-cdae-f4ce-6480ae70baba/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
@@ -1295,7 +1296,8 @@
       "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/f0/35/76f035d8-8976-e467-e841-8e922a2f5a86/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     ],
     "us:6763732454": [
-      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/a1/18/5ba1180f-86b7-d80d-f008-024387bd16b9/SunIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg"
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/a1/18/5ba1180f-86b7-d80d-f008-024387bd16b9/SunIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/c4/db/27c4dbc5-c931-4002-9254-257deddb7ae9/SunIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg"
     ],
     "us:314306777": [
       "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/c3/5d/d4/c35dd475-609e-35f8-e356-3b8f9912a23d/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg"
@@ -8122,6 +8124,60 @@
     "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/16/41/0d164124-458f-581b-28d1-98e616411b5a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg": {
       "status": "available",
       "checked_at": "2026-12-07T15:32:55Z",
+      "misses": 0,
+      "hidden": false
+    },
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/4b/59/2c4b59ac-52c0-ab48-4a94-c2c61867b1ce/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg": {
+      "status": "available",
+      "checked_at": "2026-12-07T16:09:39Z",
+      "misses": 0,
+      "hidden": false
+    },
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/d1/72/4bd17263-8525-b7ee-3060-5e6138df4078/AppIcon-Prod-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg": {
+      "status": "available",
+      "checked_at": "2026-12-07T16:09:39Z",
+      "misses": 0,
+      "hidden": false
+    },
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/a1/18/5ba1180f-86b7-d80d-f008-024387bd16b9/SunIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg": {
+      "status": "available",
+      "checked_at": "2026-12-07T16:09:39Z",
+      "misses": 0,
+      "hidden": false
+    },
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/2c/24/612c24f6-525f-4141-b209-ea01dd3bf35c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg": {
+      "status": "available",
+      "checked_at": "2026-12-07T16:09:39Z",
+      "misses": 0,
+      "hidden": false
+    },
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/68/b8/a668b818-d8c7-937a-64d2-dde4399b7a2a/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/512x512bb.jpg": {
+      "status": "available",
+      "checked_at": "2026-12-07T16:09:39Z",
+      "misses": 0,
+      "hidden": false
+    },
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/ce/48/acce4880-eb8b-9091-fc20-69a2a32eec9c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg": {
+      "status": "available",
+      "checked_at": "2026-12-07T16:09:39Z",
+      "misses": 0,
+      "hidden": false
+    },
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/a0/c7/2ea0c7b5-52b6-202f-f12c-19d912c3c465/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg": {
+      "status": "available",
+      "checked_at": "2026-12-07T16:09:39Z",
+      "misses": 0,
+      "hidden": false
+    },
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/60/e5/6e60e5a0-91c1-81e0-5cf5-1893353cc3f6/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg": {
+      "status": "available",
+      "checked_at": "2026-12-07T16:09:39Z",
+      "misses": 0,
+      "hidden": false
+    },
+    "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/4c/8f/c54c8fa6-db18-e1a4-ef86-4a3b7f49c25a/AppIconAppStore-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg": {
+      "status": "available",
+      "checked_at": "2026-12-07T16:09:39Z",
       "misses": 0,
       "hidden": false
     }

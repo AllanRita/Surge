@@ -1,4 +1,1980 @@
 {
+  "Icons8-Flat-Color": [
+    {
+      "name": "About · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/about.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Accept Database · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/accept_database.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Add Column · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/add_column.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Add Database · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/add_database.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Add Image · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/add_image.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Add Row · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/add_row.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Address Book · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/address_book.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Advance · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/advance.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Advertising · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/advertising.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Alarm Clock · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/alarm_clock.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Alphabetical Sorting Az · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/alphabetical_sorting_az.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Alphabetical Sorting Za · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/alphabetical_sorting_za.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Android Os · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/android_os.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Answers · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/answers.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Approval · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/approval.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Approve · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/approve.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Area Chart · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/area_chart.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Assistant · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/assistant.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Audio File · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/audio_file.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Automatic · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/automatic.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Automotive · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/automotive.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Bad Decision · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/bad_decision.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Bar Chart · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/bar_chart.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Bbc · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/bbc.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Bearish · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/bearish.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Binoculars · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/binoculars.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Biohazard · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/biohazard.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Biomass · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/biomass.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Biotech · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/biotech.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Bookmark · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/bookmark.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Briefcase · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/briefcase.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Broken Link · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/broken_link.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Bullish · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/bullish.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Business · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/business.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Business Contact · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/business_contact.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Businessman · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/businessman.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Businesswoman · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/businesswoman.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Butting In · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/butting_in.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Cable Release · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/cable_release.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Calculator · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/calculator.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Calendar · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/calendar.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Call Transfer · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/call_transfer.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Callback · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/callback.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Camcorder · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/camcorder.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Camcorder Pro · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/camcorder_pro.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Camera · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/camera.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Camera Addon · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/camera_addon.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Camera Identification · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/camera_identification.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Cancel · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/cancel.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Candle Sticks · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/candle_sticks.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Capacitor · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/capacitor.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Cd Logo · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/cd_logo.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Cell Phone · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/cell_phone.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Charge Battery · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/charge_battery.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Checkmark · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/checkmark.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Circuit · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/circuit.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Clapperboard · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/clapperboard.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Clear Filters · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/clear_filters.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Clock · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/clock.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Close Up Mode · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/close_up_mode.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Cloth · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/cloth.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Collaboration · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/collaboration.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Collapse · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/collapse.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Collect · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/collect.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Combo Chart · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/combo_chart.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Command Line · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/command_line.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Comments · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/comments.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Compact Camera · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/compact_camera.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Conference Call · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/conference_call.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Contacts · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/contacts.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Copyleft · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/copyleft.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Copyright · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/copyright.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Crystal Oscillator · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/crystal_oscillator.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Currency Exchange · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/currency_exchange.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Cursor · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/cursor.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Customer Support · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/customer_support.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Dam · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/dam.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Data Backup · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/data_backup.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Data Configuration · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/data_configuration.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Data Encryption · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/data_encryption.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Data Protection · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/data_protection.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Data Recovery · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/data_recovery.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Data Sheet · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/data_sheet.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Database · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/database.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Debian · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/debian.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Debt · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/debt.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Decision · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/decision.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Delete Column · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/delete_column.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Delete Database · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/delete_database.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Delete Row · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/delete_row.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Department · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/department.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Deployment · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/deployment.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Diploma 1 · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/diploma_1.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Diploma 2 · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/diploma_2.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Disapprove · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/disapprove.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Disclaimer · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/disclaimer.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Dislike · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/dislike.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Display · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/display.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Do Not Inhale · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/do_not_inhale.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Do Not Insert · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/do_not_insert.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Do Not Mix · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/do_not_mix.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Document · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/document.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Donate · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/donate.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Doughnut Chart · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/doughnut_chart.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Down · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/down.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Down Left · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/down_left.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Down Right · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/down_right.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Download · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/download.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Dribbble · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/dribbble.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Dvd Logo · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/dvd_logo.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Edit Image · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/edit_image.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Electrical Sensor · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/electrical_sensor.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Electrical Threshold · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/electrical_threshold.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Electricity · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/electricity.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Electro Devices · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/electro_devices.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Electronics · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/electronics.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Empty Battery · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/empty_battery.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Empty Filter · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/empty_filter.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Empty Trash · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/empty_trash.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "End Call · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/end_call.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Engineering · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/engineering.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Entering Heaven Alive · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/entering_heaven_alive.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Expand · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/expand.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Expired · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/expired.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Export · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/export.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "External · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/external.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Factory · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/factory.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Factory Breakdown · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/factory_breakdown.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Faq · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/faq.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Feed In · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/feed_in.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Feedback · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/feedback.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "File · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/file.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Filing Cabinet · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/filing_cabinet.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Filled Filter · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/filled_filter.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Film · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/film.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Film Reel · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/film_reel.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Fine Print · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/fine_print.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Flash Auto · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/flash_auto.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Flash Off · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/flash_off.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Flash On · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/flash_on.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Flow Chart · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/flow_chart.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Folder · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/folder.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Frame · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/frame.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Full Battery · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/full_battery.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Full Trash · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/full_trash.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Gallery · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/gallery.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Genealogy · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/genealogy.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Generic Sorting Asc · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/generic_sorting_asc.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Generic Sorting Desc · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/generic_sorting_desc.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Globe · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/globe.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Good Decision · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/good_decision.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Google · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/google.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Graduation Cap · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/graduation_cap.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Grid · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/grid.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Headset · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/headset.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Heat Map · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/heat_map.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "High Battery · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/high_battery.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "High Priority · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/high_priority.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Home · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/home.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Icons8 Cup · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/icons8_cup.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Idea · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/idea.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Image File · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/image_file.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Import · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/import.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "In Transit · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/in_transit.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Info · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/info.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Inspection · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/inspection.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Integrated Webcam · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/integrated_webcam.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Internal · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/internal.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Invite · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/invite.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Ipad · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/ipad.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Iphone · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/iphone.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Key · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/key.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Kindle · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/kindle.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Landscape · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/landscape.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Leave · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/leave.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Left · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/left.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Left Down · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/left_down.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Left Down2 · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/left_down2.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Left Up · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/left_up.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Left Up2 · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/left_up2.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Library · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/library.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Light At The End Of Tunnel · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/light_at_the_end_of_tunnel.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Like · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/like.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Like Placeholder · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/like_placeholder.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Line Chart · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/line_chart.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Link · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/link.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Linux · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/linux.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "List · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/list.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Lock · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/lock.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Lock Landscape · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/lock_landscape.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Lock Portrait · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/lock_portrait.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Low Battery · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/low_battery.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Low Priority · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/low_priority.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Make Decision · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/make_decision.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Manager · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/manager.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Medium Priority · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/medium_priority.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Menu · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/menu.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Middle Battery · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/middle_battery.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Mind Map · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/mind_map.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Minus · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/minus.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Missed Call · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/missed_call.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Mms · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/mms.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Money Transfer · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/money_transfer.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Multiple Cameras · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/multiple_cameras.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Multiple Devices · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/multiple_devices.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Multiple Inputs · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/multiple_inputs.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Multiple Smartphones · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/multiple_smartphones.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Music · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/music.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Negative Dynamic · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/negative_dynamic.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Neutral Decision · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/neutral_decision.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Neutral Trading · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/neutral_trading.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "News · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/news.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Next · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/next.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Nfc Sign · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/nfc_sign.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Night Landscape · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/night_landscape.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Night Portrait · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/night_portrait.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "No Idea · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/no_idea.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "No Video · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/no_video.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Nook · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/nook.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Numerical Sorting 12 · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/numerical_sorting_12.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Numerical Sorting 21 · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/numerical_sorting_21.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Ok · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/ok.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Old Time Camera · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/old_time_camera.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Online Support · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/online_support.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Opened Folder · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/opened_folder.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Org Unit · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/org_unit.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Organization · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/organization.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Overtime · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/overtime.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Package · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/package.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Paid · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/paid.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Panorama · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/panorama.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Parallel Tasks · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/parallel_tasks.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Phone · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/phone.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Phone Android · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/phone_android.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Photo Reel · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/photo_reel.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Picture · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/picture.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Pie Chart · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/pie_chart.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Planner · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/planner.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Plus · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/plus.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Podium With Audience · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/podium_with_audience.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Podium With Speaker · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/podium_with_speaker.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Podium Without Speaker · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/podium_without_speaker.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Portrait Mode · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/portrait_mode.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Positive Dynamic · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/positive_dynamic.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Previous · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/previous.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Print · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/print.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Privacy · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/privacy.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Process · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/process.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Puzzle · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/puzzle.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Questions · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/questions.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Radar Plot · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/radar_plot.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Rating · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/rating.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Ratings · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/ratings.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Reading · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/reading.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Reading Ebook · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/reading_ebook.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Reddit · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/reddit.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Redo · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/redo.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Refresh · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/refresh.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Registered Trademark · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/registered_trademark.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Remove Image · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/remove_image.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Reuse · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/reuse.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Right · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/right.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Right Down · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/right_down.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Right Down2 · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/right_down2.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Right Up · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/right_up.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Right Up2 · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/right_up2.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Rotate Camera · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/rotate_camera.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Rotate To Landscape · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/rotate_to_landscape.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Rotate To Portrait · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/rotate_to_portrait.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Ruler · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/ruler.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Rules · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/rules.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Safe · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/safe.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Sales Performance · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/sales_performance.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Scatter Plot · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/scatter_plot.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Search · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/search.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Self Service Kiosk · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/self_service_kiosk.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Selfie · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/selfie.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Serial Tasks · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/serial_tasks.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Service Mark · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/service_mark.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Services · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/services.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Settings · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/settings.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Share · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/share.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Shipped · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/shipped.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Shop · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/shop.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Signature · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/signature.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Sim Card · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/sim_card.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Sim Card Chip · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/sim_card_chip.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Slr Back Side · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/slr_back_side.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Smartphone Tablet · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/smartphone_tablet.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Sms · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/sms.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Sound Recording Copyright · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/sound_recording_copyright.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Speaker · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/speaker.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Sports Mode · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/sports_mode.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Stack Of Photos · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/stack_of_photos.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Start · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/start.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Statistics · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/statistics.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Steam · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/steam.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Stumbleupon · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/stumbleupon.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Support · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/support.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Survey · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/survey.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Switch Camera · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/switch_camera.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Synchronize · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/synchronize.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Tablet Android · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/tablet_android.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Template · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/template.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Timeline · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/timeline.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Todo List · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/todo_list.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Touchscreen Smartphone · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/touchscreen_smartphone.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Trademark · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/trademark.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Tree Structure · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/tree_structure.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Two Smartphones · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/two_smartphones.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Undo · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/undo.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Unlock · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/unlock.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Up · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/up.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Up Left · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/up_left.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Up Right · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/up_right.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Upload · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/upload.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Usb · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/usb.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Video Call · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/video_call.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Video File · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/video_file.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Video Projector · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/video_projector.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "View Details · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/view_details.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Vip · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/vip.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Vlc · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/vlc.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Voice Presentation · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/voice_presentation.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Voicemail · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/voicemail.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Webcam · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/webcam.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Wi Fi Logo · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/wi-fi_logo.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Wikipedia · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/wikipedia.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    },
+    {
+      "name": "Workflow · Icons8",
+      "url": "https://raw.githubusercontent.com/icons8/flat-color-icons/master/svg/workflow.svg",
+      "source": "Icons8-Flat-Color",
+      "category": ""
+    }
+  ],
   "Qure-Color": [
     {
       "name": "Quantumult_X",
