@@ -373,6 +373,8 @@ jobs:
               target=safe_path('Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'+filename)
               with opener.open(Request(url,headers={'User-Agent':UA}),timeout=25) as res:
                   raw=res.read(262145)
+              # Strip only the exact standard SVG 1.1 declaration before parsing.
+              raw=re.sub(br'<!DOCTYPE\s+svg\s+PUBLIC\s+"-//W3C//DTD SVG 1\.1//EN"\s+"http://www\.w3\.org/Graphics/SVG/1\.1/DTD/svg11\.dtd"\s*>',b'',raw,count=1)
               if len(raw)>262144 or re.search(br'<!DOCTYPE|<!ENTITY|<\s*(?:script|foreignObject)\b|(?:href|src)\s*=\s*[\"\'](?!#)|url\s*\(\s*(?!#)',raw,re.I):
                   raise ValueError('Unsafe Icons8 SVG: '+filename)
               with tempfile.TemporaryDirectory() as tmp:
