@@ -25,6 +25,9 @@ jobs:
           ref: ${{ github.sha }}
           persist-credentials: false
 
+      - name: Install SVG rasterizer
+        run: sudo apt-get update && sudo apt-get install -y librsvg2-bin
+
       - name: Build secure icon indexes
         run: |
           python3 - <<'PY'
@@ -357,6 +360,34 @@ jobs:
                   source_warnings.append(source)
               data[source]=rows
 
+
+          # Keep upstream SVG metadata in cache; publish only rasterized Icons8 URLs.
+          import subprocess, tempfile, hashlib, struct
+          raster_dir=safe_path('Authors-Icon-Libraries/Icons8-Flat-Color-Assets')
+          raster_dir.mkdir(parents=True,exist_ok=True)
+          raster_rows=[]
+          migration={}
+          for row in data['Icons8-Flat-Color']:
+              url=row['url']
+              filename=url.rsplit('/',1)[-1][:-4]+'.png'
+              target=safe_path('Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'+filename)
+              with opener.open(Request(url,headers={'User-Agent':UA}),timeout=25) as res:
+                  raw=res.read(262145)
+              if len(raw)>262144 or re.search(br'<!DOCTYPE|<!ENTITY|<\s*(?:script|foreignObject)\b|(?:href|src)\s*=\s*[\"\'](?!#)|url\s*\(\s*(?!#)',raw,re.I):
+                  raise ValueError('Unsafe Icons8 SVG: '+filename)
+              with tempfile.TemporaryDirectory() as tmp:
+                  src=Path(tmp)/'icon.svg'
+                  src.write_bytes(raw)
+                  subprocess.run(['rsvg-convert','-w','512','-h','512','-a','-o',str(target),str(src)],check=True,timeout=15)
+              header=target.read_bytes()[:24]
+              if header[:8]!=b'\x89PNG\r\n\x1a\n' or struct.unpack('>II',header[16:24])!=(512,512):
+                  raise ValueError('Invalid raster output: '+filename)
+              png_url=BASE+'Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'+filename
+              migration[url]=png_url
+              raster_rows.append(dict(row,url=png_url))
+          upstream_icons8=data['Icons8-Flat-Color']
+          data['Icons8-Flat-Color']=raster_rows
+          print('Icons8 PNG validated:',len(raster_rows))
 
           core=custom_icons+[
               r for s,_ in SOURCES+EXTRA
@@ -1388,7 +1419,7 @@ jobs:
                   return
 
               old_urls={
-                  unquote(r['url'])
+                  unquote(migration.get(r['url'],r['url']))
                   for r in old['icons']
               }
 
@@ -1411,7 +1442,7 @@ jobs:
               if len(old_urls-new_urls)>max(10,math.ceil(len(old_urls)*.25)) or len(new_urls-old_urls)>max(20,math.ceil(len(old_urls)*.50)):
                   raise ValueError('SECURITY BLOCK: abnormal change in '+file)
 
-          prepared={'Workflow-Data/Source-Cache.json':data,retry_file:retry_state}
+          prepared={'Workflow-Data/Source-Cache.json':dict(data,**{'Icons8-Flat-Color':upstream_icons8}),retry_file:retry_state}
           prepared['Workflow-Data/HD-Coverage-Report.json']={
               'version':VERSION,
               'original_emoji_count':original_emoji_count,
@@ -1427,13 +1458,13 @@ jobs:
                   if any('/img/apple/64/' in r['url'] for r in icons):
                       raise ValueError('Legacy low resolution Apple icon blocked')
                   previous=read(file)
-                  if previous and not {r['url'] for r in previous['icons'] if '/img/apple/64/' not in r['url']}.issubset({r['url'] for r in icons}):
+                  if previous and not {migration.get(r['url'],r['url']) for r in previous['icons'] if '/img/apple/64/' not in r['url']}.issubset({r['url'] for r in icons}):
                       raise ValueError('Acceptance blocked: existing icon URL missing in '+file)
               changes(file,icons)
 
               prepared[file]={
                   'name':'AllanRita · '+title,
-                  'description':'Original external image URLs; rights remain with their owners.',
+                  'description':'External image URLs and licensed Icons8 PNG compatibility assets; rights remain with their owners.',
                   'icons':icons
               }
 
@@ -1488,7 +1519,7 @@ jobs:
               '',
               'Version: V'+VERSION,
               '',
-              'External icon links only. No image mirroring.',
+              'External icon links; licensed Icons8 PNG compatibility assets are the sole local-image exception.',
               '',
               '| Index | Icons | Link |',
               '|---|---:|---|'
@@ -1500,7 +1531,7 @@ jobs:
               )
 
           lines+=['','## Directory Structure','','- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.','- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.','- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.','- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.','- Current-Icon-Libraries and History-Archive contain selectable icon packs; Registration-Index contains updater input data, not an icon pack.','- All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.','','## Storage Rules','','- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.','- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json.','- Apple Emoji, Apple flags and current Apple App Store artwork are current libraries. Previous Apple App Store artwork belongs in the Apple history archive.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork remains in the Google history archive.','- Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.',
-              '- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.','- Deduplicate identical image URLs only. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Preserve original external image URLs; do not mirror image binaries.','','## Sources','']+[
+              '- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.','- Deduplicate identical image URLs only. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Preserve original external image URLs except licensed Icons8 SVG-to-PNG compatibility assets.','','## Sources','']+[
               f'- [{s}]({u})'
               for s,u in SOURCES+EXTRA
           ]
@@ -1639,6 +1670,7 @@ jobs:
             Icon/Workflow-Data/Emoji-Retry-State.json
             Icon/Workflow-Data/HD-Coverage-Report.json
             Icon/Authors-Icon-Libraries/**/*.json
+            Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Assets/*.png
             Icon/Personal-Icon-Libraries/**/*.json
           if-no-files-found: error
           retention-days: 1
@@ -1671,6 +1703,7 @@ jobs:
 
           python3 - <<'PY'
           import subprocess
+          from pathlib import Path
 
           files=[
               'Icon/'+x
@@ -1715,6 +1748,7 @@ jobs:
               for p in author_packs
           ]
 
+          files += [str(p) for p in Path('Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Assets').glob('*.png') if p.is_file() and not p.is_symlink()]
           subprocess.check_call([
               'git',
               'add',
