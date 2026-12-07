@@ -33,7 +33,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.2-rc21 Subscription Coverage Gate'
+          VERSION = '3.6.2-rc22 Full Regional Sweep'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -534,7 +534,7 @@ jobs:
           selected_regions=(discovery_regions[region_offset:]+discovery_regions[:region_offset])[:8]
           candidate_file='Workflow-Data/Google-Play-Discovery-Candidates.json'
           candidate_saved=read(candidate_file,{'candidates':[]})
-          if not isinstance(candidate_saved,dict) or not isinstance(candidate_saved.get('candidates'),list) or len(candidate_saved['candidates'])>5000:
+          if not isinstance(candidate_saved,dict) or not isinstance(candidate_saved.get('candidates'),list) or len(candidate_saved['candidates'])>50000:
               raise ValueError('Invalid Google discovery candidate state')
           candidate_map={}
           for old in candidate_saved['candidates']:
@@ -579,7 +579,8 @@ jobs:
           if not isinstance(chart_results,dict): raise ValueError('Invalid chart results')
           chart_results={k:v for k,v in chart_results.items() if k in chart_keys and isinstance(v,dict)}
           pending=[k for k,v in chart_results.items() if v.get('status')=='failed']
-          fresh=(chart_tasks[offset:]+chart_tasks[:offset])[:2]
+          fresh=[task for task in chart_tasks if chart_results.get(task[0]+'/'+task[1],{}).get('status') not in {'success','zero_new'}][:156]
+          if not fresh: fresh=(chart_tasks[offset:]+chart_tasks[:offset])[:12]
           retry=[chart_keys[k] for k in sorted(pending,key=lambda k:chart_results[k].get('checked_at',''))[:1]]
           for region,slug,category in dict.fromkeys(retry+fresh):
               chart_key=region+'/'+slug
@@ -618,7 +619,7 @@ jobs:
               chart_results[chart_key]={'status':chart_status,'new_candidates':google_discovery_found-before,'checked_at':datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
               print('Regional chart outcome:',chart_key,chart_results[chart_key])
               time.sleep(2)
-          google_candidates=sorted(candidate_map.values(),key=lambda r:(r.get('country',''),r.get('package',''),r.get('url','')))[:5000]
+          google_candidates=sorted(candidate_map.values(),key=lambda r:(r.get('country',''),r.get('package',''),r.get('url','')))[:50000]
           print('Google Play discovery pages:',google_discovery_pages,'new candidates:',google_discovery_found,'pending identity verification:',len(google_candidates))
           print('AppWinners artwork candidates:',artwork_resolved)
 
@@ -637,7 +638,7 @@ jobs:
               except Exception:
                   pass
               return 'unverified'
-          artwork_queue=sorted([r for r in google_candidates if r.get('url')],key=lambda r:(r.get('artwork_checked_at',''),r.get('package','')))[:200]
+          artwork_queue=sorted([r for r in google_candidates if r.get('url') and urlsplit(r['url']).path.split('=')[0] not in registered_tokens],key=lambda r:(r.get('artwork_checked_at',''),r.get('package','')))[:1200]
           with ThreadPoolExecutor(max_workers=8) as pool:
               artwork_results=list(pool.map(check_candidate_artwork,artwork_queue))
           for row,result in zip(artwork_queue,artwork_results):
@@ -683,7 +684,7 @@ jobs:
                   return ('store_listing_matched',parser.title,parser.developer)
               except Exception:
                   return ('unverified','','')
-          identity_queue=sorted([r for r in google_candidates if r.get('artwork_status')=='available'],key=lambda r:(r.get('identity_checked_at',''),r.get('package','')))[:80]
+          identity_queue=sorted([r for r in google_candidates if r.get('artwork_status')=='available' and urlsplit(r['url']).path.split('=')[0] not in registered_tokens],key=lambda r:(r.get('identity_checked_at',''),r.get('package','')))[:600]
           with ThreadPoolExecutor(max_workers=4) as pool:
               identity_results=list(pool.map(verify_store_identity,identity_queue))
           for row,(status,title,developer) in zip(identity_queue,identity_results):
@@ -1428,7 +1429,7 @@ jobs:
               'cursor':cursor
           }
 
-          prepared['Workflow-Data/Google-Play-Discovery-Candidates.json']={'candidates':google_candidates,'chart_cursor':(offset+2)%len(chart_tasks),'chart_results':chart_results}
+          prepared['Workflow-Data/Google-Play-Discovery-Candidates.json']={'candidates':google_candidates,'chart_cursor':(offset+len(fresh))%len(chart_tasks),'chart_results':chart_results}
           prepared['Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json']=google_registration
 
           prepared['Workflow-Data/Google-Play-History-State.json']={
