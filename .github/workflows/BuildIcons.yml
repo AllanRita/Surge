@@ -33,7 +33,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.2-rc17 Google Registration Closure'
+          VERSION = '3.6.2-rc18 Published Count Reconciliation'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -1467,14 +1467,15 @@ jobs:
               '',
               '## Apple icon history',
               '',
-              f'Current apps: {len(current)}',
+              f'Current app records before packing: {len(current)}',
+              f'Visible current icons: {len(prepared["Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json"]["icons"])}',
               f'Visible historical URLs: {len(visible_history)}',
               f'Hidden historical URLs: {len(hidden_urls)}',
               f'Archived versions: {sum(len(v) for v in history.values())}',
               '',
               '## Google Play',
               '',
-              f'Manual registered URLs: {len(google_active)}',
+              f'Registered URLs (automatic and existing): {len(google_active)}',
               f'Visible current URLs: {len(google_current)}',
               f'Visible historical URLs: {len(google_history)}',
               f'Hidden URLs: {len(google_hidden)}',
