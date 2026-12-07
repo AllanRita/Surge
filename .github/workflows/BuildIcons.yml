@@ -33,7 +33,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.2-rc19 Regional Chart Rotation'
+          VERSION = '3.6.2-rc20 Archive Protection'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -683,6 +683,9 @@ jobs:
           # Promote candidates only after official listing and exact artwork match.
           verified_google=[r for r in google_candidates if r.get('artwork_status')=='available' and r.get('identity_status')=='store_listing_matched' and r.get('official_title') and r.get('developer_reference') and r.get('url')]
           existing_google_tokens={urlsplit(r['url']).path.split('=')[0] for r in google_input}
+          # Archived artwork must not be automatically re-registered after removal.
+          prior_google_history=read('Workflow-Data/Google-Play-History-State.json',{'icons':[]})
+          existing_google_tokens.update(urlsplit(r['url']).path.split('=')[0] for r in clean('Google Play',prior_google_history['icons']))
           promoted_google=[]
           for row in verified_google:
               token=urlsplit(row['url']).path.split('=')[0]
@@ -1425,6 +1428,13 @@ jobs:
               'checks':google_checks,
               'cursor':google_cursor
           }
+
+          # Acceptance: all prior Google archive URLs must survive, and current registration must match the selectable pack.
+          if not {r['url'] for r in prior_google_history['icons']}.issubset({r['url'] for r in google_archive}):
+              raise ValueError('Acceptance blocked: Google historical URL lost')
+          if not {r['url'] for r in google_current}.issubset({r['url'] for r in google_registration['icons']}):
+              raise ValueError('Acceptance blocked: unregistered Google current URL')
+          print('Google history preservation and registration membership: PASS')
 
           # Generate README.
 
