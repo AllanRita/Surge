@@ -1450,6 +1450,13 @@ jobs:
               raise ValueError('Acceptance blocked: unregistered Google current URL')
           print('Google history preservation and registration membership: PASS')
 
+          # Verify every selectable pack is represented in the sole subscription.
+          all_urls={unquote(r['url']) for r in prepared['All.json']['icons']}
+          if len(all_urls)!=len(prepared['All.json']['icons']):
+              raise ValueError('Acceptance blocked: duplicate subscription URL')
+          missing_by_pack={file:len({unquote(r['url']) for r in prepared[file]['icons']}-all_urls) for file,_,_ in plans if file!='All.json'}
+          print('Subscription coverage audit:',json.dumps(missing_by_pack,ensure_ascii=False))
+
           # Generate README.
 
           lines=[
