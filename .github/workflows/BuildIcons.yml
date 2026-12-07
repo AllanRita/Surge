@@ -33,7 +33,7 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.6.2-rc20 Archive Protection'
+          VERSION = '3.6.2-rc21 Subscription Coverage Gate'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -1456,6 +1456,9 @@ jobs:
               raise ValueError('Acceptance blocked: duplicate subscription URL')
           missing_by_pack={file:len({unquote(r['url']) for r in prepared[file]['icons']}-all_urls) for file,_,_ in plans if file!='All.json'}
           print('Subscription coverage audit:',json.dumps(missing_by_pack,ensure_ascii=False))
+          if any(missing_by_pack.values()):
+              raise ValueError('Acceptance blocked: selectable pack URL missing from All.json')
+          print('Full subscription coverage: PASS')
 
           # Generate README.
 
