@@ -1621,6 +1621,83 @@ jobs:
           
           print('Apple flags local alternatives:',len(local_flags))
 
+          current_snapshot_dir=Path('Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets')
+          current_snapshot_dir.mkdir(parents=True,exist_ok=True)
+          current_snapshot_files_initial=list(current_snapshot_dir.glob('*.png'))
+          current_snapshot_saved=current_snapshot_failed=0
+          current_snapshot_rows={row['url']:row for row in current}
+          for row in sorted(current_snapshot_rows.values(),key=lambda r:(not (current_snapshot_dir/(hashlib.sha256(r['url'].encode()).hexdigest()+'.png')).is_file(),r['url'])):
+              if current_snapshot_saved+current_snapshot_failed>=len(current_snapshot_files_initial)+150:
+                  break
+              url=row['url']
+              if not valid_url('iOS',url):
+                  raise ValueError('Unsafe Apple snapshot URL')
+              target=current_snapshot_dir/(hashlib.sha256(url.encode()).hexdigest()+'.png')
+              try:
+                  if target.is_symlink():
+                      raise ValueError('Snapshot symlink')
+                  if target.is_file():
+                      with Image.open(target) as im:
+                          if im.format!='PNG': raise ValueError('Invalid snapshot format')
+                          im.verify()
+                      current_snapshot_saved+=1
+                      continue
+                  with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'image/*'}),timeout=8) as response:
+                      if response.geturl()!=url or response.headers.get_content_type() not in {'image/png','image/jpeg','image/webp'}:
+                          raise ValueError('Unexpected image response')
+                      raw=response.read(4*1024*1024+1)
+                  if len(raw)>4*1024*1024: raise ValueError('Image too large')
+                  with Image.open(BytesIO(raw)) as im:
+                      if im.format not in {'PNG','JPEG','WEBP'} or max(im.size)>4096 or min(im.size)<240:
+                          raise ValueError('Invalid image dimensions or format')
+                      im.load()
+                      im.convert('RGBA').save(target,format='PNG')
+                  current_snapshot_saved+=1
+              except Exception as exc:
+                  current_snapshot_failed+=1
+                  print('Apple snapshot deferred:',url,type(exc).__name__)
+          current_snapshot_files={p.name for p in current_snapshot_dir.glob('*.png') if p.is_file() and not p.is_symlink()}
+          current_snapshot_expected={hashlib.sha256(u.encode()).hexdigest()+'.png' for u in current_snapshot_rows}
+          current_snapshot_covered=len(current_snapshot_expected & current_snapshot_files)
+          if current_snapshot_covered<current_snapshot_saved:
+              raise ValueError('Apple snapshot count mismatch')
+          print('Apple current snapshot:',current_snapshot_saved,'unique validated;',current_snapshot_failed,'deferred;',len(current_snapshot_files),'total files;',len(current)-len(current_snapshot_rows),'duplicate input rows')
+          # Expose verified local copies as alternate selectable icons, without removing original URLs.
+          local_current=[]
+          for url,row in current_snapshot_rows.items():
+              filename=hashlib.sha256(url.encode()).hexdigest()+'.png'
+              if filename not in current_snapshot_files:
+                  continue
+              target=current_snapshot_dir/filename
+              try:
+                  with Image.open(target) as im:
+                      if im.format!='PNG': continue
+                      im.verify()
+              except Exception:
+                  continue
+              local_current.append(dict(row,url=BASE+'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/'+filename,name=row['name']+' · Local'))
+          # Preserve already published local history even when its upstream row becomes hidden.
+          prior_current=read('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json') or {'icons':[]}
+          current_prefix=BASE+'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/'
+          known_local={r['url'] for r in local_current}
+          for row in prior_current['icons']:
+              url=row['url']
+              if not url.startswith(current_prefix) or url in known_local:
+                  continue
+              filename=url[len(current_prefix):]
+              if not re.fullmatch(r'[0-9a-f]{64}\.png',filename):
+                  raise ValueError('Invalid historical local filename')
+              target=current_snapshot_dir/filename
+              if target.is_symlink() or not target.is_file():
+                  raise ValueError('Missing previously published historical PNG')
+              with Image.open(target) as im:
+                  if im.format!='PNG': raise ValueError('Invalid historical PNG')
+                  im.verify()
+              local_current.append({'url':url,'name':row['name'],'source':'iOS','category':'','published_name':row['name']})
+              known_local.add(url)
+          core+=local_current
+          print('Apple current local alternatives:',len(local_current))
+
           # Generate indexes.
 
           plans=[
@@ -1628,7 +1705,7 @@ jobs:
               ('Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json','个人补充图库',custom_icons),
               ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json','Apple Emoji 现有图库',emoji),
               ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json','Apple 国家地区旗帜现有图库',apple_flags+local_flags),
-              ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json','Apple App Store 现有图库',current),
+              ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json','Apple App Store 现有图库',current+local_current),
               ('Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json','Apple App Store 历史图库存档',visible_history+local_history),
               ('Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json','Google Play 现有图库',google_current),
               ('Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Icon-Library.json','Google Play 历史图库存档',google_history),
@@ -1702,6 +1779,8 @@ jobs:
                   additions-={unquote(r['url']) for r in local_history}
               if file in {'All.json','Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json'}:
                   additions-={unquote(r['url']) for r in local_flags}
+              if file in {'All.json','Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json'}:
+                  additions-={unquote(r['url']) for r in local_current}
               if file=='Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json' and not any('/zen-' in u for u in old_urls):
                   additions-={u for u in migration.values() if '/zen-' in u}
               if len(old_urls-new_urls)>max(10,math.ceil(len(old_urls)*.25)) or len(additions)>max(20,math.ceil(len(old_urls)*.50)):
@@ -1978,6 +2057,7 @@ jobs:
             Icon/Personal-Icon-Libraries/**/*.json
             Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets/*.png
             Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/*.png
+            Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/*.png
           if-no-files-found: error
           retention-days: 1
 
@@ -2058,6 +2138,7 @@ jobs:
           import re
           files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
           files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
+          files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
           subprocess.check_call([
               'git',
               'add',
