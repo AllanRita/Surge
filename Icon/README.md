@@ -4,13 +4,51 @@ Version: V3.6.2
 
 External icon links; licensed Icons8 PNG compatibility assets are the sole local-image exception.
 
+## Icons8 / ZenLabs artwork licence
+
+Icons8 icon artwork and adaptations: MIT
+
+Source sets:
+- Flat Color Icons: https://github.com/icons8/flat-color-icons/tree/1bf90d5ff118bc6690120ff9fdfe234565b7e414
+- Windows 10 Icons: https://github.com/icons8/windows-10-icons/tree/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0
+
+Both source repositories offer use under MIT. This pack uses that licence.
+Original colours and native outline paths are retained where suitable.
+Adaptations and supplementary designs are recorded in icon-sources.csv.
+ZenPM UI symbols use pinned Icons8 artwork or matching supplementary designs.
+Shared lookup names are stored as explicit source SVGs.
+Supplementary artwork copyright (c) 2026 xZenLabs, also under MIT.
+No Solar SVG artwork is included.
+Repository Python code remains under the root AGPL-3.0 licence.
+
+Copyright (c) 2025 Icons8
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
 | Index | Icons | Link |
 |---|---:|---|
-| All.json | 15897 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
+| All.json | 15908 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
 | Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json | 1 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json | 3558 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json | 270 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 1226 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
+| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 1237 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json) |
 | Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json | 5442 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) |
 | Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Icon-Library.json | 0 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Icon-Library.json) |
@@ -1938,14 +1976,24 @@ External icon links; licensed Icons8 PNG compatibility assets are the sole local
 - [1560080111](https://apps.apple.com/th/app/id1560080111)
 - [6786505825](https://apps.apple.com/ph/app/id6786505825)
 - [1612030383](https://apps.apple.com/ph/app/id1612030383)
+- [1054271011](https://apps.apple.com/nz/app/id1054271011)
+- [6445905219](https://apps.apple.com/nz/app/id6445905219)
+- [1551979928](https://apps.apple.com/no/app/id1551979928)
+- [1577071722](https://apps.apple.com/no/app/id1577071722)
+- [388497605](https://apps.apple.com/fi/app/id388497605)
+- [585027354](https://apps.apple.com/fi/app/id585027354)
+- [6794397911](https://apps.apple.com/fi/app/id6794397911)
+- [650377962](https://apps.apple.com/in/app/id650377962)
+- [1578866804](https://apps.apple.com/in/app/id1578866804)
+- [6477530321](https://apps.apple.com/sa/app/id6477530321)
 
 ## Apple icon history
 
-Current app records before packing: 1861
-Visible current icons: 1226
+Current app records before packing: 1871
+Visible current icons: 1237
 Visible historical URLs: 359
 Hidden historical URLs: 0
-Archived versions: 2277
+Archived versions: 2292
 
 ## Google Play
 
