@@ -1880,6 +1880,17 @@ jobs:
                   'icons':icons
               }
 
+          # Transitional unified catalog: preserve every existing selectable URL.
+          for series,rows in (
+              ('Apple',current+local_current+visible_history+local_history+emoji+local_emoji+apple_flags+local_flags),
+              ('Google',google_current+google_history),
+          ):
+              file=f'Personal-Icon-Libraries/{series}-Series/{series}-Icon-Library-Index.json'
+              icons=pack(rows)
+              prepared[file]={'name':series+' 图库索引','icons':icons}
+              if not {unquote(r['url']) for r in icons}.issubset({unquote(r['url']) for r in prepared['All.json']['icons']}):
+                  raise ValueError('Unified catalog coverage failed: '+series)
+
           verified_discovered=[a for a in discovered if a['country']+':'+str(a['app_id']) in cache]
           apple_registration['ios_apps']=[a for a in apps if a not in discovered or a in verified_discovered]
           prepared['Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json']=apple_registration
@@ -2187,6 +2198,8 @@ jobs:
           ]
 
           personal_packs=[
+              'Apple-Series/Apple-Icon-Library-Index.json',
+              'Google-Series/Google-Icon-Library-Index.json',
               'Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json',
               'Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json',
               'Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json',
