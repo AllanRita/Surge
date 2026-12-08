@@ -3,19 +3,19 @@
   "description": "External image URLs and local PNG compatibility assets; rights remain with their owners.",
   "icons": [
     {
-      "name": "(Not Boring) Camera (AU) · iOS",
+      "name": "(Not Boring) Camera (AE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/6e/d2/766ed26d-57df-a9b1-693b-cecd68e1d2d3/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "(Not Boring) Camera (AU) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/cd/4b/eccd4b94-ed90-6da8-1ac8-daf1ad933953/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "(Not Boring) Camera (MY) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/bc55bb6d9c7602a6bc2981a236a40da12ed3d90a045adc09b80e2dceacaedd3e.png"
     },
     {
-      "name": "(Not Boring) Camera (PH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/cd/4b/eccd4b94-ed90-6da8-1ac8-daf1ad933953/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "(Not Boring) Camera (ZA) · Local · iOS",
+      "name": "(Not Boring) Camera (SG) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b4f060d545a0a6ec76caa3bfbd63a0931233c1f358d05096d752f2634ae6513d.png"
     },
     {
@@ -211,11 +211,11 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/04/76/3b047601-ae7a-1a73-2505-baee62e64165/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Agoda: Cheap Flights & Hotels (SG) · iOS",
+      "name": "Agoda: Cheap Flights & Hotels (MY) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/17/38/c7173854-7deb-d41f-d556-151ed3c6181d/AppIcon-0-0-1x_U007epad-0-1-0-0-0-GLES2_U002c0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Agoda: Cheap Flights & Hotels (TH) · Local · iOS",
+      "name": "Agoda: Cheap Flights & Hotels (PH) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4ff98329cef55f1e993dec54d33415559cda13fe594aa9f4a6c5d80eb18a278b.png"
     },
     {
@@ -291,12 +291,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9354acd2422991a9ada95db3f33f79ba4963a9c62174fe777fb45b00b47dc1b2.png"
     },
     {
-      "name": "Airtel App: Recharge & Bank (IN) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/87d58042ef37592dcac7e24baf869a1951de2a42bcf0871d7b128a0cefca7bd7.png"
+      "name": "Airtel App: Recharge & Bank (IN) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/07/82/f20782a5-6d69-34a6-1c68-444bec1b3c1f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Airtel App: Recharge & Bank · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/07/82/f20782a5-6d69-34a6-1c68-444bec1b3c1f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+      "name": "Airtel App: Recharge & Bank · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/87d58042ef37592dcac7e24baf869a1951de2a42bcf0871d7b128a0cefca7bd7.png"
     },
     {
       "name": "AISH HER (NG) · iOS",
@@ -363,24 +363,20 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/96f574b7cccee58140625e3c497a987929bd8de689ad4ad9a633e700836c07d4.png"
     },
     {
-      "name": "Alibaba.com B2B Trade App (AE) · iOS",
+      "name": "Alibaba.com B2B Trade App (SE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/94/47/9e944794-3f4e-6cc7-29fb-794cd5c4a25a/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.jpeg/512x512bb.jpg"
     },
     {
-      "name": "Alibaba.com B2B Trade App (KE) · Local · iOS",
+      "name": "Alibaba.com B2B Trade App (ZA) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/44d7743b79d28ee3822c967db3d74adb6601c05d25d46dd816b015855988ed46.png"
     },
     {
       "name": "AliExpress Shopping App (AU) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/18/12/6c18127a-8456-3646-9302-2be98319d818/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/65/29/12652962-2f1a-da11-ba21-16bd9802840e/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "AliExpress Shopping App (AU) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png"
-    },
-    {
-      "name": "AliExpress Shopping App (NZ) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/65/29/12652962-2f1a-da11-ba21-16bd9802840e/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "AliExpress Shopping App (SG) · Local · iOS",
@@ -436,15 +432,11 @@
     },
     {
       "name": "AMap Global (SG) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/cd/e3/b6cde33e-2cb4-10b4-293d-62f67f7ac271/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/4c/25/084c25c7-467d-23f2-7faf-56fbc8843317/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "AMap Global (SG) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1c9471f1b81487f19b67c30def4f701a97487d2316caae870385dcfaa2050f50.png"
-    },
-    {
-      "name": "AMap Global (TH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/4c/25/084c25c7-467d-23f2-7faf-56fbc8843317/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "AMap Global (TH) · Local · iOS",
@@ -467,11 +459,7 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a0c0790fd220993082b3c8b14f228bae293b5bf4744c1fcae498432cb0133dce.png"
     },
     {
-      "name": "Amazon - Shopping made easy (AE) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6a2f75faa2aa6184eebfbcd97482b05ed7a35186c6154e3ff82ee1d67ef589b8.png"
-    },
-    {
-      "name": "Amazon - Shopping made easy (ZA) · iOS",
+      "name": "Amazon - Shopping made easy (AU) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/15/0e/7a150e5d-c4bf-ef0e-b5d0-49d4a847b5d0/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -499,11 +487,11 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/97b4c665bb774601fd955181677936188e9063c3016ec37b887c75d061ada2dd.png"
     },
     {
-      "name": "Amazon Prime Video (AU) · iOS",
+      "name": "Amazon Prime Video (NL) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/ed/f9/0cedf99c-1027-712a-004c-144de99133b1/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Amazon Prime Video (DK) · Local · iOS",
+      "name": "Amazon Prime Video · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/36587b857599a57b75502245db27dc4678e682df29298b5c0f54f75cc5ed823c.png"
     },
     {
@@ -513,6 +501,10 @@
     {
       "name": "Amazon Shopping (SE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/61/5e/7a615eea-119f-3ef5-7974-6a056427fe45/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Amazon Shopping · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6a2f75faa2aa6184eebfbcd97482b05ed7a35186c6154e3ff82ee1d67ef589b8.png"
     },
     {
       "name": "AMC+ | TV Shows & Movies · iOS",
@@ -563,12 +555,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a81556fffbb31ea01cd45ce5631527889acca14a7dc81c3f710710c3e36e022e.png"
     },
     {
-      "name": "Anker eufy (NL) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/770890da24ec4ccc683069ea73a988e41934a05ae37845f64eaf40acdee661df.png"
+      "name": "Anker eufy (NL) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/fa/54/44fa5414-6c06-72a2-f681-9fc59afdb25c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Anker eufy · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/fa/54/44fa5414-6c06-72a2-f681-9fc59afdb25c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      "name": "Anker eufy · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/770890da24ec4ccc683069ea73a988e41934a05ae37845f64eaf40acdee661df.png"
     },
     {
       "name": "Anywheel - Bike sharing (SG) · iOS",
@@ -587,12 +579,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/f49aca8b950b042fd85dccd80a7f05a1869f459c766f17d8ab877e2d41408e5e.png"
     },
     {
-      "name": "APCOA FLOW: Mobile Parking App (DK) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2cc75ea6816dc7680869b56078d03f5af6a99e5d03cf7e261dc859574142137a.png"
+      "name": "APCOA FLOW: Mobile Parking App (DK) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/9a/d1/299ad11a-d62b-83f0-4998-218f99ccde02/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "APCOA FLOW: Mobile Parking App (NO) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/9a/d1/299ad11a-d62b-83f0-4998-218f99ccde02/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+      "name": "APCOA FLOW: Mobile Parking App (NO) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2cc75ea6816dc7680869b56078d03f5af6a99e5d03cf7e261dc859574142137a.png"
     },
     {
       "name": "Apollo Music: Your Music Hub (IN) · iOS",
@@ -699,12 +691,20 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/f868fc26f2d8834a0ac176e58407713f9ce105fb580091001bd8611b53e82a0f.png"
     },
     {
-      "name": "Audiomack - Play Music Offline (KE) · iOS",
+      "name": "Audiomack - Play Music Offline (NG) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/42/0c/8b420c10-6ebe-0421-aa84-67c15fb7cc82/AppIcon-1-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Audiomack - Play Music Offline (NG) · Local · iOS",
+      "name": "Audiomack - Play Music Offline · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3b62a72924fe510e0dd8bae1ca446ab96391e6321818f183a0abcd185a167fea.png"
+    },
+    {
+      "name": "Aula (DK) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/65/59/a565593a-0cb9-417a-d1f6-d103cbe1563b/AppIconPrivate-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Aula (DK) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/01456debf58f706f6e471cc7adf4308f5df7ed09752933eb854c8ede5850dfcd.png"
     },
     {
       "name": "Aura Rewards MENA (AE) · iOS",
@@ -796,10 +796,14 @@
     },
     {
       "name": "bash™ (ZA) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/bf/bd/fcbfbd48-9f62-f1f9-d2ff-eb8996ecd2ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/cd/42/4acd42f9-2737-e92a-9bfc-3292242a33db/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "bash™ (ZA) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9060b1341b7ea05e05cdf6c0e491a3ff1fdc77f3d87d10ec4fd24e44ddbe6111.png"
+    },
+    {
+      "name": "bash™ (ZA) · Local · iOS 2",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3f1e2caea9655b41ec74d6c623f5bf90fbb052ae26ff57a266a3d4c7576542bf.png"
     },
     {
@@ -1027,16 +1031,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2e12db8dc1c569e9f5ff497cafae177ea4d4db21ec9aec8796720f86a072ddc9.png"
     },
     {
-      "name": "Bolt: Request a Ride (FI) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/cb/49/e3cb4940-1629-4366-c343-eef6659c9554/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "Bolt: Request a Ride (MY) · Local · iOS",
+      "name": "Bolt: Request a Ride (DK) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/f3d3378797f9e1898a62fcf83844588a05ed61be59e06a03b71967c6fa15f5e3.png"
     },
     {
       "name": "Bolt: Request a Ride (TH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/4d/4c/6c4d4cd9-09c3-94eb-60d9-06e4c6a83c40/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/cb/49/e3cb4940-1629-4366-c343-eef6659c9554/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Bolt: Request a Ride (TH) · Local · iOS",
@@ -1067,20 +1067,20 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/435393886578a9cd99da1a3084365da7ca0343d33c2dafe79b2b16cc7088dc7f.png"
     },
     {
-      "name": "Boozt (SE) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/39fca211671e69ef9310898a169264acfe42fd9f1a271ae5a17a23477745ce4d.png"
-    },
-    {
-      "name": "Boozt.com (DK) · iOS",
+      "name": "Boozt (SE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/50/90/b9509022-4720-b9b6-5a11-8860ba7bc16c/Release-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "botim (AE) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e72bf73ad799b8797eeff092e44330c20dd2623d65522b11abac254dec515e39.png"
+      "name": "Boozt.com (NO) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/39fca211671e69ef9310898a169264acfe42fd9f1a271ae5a17a23477745ce4d.png"
     },
     {
-      "name": "botim (KE) · iOS",
+      "name": "botim (AE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/d4/20/22d420a8-eb61-5e61-d99d-4e8fd8deff77/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "botim (KE) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e72bf73ad799b8797eeff092e44330c20dd2623d65522b11abac254dec515e39.png"
     },
     {
       "name": "Brack – dein Online Shop (CH) · iOS",
@@ -1180,10 +1180,14 @@
     },
     {
       "name": "Burger King Norge (NO) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/18/09/091809bb-f346-afab-c007-115c51551d76/AppIcon-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/5e/df/d05edf51-64d6-c481-55aa-529f44fb948b/AppIcon-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg"
     },
     {
       "name": "Burger King Norge (NO) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/859623208bcbe250d185bdf21987869a3ed7585740182d38a8fa1efb1cfc41af.png"
+    },
+    {
+      "name": "Burger King Norge (NO) · Local · iOS 2",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/833e292a891352b74ee4597135394a4d7fd1ccd439137cc199feed2b997791d2.png"
     },
     {
@@ -1375,8 +1379,16 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/8c/a1/a68ca110-de41-87b1-6257-82370719a85f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
+      "name": "ChatGPT (NO) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9ea4b3fe26f56496d7c23e6aef5a5a646c3f9151c3625a077747df28173f9c36.png"
+    },
+    {
       "name": "ChatGPT (TH) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/199415a78ae7bd102dd1eef256ca072fcf02df60123051f7bc20a4973013a979.png"
+    },
+    {
+      "name": "ChatGPT (ZA) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/e5/17/d1e517d9-869a-532a-a907-c8e70b0c19fd/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Checkers Sixty60 (ZA) · iOS",
@@ -1427,16 +1439,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3981e339797cee94c69c89191143213b736243687a942073cfa31ba444942fcd.png"
     },
     {
-      "name": "Circle K (DK) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/58/cd/e658cd41-9931-0faa-d3fc-053d05a583e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
-    },
-    {
       "name": "Circle K (NO) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b6a90795c28b17e7bb9ee507207acc71c02720a92653ab43eb4f6cb503f58467.png"
     },
     {
       "name": "Circle K (SE) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/1c/24/501c24c0-e53b-0d1f-ef37-6fb60c51738d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/58/cd/e658cd41-9931-0faa-d3fc-053d05a583e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Circle K (SE) · Local · iOS",
@@ -1795,12 +1803,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/ea644ea06e108bd03218534b7850ff37411269fd31104c3b8b62c59bf653aad3.png"
     },
     {
-      "name": "Dianping: Discover Good Places (SG) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/ecff16ae11d5c21bd135e48c8142b9f96bd91cdb29c302e3d030bcaa08f31750.png"
+      "name": "Dianping: Discover Good Places (SG) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/ea/02/22ea02d5-de3c-330f-3f26-dff642d881b0/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.jpeg/512x512bb.jpg"
     },
     {
-      "name": "Dianping: Discover Good Places · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/ea/02/22ea02d5-de3c-330f-3f26-dff642d881b0/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.jpeg/512x512bb.jpg"
+      "name": "Dianping: Discover Good Places · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/ecff16ae11d5c21bd135e48c8142b9f96bd91cdb29c302e3d030bcaa08f31750.png"
     },
     {
       "name": "DiDi China: Ride Hailing (SG) · iOS",
@@ -1879,12 +1887,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4cfd0e16f5740549d68e53159563a3150a074087343305ee6895cc87ca56b4f6.png"
     },
     {
-      "name": "Disney+ (PH) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e6f7515b28854c0ffc79cb4262b48fedf978a37d806f1c3fe5537ba175b41973.png"
+      "name": "Disney+ (TH) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/dc/aa/13dcaa23-7e06-6e7c-072e-710a2a31b88b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Disney+ (ZA) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/dc/aa/13dcaa23-7e06-6e7c-072e-710a2a31b88b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
+      "name": "Disney+ · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e6f7515b28854c0ffc79cb4262b48fedf978a37d806f1c3fe5537ba175b41973.png"
     },
     {
       "name": "Disneyland® Paris · iOS",
@@ -1895,12 +1903,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/06061fbfabb56fe2c78de68b3c200772c8e0bdf1b4648dc8176829c796279135.png"
     },
     {
-      "name": "District: Movies Events Dining (IN) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3e43505963adac472f0fb8c795cf67ddb3518e6339270cc57424c557ce9f2ab1.png"
+      "name": "District: Movies Events Dining (IN) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/5d/b2/ed5db202-e87a-0c1a-eccb-e5b6bffd8f9e/AppIcon26-0-0-1x_U007ephone-0-0-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "District: Movies Events Dining · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/5d/b2/ed5db202-e87a-0c1a-eccb-e5b6bffd8f9e/AppIcon26-0-0-1x_U007ephone-0-0-0-1-0-85-220.png/512x512bb.jpg"
+      "name": "District: Movies Events Dining · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3e43505963adac472f0fb8c795cf67ddb3518e6339270cc57424c557ce9f2ab1.png"
     },
     {
       "name": "DITO (PH) · iOS",
@@ -2023,40 +2031,44 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/0c7660fa688cc22b05b4609b2b0a8c2127b4dbff1e7d7a8dc8d2d4e7150e8105.png"
     },
     {
-      "name": "DramaBox - Stream Drama Shorts (KE) · iOS",
+      "name": "DR LYD (DK) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/49/51/364951fd-7d00-c85e-1f5d-388d0d5d4eb4/AppIconDR-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "DR LYD (DK) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/0a88c364300dc35432545a3bbfa754097ced8602a3113db9f24bd9c06fd38794.png"
+    },
+    {
+      "name": "DramaBox - Stream Drama Shorts (PH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/8c/2a/9a8c2a52-1cc0-e772-1a61-f846c86e5160/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "DramaBox - Stream Drama Shorts (MY) · Local · iOS",
+      "name": "DramaBox - Stream Drama Shorts · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/ab1a9ccdbfefc50817a9a2f9d5c3c38cfc06f89d9c7586239016fbf2c1723780.png"
     },
     {
-      "name": "DramaBox Lite - Mini Drama TV (TH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/d5/75/6fd575c5-e9eb-2cee-042c-0a9bac316122/AppIcon-0-0-1x_U007ephone-0-11-0-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "DramaBox Lite - Mini Drama TV · Local · iOS",
+      "name": "DramaBox Lite - Mini Drama TV (TH) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b8824fdceacbabbf181dd6f3bd34d84a76816ff023018d5aee5d100fb903adc7.png"
     },
     {
-      "name": "DramaWave - Dramas & Reels (KE) · iOS",
+      "name": "DramaBox Lite - Mini Drama TV · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/d5/75/6fd575c5-e9eb-2cee-042c-0a9bac316122/AppIcon-0-0-1x_U007ephone-0-11-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "DramaWave - Dramas & Reels (MY) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/9e/ef/899eef44-3153-8eff-f71d-afa81408d15d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "DramaWave - Dramas & Reels (MY) · Local · iOS",
+      "name": "DramaWave - Dramas & Reels · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6b79333f3fefc8fc27c756d7a15361e72a3d532e29a3b34a92f2e656179a1d30.png"
     },
     {
       "name": "Drawnames | Kris Kringle app (AU) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/0c/d7/680cd7f2-1d1f-c1f3-8623-edb9ec0d3b71/AppIconGlassEffect-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/cd/8a/86cd8a70-7a7b-e070-fee6-a5b3cea95716/AppIconGlassEffect-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Drawnames | Kris Kringle app (AU) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/7e468e5f7a13ee42a73008823e6470233418d44c2d355e0e03e9de7c06e54341.png"
-    },
-    {
-      "name": "Drawnames | Kris Kringle app (NZ) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/cd/8a/86cd8a70-7a7b-e070-fee6-a5b3cea95716/AppIconGlassEffect-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "drawnames | Secret Santa app · Local · iOS",
@@ -2167,12 +2179,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2d168c8c29e7b7966a752942d481992ca48dd97d44cafb00441d0b6af469f6b2.png"
     },
     {
-      "name": "EasyPark - Parking made easy (DK) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/d7f88f4ec8e212f66fdc644d70fc5995bdbe653d1dc39c8b12ece8955ebef35c.png"
+      "name": "EasyPark - Parking made easy (AU) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/a4/f3/27a4f376-9fd4-7397-94cc-f5cf5c5a023f/AppIcon-EP-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "EasyPark - Parking made easy (FI) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/a4/f3/27a4f376-9fd4-7397-94cc-f5cf5c5a023f/AppIcon-EP-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      "name": "EasyPark - Parking made easy (NO) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/d7f88f4ec8e212f66fdc644d70fc5995bdbe653d1dc39c8b12ece8955ebef35c.png"
     },
     {
       "name": "EatClub - Restaurant Deals (AU) · iOS",
@@ -2343,12 +2355,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/62251798ffead087a810d499c06bbbb658028afc091d1bca8e8bf730a43e3ab7.png"
     },
     {
-      "name": "Everyday Rewards (AU) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/1b/a5/d61ba5d2-fc3b-21d1-0a84-645ecd67e66f/RewardsXmas2026AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+      "name": "Everyday Rewards (AU) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/d1297ac0252a6b1717fbcada0e5b369c35cf8f0bb4ca1f9c6d3d1d216e7369ab.png"
     },
     {
-      "name": "Everyday Rewards (NZ) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/d1297ac0252a6b1717fbcada0e5b369c35cf8f0bb4ca1f9c6d3d1d216e7369ab.png"
+      "name": "Everyday Rewards (NZ) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/1b/a5/d61ba5d2-fc3b-21d1-0a84-645ecd67e66f/RewardsXmas2026AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "ExpressVPN: Ultra Secure VPN (NG) · iOS",
@@ -2375,12 +2387,20 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/5463e5748a9cece5f40ebb60e6da582ac24acafae588ac2a3f97c566ff188a25.png"
     },
     {
-      "name": "Facebook (NZ) · Local · iOS",
+      "name": "Facebook (AE) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/43/96/064396d5-4537-e2f2-8c34-3fc506f180b6/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Facebook (FI) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a5f11f9d1b2eeb87a3e5a49efba80a4cb9851e761c8708baf4d339616277cf78.png"
     },
     {
-      "name": "Facebook (TH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/43/96/064396d5-4537-e2f2-8c34-3fc506f180b6/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+      "name": "Facebook (IN) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/92/43/0792432c-3d10-31d5-74cb-ca08d49b001f/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Facebook (ZA) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/bd5fed9d8ff62e0eae3028bede5721a44c95bd01ca54175686e51ddc092a56da.png"
     },
     {
       "name": "Falling Fruit · iOS",
@@ -2567,11 +2587,11 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/d578b843c4581a950afc1766d6527ed6239904314929a666b0b104047a87141c.png"
     },
     {
-      "name": "FlickReels - AI Story & Drama (AE) · iOS",
+      "name": "FlickReels - AI Story & Drama (MY) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/00/f2/d900f2be-324d-e7de-af83-36d371aee2c2/AppIcon-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg"
     },
     {
-      "name": "FlickReels - AI Story & Drama (DK) · Local · iOS",
+      "name": "FlickReels - AI Story & Drama · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/bd60882ea61919bc26559b7e782e32c81209137ee48a17ef7cf5cfbb46289ed7.png"
     },
     {
@@ -2592,15 +2612,11 @@
     },
     {
       "name": "Flipkart - Online Shopping App (IN) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/61/f0/3f61f0a0-d74e-ee63-1aaa-6178360e1eb8/AppIcon-fk-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/fc/ef/5ffcefdd-498a-67cd-1aa8-8dff5462aa68/AppIcon-fk-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Flipkart - Online Shopping App (IN) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/901de65293eee2717d557275c9322e6eee90f58f307a6eab72c639edfa6e7a6c.png"
-    },
-    {
-      "name": "Flipkart - Online Shopping App (SG) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/fc/ef/5ffcefdd-498a-67cd-1aa8-8dff5462aa68/AppIcon-fk-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Flipkart - Online Shopping App (SG) · Local · iOS",
@@ -2663,12 +2679,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b02063bcaa23f204be1d61299d14c49e6a345fe8330f1d8846ffd18f56f49ee0.png"
     },
     {
-      "name": "foodpanda: Food & Groceries (MY) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/de552ef918b5c190e12583be39dbf3136246fee5c77232e39d1662581ee69a17.png"
+      "name": "foodpanda: Food & Groceries (PH) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/30/64/38306467-95f2-dea6-3d40-17ddde82bb58/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "foodpanda: Food & Groceries (SG) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/30/64/38306467-95f2-dea6-3d40-17ddde82bb58/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+      "name": "foodpanda: Food & Groceries (SG) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/de552ef918b5c190e12583be39dbf3136246fee5c77232e39d1662581ee69a17.png"
     },
     {
       "name": "Ford™ · iOS",
@@ -2695,12 +2711,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/f0777547a8fe7b56bb47e2326c745393f330be3f993e150f8ad8f645548e0f8c.png"
     },
     {
-      "name": "Frameo (DK) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4993c700f729c844640e52eabcd02c4faf0f9f5df5bb8a99f08beb2bcedd3356.png"
+      "name": "Frameo (DK) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/5c/b7/565cb7fa-01be-857b-19d5-6b8c0c8e552f/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Frameo (NO) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/5c/b7/565cb7fa-01be-857b-19d5-6b8c0c8e552f/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
+      "name": "Frameo (NO) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4993c700f729c844640e52eabcd02c4faf0f9f5df5bb8a99f08beb2bcedd3356.png"
     },
     {
       "name": "Free VPN - Unlimited VPN Proxy (AE) · iOS",
@@ -2855,12 +2871,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/26723e059fb0968c0061ffaf30cf8f957b596b817e9404ffbd753f587721419c.png"
     },
     {
-      "name": "Glovo: Food & Grocery Delivery (NG) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9d9a1430837e47a5fe37f90ca204fa0dbd5379ffcb505a4569bdb6c48de38b95.png"
+      "name": "Glovo: Food & Grocery Delivery (NG) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/a3/f6/75a3f62b-2bdd-4a03-e780-062118da3847/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Glovo: Food Delivery, Takeaway · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/75/a3/f6/75a3f62b-2bdd-4a03-e780-062118da3847/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
+      "name": "Glovo: Food Delivery, Takeaway · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9d9a1430837e47a5fe37f90ca204fa0dbd5379ffcb505a4569bdb6c48de38b95.png"
     },
     {
       "name": "GLS - Receive and send parcels (DK) · iOS",
@@ -2871,11 +2887,11 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/5ad73baf4f364fd7dded022412648fec805db3fd2b22ad68bb6bd3545c63babd.png"
     },
     {
-      "name": "Gmail - Email by Google (PH) · iOS",
+      "name": "Gmail - Email by Google (MY) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/47/1e/cb471efb-8524-326a-a998-25cba0085c4d/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Gmail - Email by Google (ZA) · Local · iOS",
+      "name": "Gmail - Email by Google (NO) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/5380f1c6250adfdd959e5aeab04019dd576cbb96178e209772be64c93d8559d3.png"
     },
     {
@@ -2904,42 +2920,42 @@
     },
     {
       "name": "Google (AU) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/98/b4/fd98b4f4-39d5-d967-afb4-ce3260dc77c7/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Google - More ways to search (AE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/cd/32/94cd32d1-0249-b241-d493-617b6f03853c/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Google (NZ) · Local · iOS",
+      "name": "Google - More ways to search (FI) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/c5a16166b72db7d5cc9d9827dd0776b9a5cb523f4afb9d3e8137040716569bae.png"
-    },
-    {
-      "name": "Google - More ways to search (NO) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/98/b4/fd98b4f4-39d5-d967-afb4-ce3260dc77c7/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Google - More ways to search (PH) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b6aa754f747a0ddbd899cdcc2b94c6256c2d2ca1570b5e746b4864bb2f8727f0.png"
     },
     {
-      "name": "Google Authenticator (TH) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3739ddfc0e3da94a50d2bac56fb032c0a01d1db3d642c89e9bc0d45a099647e2.png"
-    },
-    {
-      "name": "Google Authenticator (ZA) · iOS",
+      "name": "Google Authenticator (NO) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Google Chrome (PH) · iOS",
+      "name": "Google Authenticator (ZA) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3739ddfc0e3da94a50d2bac56fb032c0a01d1db3d642c89e9bc0d45a099647e2.png"
+    },
+    {
+      "name": "Google Chrome (IN) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/76/4e/5e764e10-747b-7e2f-009c-15d2e7d5c3f1/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Google Chrome (ZA) · Local · iOS",
+      "name": "Google Chrome (NO) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/40eafec261164b504d1e51c31b88df83d5b6714af44a67d9a155263a8498e499.png"
     },
     {
-      "name": "Google Gemini (KE) · Local · iOS",
+      "name": "Google Gemini (PH) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2ebe43337e70af8c732aaca6eac8e07559315da5cf8218bbbdc9e616122c2bf5.png"
     },
     {
-      "name": "Google Gemini (NG) · iOS",
+      "name": "Google Gemini (TH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/ef/4b/07ef4b11-a0a3-c1ef-8fb0-0b3c7700926d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2951,11 +2967,11 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/74ae9a7b9b817e83bd2776e7eb53226b716a724a42e2a04418130ebd8aa10ece.png"
     },
     {
-      "name": "Google Maps (AE) · Local · iOS",
+      "name": "Google Maps (IN) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/aed6c279eaf6d72a85b16e4cd9f8e9f549638b96c88d9cfb070719daf64b9305.png"
     },
     {
-      "name": "Google Maps (MY) · iOS",
+      "name": "Google Maps (TH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/8f/d1/218fd144-77c9-b26d-fe24-5bc172909c65/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -3031,19 +3047,19 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/c07abca99c66377c3df70e84580b171cda685109b068b607964807da7bf2364c.png"
     },
     {
+      "name": "Grab: Food Delivery, Taxi Ride (AU) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/24/ef/6124ef62-c576-2ad5-c8b2-86399bf152a8/GrabIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
+    },
+    {
       "name": "Grab: Food Delivery, Taxi Ride (FI) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/7d01d570819c34e99fe75c84bb69409faeb2c30c2d5d63a92770d26be79c6017.png"
     },
     {
-      "name": "Grab: Food Delivery, Taxi Ride (NZ) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/24/ef/6124ef62-c576-2ad5-c8b2-86399bf152a8/GrabIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "Grab: Food Delivery, Taxi Ride (PH) · iOS",
+      "name": "Grab: Food Delivery, Taxi Ride (MY) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/5c/83/e35c838f-3ac8-9575-9a2a-16f29bb304d9/GrabIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Grab: Food Delivery, Taxi Ride (SG) · Local · iOS",
+      "name": "Grab: Food Delivery, Taxi Ride (NZ) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/5d1ca05d28cc04cf8e6bdcee32abba060081ba953a5b7d6b8e5cd82666e1ff9c.png"
     },
     {
@@ -3163,12 +3179,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3ab2d3012a903052886c13c42bba73d3a514b8286367b47b59b4fca64178379a.png"
     },
     {
-      "name": "HelloRide-Enjoy your ride (SG) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/44e015ab456ef8bc1a210b38b97836ac3a7a4925c9dcafca5b33311cfb5254ed.png"
+      "name": "HelloRide-Enjoy your ride (SG) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/9b/4a/cd9b4a65-d58b-2fd4-ccea-92106de9ef41/AppIcon-0-0-1x_U007epad-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "HelloRide-Enjoy your ride (TH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/9b/4a/cd9b4a65-d58b-2fd4-ccea-92106de9ef41/AppIcon-0-0-1x_U007epad-0-8-0-85-220.png/512x512bb.jpg"
+      "name": "HelloRide-Enjoy your ride (TH) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/44e015ab456ef8bc1a210b38b97836ac3a7a4925c9dcafca5b33311cfb5254ed.png"
     },
     {
       "name": "Helpling SG: Home Services App (SG) · iOS",
@@ -3531,8 +3547,8 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/37534aefcaf509aa4b3e132f3e6187a321b27d28d0bd1f157667c3fbdf0f183f.png"
     },
     {
-      "name": "IKEA (DK) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/dc/a9/72dca9aa-c1ce-b577-da32-d13059cd8b44/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+      "name": "IKEA (CH) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/56/c6/7556c6e2-da97-b8c0-7779-3f767901e513/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "name": "IKEA (DK) · Local · iOS",
@@ -3544,7 +3560,7 @@
     },
     {
       "name": "IKEA (SE) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/56/c6/7556c6e2-da97-b8c0-7779-3f767901e513/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/dc/a9/72dca9aa-c1ce-b577-da32-d13059cd8b44/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "name": "IKEA Home smart · iOS",
@@ -3619,12 +3635,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/596697b6cd8f2f55a4b05001a781465173903ce4e180a1eca93b12d4391170ae.png"
     },
     {
-      "name": "inDrive: rides at your price (NG) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/06c2e807b257269fedab3299a246bd84c20ef67b6e45302cd9d6260c3b0eb910.png"
+      "name": "inDrive: rides at your price (NG) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/5e/27/e45e277c-49c9-83da-7d09-e1fec3f69cca/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "inDrive: rides at your price (PH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/5e/27/e45e277c-49c9-83da-7d09-e1fec3f69cca/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+      "name": "inDrive: rides at your price (PH) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/06c2e807b257269fedab3299a246bd84c20ef67b6e45302cd9d6260c3b0eb910.png"
     },
     {
       "name": "INKHUNTER PRO Tattoos try on · iOS",
@@ -3659,28 +3675,28 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/44e6c8d3d4e7cfb22a70e295f19419dc0a2c6ac2f387709ba5038dd76d370621.png"
     },
     {
-      "name": "Instabox (NO) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/e8/45/f9e845af-271b-8f98-1e77-2f94386182bd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "Instabox (SE) · Local · iOS",
+      "name": "Instabox (DK) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/fe9d92c9142fdf9c79cc346796a7fa9666e3553e7e57a9a78e185c17f1f61e6e.png"
     },
     {
+      "name": "Instabox (SE) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/e8/45/f9e845af-271b-8f98-1e77-2f94386182bd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
       "name": "Instagram (AE) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/e2/c2/74e2c225-72f6-7f03-8348-7170809c3e88/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Instagram (FI) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9c3e532cbdbdc57651c969aad4894e1c54d0546adfaace50dfbe6cc33b46b734.png"
+    },
+    {
+      "name": "Instagram (NG) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/76/ee/db76ee81-ca18-c6f1-0641-24e41a2e6007/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Instagram (SA) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/de16c9b436bb81d63b2b7151240aecc90dbc4450d316fc279d73e520b0e2d919.png"
-    },
-    {
-      "name": "Instagram (SG) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9c3e532cbdbdc57651c969aad4894e1c54d0546adfaace50dfbe6cc33b46b734.png"
-    },
-    {
-      "name": "Instagram (TH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/e2/c2/74e2c225-72f6-7f03-8348-7170809c3e88/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Instamart: Groceries & more (IN) · iOS",
@@ -3787,12 +3803,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a17308fe5fdad1bb0a553c12eff0ce9a4d17537ebb5a7f1d855dbc6e62fecb4a.png"
     },
     {
-      "name": "JioHotstar (IN) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/fcece6ed092f64a758ebdeb52d04c956646d3814f25dd6ea15c93df76cf14540.png"
+      "name": "JioHotstar (IN) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/a6/9d/a9a69dc8-032e-866a-c7f3-ac2e79da212b/AppIcon-IN-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "JioHotstar (SG) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/a6/9d/a9a69dc8-032e-866a-c7f3-ac2e79da212b/AppIcon-IN-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      "name": "JioHotstar · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/fcece6ed092f64a758ebdeb52d04c956646d3814f25dd6ea15c93df76cf14540.png"
     },
     {
       "name": "JioSaavn – Music & Podcasts · iOS",
@@ -3811,12 +3827,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/f98792ed800f74f7af68d82bd6d1c02bde67a268bbc6f4c3bb9c82089c1f46f0.png"
     },
     {
-      "name": "Joom: Dein Online-Marktplatz (CH) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/23264217e042ee3023e46f049e0ec3f50b93736c2f39118e6953a84ce3ead80e.png"
+      "name": "Joom. Shopping varje dag. (SE) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/5a/b6/dd5ab6b5-ac0c-60d3-3739-de58c55fb54a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Joom: your online marketplace (NO) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/5a/b6/dd5ab6b5-ac0c-60d3-3739-de58c55fb54a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
+      "name": "Joom: your online marketplace (NL) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/23264217e042ee3023e46f049e0ec3f50b93736c2f39118e6953a84ce3ead80e.png"
     },
     {
       "name": "JoyReels - Enjoy Short Dramas · iOS",
@@ -3991,6 +4007,14 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/18a92ebba35911c215e33db52fb2488168452b653418b3b1430dca4b929ac232.png"
     },
     {
+      "name": "KICK - Go Live (ZA) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/c6/6d/b6c66d7c-5e98-7708-35e8-0dbfe0d5fc88/AppIcon_-_Release-0-0-1x_U007ephone-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "KICK - Go Live (ZA) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/cd76266da2fc3a7f21d9b7fda4e3848c80b276b9de3731b47917d1eaeed3f976.png"
+    },
+    {
       "name": "KICK - Live Streaming (ZA) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/49/68/a8/4968a861-9ee4-f04a-b938-6fe77cb26a94/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
@@ -4031,11 +4055,11 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a34a6a993494ba33d693dbbceae6d17d65f655903d07c1962ca8ed130db067f3.png"
     },
     {
-      "name": "Klarna: Smarter everyday money (FI) · iOS",
+      "name": "Klarna: Smart vardagsekonomi (SE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/19/d5/b719d52e-e6eb-f314-223e-41513141f1e3/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Klarna: Verwalte Geld smarter (CH) · Local · iOS",
+      "name": "Klarna: Smarter everyday money (NO) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/74f71e21c3c2dc446ab8e7adbc0f5c646ee1fbae55caa8c77e036c8a3ffa8954.png"
     },
     {
@@ -4127,12 +4151,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/60b383a12a40d74d9485953e5099794dd8e61c2dd9e775a78b494005a964a712.png"
     },
     {
-      "name": "Lalamove - Fast & Affordable (MY) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/bd766b8b9106ebb907f024ebbd5a92cabb2589680111c450f7984a0d250b6016.png"
+      "name": "Lalamove - Fast & Affordable (MY) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/08/1e/3d081e7e-42ba-8bae-151b-9ec4f476f784/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Lalamove - Fast & Affordable (PH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/08/1e/3d081e7e-42ba-8bae-151b-9ec4f476f784/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+      "name": "Lalamove - Fast & Affordable (TH) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/bd766b8b9106ebb907f024ebbd5a92cabb2589680111c450f7984a0d250b6016.png"
     },
     {
       "name": "Lazada | All Shipping On Us (SG) · Local · iOS",
@@ -4215,8 +4239,8 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/003e20435bd9fcaf34dfb82039b2448f1ac34a3bd07e2350ef84e94edb4411c3.png"
     },
     {
-      "name": "Lidl Plus (DK) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/41/7e/6c417eaf-ee6d-274f-b068-dfbc3952c3ec/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/512x512bb.jpg"
+      "name": "Lidl Plus (CH) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/1b/e3/8e1be305-ca27-2a55-956c-c750d95e2463/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Lidl Plus (DK) · Local · iOS",
@@ -4224,7 +4248,7 @@
     },
     {
       "name": "Lidl Plus (FI) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/1b/e3/8e1be305-ca27-2a55-956c-c750d95e2463/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/41/7e/6c417eaf-ee6d-274f-b068-dfbc3952c3ec/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Lidl Plus (SE) · Local · iOS",
@@ -4239,20 +4263,20 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1667d09b1861e48a8457cc232bc6ee1d98e011f5234df9e439acf09bf0b91915.png"
     },
     {
-      "name": "Life360: Family Safety & GPS (MY) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/29c17e6c4af0919524960995b78cece60b6c251b48ef84129604e7095963d70c.png"
-    },
-    {
-      "name": "Life360: Family Safety & GPS (ZA) · iOS",
+      "name": "Life360: Family Safety & GPS (AU) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/3a/87/813a87b3-716b-d0b2-1287-1fd18a79cf75/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Lime - #RideGreen (AE) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/c3/d2/c5c3d27e-36d0-e3c6-9f57-3b5469b65d51/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+      "name": "Life360: Family Safety & GPS (PH) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/29c17e6c4af0919524960995b78cece60b6c251b48ef84129604e7095963d70c.png"
     },
     {
-      "name": "Lime - #RideGreen (NL) · Local · iOS",
+      "name": "Lime - #RideGreen (AE) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/c6cd460c8806f8111ab18d160e6a0c7bf2a6f6a71ab61505f6e510702a34be65.png"
+    },
+    {
+      "name": "Lime - #RideGreen (NZ) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/c3/d2/c5c3d27e-36d0-e3c6-9f57-3b5469b65d51/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "LINE (TH) · iOS",
@@ -4431,12 +4455,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a5d7a4f722b59cf3dbfa1fb8a702d5a650152e59d51689d3da32439d8bc79dbb.png"
     },
     {
-      "name": "MAF Carrefour Online Shopping (AE) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/c9/8d/67c98d62-ac3e-1ac1-57d2-be99414fb33a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+      "name": "MAF Carrefour Online Shopping (AE) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1b6aa6de5676c65ff6890fdc0026a87f3aed4d9ab0519de2cc28e7c3595f6947.png"
     },
     {
-      "name": "MAF Carrefour Online Shopping (KE) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1b6aa6de5676c65ff6890fdc0026a87f3aed4d9ab0519de2cc28e7c3595f6947.png"
+      "name": "MAF Carrefour Online Shopping (KE) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/c9/8d/67c98d62-ac3e-1ac1-57d2-be99414fb33a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Magasin Goodie (DK) · iOS",
@@ -4527,6 +4551,14 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/367197eaa4ec5ec8ed756957f823c422949ebeb5118c2b6ff99454a3c6ff3bda.png"
     },
     {
+      "name": "Matprat (NO) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/65/d7/0865d775-2ac8-1615-01e9-bc327cc02e84/Matprat-app-icon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Matprat (NO) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/7e611b190c354c03f2eaae57d965e2a956722319a8e6f3d57f965d0153d0694f.png"
+    },
+    {
       "name": "Max Fashion - ماكس فاشون (AE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/ae/51/a4ae5115-5697-8352-0dd8-b0f347ce0eeb/AppIcon-0-1x_U007emarketing-0-9-0-85-220-0.png/512x512bb.jpg"
     },
@@ -4559,11 +4591,11 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4fe5852e94af23139a79837bcbc1f5f9c350dfc7d2d74736f069c4a43212938d.png"
     },
     {
-      "name": "McDonald's (AE) · iOS",
+      "name": "McDonald's (FI) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/92/0b/fc920b44-c045-5927-5391-13d06fdfcf05/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "McDonald's (NZ) · Local · iOS",
+      "name": "McDonald's (SG) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6a5d17db982b93dc4e12fa2aecb55a92c4f1b6b68f914e290ba484b4392d8b70.png"
     },
     {
@@ -4591,16 +4623,16 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/68cbd485c0bbc9c1130919335aba9624ae0be74bce2244fc67f71049bcf162d8.png"
     },
     {
-      "name": "Meitu: AI Photo & Video Editor (MY) · Local · iOS",
+      "name": "Meitu: AI Photo & Video Editor (PH) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/878d86235ee029acd3d416e2a163079e3a3b6249811f6717785996df8dade42a.png"
     },
     {
-      "name": "Meitu: AI Photo & Video Editor (PH) · iOS",
+      "name": "Meitu: AI Photo & Video Editor (TH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/f6/fb/74f6fb2e-ae36-c151-4136-e092fe209d8c/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Meituan-Eat Better,Live Better (SG) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/1e/aa/cf1eaaf2-22f1-b3a1-2a0d-da26efd86da9/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/68/b8/a668b818-d8c7-937a-64d2-dde4399b7a2a/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Meituan-Eat Better,Live Better (SG) · Local · iOS",
@@ -4659,16 +4691,16 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/f314e9482f3694173abb4eaee92116e209f6b32270c77a825eec606675e8fbe5.png"
     },
     {
-      "name": "Messenger (NG) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1b75fedd8bbf4271ca9c1931fc244bfae7fd031edd7aed4ba6acf704cc6a5fce.png"
-    },
-    {
-      "name": "Messenger (PH) · iOS",
+      "name": "Messenger (KE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/8d/60/628d6050-939d-a84a-03a7-c5e22e85f9c6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Messenger (TH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/fd/0f/80fd0f47-2376-1fd9-696e-ddde88dbf3e8/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Messenger (ZA) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1b75fedd8bbf4271ca9c1931fc244bfae7fd031edd7aed4ba6acf704cc6a5fce.png"
     },
     {
       "name": "Meta Business Suite (NG) · iOS",
@@ -4923,6 +4955,14 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2bb9346259e2e70fb4da86de191a3ac2843f974fe2ad22fdc5220ba59cee849f.png"
     },
     {
+      "name": "MOVA: More Cashback (MY) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/b9/17/0eb917c8-f31d-7400-98b8-aea1f79dc9a6/AppIcon-0-0-1x_U007emarketing-0-6-85-220.jpeg/512x512bb.jpg"
+    },
+    {
+      "name": "MOVA: More Cashback (MY) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b3cdcf7a83f2c649742c0a6edaf5bc4dffae59360ce2aa4dcadab44252439c97.png"
+    },
+    {
       "name": "Move It: Book a Moto Taxi (PH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/fc/f8/22fcf8bb-4964-3c5c-6a1d-1c833b4d2bba/GrabIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
@@ -4931,12 +4971,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/bc15fef6b0e856ac1a15dab25a615b7d2fbf2a705ba5827bdfe176b471563a2b.png"
     },
     {
-      "name": "Movie Box : Movies & TV Series (KE) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4201b0804dc7a8d308cbb2cd7a23d524738d21ff1e926361e065b86e457c35a5.png"
+      "name": "Movie Box : Movies & TV Series (KE) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/7b/e7/277be788-c511-c484-45a4-6cb7c635ea24/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Movie Box : Movies & TV Series (ZA) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/7b/e7/277be788-c511-c484-45a4-6cb7c635ea24/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      "name": "Movie Box : Movies & TV Series (ZA) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4201b0804dc7a8d308cbb2cd7a23d524738d21ff1e926361e065b86e457c35a5.png"
     },
     {
       "name": "Movie Box Drama Show (NG) · iOS",
@@ -5163,12 +5203,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6844abda8b230d664fb12694b2bd1430ef8076934bcad92ceeedf87a6132f30b.png"
     },
     {
-      "name": "MyDyson™ (NL) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/919bc2652439e1bddb40d0da160b0c9ac6b5e8c80ddfb82ebf5720882985f8b0.png"
+      "name": "MyDyson™ (NL) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/b8/54/aab85466-029b-fd2b-2045-08e9c95cfd18/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "MyDyson™ · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/b8/54/aab85466-029b-fd2b-2045-08e9c95cfd18/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg"
+      "name": "MyDyson™ · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/919bc2652439e1bddb40d0da160b0c9ac6b5e8c80ddfb82ebf5720882985f8b0.png"
     },
     {
       "name": "myGMC · iOS",
@@ -5419,12 +5459,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/c74987bc0894d44baf85a4717d920886cbfd000379991bd25e018209b89e548d.png"
     },
     {
-      "name": "Netflix (CH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
+      "name": "Netflix (AU) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/252fb4290455e7f101a6c64669c0c94b1c0186fe96540fdecdb5fe0de72ca3ad.png"
     },
     {
-      "name": "Netflix (KE) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/252fb4290455e7f101a6c64669c0c94b1c0186fe96540fdecdb5fe0de72ca3ad.png"
+      "name": "Netflix (KE) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Netflix (NL) · iOS",
@@ -5432,18 +5472,26 @@
     },
     {
       "name": "Netflix Game Controller (AU) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/450f0dc901851e3689ebc3e2d1d7e99741b5027851936c21c69fef1c62fc2b85.png"
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/86e13490eb2fe61f247df33e202ff3ae8d0f4065334a3f7b6388f70a3a157fa5.png"
+    },
+    {
+      "name": "Netflix Game Controller (NZ) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/c7/53/3fc753a0-03a2-dc4d-4dbb-07644306d3d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Netflix Game Controller (ZA) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/c8/f8/ebc8f82e-e60b-8a43-3001-ee89ff7273d3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
+      "name": "Netflix Game Controller (ZA) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/450f0dc901851e3689ebc3e2d1d7e99741b5027851936c21c69fef1c62fc2b85.png"
+    },
+    {
       "name": "Netflix · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a0561398171c82039188c56c93ff2a98cb245357cb4129133b0f2ab8c26fa263.png"
     },
     {
-      "name": "NetShort - Popular Dramas & TV (ZA) · iOS",
+      "name": "NetShort - Popular Dramas & TV (AE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/17/57/3c1757a4-0d1d-edee-0146-35a508d2d7cb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -5571,12 +5619,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/aa89b399152e651b74b5eac399991a3d8703e5447f03a9f746e81a7d04884b16.png"
     },
     {
-      "name": "NORMAL Stores (DK) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b22f6fac55ba69aaa579f41ad1e67aab4b62a18cabdd65cde023ddaf82042c86.png"
+      "name": "NORMAL (SE) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/fb/b4/32fbb415-bad5-8c1a-e8e9-751fa719eece/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "NORMAL Stores (FI) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/fb/b4/32fbb415-bad5-8c1a-e8e9-751fa719eece/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+      "name": "NORMAL Stores (NO) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b22f6fac55ba69aaa579f41ad1e67aab4b62a18cabdd65cde023ddaf82042c86.png"
     },
     {
       "name": "Norsk Tipping (NO) · iOS",
@@ -5851,12 +5899,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/29489c3731084f7a5bb64ef6e21e557647dd1bff494be340b2bc146d9972ff26.png"
     },
     {
-      "name": "Oriental Kopi (MY) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/18a29c4cff384462266a21dfe37eaf880ce3f0ffa1848ab44ec2f27045428373.png"
+      "name": "Oriental Kopi (MY) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/62/d0/f862d00d-c5d5-0576-0e8b-edf1d74ab9cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Oriental Kopi (SG) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/62/d0/f862d00d-c5d5-0576-0e8b-edf1d74ab9cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      "name": "Oriental Kopi (SG) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/18a29c4cff384462266a21dfe37eaf880ce3f0ffa1848ab44ec2f27045428373.png"
     },
     {
       "name": "Osho Zen Tarot · iOS",
@@ -6087,12 +6135,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e8ca545803835005540d32e617a4b22e835b9402671e98a2869cfceacaf15e64.png"
     },
     {
-      "name": "Pickle: Recipe & Meal Planner (NL) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/d521a2713540c6b48afa62140286ddcfe615c787dd8cda41282c12ccc86bcf61.png"
+      "name": "Pickle: Recipe & Meal Planner (NL) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/a9/f1/02a9f1ee-e9c7-9c42-1be1-c2f3dcb614d9/PickleDeli-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Pickle: Recipe & Meal Planner (NO) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/a9/f1/02a9f1ee-e9c7-9c42-1be1-c2f3dcb614d9/PickleDeli-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+      "name": "Pickle: Recipe & Meal Planner (NO) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/d521a2713540c6b48afa62140286ddcfe615c787dd8cda41282c12ccc86bcf61.png"
     },
     {
       "name": "Pie VAT (SG) · iOS",
@@ -6135,11 +6183,11 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/edce03b4e071c55b9fe02bc6fffb7716eb87216a2a7da5f9876a14f37c21150d.png"
     },
     {
-      "name": "Pinterest (NL) · Local · iOS",
+      "name": "Pinterest · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/7da1306a227651e1b6b34abdc0e10986869045a206772548bc8931821466068b.png"
     },
     {
-      "name": "Pinterest: Lifestyle Ideas (IN) · iOS",
+      "name": "Pinterest: Lifestyle Ideas (KE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/5c/d6/6c5cd609-a292-8ab6-9f4a-14264e7cc171/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -6264,10 +6312,14 @@
     },
     {
       "name": "Posten (NO) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/24/f0/6b24f0c5-18d1-1d7a-b9ac-d1af41a5166e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/f7/63/30f763ca-ed2a-48d8-b6c8-036745375f73/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Posten (NO) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/7e118e7b08f7ad855dd38f4578a2a260a5c291e75bb9d3e957f078a37d06ffbc.png"
+    },
+    {
+      "name": "Posten (NO) · Local · iOS 2",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/28dd739f807749298d9d1a25f2d1b9da1a8a95773d11d8a6c6440609d2b53ec6.png"
     },
     {
@@ -6327,12 +6379,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/aba37e55a2214f49cd761bf5a520db748324031172a9c7a36955dbd733f3d5e2.png"
     },
     {
-      "name": "Priority Pass+ (FI) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/6f/bd/1d6fbd85-38a9-365a-8dd8-ecfa9665c5a5/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
+      "name": "Priority Pass+ (FI) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a6917071a601d5717380b7ac4f2acd042045a1027d6a13526955e20bf3d7940a.png"
     },
     {
-      "name": "Priority Pass+ (SG) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a6917071a601d5717380b7ac4f2acd042045a1027d6a13526955e20bf3d7940a.png"
+      "name": "Priority Pass+ (SG) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/6f/bd/1d6fbd85-38a9-365a-8dd8-ecfa9665c5a5/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "PROMISE สินเชื่อส่วนบุคคล (TH) · iOS",
@@ -6359,12 +6411,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/ee8b1dc0bdea2ffc6c09977d9f4f35cfd1658a5520c5b561ac718ac373e3878f.png"
     },
     {
-      "name": "Pure Tuber: Music & Video (PH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/21/16/d9211609-88db-5196-4ebf-303b2cea53e8/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg"
+      "name": "Pure Tuber: Music & Video (PH) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/69b91cac7345415ccc807cdf521ff30a784552fa77f194f3a66cd7f2d91a8072.png"
     },
     {
-      "name": "Pure Tuber: Music & Video (TH) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/69b91cac7345415ccc807cdf521ff30a784552fa77f194f3a66cd7f2d91a8072.png"
+      "name": "Pure Tuber: Music & Video · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/21/16/d9211609-88db-5196-4ebf-303b2cea53e8/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "PURE: Open-Minded Dating App · iOS",
@@ -6535,12 +6587,12 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/7c/ba/197cba5a-4bb3-097c-c7f7-77c289119cd5/AppIconiOS26-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Reddit (FI) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/1b/f9/851bf92c-131e-9a01-4733-fcd0db4e21dd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      "name": "Reddit (FI) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6ef6df63618c364efb3550ce6fdc4aa73a87b0a01ed68e796868df1513ff1bc9.png"
     },
     {
-      "name": "Reddit: Where Real People Talk (AU) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6ef6df63618c364efb3550ce6fdc4aa73a87b0a01ed68e796868df1513ff1bc9.png"
+      "name": "Reddit: Where Real People Talk (AU) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/1b/f9/851bf92c-131e-9a01-4733-fcd0db4e21dd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Redfin: Buy, Sell & Rent Homes · iOS",
@@ -6568,27 +6620,27 @@
     },
     {
       "name": "ReelShort - Stream Drama & TV (AU) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/d5/c1/41d5c184-935e-0040-b565-a9dedfeccbb5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "ReelShort - Stream Drama & TV (DK) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b5c569ecf6a2cc21bbec949c366105e50b97051c6c99b0fb59c6dc31f77a8b55.png"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/2c/54/852c5426-8eb6-dc63-4a53-a1bd8dccf7ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "ReelShort - Stream Drama & TV (PH) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/f611e9bf8f3633a2608ac06ea7e4124951a2ceca076feb530b3d1361da921f3c.png"
     },
     {
-      "name": "ReelShort - Stream Drama & TV (SA) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/2c/54/852c5426-8eb6-dc63-4a53-a1bd8dccf7ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      "name": "ReelShort - Stream Drama & TV (SG) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/d5/c1/41d5c184-935e-0040-b565-a9dedfeccbb5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "ReelyGo - Stream Short Dramas (KE) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/361e89fbee4b0110df81fef2297ec7ba980c21ef2e0c9dfb8e6d9b9bcf7e1f9b.png"
+      "name": "ReelShort - Stream Drama & TV · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b5c569ecf6a2cc21bbec949c366105e50b97051c6c99b0fb59c6dc31f77a8b55.png"
     },
     {
-      "name": "ReelyGo - Stream Short Dramas (ZA) · iOS",
+      "name": "ReelyGo - Stream Short Dramas (PH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/1a/30/bd1a302b-eec5-8cc3-2af5-fa34d8c265d9/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "ReelyGo - Stream Short Dramas · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/361e89fbee4b0110df81fef2297ec7ba980c21ef2e0c9dfb8e6d9b9bcf7e1f9b.png"
     },
     {
       "name": "Rejsebillet (DK) · iOS",
@@ -6668,15 +6720,11 @@
     },
     {
       "name": "Revolut Bank (NZ) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/0f/5c/d50f5c86-c0cd-4350-fa99-8a540f8dcf99/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/4a/8b/f34a8b33-934e-54da-0632-b5dc51fdb231/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Revolut Bank (NZ) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1b8df3dd987a719ec95415e44d453d115394043c56b91562f506ad04167274b4.png"
-    },
-    {
-      "name": "Revolut — Mobile Finance (FI) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/4a/8b/f34a8b33-934e-54da-0632-b5dc51fdb231/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Revolut — Mobile Finance (NO) · Local · iOS",
@@ -6715,12 +6763,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b5d4f35681685c1f847c1f85afe5f0d927725a420a0062da1bf41cbab4ba43a6.png"
     },
     {
-      "name": "Roborock (CH) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9e511dcbaa79ac04140cebd9f1fa6faede14d593bbee3da8fd22395af0114f69.png"
+      "name": "Roborock (NO) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/f5/d7/7af5d7da-c13f-5ba2-9e73-9c419a33179e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Roborock · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/f5/d7/7af5d7da-c13f-5ba2-9e73-9c419a33179e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      "name": "Roborock · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9e511dcbaa79ac04140cebd9f1fa6faede14d593bbee3da8fd22395af0114f69.png"
     },
     {
       "name": "Roomba Home · iOS",
@@ -6963,36 +7011,36 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/600bbe7cecac404f7ef2e06021042a95e04a6d1c69f6ac045bb8f6d3c2c4f433.png"
     },
     {
-      "name": "SHEIN-Shopping Online (AE) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/871d94f5fc31394fa0d9e1d8f6bc5bdd3d47ba81ab16116d8758a5ad2564ed73.png"
-    },
-    {
-      "name": "SHEIN-Shopping Online (SA) · iOS",
+      "name": "SHEIN-Shopping Online (PH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/d6/2f/58d62f71-f9a2-b856-575b-4a4d25019fce/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
+      "name": "SHEIN-Shopping Online (ZA) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/871d94f5fc31394fa0d9e1d8f6bc5bdd3d47ba81ab16116d8758a5ad2564ed73.png"
+    },
+    {
       "name": "Shop: Track, Pay, Discover (FI) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/49/10/ac4910ba-9176-05e1-93f2-d151479fb8ee/AppIconProduction-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/1a/43/641a43e8-b329-4145-53a8-aa101dc3b9a6/AppIconProduction-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Shop: Track, Pay, Discover (SG) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/ef4ceea2e426199806c2c81b142bf0241e131d9079d2d3a48c6b319576df00ad.png"
+    },
+    {
+      "name": "Shop: Track, Pay, Discover (SG) · Local · iOS 2",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/0fb8fca7c8114e6a412912a4f8f9aae6ee2020439a66109f1b0c1bfde7013196.png"
+    },
+    {
+      "name": "ShopBack: Cashback & Rewards (SG) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/95/db/7c95db91-353b-15f9-bb81-baa21fa5d45c/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "ShopBack: Cashback & Rewards (TH) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/76df596f8b4fa941d8c8046997a0ea7cd1610d222c997e3a673ca8b565f42546.png"
     },
     {
-      "name": "ShopBack: Shop & Earn Cashback (AU) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/83/73/f68373b6-9800-4fc0-03e3-400c132d5bc7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
-    },
-    {
       "name": "ShopBack: Shop & Earn Cashback (AU) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/84087e71378d0cca30687cb6fdd6401506bd896d54b72582e18a45aa95ed46eb.png"
-    },
-    {
-      "name": "ShopBack: Shop & Earn Cashback (NZ) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/95/db/7c95db91-353b-15f9-bb81-baa21fa5d45c/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Shopee 12.12 Birthday Sale (SG) · iOS",
@@ -7075,12 +7123,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3a48d56d52b485501162eac55777c5fbdd1296f894e5d1d103ac0ec4f012c101.png"
     },
     {
-      "name": "Signal - Private Messenger (FI) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/ef/bd/f1efbdad-d24b-c242-5cd9-970a15de8904/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
+      "name": "Signal - Private Messenger (FI) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/173d3067881d7404902be656dcbce18e08f2da82cf2c904bc6e5a0747fc72192.png"
     },
     {
-      "name": "Signal - Private Messenger (NG) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/173d3067881d7404902be656dcbce18e08f2da82cf2c904bc6e5a0747fc72192.png"
+      "name": "Signal - Private Messenger (NG) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/ef/bd/f1efbdad-d24b-c242-5cd9-970a15de8904/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Simple Radio - FM AM Stations · iOS",
@@ -7187,28 +7235,28 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/ea9d765f1a6734a6503adc77733742620435547c4ca69ee921ab84bbd7e6b867.png"
     },
     {
-      "name": "SmartLife: Smart Living (NL) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/8a28b9214a1865cf5ce5e4c38688ace6b6b0aa541027129a69fd77cd413cd294.png"
-    },
-    {
-      "name": "SmartLife: Smart Living · iOS",
+      "name": "SmartLife: Smart Living (NL) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/40/bb/6040bb60-e36b-e504-87a1-717506e60aff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "SmartThings (CH) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e98f94a237d2f38576a5698ee4e7b572f19940bf4107b439e949dfdc27e32a3c.png"
+      "name": "SmartLife: Smart Living · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/8a28b9214a1865cf5ce5e4c38688ace6b6b0aa541027129a69fd77cd413cd294.png"
     },
     {
       "name": "SmartThings (DK) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/73/d2/a073d200-46c9-cd20-5f1d-7c66fcf931e3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "SmartThings (NO) · iOS",
+      "name": "SmartThings (NL) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/47/77/e4477749-d5ff-cc4c-84c5-00aef7030bd9/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "SmartThings (NO) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/ed32d33282e0a03439c3f897872defbe115199e90494d45ccc89cb1078a05733.png"
+    },
+    {
+      "name": "SmartThings · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e98f94a237d2f38576a5698ee4e7b572f19940bf4107b439e949dfdc27e32a3c.png"
     },
     {
       "name": "Smiles: Food, Groceries & More (AE) · iOS",
@@ -7219,19 +7267,19 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/aef364c53205562fe64daeff5c9dcb5e74ff678244bb4fa620e478d7e5fc289e.png"
     },
     {
-      "name": "Snabbit: House Help in 10 min (IN) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/f7/7d/a6f77d6e-4963-bae0-65f7-3570173aa53a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "Snabbit: House Help in 10 min · Local · iOS",
+      "name": "Snabbit: House Help in 10 min (IN) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/74c9d955f5836f2dc8f92ef858b086622f5762dfad3041c559f15666d5dbf09a.png"
     },
     {
-      "name": "Snapchat: Chat with friends (SA) · Local · iOS",
+      "name": "Snabbit: House Help in 10 min · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/f7/7d/a6f77d6e-4963-bae0-65f7-3570173aa53a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Snapchat: Chat with friends (AU) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/cba050cc30351f39bc30cc8d16b976de25e55b5078c643a1fcb2ece326c302ad.png"
     },
     {
-      "name": "Snapchat: Chat with friends (SG) · iOS",
+      "name": "Snapchat: Chat with friends (IN) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/c5/25/c4c525a2-2ca6-9bba-2911-4edd35c540d8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -7355,12 +7403,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9128f657aa8eb0f5f68055abde952e8eaf3ee9be24eb09fc00dd54053fc5606a.png"
     },
     {
-      "name": "Spotify: Music and Podcasts (AE) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/7f8339f32d1b98da133d9ee4a0b6c8861280ec0a43c9ed82dbf08be65de0e822.png"
+      "name": "Spotify: Get music & podcasts (AU) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/cd/17/64cd17f1-38e2-34d0-4c84-2237462a742c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Spotify: Music and Podcasts (DK) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/cd/17/64cd17f1-38e2-34d0-4c84-2237462a742c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+      "name": "Spotify: Music and Podcasts · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/7f8339f32d1b98da133d9ee4a0b6c8861280ec0a43c9ed82dbf08be65de0e822.png"
     },
     {
       "name": "Springboks (ZA) · iOS",
@@ -7723,12 +7771,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1842fc5cefa74c788a8442f3fd41b62758e3ec33f5b71db8544fefaa826965e8.png"
     },
     {
-      "name": "Tamara | Own your Dream (AE) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/bc/91/15bc9179-02e5-6421-62fa-3d0f295e3749/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg"
+      "name": "Tamara | Own your Dream (AE) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9d42e3cbe45954ac9b783be9a97e1298d79f4e8f14caa61e271ae6bc3c42c1d3.png"
     },
     {
-      "name": "Tamara | Own your Dream (SA) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9d42e3cbe45954ac9b783be9a97e1298d79f4e8f14caa61e271ae6bc3c42c1d3.png"
+      "name": "Tamara | Own your Dream (SA) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/bc/91/15bc9179-02e5-6421-62fa-3d0f295e3749/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "TAMM - Abu Dhabi Government (AE) · iOS",
@@ -7795,19 +7843,19 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/bb094a2f0f05e0cdd18980e069c1a7fecbe73ba3f23b5c85005d5bf021482858.png"
     },
     {
-      "name": "Telegram Messenger (AU) · iOS",
+      "name": "Telegram Messenger (NG) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/ac/ad/56acad2f-4fe5-20f6-3ef3-e6a4f7de6a30/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Telegram Messenger (SA) · Local · iOS",
+      "name": "Telegram Messenger (ZA) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9c4f948034f1f3205faf79a5e8523a1ac33b5f438763dfc10c5ac1c1c805fea9.png"
     },
     {
-      "name": "Temu: Shop Like a Billionaire (MY) · iOS",
+      "name": "Temu: Shop Like a Billionaire (NG) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/61/ab/5b61abad-d17d-4a0c-63fe-2f3f962d9b9f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Temu: Shop Like a Billionaire (NG) · iOS",
+      "name": "Temu: Shop Like a Billionaire (TH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/3f/22/eb3f2208-1a69-1f3f-e546-5d36e5f6889c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -7815,8 +7863,16 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/d71cd2cde6f1f964c63f898990e6c4fcae7f775d5479860425bf6033ba508c1d.png"
     },
     {
-      "name": "Temu: Shop Like a Billionaire (ZA) · Local · iOS",
+      "name": "Temu: Shoppa som en miljardär (SE) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2469da6d08d05589e7457a2d0af2667e6aa6e010eca154589d62a54b559149a0.png"
+    },
+    {
+      "name": "TeraBox: 1TB Cloud & AI Space (MY) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/37/f0/e237f013-2a7e-ccb7-025a-6aad93a0258b/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "TeraBox: 1TB Cloud & AI Space (MY) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/702e8728bab14e2221c7370fed6dce35bee3a64007d1d978982762f959640290.png"
     },
     {
       "name": "Tesla (NO) · iOS",
@@ -7967,16 +8023,16 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/f9dd24ebe26ab9ccfeeb6d2ecd7438865610ea35aeaaf697b0d892ccb19b1473.png"
     },
     {
-      "name": "Threads (AU) · Local · iOS",
+      "name": "Threads (DK) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/df349c7f1cac2274269e3306b04df38976c838cf3bfdb8a2af6a2855ae440d31.png"
     },
     {
-      "name": "Threads (NZ) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/5d/5f/d15d5fd2-d1a8-80f1-d19f-19cc11e2435b/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
+      "name": "Threads (KE) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/a0/95/7da09558-b065-df5f-6d00-2d75f7e1b1cd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Threads (PH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/a0/95/7da09558-b065-df5f-6d00-2d75f7e1b1cd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/5d/5f/d15d5fd2-d1a8-80f1-d19f-19cc11e2435b/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Thuisbezorgd.nl (NL) · iOS",
@@ -7995,12 +8051,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/8634ec5d46fcf9040ee04a81e93aaf63634cad56de54fa20e9bde78a9b7b19d6.png"
     },
     {
-      "name": "Ticketmaster－Buy, Sell Tickets (DK) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6393ad087ce5ca010a0a25ed587b006b272fe33a755d7ae3c5f539089fd79d43.png"
+      "name": "Ticketmaster－Buy, Sell Tickets (AU) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/1c/09/b61c097d-c719-f0a7-9062-d602b89e8161/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Ticketmaster－Buy, Sell Tickets (ZA) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/1c/09/b61c097d-c719-f0a7-9062-d602b89e8161/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+      "name": "Ticketmaster－Buy, Sell Tickets (ZA) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6393ad087ce5ca010a0a25ed587b006b272fe33a755d7ae3c5f539089fd79d43.png"
     },
     {
       "name": "Ticketpro ZA (ZA) · iOS",
@@ -8028,10 +8084,14 @@
     },
     {
       "name": "Tikkie (NL) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/03/29/8003298c-ac36-c848-1646-109a35a27663/AppIcon_nl_AppStore-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/5a/d3/015ad30c-5915-94d8-846d-a5f1b59a4d58/AppIcon_nl_AppStore-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Tikkie (NL) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/214a2bfc1dee61a185c74df7aa8d76a05f780b40f4a8ed4a1bdba14cd7235052.png"
+    },
+    {
+      "name": "Tikkie (NL) · Local · iOS 2",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/7d1a334dee07895317c556b87619ee7724517fd49169cd949f93727176233b33.png"
     },
     {
@@ -8039,16 +8099,16 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/77/89/e67789c8-c97f-af69-019c-499f2f0454be/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "TikTok (NZ) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/61ca9ae83bfcff82058cafbea5f7aa71e633e7cb57f67eacdbe0f2e1f4a81faf.png"
+      "name": "TikTok - Videos, Music & LIVE (NG) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3066f6aeaa486adbc36a48eb2315522558a481c5662603dad6c4d9e092e712ed.png"
     },
     {
-      "name": "TikTok - Videos, Music & LIVE (FI) · iOS",
+      "name": "TikTok - Videos, Music & LIVE (SA) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/8b/cb/7e8bcba5-8ac4-49f1-9935-652ef16899e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "TikTok - Videos, Music & LIVE (NG) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3066f6aeaa486adbc36a48eb2315522558a481c5662603dad6c4d9e092e712ed.png"
+      "name": "TikTok - Videos, Shop & LIVE · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/61ca9ae83bfcff82058cafbea5f7aa71e633e7cb57f67eacdbe0f2e1f4a81faf.png"
     },
     {
       "name": "TikTok Lite (KE) · iOS",
@@ -8071,11 +8131,11 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3a2249d28e5ae139991602f9cc9e0a4c99ddd15208f903588a0dec3dc2bdc1c0.png"
     },
     {
-      "name": "TikTok-Global Video Community (PH) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3854a5abf6c25e1c811e4b638ad939f6ae19994d7439b26616bff4be3d298750.png"
+      "name": "TikTok-Global Video Community (PH) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/5c/d9/2e5cd96c-d4d2-2928-dd6e-f7f7e48f57a2/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "TikTok-Global Video Community (TH) · iOS",
+      "name": "TikTok-Global Video Community (SG) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/32/51/cc325125-e939-eeca-96d5-1eb36bc3f060/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -8083,8 +8143,8 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2f2b5b4300acdea825f5e29a731350cad114d212839d365e4c3a1c603f04ecac.png"
     },
     {
-      "name": "TikTok-Global Video Community · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/5c/d9/2e5cd96c-d4d2-2928-dd6e-f7f7e48f57a2/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      "name": "TikTok-Global Video Community · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3854a5abf6c25e1c811e4b638ad939f6ae19994d7439b26616bff4be3d298750.png"
     },
     {
       "name": "Tilbords (NO) · iOS",
@@ -8183,12 +8243,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4e9744483b3822a421238b330737202445fc6acd3f9f72f85884269a5182004f.png"
     },
     {
-      "name": "Touch ‘n Go eWallet (MY) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/973f67abd581366a8782632c18170d378c874cc3c1086b100bef63ff04441d77.png"
+      "name": "Touch ‘n Go eWallet (MY) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/d7/bd/4cd7bd00-94ce-21f0-2414-49414ecf1960/AppIcon-0-0-1x_U007ephone-0-6-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Touch ‘n Go eWallet (SG) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/d7/bd/4cd7bd00-94ce-21f0-2414-49414ecf1960/AppIcon-0-0-1x_U007ephone-0-6-0-85-220.png/512x512bb.jpg"
+      "name": "Touch ‘n Go eWallet (SG) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/973f67abd581366a8782632c18170d378c874cc3c1086b100bef63ff04441d77.png"
     },
     {
       "name": "Toyota · iOS",
@@ -8215,12 +8275,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/fff194acdb50b1abd0c5c86579eeeb4c2097f4cf51166f61a5fd6eaea264f792.png"
     },
     {
-      "name": "Tradera – buy & sell (DK) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/d1/24/9bd1245b-ca5d-e520-7bc9-fbe396d6d540/AppIcon-0-0-1x_U007epad-0-11-0-P3-85-220.png/512x512bb.jpg"
+      "name": "Tradera – buy & sell (DK) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/23f4b2b1e1b0dc53ad26b49c6928c1a724ba4b7b942fcef50d78adeea10f97b4.png"
     },
     {
-      "name": "Tradera – köp & sälj begagnat (SE) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/23f4b2b1e1b0dc53ad26b49c6928c1a724ba4b7b942fcef50d78adeea10f97b4.png"
+      "name": "Tradera – köp & sälj begagnat (SE) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/d1/24/9bd1245b-ca5d-e520-7bc9-fbe396d6d540/AppIcon-0-0-1x_U007epad-0-11-0-P3-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Treatwell: Beauty Bookings · iOS",
@@ -8239,20 +8299,20 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6edfcb74f1bc94661236de59a3a62ff2183dbd1b0398770a47cfbf36a412fb73.png"
     },
     {
-      "name": "Trendyol: Online Shopping (AE) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/0d/08/520d08b8-bc8a-0889-2b4c-19c32c2c31d1/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "Trendyol: Online Shopping (SA) · Local · iOS",
+      "name": "Trendyol: Online Shopping (AE) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a7e09aa941d5ec1d56c472b1bb5617191a3df2cd83924a1cbb72c71c952fe053.png"
     },
     {
-      "name": "Trip.com: Book Flights, Hotels (AU) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/97/e7/a997e772-80d9-485f-a5d2-b627793cc3c5/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+      "name": "Trendyol: Online Shopping (SA) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/0d/08/520d08b8-bc8a-0889-2b4c-19c32c2c31d1/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Trip.com: Flight, Hotel, Train (MY) · Local · iOS",
+      "name": "Trip.com: Flight, Hotel, Train (PH) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6d8a34096281afbaaf4a889b158f74347085d7dd80444a622003e0dbbe7cf88b.png"
+    },
+    {
+      "name": "Trip.com: Flight, Hotel, Train (TH) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/97/e7/a997e772-80d9-485f-a5d2-b627793cc3c5/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "True (TH) · iOS",
@@ -8271,8 +8331,8 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/702a28b10129003a2ae3e65badfd2ad15a3d9877180a382ab8f0677083a0277c.png"
     },
     {
-      "name": "Truecaller: Premium Caller ID (KE) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/f81db762bb18700d79cb82656ae8ca58083475304cd0d24c45e8cd9edb437e4b.png"
+      "name": "Truecaller: Premium Caller ID (KE) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/95/92/4b95920b-29cf-7242-4013-adc088ba9e6f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Truecaller: Premium Caller ID (MY) · iOS",
@@ -8283,8 +8343,8 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/95e44c36cb67f0df4498f0f5cd210569a529d8e2a93d755504a5ba3e80114593.png"
     },
     {
-      "name": "Truecaller: Premium Caller ID (NG) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/95/92/4b95920b-29cf-7242-4013-adc088ba9e6f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+      "name": "Truecaller: Premium Caller ID (ZA) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/f81db762bb18700d79cb82656ae8ca58083475304cd0d24c45e8cd9edb437e4b.png"
     },
     {
       "name": "TrueMoney - Pay & Earn Coins (TH) · iOS",
@@ -8335,12 +8395,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/8072a29f234f366d995cf512d10a12da95b51b95dbeb39bbcfe50cefc6bfed10.png"
     },
     {
-      "name": "Turbo VPN Private Browser (AE) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/c7/f8/9ec7f833-e662-b9ed-e205-cce02be7074d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      "name": "Turbo VPN Private Browser (AE) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/03e0ca979a6954ecad827d13ac3ea68ea184d7a0635ce8d02197f6b109729869.png"
     },
     {
-      "name": "Turbo VPN Private Browser (SG) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/03e0ca979a6954ecad827d13ac3ea68ea184d7a0635ce8d02197f6b109729869.png"
+      "name": "Turbo VPN Private Browser (SG) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/c7/f8/9ec7f833-e662-b9ed-e205-cce02be7074d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "tutti: Online Flohmarkt (CH) · iOS",
@@ -8416,15 +8476,15 @@
     },
     {
       "name": "Uber Eats: Essen, Lieferdienst (CH) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/97/31/989731ad-f864-77cb-59fb-6f1c61d106a3/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Uber Eats: Food & Groceries (DK) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/07/84/2807846d-0317-d505-f8ff-ae810f8990f1/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Uber Eats: Food & Groceries (FI) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4428776f50b5538e96d8ef3501fff4448d1dfc5e26afa44d708bdf270fbfd17d.png"
-    },
-    {
-      "name": "Uber Eats: Food & Groceries (ZA) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/97/31/989731ad-f864-77cb-59fb-6f1c61d106a3/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Uber Eats: Food Delivery (AU) · Local · iOS",
@@ -8435,16 +8495,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1f963bd9069d7042bdcc5bf1d5718a56ddc5e61358096aa18d2483e65d002a61.png"
     },
     {
-      "name": "Uber: Rides, eats, and more (DK) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1a8cf94048c90a358ec63263f7a64ebf0d014fe9abf1e52f3b14c558b53db215.png"
-    },
-    {
       "name": "Uber: Rides, eats, and more (IN) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/51/38/8351389b-b96b-626f-38c7-1ae11a7d7f99/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/20/78/94207816-60a2-d250-48bc-2343508b4ff0/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Uber: Rides, eats, and more (SG) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/20/78/94207816-60a2-d250-48bc-2343508b4ff0/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
+      "name": "Uber: Rides, eats, and more (ZA) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1a8cf94048c90a358ec63263f7a64ebf0d014fe9abf1e52f3b14c558b53db215.png"
     },
     {
       "name": "UC Browser (SA) · iOS",
@@ -8535,12 +8591,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6aba45c201720a2ca7ddc9d84700fee373ebf93db9dfc770883f61a57e205348.png"
     },
     {
-      "name": "Urban Company: Home Services (IN) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/cf/74/35cf741e-c80f-69d1-9999-d6fdacf9975c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+      "name": "Urban Company: Home Services (IN) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b3ef5849aebe5940bbbd6f62da4d626a499873bc01bb315dafc74627822900f2.png"
     },
     {
-      "name": "Urban Company: Home Services · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b3ef5849aebe5940bbbd6f62da4d626a499873bc01bb315dafc74627822900f2.png"
+      "name": "Urban Company: Home Services · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/cf/74/35cf741e-c80f-69d1-9999-d6fdacf9975c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Vagaro · iOS",
@@ -8656,15 +8712,15 @@
     },
     {
       "name": "Vinted: Köp & sälj second hand (SE) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/d7/b5/3bd7b589-4f76-6951-19ad-20903f16d022/VintedAppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Vinted: Shop & sell pre-loved (DK) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/9e/93/919e93d5-f48f-6d3b-e871-e12b1518474d/VintedAppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Vinted: Shop & sell pre-loved (DK) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/c25e256083e4dc27a455bee52d2cc4ea92566cab1544406d7a72a2e55645fa7e.png"
-    },
-    {
-      "name": "Vinted: Shop & sell pre-loved (FI) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/d7/b5/3bd7b589-4f76-6951-19ad-20903f16d022/VintedAppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Vinted: Shop & sell pre-loved (FI) · Local · iOS",
@@ -8687,12 +8743,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/69b8c8b10243516516b1b8f25010550a8740b628bcbc599c68b7e5f8c061937a.png"
     },
     {
-      "name": "Viu (TH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/5a/58/635a589c-e32c-4019-1438-a4e188c062e4/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg"
+      "name": "Viu (TH) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/5706e39ac653482f4b80755ec22bbcebdbdedb7202eb60a72b0d421520f3a709.png"
     },
     {
-      "name": "Viu · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/5706e39ac653482f4b80755ec22bbcebdbdedb7202eb60a72b0d421520f3a709.png"
+      "name": "Viu · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/5a/58/635a589c-e32c-4019-1438-a4e188c062e4/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "ViX: TV, Sports and News · iOS",
@@ -8703,12 +8759,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/d057e554e08a88316d003c428abe6289a5f68fb598159f04256b7f86ecc62ca1.png"
     },
     {
-      "name": "VLC media player (IN) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/bc/8f/8abc8f02-7df8-3fd3-13c1-ebd03a61f9e2/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/512x512bb.jpg"
+      "name": "VLC media player (IN) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/acf28f086b779ed72ef75fa9f4269594a08b181bc3a235379e5dabb0a6f70257.png"
     },
     {
-      "name": "VLC media player (NG) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/acf28f086b779ed72ef75fa9f4269594a08b181bc3a235379e5dabb0a6f70257.png"
+      "name": "VLC media player (NG) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/bc/8f/8abc8f02-7df8-3fd3-13c1-ebd03a61f9e2/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "VN: Photo & Video Editor (IN) · iOS",
@@ -8744,10 +8800,14 @@
     },
     {
       "name": "Vodafone Yanımda · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/5c/a2/1b5ca29e-44fb-0a6a-cd88-27493e1b303e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/26/6b/a9266b64-c1f7-ad95-f59d-0949a224196c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Vodafone Yanımda · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/7a7b35b7cb9235eb7143ffb5830bc6711595418b5a86563c5a604ef0a8a64a59.png"
+    },
+    {
+      "name": "Vodafone Yanımda · Local · iOS 2",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e2dd43fd27ca48907c2df3d38980ec39505e509f921e3c8dc79126c2e49c7f23.png"
     },
     {
@@ -8783,11 +8843,11 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/28bfdf0d8b3b9e1e897c9b1e18f0713e754098033c8b5d6113433131131a394c.png"
     },
     {
-      "name": "VPN - Super Unlimited Proxy ™ (AE) · iOS",
+      "name": "VPN - Super Unlimited Proxy ™ (AU) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/27/44/6f2744f2-81d0-a619-523a-e9ccb8cb4948/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "VPN - Super Unlimited Proxy ™ (NG) · Local · iOS",
+      "name": "VPN - Super Unlimited Proxy ™ (KE) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/72d47f14d041574c3359377bba434bbf177573feb4028d39ca6accb5bbb50b5a.png"
     },
     {
@@ -8887,11 +8947,11 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/34161df1fdd6ce24feda8835456ef5a7c92f99e15a58fb177240bf97d7a40e38.png"
     },
     {
-      "name": "Waze Navigation & Live Traffic (KE) · iOS",
+      "name": "Waze Navigation & Live Traffic (AU) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/76/2d/9f762dc6-6926-502c-ebea-097ec5a45a4c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Waze Navigation & Live Traffic (ZA) · Local · iOS",
+      "name": "Waze Navigation & Live Traffic (KE) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/07e13d9be491066de85c2eab5632674dd71a79907a44fdf3273d89379f45dd3e.png"
     },
     {
@@ -8903,12 +8963,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2470095a972a3e25933cf9d359838a605c83d65ce3804b2876c7b906e3fb18ad.png"
     },
     {
-      "name": "WeChat (SG) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4a0b2eb4e93c0782703a72c3bf1b8e3370c7217a7dac173f0be4352ff6cd0457.png"
+      "name": "WeChat (SG) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/40/1f/f3401fb5-9ad1-23f8-4494-ab4cdf7931dc/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "WeChat (TH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/40/1f/f3401fb5-9ad1-23f8-4494-ab4cdf7931dc/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
+      "name": "WeChat (TH) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4a0b2eb4e93c0782703a72c3bf1b8e3370c7217a7dac173f0be4352ff6cd0457.png"
     },
     {
       "name": "Wellance – AI Health & Balance · iOS",
@@ -8959,12 +9019,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/c5d5a272e5d991aff86eabfe12990d56ae93b3b6b6dcaeec91949742943f7323.png"
     },
     {
-      "name": "WhatsApp (NZ) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b1a875b0e70ecc214ae03096001bd53015d07acef025827b0051edfadcf0fa87.png"
+      "name": "WhatsApp (AE) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/c1/a9/23c1a9a9-5980-dc41-9a9b-95db89558dc2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "WhatsApp (TH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/c1/a9/23c1a9a9-5980-dc41-9a9b-95db89558dc2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
+      "name": "WhatsApp (NO) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b1a875b0e70ecc214ae03096001bd53015d07acef025827b0051edfadcf0fa87.png"
     },
     {
       "name": "Whee - TikTok Chat (KE) · iOS",
@@ -8991,12 +9051,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/5d9cb0b7a62908c8aab286dbb8eea03101711fb1b6344646753e90ad6d9084f7.png"
     },
     {
-      "name": "WHIF: Romance AI Chat (TH) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/07b3def04a08c1e19462ad4a61766cb88fcd0fc1a6e55b03703aea706b3878e4.png"
+      "name": "WHIF: Romance AI Chat (TH) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/37/06/4d370684-fed8-6bc0-ee35-6b7dc8239796/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "WHIF: Romance AI Chat · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/37/06/4d370684-fed8-6bc0-ee35-6b7dc8239796/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+      "name": "WHIF: Romance AI Chat · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/07b3def04a08c1e19462ad4a61766cb88fcd0fc1a6e55b03703aea706b3878e4.png"
     },
     {
       "name": "White Noise Baby · iOS",
@@ -9103,12 +9163,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/155ea6d3b9fe67f6691a56cc0955e2c55f62437c3d7062c4d92dbf8edb511a0c.png"
     },
     {
-      "name": "X (SG) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/17/54/731754a1-ab0b-31ef-9392-488629137bd1/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
+      "name": "X (FI) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/022d49921414875c6fa3c43d6f682c2883d3cf00f05fea1f97a8ce55d488e008.png"
     },
     {
-      "name": "X (TH) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/022d49921414875c6fa3c43d6f682c2883d3cf00f05fea1f97a8ce55d488e008.png"
+      "name": "X (SA) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/17/54/731754a1-ab0b-31ef-9392-488629137bd1/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "X-VPN: Secure Unlimited VPN (AE) · iOS",
@@ -9256,19 +9316,15 @@
     },
     {
       "name": "YouTube (AE) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/40/e9/3c40e960-3fc8-beba-ad9a-b71ac5c9e59d/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/4b/03/6c4b03a5-e5ed-bc74-e71f-e9f2bb3ec97b/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "YouTube (NG) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/91107f5803f3e309e85ed58a914824cbeed618125d38e34afb171f86e5127f3a.png"
     },
     {
-      "name": "YouTube (SA) · Local · iOS",
+      "name": "YouTube (NZ) · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/fcd8a1f72715dcc9d6f182d76609df0db9e10f9263347cb4dc7831f5625a2791.png"
-    },
-    {
-      "name": "YouTube (TH) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/4b/03/6c4b03a5-e5ed-bc74-e71f-e9f2bb3ec97b/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "YouTube Kids · iOS",
@@ -9279,12 +9335,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/f3f19a46b6efb3189731ed93ce3af1e54d2b74633ab7312d056d533b16e8c841.png"
     },
     {
-      "name": "YouTube Music: Songs, Podcasts (KE) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/64/d3/c764d335-d622-11f4-da72-2838f643f1c9/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
+      "name": "YouTube Music · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/f458398142df80116c24ce2714f8a66b862b40d3ae0315b4c170dec91cb97703.png"
     },
     {
-      "name": "YouTube Music: Songs, Podcasts (MY) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/f458398142df80116c24ce2714f8a66b862b40d3ae0315b4c170dec91cb97703.png"
+      "name": "YouTube Music: Songs, Podcasts (MY) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/64/d3/c764d335-d622-11f4-da72-2838f643f1c9/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "YouTube TV · iOS",
@@ -9303,12 +9359,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/73f5e728ca563bbf50da42383f657bcbfb2029c01a95fef2065d49a5d3e78f89.png"
     },
     {
-      "name": "Zalando Mode & Fashion online (CH) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3b59c5f4d6e251c1328eebdb1e6e76384b1f1664b93706d16aa202b37d2606f4.png"
+      "name": "Zalando Mode & Fashion online (CH) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/c9/48/a9c948c2-8238-914c-753e-fe98b89d428d/NewAppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Zalando – fashion & clothing (DK) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/c9/48/a9c948c2-8238-914c-753e-fe98b89d428d/NewAppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
+      "name": "Zalando – fashion & clothing (DK) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3b59c5f4d6e251c1328eebdb1e6e76384b1f1664b93706d16aa202b37d2606f4.png"
     },
     {
       "name": "Zangi - Private Messenger (NG) · iOS",
@@ -9447,12 +9503,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/36bcdda3560d7b1b8a97fd8ba0cf27a0976c4bef9e1a139a64734b64d9618c36.png"
     },
     {
-      "name": "تنزيلات - Tanzilat (AE) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9568e0b8ce8bf73e28608174897b2b8d04b5823f33999fdca83ad37932d2667f.png"
+      "name": "تنزيلات - Tanzilat (AE) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/23/3b/66233b04-f198-b88b-7470-3eed6b58c741/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "تنزيلات - Tanzilat (SA) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/23/3b/66233b04-f198-b88b-7470-3eed6b58c741/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+      "name": "تنزيلات - Tanzilat (SA) · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9568e0b8ce8bf73e28608174897b2b8d04b5823f33999fdca83ad37932d2667f.png"
     },
     {
       "name": "حراج (SA) · iOS",
@@ -10115,12 +10171,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e91695141a45dfa15a4cb534aa33c29da2505d845ac233f3bc3109841ed51053.png"
     },
     {
-      "name": "红果短剧 - 好内容多品类随心看 (SG) · Local · iOS",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2246eb1cee92e2957230db7f84ff63c934f895c445bd532e289ecfb6b92f46a2.png"
+      "name": "红果短剧 - 好内容多品类随心看 (MY) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/ae/71/a3ae7189-4183-3563-fe6d-7cf8b0582f09/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "红果短剧 - 海量热门短剧随心看 · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/ae/71/a3ae7189-4183-3563-fe6d-7cf8b0582f09/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      "name": "红果短剧 - 海量热门短剧随心看 · Local · iOS",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2246eb1cee92e2957230db7f84ff63c934f895c445bd532e289ecfb6b92f46a2.png"
     },
     {
       "name": "网上国网 · iOS",
@@ -10137,10 +10193,6 @@
     {
       "name": "网易云音乐-数亿音乐畅听 · Local · iOS",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/fe484c564ef00a5796c254675748a108d7dd621ffb33f3a1a4e556ce35f39afb.png"
-    },
-    {
-      "name": "美团-美好生活小帮手 · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/68/b8/a668b818-d8c7-937a-64d2-dde4399b7a2a/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "美团-美好生活小帮手 · Local · iOS",
