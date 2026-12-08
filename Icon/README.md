@@ -2,7 +2,7 @@
 
 Version: V3.6.2
 
-External icon links and local PNG compatibility assets. Surge snapshot supplied by repository owner; redistribution rights not independently verified. The MIT notice below applies only to the stated Icons8 / ZenLabs sources.
+External icon links and local PNG compatibility assets. The MIT notice below applies only to the stated Icons8 / ZenLabs sources.
 
 ## 使用声明 / Disclaimer
 
