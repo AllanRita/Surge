@@ -251,7 +251,7 @@ jobs:
           def lookup(a):
               return f"https://itunes.apple.com/lookup?id={a['app_id']}&country={a['country']}&entity=software"
 
-          allowed={u for _,u in SOURCES+EXTRA}|{APPLE+'emoji.json'}|{lookup(a) for a in apps}
+          allowed={u for _,u in SOURCES+EXTRA}|{APPLE+'emoji.json',ZEN_INDEX}|{lookup(a) for a in apps}
 
           class NoRedirect(HTTPRedirectHandler):
               def redirect_request(self,*args,**kwargs):
@@ -366,8 +366,9 @@ jobs:
                       additions={u for u in new-old if not (zen_initial and u.startswith(unquote(ZEN_PREFIX)))}
                       if len(old-new)>max(10,math.ceil(len(old)*.25)) or len(additions)>max(20,math.ceil(len(old)*.50)):
                           raise ValueError('Abnormal source change')
-              except Exception:
-                  if previous is None:
+              except Exception as exc:
+                  print('Source read failed:',source,type(exc).__name__,str(exc)[:300])
+                  if previous is None or (source=='Icons8-Flat-Color' and not any(r['url'].startswith(ZEN_PREFIX) for r in previous)):
                       raise
                   rows=previous
                   source_warnings.append(source)
@@ -1464,7 +1465,10 @@ jobs:
               old_urls-=exempt
               new_urls-=exempt
 
-              if len(old_urls-new_urls)>max(10,math.ceil(len(old_urls)*.25)) or len(new_urls-old_urls)>max(20,math.ceil(len(old_urls)*.50)):
+              additions=new_urls-old_urls
+              if file=='Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json' and not any('/zen-' in u for u in old_urls):
+                  additions-={u for u in migration.values() if '/zen-' in u}
+              if len(old_urls-new_urls)>max(10,math.ceil(len(old_urls)*.25)) or len(additions)>max(20,math.ceil(len(old_urls)*.50)):
                   raise ValueError('SECURITY BLOCK: abnormal change in '+file)
 
           prepared={'Workflow-Data/Source-Cache.json':dict(data,**{'Icons8-Flat-Color':upstream_icons8}),retry_file:retry_state}
