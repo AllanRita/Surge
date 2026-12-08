@@ -1937,6 +1937,15 @@ jobs:
           # Warn before the subscription reaches the existing hard limit.
           subscription_count=len(prepared['All.json']['icons'])
           capacity_remaining=MAX_ICONS-subscription_count
+          # Read-only exact-content audit of local PNG assets; never remove selectable variants.
+          from collections import defaultdict
+          local_hash_groups=defaultdict(list)
+          for asset in sorted(Path('Icon').rglob('*.png')):
+              if asset.is_file() and not asset.is_symlink():
+                  local_hash_groups[hashlib.sha256(asset.read_bytes()).hexdigest()].append(str(asset))
+          duplicate_groups=[paths for paths in local_hash_groups.values() if len(paths)>1]
+          print('Local PNG exact-content audit:',len(local_hash_groups),'unique hashes;',len(duplicate_groups),'duplicate groups;',sum(len(g)-1 for g in duplicate_groups),'additional copies')
+
           if subscription_count*100>=MAX_ICONS*80:
               print('::warning::Icon subscription capacity at '+str(subscription_count)+'/'+str(MAX_ICONS))
           apple_localization_counts={}
