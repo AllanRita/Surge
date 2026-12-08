@@ -9,7 +9,7 @@ This section supersedes all older workflow versions, batch instructions, source 
 - Existing OpenPhish coverage is sufficient. Do not add feeds, fetch/troubleshoot URLhaus, or request credentials. Only exact `DOMAIN,hostname` matches are eligible for automatic removal; never delete broad suffixes, shared-provider domains, or unrelated business domains based on a feed match.
 - Preserve `Rule/Personal`, the user's main Surge configuration, rule order, policy groups, and all unrelated repository paths. Personal subscriptions are read-only diagnostics only.
 - Preserve exact deletion tombstones. Never infer deleted content or restore tombstoned content without an explicit user restoration request.
-- Keep the current scheduled cadence unchanged: daily at 03:17 UTC, plus manual dispatch and selected push triggers. Do not change frequency without user instruction.
+- User-approved schedule (2026-12-08): daily at 16:00 UTC, equivalent to Beijing 24:00 (next day 00:00), US Pacific 08:00 PST / 09:00 PDT, plus manual dispatch and selected push triggers. Do not change frequency without user instruction.
 - Do not claim completion based on a green workflow alone. Verify the run, published report, manifest hashes, and changed-file scope.
 
 ### V2.1–V2.4 implementation
