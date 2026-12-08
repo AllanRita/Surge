@@ -45,7 +45,7 @@ jobs:
           BASE = RAW+'AllanRita/Surge/main/Icon/'
 
           MAX_BYTES = 12*1024*1024
-          MAX_ICONS = 30000
+          MAX_ICONS = 40000  # Keep the independent output byte limit and coverage checks.
           MAX_APPS = 2000
           MAX_HISTORY = 10000
           CHECK_LIMIT = 60
