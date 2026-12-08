@@ -382,11 +382,16 @@ jobs:
           raster_rows=[]
           migration={}
           png_hashes={}
+          zen_candidates=0
+          zen_duplicates=0
+          previous_icons8=read('Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json',{'icons':[]})
+          previous_icons8_urls={r['url'] for r in previous_icons8['icons']}
           for row in data['Icons8-Flat-Color']:
               url=row['url']
               filename=url.rsplit('/',1)[-1][:-4]+'.png'
               is_zen=url.startswith(ZEN_PREFIX)
               if is_zen:
+                  zen_candidates+=1
                   filename='zen-'+hashlib.sha256(url.encode()).hexdigest()[:20]+'.png'
               target=safe_path('Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'+filename)
               with opener.open(Request(url,headers={'User-Agent':UA}),timeout=25) as res:
@@ -404,7 +409,8 @@ jobs:
                   raise ValueError('Invalid raster output: '+filename)
               png_url=BASE+'Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'+filename
               digest=hashlib.sha256(target.read_bytes()).hexdigest()
-              if is_zen and digest in png_hashes:
+              if is_zen and digest in png_hashes and png_url not in previous_icons8_urls:
+                  zen_duplicates+=1
                   migration[url]=png_hashes[digest]
                   target.unlink()
                   continue
@@ -414,6 +420,9 @@ jobs:
           upstream_icons8=data['Icons8-Flat-Color']
           data['Icons8-Flat-Color']=raster_rows
           print('Icons8 PNG validated:',len(raster_rows))
+          print('ZenLabs candidate audit:',zen_candidates,'duplicates:',zen_duplicates,'retained:',zen_candidates-zen_duplicates)
+          if zen_candidates<300 or zen_candidates-zen_duplicates!=sum('/zen-' in r['url'] for r in raster_rows):
+              raise ValueError('ZenLabs candidate accounting failed')
 
           core=custom_icons+[
               r for s,_ in SOURCES+EXTRA
