@@ -54,6 +54,8 @@ jobs:
 
           ICONS8_INDEX = 'https://api.github.com/repos/icons8/flat-color-icons/contents/svg'
           ICONS8_PREFIX = RAW+'icons8/flat-color-icons/master/svg/'
+          ZEN_PREFIX = RAW+'xZenLabs/icons8-icon-pack/main/Icons8%20Colour/'
+          ZEN_INDEX = 'https://api.github.com/repos/xZenLabs/icons8-icon-pack/git/trees/main?recursive=1'
           SOURCES = [
               ('Icons8-Flat-Color', ICONS8_INDEX),
               ('Qure-Color', RAW+'Koolson/Qure/master/Other/QureColor.json'),
@@ -117,6 +119,8 @@ jobs:
               if source in {'iOS','Google Play'}:
                   return False
               if source in {'Icons8-Flat-Color','Custom'} and re.fullmatch(r'https://raw\.githubusercontent\.com/icons8/flat-color-icons/master/svg/[a-zA-Z0-9_-]+\.svg',url):
+                  return True
+              if source in {'Icons8-Flat-Color','Custom'} and re.fullmatch(r'https://raw\.githubusercontent\.com/xZenLabs/icons8-icon-pack/main/Icons8%20Colour/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_.-]+\.svg',url):
                   return True
               if not re.search(r'\.(png|jpe?g)$',path,re.I):
                   return False
@@ -346,12 +350,21 @@ jobs:
                       rows=clean(source,[{'name':entry['name'][:-4].replace('_',' ').replace('-',' ').title()+' · Icons8','url':ICONS8_PREFIX+entry['name']} for entry in payload if isinstance(entry,dict) and entry.get('type')=='file' and re.fullmatch(r'[a-zA-Z0-9_-]+\.svg',entry.get('name',''))])
                       if len(rows)<100:
                           raise ValueError('Incomplete Icons8 directory listing')
+                      zen=fetch(ZEN_INDEX)
+                      if zen.get('truncated'):
+                          raise ValueError('Incomplete ZenLabs tree')
+                      entries=[e for e in zen['tree'] if e.get('type')=='blob' and re.fullmatch(r'Icons8 Colour/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_.-]+\.svg',e.get('path',''))]
+                      if not 300<=len(entries)<=1000:
+                          raise ValueError('Unexpected ZenLabs icon count')
+                      rows+=clean(source,[{'name':e['path'].rsplit('/',1)[-1][:-4].replace('_',' ').title()+' · Icons8 / ZenLabs','url':ZEN_PREFIX+e['path'].split('/',1)[1]} for e in entries])
                   else:
                       rows=clean(source,payload['icons'])
                   if previous is not None:
                       old={unquote(r['url']) for r in previous}
                       new={unquote(r['url']) for r in rows}
-                      if len(old-new)>max(10,math.ceil(len(old)*.25)) or len(new-old)>max(20,math.ceil(len(old)*.50)):
+                      zen_initial=source=='Icons8-Flat-Color' and not any(u.startswith(unquote(ZEN_PREFIX)) for u in old)
+                      additions={u for u in new-old if not (zen_initial and u.startswith(unquote(ZEN_PREFIX)))}
+                      if len(old-new)>max(10,math.ceil(len(old)*.25)) or len(additions)>max(20,math.ceil(len(old)*.50)):
                           raise ValueError('Abnormal source change')
               except Exception:
                   if previous is None:
@@ -367,9 +380,13 @@ jobs:
           raster_dir.mkdir(parents=True,exist_ok=True)
           raster_rows=[]
           migration={}
+          png_hashes={}
           for row in data['Icons8-Flat-Color']:
               url=row['url']
               filename=url.rsplit('/',1)[-1][:-4]+'.png'
+              is_zen=url.startswith(ZEN_PREFIX)
+              if is_zen:
+                  filename='zen-'+hashlib.sha256(url.encode()).hexdigest()[:20]+'.png'
               target=safe_path('Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'+filename)
               with opener.open(Request(url,headers={'User-Agent':UA}),timeout=25) as res:
                   raw=res.read(262145)
@@ -385,6 +402,12 @@ jobs:
               if header[:8]!=b'\x89PNG\r\n\x1a\n' or struct.unpack('>II',header[16:24])!=(512,512):
                   raise ValueError('Invalid raster output: '+filename)
               png_url=BASE+'Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'+filename
+              digest=hashlib.sha256(target.read_bytes()).hexdigest()
+              if is_zen and digest in png_hashes:
+                  migration[url]=png_hashes[digest]
+                  target.unlink()
+                  continue
+              png_hashes.setdefault(digest,png_url)
               migration[url]=png_url
               raster_rows.append(dict(row,url=png_url))
           upstream_icons8=data['Icons8-Flat-Color']
@@ -1522,6 +1545,7 @@ jobs:
               'Version: V'+VERSION,
               '',
               'External icon links; licensed Icons8 PNG compatibility assets are the sole local-image exception.',
+              '','## Icons8 / ZenLabs artwork licence','',"Icons8 icon artwork and adaptations: MIT\n\nSource sets:\n- Flat Color Icons: https://github.com/icons8/flat-color-icons/tree/1bf90d5ff118bc6690120ff9fdfe234565b7e414\n- Windows 10 Icons: https://github.com/icons8/windows-10-icons/tree/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0\n\nBoth source repositories offer use under MIT. This pack uses that licence.\nOriginal colours and native outline paths are retained where suitable.\nAdaptations and supplementary designs are recorded in icon-sources.csv.\nZenPM UI symbols use pinned Icons8 artwork or matching supplementary designs.\nShared lookup names are stored as explicit source SVGs.\nSupplementary artwork copyright (c) 2026 xZenLabs, also under MIT.\nNo Solar SVG artwork is included.\nRepository Python code remains under the root AGPL-3.0 licence.\n\nCopyright (c) 2025 Icons8\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
               '',
               '| Index | Icons | Link |',
               '|---|---:|---|'
