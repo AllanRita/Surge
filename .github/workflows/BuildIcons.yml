@@ -386,6 +386,19 @@ jobs:
           zen_duplicates=0
           previous_icons8=read('Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json',{'icons':[]})
           previous_icons8_urls={r['url'] for r in previous_icons8['icons']}
+          from PIL import Image
+          from urllib.error import URLError
+          local_prefix=BASE+'Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'
+          def validate_local_png(target):
+              if target.is_symlink() or not target.is_file():
+                  raise ValueError('Missing local PNG: '+str(target))
+              with Image.open(target) as im:
+                  if im.format!='PNG' or im.size!=(512,512):
+                      raise ValueError('Invalid local PNG: '+str(target))
+                  im.verify()
+              with Image.open(target) as im:
+                  im.load()
+          local_reused=0
           for row in data['Icons8-Flat-Color']:
               url=row['url']
               filename=url.rsplit('/',1)[-1][:-4]+'.png'
@@ -394,6 +407,15 @@ jobs:
                   zen_candidates+=1
                   filename='zen-'+hashlib.sha256(url.encode()).hexdigest()[:20]+'.png'
               target=safe_path('Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'+filename)
+              png_url=local_prefix+filename
+              if png_url in previous_icons8_urls and target.is_file():
+                  validate_local_png(target)
+                  digest=hashlib.sha256(target.read_bytes()).hexdigest()
+                  png_hashes.setdefault(digest,png_url)
+                  migration[url]=png_url
+                  raster_rows.append(dict(row,url=png_url))
+                  local_reused+=1
+                  continue
               with opener.open(Request(url,headers={'User-Agent':UA}),timeout=25) as res:
                   raw=res.read(262145)
               # Strip only the exact standard SVG 1.1 declaration before parsing.
@@ -417,11 +439,27 @@ jobs:
               png_hashes.setdefault(digest,png_url)
               migration[url]=png_url
               raster_rows.append(dict(row,url=png_url))
+          # Keep accepted local assets even if their upstream listing disappears.
+          present={r['url'] for r in raster_rows}
+          for row in previous_icons8['icons']:
+              url=row['url']
+              if not url.startswith(local_prefix) or url.startswith(local_prefix+'surge-') or url in present:
+                  continue
+              filename=url[len(local_prefix):]
+              if not re.fullmatch(r'[A-Za-z0-9_-]+\.png',filename):
+                  raise ValueError('Invalid archived local PNG filename')
+              validate_local_png(raster_dir/filename)
+              match=re.fullmatch(r'(.+) · Icons8-Flat-Color(?: [0-9]+)?',row['name'])
+              if not match:
+                  raise ValueError('Invalid archived local PNG name')
+              raster_rows.append({'name':match.group(1),'url':url,'source':'Icons8-Flat-Color','category':''})
+              present.add(url)
+          print('Accepted Icons8 local PNG reused:',local_reused)
           upstream_icons8=data['Icons8-Flat-Color']
           data['Icons8-Flat-Color']=raster_rows
           print('Icons8 PNG validated:',len(raster_rows))
           print('ZenLabs candidate audit:',zen_candidates,'duplicates:',zen_duplicates,'retained:',zen_candidates-zen_duplicates)
-          if zen_candidates<300 or zen_candidates-zen_duplicates!=sum('/zen-' in r['url'] for r in raster_rows):
+          if zen_candidates<300 or zen_candidates-zen_duplicates>sum('/zen-' in r['url'] for r in raster_rows):
               raise ValueError('ZenLabs candidate accounting failed')
 
           # Preserve the accepted local PNG snapshot without external checkout.
