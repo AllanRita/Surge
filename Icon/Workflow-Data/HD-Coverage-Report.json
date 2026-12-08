@@ -334,8 +334,10 @@
       "name": "AX · Åland Islands Flag",
       "url": "https://www.emojiall.com/images/240/apple/1f1e6-1f1fd.png",
       "registered": true,
-      "status": "unverified",
-      "error": "TimeoutError: The read operation timed out"
+      "width": 160,
+      "height": 160,
+      "alpha_channel": true,
+      "status": "verified"
     },
     {
       "image": "1f1e6-1f1ff.png",
