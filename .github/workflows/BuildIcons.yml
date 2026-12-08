@@ -25,8 +25,16 @@ jobs:
           ref: ${{ github.sha }}
           persist-credentials: false
 
+      - name: Checkout converted Surge icons
+        uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
+        with:
+          repository: AllanRita/Surge-Official-Icons
+          ref: 90926d69ab20fcb311f085243ddac855db03f2b2
+          path: official-source
+          persist-credentials: false
+
       - name: Install SVG rasterizer
-        run: sudo apt-get update && sudo apt-get install -y librsvg2-bin
+        run: sudo apt-get update && sudo apt-get install -y librsvg2-bin python3-pil
 
       - name: Build secure icon indexes
         run: |
@@ -423,6 +431,42 @@ jobs:
           print('ZenLabs candidate audit:',zen_candidates,'duplicates:',zen_duplicates,'retained:',zen_candidates-zen_duplicates)
           if zen_candidates<300 or zen_candidates-zen_duplicates!=sum('/zen-' in r['url'] for r in raster_rows):
               raise ValueError('ZenLabs candidate accounting failed')
+
+          # Merge the user-supplied, pinned PNG snapshot into the existing flat pack.
+          from PIL import Image
+          official_root=Path('official-source/png')
+          official_files=sorted(official_root.rglob('*.png'))
+          if len(official_files)!=6746:
+              raise ValueError('Incomplete official snapshot')
+          def pixel_digest(p):
+              with Image.open(p) as im:
+                  if im.size!=(512,512):
+                      raise ValueError('Unexpected PNG size: '+str(p))
+                  return hashlib.sha256(im.convert('RGBA').tobytes()).hexdigest()
+          pixel_urls={}
+          for row in raster_rows:
+              p=raster_dir/row['url'].rsplit('/',1)[-1]
+              pixel_urls.setdefault(pixel_digest(p),row['url'])
+          official_urls=set()
+          official_duplicates=0
+          for src in official_files:
+              if src.is_symlink() or not name_ok(src.stem):
+                  raise ValueError('Invalid official asset')
+              digest=pixel_digest(src)
+              slug=re.sub(r'[^A-Za-z0-9_-]+','-',src.stem).strip('-')[:100] or 'icon'
+              filename='surge-'+slug+'-'+hashlib.sha256(src.relative_to(official_root).as_posix().encode()).hexdigest()[:16]+'.png'
+              url=BASE+'Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'+filename
+              if digest in pixel_urls and url not in previous_icons8_urls:
+                  official_duplicates+=1
+                  continue
+              target=raster_dir/filename
+              target.write_bytes(src.read_bytes())
+              pixel_urls.setdefault(digest,url)
+              official_urls.add(url)
+              raster_rows.append({'name':src.stem,'url':url,'source':'Icons8-Flat-Color','category':''})
+          if len(official_urls)+official_duplicates!=6746:
+              raise ValueError('Official accounting failed')
+          print('Surge snapshot:',6746,'retained:',len(official_urls),'duplicates:',official_duplicates)
 
           core=custom_icons+[
               r for s,_ in SOURCES+EXTRA
@@ -1475,6 +1519,7 @@ jobs:
               new_urls-=exempt
 
               additions=new_urls-old_urls
+              additions-=official_urls
               if file=='Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json' and not any('/zen-' in u for u in old_urls):
                   additions-={u for u in migration.values() if '/zen-' in u}
               if len(old_urls-new_urls)>max(10,math.ceil(len(old_urls)*.25)) or len(additions)>max(20,math.ceil(len(old_urls)*.50)):
@@ -1502,7 +1547,7 @@ jobs:
 
               prepared[file]={
                   'name':'AllanRita · '+title,
-                  'description':'External image URLs and licensed Icons8 PNG compatibility assets; rights remain with their owners.',
+                  'description':'External image URLs and local PNG compatibility assets; rights remain with their owners.',
                   'icons':icons
               }
 
@@ -1557,7 +1602,7 @@ jobs:
               '',
               'Version: V'+VERSION,
               '',
-              'External icon links; licensed Icons8 PNG compatibility assets are the sole local-image exception.',
+              'External icon links and local PNG compatibility assets. Surge snapshot supplied by repository owner; redistribution rights not independently verified. The MIT notice below applies only to the stated Icons8 / ZenLabs sources.',
               '','## Icons8 / ZenLabs artwork licence','',"Icons8 icon artwork and adaptations: MIT\n\nSource sets:\n- Flat Color Icons: https://github.com/icons8/flat-color-icons/tree/1bf90d5ff118bc6690120ff9fdfe234565b7e414\n- Windows 10 Icons: https://github.com/icons8/windows-10-icons/tree/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0\n\nBoth source repositories offer use under MIT. This pack uses that licence.\nOriginal colours and native outline paths are retained where suitable.\nAdaptations and supplementary designs are recorded in icon-sources.csv.\nZenPM UI symbols use pinned Icons8 artwork or matching supplementary designs.\nShared lookup names are stored as explicit source SVGs.\nSupplementary artwork copyright (c) 2026 xZenLabs, also under MIT.\nNo Solar SVG artwork is included.\nRepository Python code remains under the root AGPL-3.0 licence.\n\nCopyright (c) 2025 Icons8\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
               '',
               '| Index | Icons | Link |',
