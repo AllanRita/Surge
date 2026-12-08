@@ -1626,9 +1626,8 @@ jobs:
           current_snapshot_files_initial=list(current_snapshot_dir.glob('*.png'))
           current_snapshot_saved=current_snapshot_failed=0
           current_snapshot_rows={row['url']:row for row in current}
-          for row in sorted(current_snapshot_rows.values(),key=lambda r:(not (current_snapshot_dir/(hashlib.sha256(r['url'].encode()).hexdigest()+'.png')).is_file(),r['url'])):
-              if current_snapshot_saved+current_snapshot_failed>=len(current_snapshot_files_initial)+150:
-                  break
+          # Validate existing files and attempt every remaining unique current URL once.
+          def save_current_snapshot(row):
               url=row['url']
               if not valid_url('iOS',url):
                   raise ValueError('Unsafe Apple snapshot URL')
@@ -1640,8 +1639,7 @@ jobs:
                       with Image.open(target) as im:
                           if im.format!='PNG': raise ValueError('Invalid snapshot format')
                           im.verify()
-                      current_snapshot_saved+=1
-                      continue
+                      return True
                   with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'image/*'}),timeout=8) as response:
                       if response.geturl()!=url or response.headers.get_content_type() not in {'image/png','image/jpeg','image/webp'}:
                           raise ValueError('Unexpected image response')
@@ -1651,11 +1649,17 @@ jobs:
                       if im.format not in {'PNG','JPEG','WEBP'} or max(im.size)>4096 or min(im.size)<240:
                           raise ValueError('Invalid image dimensions or format')
                       im.load()
-                      im.convert('RGBA').save(target,format='PNG')
-                  current_snapshot_saved+=1
+                      temporary=target.with_suffix('.tmp')
+                      im.convert('RGBA').save(temporary,format='PNG')
+                      temporary.replace(target)
+                  return True
               except Exception as exc:
-                  current_snapshot_failed+=1
-                  print('Apple snapshot deferred:',url,type(exc).__name__)
+                  print('Apple current snapshot deferred:',url,type(exc).__name__,str(exc)[:120])
+                  return False
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              current_results=list(pool.map(save_current_snapshot,current_snapshot_rows.values()))
+          current_snapshot_saved=sum(current_results)
+          current_snapshot_failed=len(current_results)-current_snapshot_saved
           current_snapshot_files={p.name for p in current_snapshot_dir.glob('*.png') if p.is_file() and not p.is_symlink()}
           current_snapshot_expected={hashlib.sha256(u.encode()).hexdigest()+'.png' for u in current_snapshot_rows}
           current_snapshot_covered=len(current_snapshot_expected & current_snapshot_files)
