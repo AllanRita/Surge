@@ -1621,6 +1621,27 @@ jobs:
               'cursor':google_cursor
           }
 
+          # Exercise the archive partition with synthetic URLs, without changing live registrations.
+          def archive_partition_test():
+              old='https://play-lh.googleusercontent.com/test-old'
+              new='https://play-lh.googleusercontent.com/test-new'
+              archive=[old,new]
+              active={new}
+              visible=list(archive)
+              assert [u for u in visible if u in active]==[new]
+              assert [u for u in visible if u not in active]==[old]
+              hidden={old}
+              assert [u for u in archive if u not in active and u not in hidden]==[]
+              assert old in archive
+              assert [u for u in archive if u not in active]==[old]
+          archive_partition_test()
+          google_archive_urls={unquote(r['url']) for r in google_archive}
+          google_current_urls={unquote(r['url']) for r in google_current}
+          google_history_urls={unquote(r['url']) for r in google_history}
+          google_hidden_urls={unquote(u) for u in google_hidden}
+          if google_current_urls & google_history_urls or (google_current_urls|google_history_urls|google_hidden_urls)!=google_archive_urls:
+              raise ValueError('Google archive partition inconsistent')
+          print('Google archive partition:',len(google_current_urls),'current;',len(google_history_urls),'historical;',len(google_hidden_urls),'hidden')
           # Acceptance: all prior Google archive URLs must survive, and current registration must match the selectable pack.
           if not {r['url'] for r in prior_google_history['icons']}.issubset({r['url'] for r in google_archive}):
               raise ValueError('Acceptance blocked: Google historical URL lost')
