@@ -1628,6 +1628,20 @@ jobs:
               raise ValueError('Acceptance blocked: unregistered Google current URL')
           print('Google history preservation and registration membership: PASS')
 
+          # Warn before the subscription reaches the existing hard limit.
+          subscription_count=len(prepared['All.json']['icons'])
+          capacity_remaining=MAX_ICONS-subscription_count
+          if subscription_count*100>=MAX_ICONS*80:
+              print('::warning::Icon subscription capacity at '+str(subscription_count)+'/'+str(MAX_ICONS))
+          apple_localization_counts={}
+          for file,payload in prepared.items():
+              if file.startswith('Personal-Icon-Libraries/Apple-Series/') and file.endswith('-Icon-Library.json'):
+                  rows=payload['icons']
+                  local=sum(r['url'].startswith(BASE) for r in rows)
+                  apple_localization_counts[file.rsplit('/',1)[-1]]=(local,len(rows)-local)
+          for file,(local,external) in sorted(apple_localization_counts.items()):
+              print('Apple asset inventory:',file,'local:',local,'external:',external)
+
           # Verify every selectable pack is represented in the sole subscription.
           all_urls={unquote(r['url']) for r in prepared['All.json']['icons']}
           if len(all_urls)!=len(prepared['All.json']['icons']):
@@ -1742,6 +1756,8 @@ jobs:
               '',
               *[f'- Source fallback: {x}' for x in source_warnings],
               f'All icons: {len(prepared["All.json"]["icons"])}',
+              f'Subscription capacity remaining: {capacity_remaining} / {MAX_ICONS}',
+              *[f'Apple asset inventory: {file}: {local} local, {external} external' for file,(local,external) in sorted(apple_localization_counts.items())],
               f'External image audit: {len(external_batch)} checked, {external_missing} not found, {external_unverified} unverified',
               f'Current Apple apps: {len(current)}',
               f'Visible Apple history: {len(visible_history)}',
