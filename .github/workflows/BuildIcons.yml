@@ -1046,6 +1046,25 @@ jobs:
 
               return cursor,len(batch),hidden_now,restored_now
 
+          # Bounded, non-destructive audit of external author image URLs.
+          # Rotate through a stable list by UTC hour; never delete on a probe result.
+          external_pairs=sorted({(source,row['url']) for source,_ in SOURCES+EXTRA
+                                 if source!='Icons8-Flat-Color'
+                                 for row in data[source]})
+          external_batch=[]
+          if external_pairs:
+              start=(int(datetime.now(timezone.utc).timestamp()//3600)*CHECK_LIMIT)%len(external_pairs)
+              external_batch=[external_pairs[(start+i)%len(external_pairs)]
+                              for i in range(min(CHECK_LIMIT,len(external_pairs)))]
+          with ThreadPoolExecutor(max_workers=CHECK_WORKERS) as pool:
+              external_status=list(pool.map(lambda pair: probe(*pair),external_batch))
+          external_missing=sum(x=='not_found' for x in external_status)
+          external_unverified=sum(x=='unverified' for x in external_status)
+          for (source,url),status in zip(external_batch,external_status):
+              if status!='available':
+                  print('External image audit:',source,status,url)
+          print('External image audit:',len(external_batch),'checked;',external_missing,'not found;',external_unverified,'unverified')
+
           # Apple current icons remain visible.
 
           current=clean('iOS',current_rows)
@@ -1723,6 +1742,7 @@ jobs:
               '',
               *[f'- Source fallback: {x}' for x in source_warnings],
               f'All icons: {len(prepared["All.json"]["icons"])}',
+              f'External image audit: {len(external_batch)} checked, {external_missing} not found, {external_unverified} unverified',
               f'Current Apple apps: {len(current)}',
               f'Visible Apple history: {len(visible_history)}',
               f'Hidden Apple history: {len(hidden_urls)}',
