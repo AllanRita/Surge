@@ -160,8 +160,8 @@ jobs:
                   if key in urls:
                       continue
                   urls.add(key)
-                  base=r['name']+' · '+r['source']
-                  if 'history_version' in r:
+                  base=r.get('published_name') or (r['name']+' · '+r['source'])
+                  if 'history_version' in r and not r.get('published_name'):
                       base+=f" · History {r['history_version']:02d}"
                   name=base
                   n=2
@@ -1543,6 +1543,25 @@ jobs:
               except Exception:
                   continue
               local_history.append(dict(row,url=BASE+'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets/'+filename,name=row['name']+' · Local'))
+          # Preserve already published local history even when its upstream row becomes hidden.
+          prior_history=read('Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json') or {'icons':[]}
+          history_prefix=BASE+'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets/'
+          known_local={r['url'] for r in local_history}
+          for row in prior_history['icons']:
+              url=row['url']
+              if not url.startswith(history_prefix) or url in known_local:
+                  continue
+              filename=url[len(history_prefix):]
+              if not re.fullmatch(r'[0-9a-f]{64}\.png',filename):
+                  raise ValueError('Invalid historical local filename')
+              target=snapshot_dir/filename
+              if target.is_symlink() or not target.is_file():
+                  raise ValueError('Missing previously published historical PNG')
+              with Image.open(target) as im:
+                  if im.format!='PNG': raise ValueError('Invalid historical PNG')
+                  im.verify()
+              local_history.append({'url':url,'name':row['name'],'source':'iOS','category':'','published_name':row['name']})
+              known_local.add(url)
           core+=local_history
           print('Apple historical local alternatives:',len(local_history))
 
@@ -1565,20 +1584,20 @@ jobs:
                           im.verify()
                       flag_snapshot_saved+=1
                       continue
-                  with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'image/*'}),timeout=8) as response:
+                  with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'image/png'}),timeout=8) as response:
                       if response.geturl()!=url or response.headers.get_content_type() not in {'image/png','image/jpeg','image/webp'}:
-                          raise ValueError('Unexpected image response')
+                          raise ValueError('Unexpected image response: '+str(response.status)+' '+str(response.headers.get_content_type()))
                       raw=response.read(4*1024*1024+1)
                   if len(raw)>4*1024*1024: raise ValueError('Image too large')
                   with Image.open(BytesIO(raw)) as im:
-                      if im.format not in {'PNG','JPEG','WEBP'} or max(im.size)>4096 or min(im.size)<240:
-                          raise ValueError('Invalid image dimensions or format')
+                      if im.format!='PNG' or max(im.size)>4096 or min(im.size)<240:
+                          raise ValueError('Invalid image dimensions or format: '+str(im.size)+' '+str(im.format))
                       im.load()
                       im.convert('RGBA').save(target,format='PNG')
                   flag_snapshot_saved+=1
               except Exception as exc:
                   flag_snapshot_failed+=1
-                  print('Apple snapshot deferred:',url,type(exc).__name__)
+                  print('Flag snapshot deferred:',url,type(exc).__name__,str(exc)[:160])
           flag_snapshot_files={p.name for p in flag_snapshot_dir.glob('*.png') if p.is_file() and not p.is_symlink()}
           flag_snapshot_expected={hashlib.sha256(u.encode()).hexdigest()+'.png' for u in flag_snapshot_rows}
           flag_snapshot_covered=len(flag_snapshot_expected & flag_snapshot_files)
