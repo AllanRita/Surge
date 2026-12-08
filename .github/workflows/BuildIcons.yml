@@ -1622,6 +1622,9 @@ jobs:
 
               additions=new_urls-old_urls
               additions-=official_urls
+              # Only verified local historical alternatives may bypass the growth guard.
+              if file in {'All.json','Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json'}:
+                  additions-={unquote(r['url']) for r in local_history}
               if file=='Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json' and not any('/zen-' in u for u in old_urls):
                   additions-={u for u in migration.values() if '/zen-' in u}
               if len(old_urls-new_urls)>max(10,math.ceil(len(old_urls)*.25)) or len(additions)>max(20,math.ceil(len(old_urls)*.50)):
