@@ -1640,7 +1640,6 @@ jobs:
                           if im.format!='PNG': raise ValueError('Invalid snapshot format')
                           im.verify()
                       return True
-                      continue
                   with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'image/png'}),timeout=8) as response:
                       if response.geturl()!=url or response.headers.get_content_type() not in {'image/png','image/jpeg','image/webp'}:
                           raise ValueError('Unexpected image response: '+str(response.status)+' '+str(response.headers.get_content_type()))
@@ -1651,7 +1650,7 @@ jobs:
                           raise ValueError('Invalid image dimensions or format: '+str(im.size)+' '+str(im.format))
                       im.load()
                       im.convert('RGBA').save(target,format='PNG')
-                  emoji_snapshot_saved+=1
+                  return True
               except Exception as exc:
                   print('Emoji snapshot deferred:',url,type(exc).__name__,str(exc)[:160])
                   return False
