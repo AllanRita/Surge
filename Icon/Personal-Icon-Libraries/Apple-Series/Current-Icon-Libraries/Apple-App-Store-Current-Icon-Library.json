@@ -92,7 +92,7 @@
     },
     {
       "name": "ADN · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/8f/28/f68f2873-b6be-5678-6d84-c0dbfed48fc1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/db/55/fcdb551b-f920-539a-edf5-37f42f9b585f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "ADNOC Dist (AE) · iOS",
@@ -139,7 +139,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/b5/2f/58b52f6d-5071-ac2a-b396-0fe938460b8a/AppIconProduction-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Airbnb (NO) · iOS",
+      "name": "Airbnb (IN) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/99/b4/8099b43f-63f9-6fcd-1759-3b7a873d8fcb/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -227,10 +227,6 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/0f/73/b50f7339-8bbb-074a-9226-dfde731b746d/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Amazon - Shopping made easy (AU) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/15/0e/7a150e5d-c4bf-ef0e-b5d0-49d4a847b5d0/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
-    },
-    {
       "name": "Amazon Alexa · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/b8/ed/a1b8ed18-a0ca-954f-5be7-2d9cf1311dec/AppIconRelease-0-1x_U007epad-0-0-0-10-0-0-0-85-220-0.png/512x512bb.jpg"
     },
@@ -240,15 +236,19 @@
     },
     {
       "name": "Amazon Music: Songs & Podcasts · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/70/8b/b4708b67-e828-d56f-1555-3f57f35c7d29/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/a3/c6/cea3c6f6-a0ba-6204-7bf1-a9eeb8f78b86/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Amazon Prime Video (NL) · iOS",
+      "name": "Amazon Prime Video · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/ed/f9/0cedf99c-1027-712a-004c-144de99133b1/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Amazon Shopping (SE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/61/5e/7a615eea-119f-3ef5-7974-6a056427fe45/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Amazon Shopping · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/15/0e/7a150e5d-c4bf-ef0e-b5d0-49d4a847b5d0/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "AMC+ | TV Shows & Movies · iOS",
@@ -339,7 +339,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/2b/8d/272b8d81-f556-5588-174d-d9917c374fd5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Audiomack - Play Music Offline (NG) · iOS",
+      "name": "Audiomack - Play Music Offline · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/42/0c/8b420c10-6ebe-0421-aa84-67c15fb7cc82/AppIcon-1-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -511,7 +511,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/97/d9/4497d96e-bc41-3bba-729c-ed8e2acc1a06/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg"
     },
     {
-      "name": "Booking.com Travel Deals (AU) · iOS",
+      "name": "Booking.com Travel Deals (FI) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/95/fe/6e95fed8-088a-f3b0-1261-683f30b080d3/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg"
     },
     {
@@ -527,7 +527,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/50/90/b9509022-4720-b9b6-5a11-8860ba7bc16c/Release-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "botim (AE) · iOS",
+      "name": "botim (KE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/d4/20/22d420a8-eb61-5e61-d99d-4e8fd8deff77/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
@@ -751,7 +751,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/a0/9e/56a09e4b-d0e9-d552-f832-76f8cb3a334a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "CoinDrama · iOS",
+      "name": "CoinDrama (MY) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/1f/de/741fdef6-9687-000c-9971-e8d4362e42db/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -919,7 +919,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/96/2e/e4/962ee487-8657-f3c2-2499-24aa04876cee/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Disney+ (TH) · iOS",
+      "name": "Disney+ (AU) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/dc/aa/13dcaa23-7e06-6e7c-072e-710a2a31b88b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -992,10 +992,6 @@
     },
     {
       "name": "DramaBox - Stream Drama Shorts (NG) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/aa/c4/e0aac44f-7c18-0137-0cfb-161aa4a6708e/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "DramaBox - Stream Drama Shorts (PH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/8c/2a/9a8c2a52-1cc0-e772-1a61-f846c86e5160/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -1003,7 +999,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/d5/75/6fd575c5-e9eb-2cee-042c-0a9bac316122/AppIcon-0-0-1x_U007ephone-0-11-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "DramaWave - Dramas & Reels (MY) · iOS",
+      "name": "DramaWave - Dramas & Reels · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/9e/ef/899eef44-3153-8eff-f71d-afa81408d15d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -1055,7 +1051,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/e8/f0/a9e8f08c-647a-eea1-5950-23d29658468d/AppIcon-0-0-1x_U007ephone-0-1-P3-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Duolingo: Language & Chess (DK) · iOS",
+      "name": "Duolingo: Language & Chess (AU) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/06/41/af06418d-cf1f-f8df-b7c9-a4be01124b42/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
@@ -1067,7 +1063,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/10/0a/82100a30-5a86-aa02-2dcb-ca2dcf728da5/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "EasyPark - Parking made easy (AU) · iOS",
+      "name": "EasyPark - Parking made easy (FI) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/a4/f3/27a4f376-9fd4-7397-94cc-f5cf5c5a023f/AppIcon-EP-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -1123,7 +1119,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/07/c5/4f07c5b5-c96f-f504-ed2c-38d4bc0f5ce6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Epassi Nordics (FI) · iOS",
+      "name": "Epassi Nordics (SE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/77/46/2e/77462e39-c36f-bebf-a36a-554de14f8d14/app-icon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
     },
     {
@@ -1267,7 +1263,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/00/1d/11001d82-19a3-95a3-f70b-a4ebb47117b4/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "FlickReels - AI Story & Drama (MY) · iOS",
+      "name": "FlickReels - AI Story & Drama · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/00/f2/d900f2be-324d-e7de-af83-36d371aee2c2/AppIcon-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg"
     },
     {
@@ -1279,7 +1275,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/b1/aa/97b1aaf1-7d6c-bd4a-fa73-b3280426ac5b/AppIcon-2-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Flipkart - Online Shopping App (IN) · iOS",
+      "name": "Flipkart - Online Shopping App (SG) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/61/f0/3f61f0a0-d74e-ee63-1aaa-6178360e1eb8/AppIcon-fk-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -1327,7 +1323,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/4b/4b/b14b4b1e-e3b3-6363-7061-15e94114d2fc/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Frameo (DK) · iOS",
+      "name": "Frameo (NO) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/5c/b7/565cb7fa-01be-857b-19d5-6b8c0c8e552f/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -1335,7 +1331,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/17/06/191706dc-633b-1bf7-572f-f04492dac900/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "FreeDrama: Watch Short Stories (NZ) · iOS",
+      "name": "FreeDrama: Watch Short Stories · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/44/22/cd44223b-e176-66b9-382d-e73ee372484b/appIconFreeDrama-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
@@ -1352,7 +1348,7 @@
     },
     {
       "name": "Fubo: Watch Live TV & Sports · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/0b/97/ab0b9724-4fd0-7e95-5676-b1ea9b6b2494/Fubo-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/45/d5/1a45d57f-96c0-43bf-55b9-fe6c79c4f410/Fubo-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Førerkort (NO) · iOS",
@@ -1411,7 +1407,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/29/bd/0929bdb7-925a-c278-46ad-c5f54682efa1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Gmail - Email by Google (MY) · iOS",
+      "name": "Gmail - Email by Google (NO) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/47/1e/cb471efb-8524-326a-a998-25cba0085c4d/gmail_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -1423,7 +1419,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/10/cd/5f10cd7c-b557-f885-4db4-c127a69911e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "GoodShort - Short Dramas Hub (TH) · iOS",
+      "name": "GoodShort - Short Dramas Hub · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/08/10/2108100c-f307-a2db-f04f-cdbb1eebf4c8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -1435,7 +1431,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/98/b4/fd98b4f4-39d5-d967-afb4-ce3260dc77c7/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Google Authenticator (NG) · iOS",
+      "name": "Google Authenticator (PH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/18/70/d018707e-ce27-cb7e-49f3-b1587a2d3c0d/app_icon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -1451,7 +1447,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/88/cf/9188cf10-80bf-1f38-e04a-38c1b1056145/logo_home_app_color-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Google Maps (TH) · iOS",
+      "name": "Google Maps (FI) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/8f/d1/218fd144-77c9-b26d-fe24-5bc172909c65/maps_2025-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -1483,7 +1479,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/75/45/4d754511-71a4-3242-a52d-2528ffc43929/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg"
     },
     {
-      "name": "Gorogoro- Short Drama & Reels (NG) · iOS",
+      "name": "Gorogoro- Short Drama & Reels (PH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/54/75/8b5475ab-a12f-9c4c-24d4-72aeb1b06617/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
@@ -1499,7 +1495,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/b6/92/68b692cc-07a0-f50f-199d-6cdb110e6e34/AppIconGSM-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Green SM: Electric Mobility (IN) · iOS",
+      "name": "Green SM: Electric Mobility (DK) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/2d/9d/dc2d9dd1-5eeb-5d8e-4fb1-adbf76f66a1c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -1543,7 +1539,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/a6/f4/17a6f40f-dbe3-60c5-ef23-50c406b5ffe7/AppIcon-Black-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "HBO Max: Filme und Serien (CH) · iOS",
+      "name": "HBO Max: Watch Movies & TV (NO) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/34/d1/2934d18a-6c09-e0ca-e38b-2e243c90fa8c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
@@ -1731,12 +1727,12 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/db/33/8ddb3382-3b83-7f4e-7df0-fdf85d8b5964/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "ifolor: Fotobuch, Fotos & mehr (CH) · iOS",
+      "name": "ifolor: Photo Books, Photos (FI) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/7e/27/6a7e277e-fb46-8e45-2f12-e66e6662fdf4/IdiAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "iHeart: Radio, Music, Podcasts · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/19/c9/9319c968-6d70-f5e9-b476-faa04039c7d9/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/68/22/e9682248-a887-474d-034e-95d9d2c64e87/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "IKEA (SE) · iOS",
@@ -1771,7 +1767,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2f/08/7f/2f087f37-28d7-127a-e4c0-722576024f22/AppIcon-0-0-1x_U007emarketing-0-7-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Indeed Job Search (ZA) · iOS",
+      "name": "Indeed Job Search (AE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/3b/10/0f3b10ec-5f50-2610-2cd8-c887b8df1f44/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -1847,7 +1843,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/54/e1/df54e17b-d203-ee4b-269e-dbf350aaef9b/App_Icon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Jetstar (AU) · iOS",
+      "name": "Jetstar (NZ) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/f2/2f/a0f22fa3-b433-f704-ea66-835fdd093ec1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
@@ -1855,7 +1851,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/9e/e7/ef9ee72a-e85e-869e-7c19-ceea5b952709/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "JioHotstar · iOS",
+      "name": "JioHotstar (SG) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/a6/9d/a9a69dc8-032e-866a-c7f3-ac2e79da212b/AppIcon-IN-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2019,11 +2015,11 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/7b/8d/ba7b8dbf-d79d-cc29-d2ed-f26ccfc0887c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Lalamove - Fast & Affordable (MY) · iOS",
+      "name": "Lalamove - Fast & Affordable (TH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3d/08/1e/3d081e7e-42ba-8bae-151b-9ec4f476f784/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Lazada | All Shipping On Us (TH) · iOS",
+      "name": "Lazada | All Shipping On Us (SG) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/60/a4/9760a436-eb77-c6aa-4047-872d28b4bc19/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
@@ -2071,7 +2067,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/22/84/112284e9-61d9-eac0-fe93-d6883730cc0e/AppIcon-Live-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Life360: Family Safety & GPS (AU) · iOS",
+      "name": "Life360: Family Safety & GPS (PH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/3a/87/813a87b3-716b-d0b2-1287-1fd18a79cf75/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2243,7 +2239,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/5e/1a/745e1a59-140d-b68b-9700-351101ce283f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Meitu: AI Photo & Video Editor (TH) · iOS",
+      "name": "Meitu: AI Photo & Video Editor (PH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/f6/fb/74f6fb2e-ae36-c151-4136-e092fe209d8c/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2295,11 +2291,11 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/de/2f/6dde2fe8-f62e-a539-8af7-4fb06a2836fe/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Microsoft Authenticator (FI) · iOS",
+      "name": "Microsoft Authenticator (SA) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/9e/2c/7b9e2cc2-0b2f-2e9b-c686-cc4da73779ed/AppIcon-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/512x512bb.jpg"
     },
     {
-      "name": "Microsoft Edge (AU) · iOS",
+      "name": "Microsoft Edge (SA) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/7d/a0/d57da00f-4b54-badb-4e91-bbf9b3f774c2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2643,7 +2639,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Netflix (SG) · iOS",
+      "name": "Netflix (NG) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/55/b4/fa55b423-2631-0d22-b5b1-786f735e57c6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2651,7 +2647,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/c8/f8/ebc8f82e-e60b-8a43-3001-ee89ff7273d3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "NetShort - Popular Dramas & TV (AE) · iOS",
+      "name": "NetShort - Popular Dramas & TV · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/17/57/3c1757a4-0d1d-edee-0146-35a508d2d7cb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2719,7 +2715,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/b6/91/1db6916b-feeb-784b-bb02-61741412276d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Notino: Parfüms und Kosmetik (CH) · iOS",
+      "name": "Notino: perfumes and cosmetics (FI) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/3a/4e/593a4e19-51b7-4780-42cc-39f4dfd38063/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2827,7 +2823,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/d1/db/89d1dbc1-5782-3fb1-93ee-cbd4dea2eaa9/AppIcon-AppStore-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Opera Browser with VPN (NG) · iOS",
+      "name": "Opera Browser with VPN (KE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/b1/81/d3b18189-79ef-d40f-2f92-ab449c2c3451/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2857,10 +2853,6 @@
     {
       "name": "Ownly: Food Delivery App (IN) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/79/ad/f179ad59-9346-01c4-dbd7-d9426255ab07/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
-    },
-    {
-      "name": "Package Tracker & Track Parcel (NO) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/f6/76/8df676f7-ab58-43e2-ea31-d947e10859c1/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.jpeg/512x512bb.jpg"
     },
     {
       "name": "PAK'nSAVE (NZ) · iOS",
@@ -2979,7 +2971,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/df/71/f7df71c6-6c2f-9085-9688-689c8d3bc29c/AppIcon-2-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg"
     },
     {
-      "name": "PineDrama - Short Dramas (MY) · iOS",
+      "name": "PineDrama - Short Dramas · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/af/57/4faf57a7-e1b7-3355-2a50-20bd42354c13/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -2987,7 +2979,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/e5/6c/88e56cd9-730b-91f2-d879-6efdf1fbf07e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Pinterest · iOS",
+      "name": "Pinterest (AU) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/5c/d6/6c5cd609-a292-8ab6-9f4a-14264e7cc171/AppIcon-0-0-1x_U007epad-0-1-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -3020,7 +3012,7 @@
     },
     {
       "name": "Plex: Find Movies and TV Shows · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ae/13/9d/ae139d80-87a3-e52d-89f0-b2318004a974/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e7/44/a4/e744a439-8a53-4870-a7ad-9b50fcdd6305/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Pluto TV: Watch Free Movies/TV · iOS",
@@ -3091,7 +3083,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/20/70/d8207014-79e7-150e-73c2-2b5e045266ab/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Pure Tuber: Music & Video · iOS",
+      "name": "Pure Tuber: Music & Video (PH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/21/16/d9211609-88db-5196-4ebf-303b2cea53e8/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -3099,7 +3091,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/9b/0c/d19b0cd9-0f90-3a08-973b-746bcca01c93/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/512x512bb.jpg"
     },
     {
-      "name": "Qantas Airways (AU) · iOS",
+      "name": "Qantas Airways (NZ) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/0d/72/610d7288-b29c-ef7b-13fa-90f0875fc2df/AppIcon-0-0-1x_U007emarketing-0-1-0-0-sRGB-GLES2_U002c0-85-220.png/512x512bb.jpg"
     },
     {
@@ -3191,11 +3183,11 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/2b/84/222b8466-c017-ceb3-9629-81931b93d8bf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "ReelShort - Stream Drama & TV (AU) · iOS",
+      "name": "ReelShort - Stream Drama & TV (TH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/d5/c1/41d5c184-935e-0040-b565-a9dedfeccbb5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "ReelyGo - Stream Short Dramas (PH) · iOS",
+      "name": "ReelyGo - Stream Short Dramas (NG) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/1a/30/bd1a302b-eec5-8cc3-2af5-fa34d8c265d9/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -3319,7 +3311,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/7b/d5/437bd565-ef9a-f09f-af34-789b29d87843/AppIcon-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/512x512bb.jpg"
     },
     {
-      "name": "SAS – Scandinavian Airlines (NO) · iOS",
+      "name": "SAS – Scandinavian Airlines (DK) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/1b/15/901b1575-0337-164f-83cf-03470cd35fc9/default-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -3427,7 +3419,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/02/65/1d026565-8f7e-68a9-a708-1b2a7694f7af/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Signal - Private Messenger (NG) · iOS",
+      "name": "Signal - Private Messenger (FI) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/ef/bd/f1efbdad-d24b-c242-5cd9-970a15de8904/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -3499,7 +3491,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/f7/7d/a6f77d6e-4963-bae0-65f7-3570173aa53a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Snapchat: Chat with friends (IN) · iOS",
+      "name": "Snapchat: Chat with friends (AU) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/c5/25/c4c525a2-2ca6-9bba-2911-4edd35c540d8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -3544,7 +3536,7 @@
     },
     {
       "name": "SPICE - Live a Little (SA) · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/d9/5f/23d95fd9-7f09-a6f8-bc8d-d4b53eb7237d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/5c/8e/635c8e32-d5c6-c5b1-59a1-83fe293c511d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Spirit Talker ® · iOS",
@@ -3559,7 +3551,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/7e/7e/517e7eb1-a15e-6a97-7a64-d7d553a86dd6/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Spotify: Get music & podcasts (AU) · iOS",
+      "name": "Spotify: Music and Podcasts · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/cd/17/64cd17f1-38e2-34d0-4c84-2237462a742c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -3569,6 +3561,10 @@
     {
       "name": "Spur Family Club (ZA) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/1f/28/e61f282b-49d5-6bba-cd63-08f529249669/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "name": "Spåra Paket & Paketspårning (SE) · iOS",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/f6/76/8df676f7-ab58-43e2-ea31-d947e10859c1/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.jpeg/512x512bb.jpg"
     },
     {
       "name": "Square Go · iOS",
@@ -3671,7 +3667,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/c8/e3/f7c8e3fc-c304-5e4a-df32-dcb7a9b84c6f/AppIconProd-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "SuperVPN Fast VPN Client (SG) · iOS",
+      "name": "SuperVPN Fast VPN Client (AE) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/f6/7d/87f67ddb-812e-0814-b886-f167301030fc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
@@ -3779,7 +3775,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/61/ab/5b61abad-d17d-4a0c-63fe-2f3f962d9b9f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Tesla · iOS",
+      "name": "Tesla (NO) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/f6/39/86f6391c-fca1-dbe2-a7a5-4b09c001e498/ProdAppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -3887,7 +3883,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/03/29/8003298c-ac36-c848-1646-109a35a27663/AppIcon_nl_AppStore-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "TikTok (AU) · iOS",
+      "name": "TikTok - Videos, Shop & LIVE · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/77/89/e67789c8-c97f-af69-019c-499f2f0454be/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -3899,7 +3895,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/02/1f/7a021f5d-9b82-7ff2-6d80-65d89489f8df/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "TikTok-Global Video Community (SG) · iOS",
+      "name": "TikTok-Global Video Community · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/5c/d9/2e5cd96c-d4d2-2928-dd6e-f7f7e48f57a2/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -3983,7 +3979,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/0d/08/520d08b8-bc8a-0889-2b4c-19c32c2c31d1/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Trip.com: Flight, Hotel, Train (TH) · iOS",
+      "name": "Trip.com: Flight, Hotel, Train (PH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/97/e7/a997e772-80d9-485f-a5d2-b627793cc3c5/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -3999,7 +3995,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/95/92/4b95920b-29cf-7242-4013-adc088ba9e6f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "Truecaller: Premium Caller ID (NG) · iOS",
+      "name": "Truecaller: Premium Caller ID (MY) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/5a/86/e65a86d1-438d-e7d0-2a95-ad04f3d77b08/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
@@ -4159,7 +4155,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/b9/07/0cb90712-fcc5-7c4c-57a9-cbd7147a6f85/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "VibeShort: AI Drama Series (NO) · iOS",
+      "name": "VibeShort: AI Drama Series (TH) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/cb/18/a1cb18dc-7037-83a3-475b-39fb062aebf0/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -4195,7 +4191,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/8e/e7/728ee790-41d6-ab6f-5223-d630bc1e04e3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/512x512bb.jpg"
     },
     {
-      "name": "VLC media player (NG) · iOS",
+      "name": "VLC media player (IN) · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/bc/8f/8abc8f02-7df8-3fd3-13c1-ebd03a61f9e2/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -4408,7 +4404,7 @@
     },
     {
       "name": "Yandex Music: музыка, книги · iOS",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/8b/83/2b8b8350-fcda-f209-b2e7-716e291e0186/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/f0/24/18f02417-4873-3c47-0289-26d43dd65103/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "name": "Yango: taxi, food, delivery (AE) · iOS",
@@ -4475,7 +4471,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/a7/f2/89a7f2a5-7760-a497-6b26-0f969a2ba015/logo_youtube_kids_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "YouTube Music: Songs, Podcasts (MY) · iOS",
+      "name": "YouTube Music · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/64/d3/c764d335-d622-11f4-da72-2838f643f1c9/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg"
     },
     {
@@ -4891,7 +4887,7 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/7f/7c/a27f7cce-fb2a-6f73-26d9-ffa76623c221/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
-      "name": "红果短剧 - 好内容多品类随心看 (MY) · iOS",
+      "name": "红果短剧 - 海量热门短剧随心看 · iOS",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/ae/71/a3ae7189-4183-3563-fe6d-7cf8b0582f09/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
     },
     {
