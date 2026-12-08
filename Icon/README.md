@@ -4,6 +4,14 @@ Version: V3.6.2
 
 External icon links and local PNG compatibility assets. Surge snapshot supplied by repository owner; redistribution rights not independently verified. The MIT notice below applies only to the stated Icons8 / ZenLabs sources.
 
+## 使用声明 / Disclaimer
+
+本项目仅供个人学习、技术研究及非商业使用。相关图标的版权及知识产权归原作者和相应权利人所有。本项目不主张对第三方图标拥有任何版权。
+
+如相关权利人认为本项目涉及侵权，请联系仓库维护者，核实后将及时处理相关内容。
+
+注明学习用途并不自动取得公开分发授权。
+
 ## Icons8 / ZenLabs artwork licence
 
 Icons8 icon artwork and adaptations: MIT
