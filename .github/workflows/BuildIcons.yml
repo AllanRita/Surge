@@ -1945,6 +1945,8 @@ jobs:
                   local_hash_groups[hashlib.sha256(asset.read_bytes()).hexdigest()].append(str(asset))
           duplicate_groups=[paths for paths in local_hash_groups.values() if len(paths)>1]
           print('Local PNG exact-content audit:',len(local_hash_groups),'unique hashes;',len(duplicate_groups),'duplicate groups;',sum(len(g)-1 for g in duplicate_groups),'additional copies')
+          for paths in duplicate_groups:
+              print('Exact duplicate PNG group:',json.dumps(paths,ensure_ascii=True))
 
           if subscription_count*100>=MAX_ICONS*80:
               print('::warning::Icon subscription capacity at '+str(subscription_count)+'/'+str(MAX_ICONS))
