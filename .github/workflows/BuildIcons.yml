@@ -1590,7 +1590,7 @@ jobs:
                       raw=response.read(4*1024*1024+1)
                   if len(raw)>4*1024*1024: raise ValueError('Image too large')
                   with Image.open(BytesIO(raw)) as im:
-                      if im.format!='PNG' or max(im.size)>4096 or min(im.size)<240:
+                      if im.format!='PNG' or max(im.size)>4096 or min(im.size)<160:
                           raise ValueError('Invalid image dimensions or format: '+str(im.size)+' '+str(im.format))
                       im.load()
                       im.convert('RGBA').save(target,format='PNG')
