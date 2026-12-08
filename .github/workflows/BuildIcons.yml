@@ -1051,11 +1051,12 @@ jobs:
           external_pairs=sorted({(source,row['url']) for source,_ in SOURCES+EXTRA
                                  if source!='Icons8-Flat-Color'
                                  for row in data[source]})
+          EXTERNAL_CHECK_LIMIT=180
           external_batch=[]
           if external_pairs:
-              start=(int(datetime.now(timezone.utc).timestamp()//3600)*CHECK_LIMIT)%len(external_pairs)
+              start=(int(datetime.now(timezone.utc).timestamp()//3600)*EXTERNAL_CHECK_LIMIT)%len(external_pairs)
               external_batch=[external_pairs[(start+i)%len(external_pairs)]
-                              for i in range(min(CHECK_LIMIT,len(external_pairs)))]
+                              for i in range(min(EXTERNAL_CHECK_LIMIT,len(external_pairs)))]
           with ThreadPoolExecutor(max_workers=CHECK_WORKERS) as pool:
               external_status=list(pool.map(lambda pair: probe(*pair),external_batch))
           external_missing=sum(x=='not_found' for x in external_status)
