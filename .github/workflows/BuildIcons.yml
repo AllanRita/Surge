@@ -25,14 +25,6 @@ jobs:
           ref: ${{ github.sha }}
           persist-credentials: false
 
-      - name: Checkout converted Surge icons
-        uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
-        with:
-          repository: AllanRita/Surge-Official-Icons
-          ref: 90926d69ab20fcb311f085243ddac855db03f2b2
-          path: official-source
-          persist-credentials: false
-
       - name: Install SVG rasterizer
         run: sudo apt-get update && sudo apt-get install -y librsvg2-bin python3-pil
 
@@ -432,41 +424,35 @@ jobs:
           if zen_candidates<300 or zen_candidates-zen_duplicates!=sum('/zen-' in r['url'] for r in raster_rows):
               raise ValueError('ZenLabs candidate accounting failed')
 
-          # Merge the user-supplied, pinned PNG snapshot into the existing flat pack.
+          # Preserve the accepted local PNG snapshot without external checkout.
           from PIL import Image
-          official_root=Path('official-source/png')
-          official_files=sorted(official_root.rglob('*.png'))
-          if len(official_files)!=6746:
-              raise ValueError('Incomplete official snapshot')
-          def pixel_digest(p):
-              with Image.open(p) as im:
-                  if im.size!=(512,512):
-                      raise ValueError('Unexpected PNG size: '+str(p))
-                  return hashlib.sha256(im.convert('RGBA').tobytes()).hexdigest()
-          pixel_urls={}
-          for row in raster_rows:
-              p=raster_dir/row['url'].rsplit('/',1)[-1]
-              pixel_urls.setdefault(pixel_digest(p),row['url'])
+          official_prefix=BASE+'Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'
+          official_rows=[r for r in previous_icons8['icons'] if r['url'].startswith(official_prefix+'surge-')]
+          official_files={p.name for p in raster_dir.glob('surge-*.png')}
           official_urls=set()
-          official_duplicates=0
-          for src in official_files:
-              if src.is_symlink() or not name_ok(src.stem):
-                  raise ValueError('Invalid official asset')
-              digest=pixel_digest(src)
-              slug=re.sub(r'[^A-Za-z0-9_-]+','-',src.stem).strip('-')[:100] or 'icon'
-              filename='surge-'+slug+'-'+hashlib.sha256(src.relative_to(official_root).as_posix().encode()).hexdigest()[:16]+'.png'
-              url=BASE+'Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'+filename
-              if digest in pixel_urls and url not in previous_icons8_urls:
-                  official_duplicates+=1
-                  continue
+          for row in official_rows:
+              url=row['url']
+              filename=url[len(official_prefix):]
+              if not re.fullmatch(r'surge-[A-Za-z0-9_-]+-[0-9a-f]{16}\.png',filename):
+                  raise ValueError('Invalid local snapshot filename')
               target=raster_dir/filename
-              target.write_bytes(src.read_bytes())
-              pixel_urls.setdefault(digest,url)
+              if target.is_symlink() or not target.is_file() or url in official_urls:
+                  raise ValueError('Missing or duplicate local snapshot asset: '+filename)
+              with Image.open(target) as im:
+                  if im.format!='PNG' or im.size!=(512,512):
+                      raise ValueError('Invalid local snapshot PNG: '+filename)
+                  im.verify()
+              with Image.open(target) as im:
+                  im.load()
+              name=row['name']
+              match=re.fullmatch(r'(.+) · Icons8-Flat-Color(?: [0-9]+)?',name)
+              if not name_ok(name) or not match:
+                  raise ValueError('Invalid local snapshot name: '+filename)
+              raster_rows.append({'name':match.group(1),'url':url,'source':'Icons8-Flat-Color','category':''})
               official_urls.add(url)
-              raster_rows.append({'name':src.stem,'url':url,'source':'Icons8-Flat-Color','category':''})
-          if len(official_urls)+official_duplicates!=6746:
-              raise ValueError('Official accounting failed')
-          print('Surge snapshot:',6746,'retained:',len(official_urls),'duplicates:',official_duplicates)
+          if len(official_urls)!=6746 or official_files!={u[len(official_prefix):] for u in official_urls}:
+              raise ValueError('Incomplete local snapshot; refusing to publish')
+          print('Local Surge snapshot validated:',len(official_urls))
 
           core=custom_icons+[
               r for s,_ in SOURCES+EXTRA
