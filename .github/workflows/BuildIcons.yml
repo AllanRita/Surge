@@ -1487,6 +1487,43 @@ jobs:
           if len(emoji)<1000 or len(apple_flags)<200:
               raise ValueError('Incomplete Emoji source')
 
+          # Owner-requested historical image snapshot; retain original subscription URLs.
+          import hashlib
+          from PIL import Image
+          from io import BytesIO
+          snapshot_dir=Path('Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets')
+          snapshot_dir.mkdir(parents=True,exist_ok=True)
+          snapshot_saved=snapshot_failed=0
+          for row in visible_history:
+              url=row['url']
+              if not valid_url('iOS',url):
+                  raise ValueError('Unsafe Apple snapshot URL')
+              target=snapshot_dir/(hashlib.sha256(url.encode()).hexdigest()+'.png')
+              try:
+                  if target.is_symlink():
+                      raise ValueError('Snapshot symlink')
+                  if target.is_file():
+                      with Image.open(target) as im:
+                          if im.format!='PNG': raise ValueError('Invalid snapshot format')
+                          im.verify()
+                      snapshot_saved+=1
+                      continue
+                  with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'image/*'}),timeout=8) as response:
+                      if response.geturl()!=url or response.headers.get_content_type() not in {'image/png','image/jpeg','image/webp'}:
+                          raise ValueError('Unexpected image response')
+                      raw=response.read(4*1024*1024+1)
+                  if len(raw)>4*1024*1024: raise ValueError('Image too large')
+                  with Image.open(BytesIO(raw)) as im:
+                      if im.format not in {'PNG','JPEG','WEBP'} or max(im.size)>4096 or min(im.size)<64:
+                          raise ValueError('Invalid image dimensions or format')
+                      im.load()
+                      im.convert('RGBA').save(target,format='PNG')
+                  snapshot_saved+=1
+              except Exception as exc:
+                  snapshot_failed+=1
+                  print('Apple snapshot deferred:',url,type(exc).__name__)
+          print('Apple historical snapshot:',snapshot_saved,'stored;',snapshot_failed,'deferred')
+
           # Generate indexes.
 
           plans=[
@@ -1837,6 +1874,7 @@ jobs:
             Icon/Authors-Icon-Libraries/**/*.json
             Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Assets/*.png
             Icon/Personal-Icon-Libraries/**/*.json
+            Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets/*.png
           if-no-files-found: error
           retention-days: 1
 
@@ -1914,6 +1952,8 @@ jobs:
           ]
 
           files += [str(p) for p in Path('Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Assets').glob('*.png') if p.is_file() and not p.is_symlink()]
+          import re
+          files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
           subprocess.check_call([
               'git',
               'add',
