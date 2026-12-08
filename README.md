@@ -2,7 +2,7 @@
 
 ## V2.0 维护方式
 
-每天计划于北京时间 11:17 从 blackmatrix7 的 `rule/Surge` 同步全部 `.list` 文件，也可手动运行。同步保留上游相对路径、规则顺序和不同解析格式，并应用已登记的排除项。[上游来源](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge) · [同步后的规则](Rule/Upstream/)
+每天计划于美国西部时间 08:00（冬令时 PST）／09:00（夏令时 PDT），即北京时间 24:00（次日 00:00） 从 blackmatrix7 的 `rule/Surge` 同步全部 `.list` 文件，也可手动运行。同步保留上游相对路径、规则顺序和不同解析格式，并应用已登记的排除项。[上游来源](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Surge) · [同步后的规则](Rule/Upstream/)
 
 工作流校验全部规则文件，用 OpenPhish 核对精确的 `DOMAIN` 规则。精确命中即自动删除该条规则，并记录文件、行号和主机名。已登记的删除记录在后续同步中继续生效。[最新发布报告](Rule/Upstream/SECURITY-SYNC-REPORT.json)
 
