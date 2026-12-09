@@ -1,0 +1,17 @@
+{
+  "name": "Apple 系列总索引",
+  "libraries": [
+    {
+      "name": "Apple-App-Store",
+      "index": "Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-App-Store-Icon-Library-Index.json"
+    },
+    {
+      "name": "Apple-Emoji",
+      "index": "Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-Emoji-Icon-Library-Index.json"
+    },
+    {
+      "name": "Apple-Flags",
+      "index": "Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-Flags-Icon-Library-Index.json"
+    }
+  ]
+}
