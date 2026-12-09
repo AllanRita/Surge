@@ -1773,6 +1773,21 @@ jobs:
               filename=hashlib.sha256(original.encode()).hexdigest()+'.png'
               if filename in current_snapshot_files:
                   migration[history_asset_prefix+filename]=current_asset_prefix+filename
+          # Remap legacy All.json entries that still point at historical PNG paths.
+          prior_all=read('All.json') or {'icons':[]}
+          legacy_history_prefix=history_asset_prefix
+          legacy_history_files={r['url'][len(legacy_history_prefix):] for r in prior_all['icons'] if r.get('url','').startswith(legacy_history_prefix)}
+          missing_legacy_assets=[]
+          for filename in sorted(legacy_history_files):
+              if not re.fullmatch(r'[0-9a-f]{64}\\.png',filename):
+                  raise ValueError('Invalid legacy history asset URL in All.json')
+              if filename not in current_snapshot_files:
+                  missing_legacy_assets.append(filename)
+              else:
+                  migration[legacy_history_prefix+filename]=current_asset_prefix+filename
+          if missing_legacy_assets:
+              raise ValueError('Legacy All.json history assets lack verified Current copies: '+str(len(missing_legacy_assets)))
+          print('Legacy All.json history asset URLs remapped:',len(legacy_history_files))
 
           # Generate indexes.
 
