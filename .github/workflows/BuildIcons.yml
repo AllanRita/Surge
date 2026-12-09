@@ -1923,6 +1923,24 @@ jobs:
               apple_original_by_local[BASE+'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Assets/'+filename]=original
           for original,local_url in flag_local_by_original.items():
               apple_original_by_local[local_url]=original
+          # Recover original sources for previously published local PNG rows.
+          # Snapshot filenames are SHA-256(original URL), so this is deterministic and
+          # does not infer or fabricate remote URLs from local asset paths.
+          apple_original_by_digest={
+              hashlib.sha256(u.encode()).hexdigest():u
+              for u in {
+                  r['url'] for r in current+historical+emoji+apple_flags
+                  if isinstance(r.get('url'),str) and r['url'].startswith('https://')
+              }
+          }
+          for rows in (current+historical+local_current+local_history+emoji+local_emoji+apple_flags+local_flags,):
+              for row in rows:
+                  local_url=row.get('url','')
+                  filename=local_url.rsplit('/',1)[-1]
+                  if re.fullmatch(r'[0-9a-f]{64}\.png',filename):
+                      original=apple_original_by_digest.get(filename[:-4])
+                      if original:
+                          apple_original_by_local.setdefault(local_url,original)
           apple_history_records={
               'Apple-App-Store':current+historical+local_current+local_history,
               'Apple-Emoji':emoji+local_emoji,
