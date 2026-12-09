@@ -31,7 +31,7 @@ jobs:
       - name: Build secure icon indexes
         run: |
           python3 - <<'PY'
-          import json, re, time, os, math, unicodedata
+          import json, re, time, os, math, unicodedata, shutil
           from datetime import datetime, timezone, timedelta
           from pathlib import Path
           from urllib.request import Request, build_opener, HTTPRedirectHandler
