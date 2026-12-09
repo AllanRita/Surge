@@ -1674,7 +1674,7 @@ jobs:
           print('Apple current snapshot:',current_snapshot_saved,'unique validated;',current_snapshot_failed,'deferred;',len(current_snapshot_files),'total files;',len(current)-len(current_snapshot_rows),'duplicate input rows')
           # Only remove historical PNGs after every historical URL has a verified Current asset.
           historical_source_urls={r['url'] for r in historical}
-          migrated_history_urls={r['url'] for r in local_current}
+          migrated_history_urls={u for u in historical_source_urls if hashlib.sha256(u.encode()).hexdigest()+'.png' in current_snapshot_files}
           missing_history_local=historical_source_urls-migrated_history_urls
           if missing_history_local:
               raise ValueError('Historical migration incomplete; refusing to delete source PNGs: '+str(len(missing_history_local))+' URLs lack verified local copies')
