@@ -34,6 +34,7 @@ jobs:
           import json, re, time, os, math, unicodedata, shutil
           from datetime import datetime, timezone, timedelta
           from pathlib import Path
+          from io import BytesIO
           from urllib.request import Request, build_opener, HTTPRedirectHandler
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
@@ -1764,6 +1765,14 @@ jobs:
               google_local.append(dict(row,url=BASE+google_asset_rel+filename,name=row['name']+' · Local'))
           core+=google_local
           print('Google local pilot:',len(google_local),'mapped rows')
+
+          # Map previously published history-asset URLs to their verified Current equivalents.
+          history_asset_prefix=BASE+'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets/'
+          current_asset_prefix=BASE+'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/'
+          for original in historical_source_urls:
+              filename=hashlib.sha256(original.encode()).hexdigest()+'.png'
+              if filename in current_snapshot_files:
+                  migration[history_asset_prefix+filename]=current_asset_prefix+filename
 
           # Generate indexes.
 
