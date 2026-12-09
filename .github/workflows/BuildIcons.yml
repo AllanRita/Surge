@@ -1103,7 +1103,7 @@ jobs:
               if r['url'] not in hidden_urls
           ]
 
-          ios=current+visible_history
+          ios=current
 
           # Google current and historical icons are both checked.
 
@@ -1488,83 +1488,34 @@ jobs:
           if len(emoji)<1000 or len(apple_flags)<200:
               raise ValueError('Incomplete Emoji source')
 
-          # Owner-requested historical image snapshot; retain original subscription URLs.
           import hashlib
           from PIL import Image
           from io import BytesIO
-          snapshot_dir=Path('Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets')
-          snapshot_dir.mkdir(parents=True,exist_ok=True)
-          snapshot_saved=snapshot_failed=0
-          snapshot_rows={row['url']:row for row in visible_history}
-          for row in snapshot_rows.values():
-              url=row['url']
-              if not valid_url('iOS',url):
-                  raise ValueError('Unsafe Apple snapshot URL')
-              target=snapshot_dir/(hashlib.sha256(url.encode()).hexdigest()+'.png')
-              try:
-                  if target.is_symlink():
-                      raise ValueError('Snapshot symlink')
-                  if target.is_file():
-                      with Image.open(target) as im:
-                          if im.format!='PNG': raise ValueError('Invalid snapshot format')
-                          im.verify()
-                      snapshot_saved+=1
-                      continue
-                  with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'image/*'}),timeout=8) as response:
-                      if response.geturl()!=url or response.headers.get_content_type() not in {'image/png','image/jpeg','image/webp'}:
-                          raise ValueError('Unexpected image response')
-                      raw=response.read(4*1024*1024+1)
-                  if len(raw)>4*1024*1024: raise ValueError('Image too large')
-                  with Image.open(BytesIO(raw)) as im:
-                      if im.format not in {'PNG','JPEG','WEBP'} or max(im.size)>4096 or min(im.size)<64:
-                          raise ValueError('Invalid image dimensions or format')
-                      im.load()
-                      im.convert('RGBA').save(target,format='PNG')
-                  snapshot_saved+=1
-              except Exception as exc:
-                  snapshot_failed+=1
-                  print('Apple snapshot deferred:',url,type(exc).__name__)
-          snapshot_files={p.name for p in snapshot_dir.glob('*.png') if p.is_file() and not p.is_symlink()}
-          snapshot_expected={hashlib.sha256(u.encode()).hexdigest()+'.png' for u in snapshot_rows}
-          snapshot_covered=len(snapshot_expected & snapshot_files)
-          if snapshot_covered<snapshot_saved:
-              raise ValueError('Apple snapshot count mismatch')
-          print('Apple historical snapshot:',snapshot_saved,'unique validated;',snapshot_failed,'deferred;',len(snapshot_files),'total files;',len(visible_history)-len(snapshot_rows),'duplicate input rows')
-          # Expose verified local copies as alternate selectable icons, without removing original URLs.
-          local_history=[]
-          for url,row in snapshot_rows.items():
-              filename=hashlib.sha256(url.encode()).hexdigest()+'.png'
-              if filename not in snapshot_files:
-                  continue
-              target=snapshot_dir/filename
-              try:
-                  with Image.open(target) as im:
-                      if im.format!='PNG': continue
-                      im.verify()
-              except Exception:
-                  continue
-              local_history.append(dict(row,url=BASE+'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets/'+filename,name=row['name']+' · Local'))
-          # Preserve already published local history even when its upstream row becomes hidden.
-          prior_history=read('Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json') or {'icons':[]}
-          history_prefix=BASE+'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets/'
-          known_local={r['url'] for r in local_history}
-          for row in prior_history['icons']:
-              url=row['url']
-              if not url.startswith(history_prefix) or url in known_local:
-                  continue
-              filename=url[len(history_prefix):]
-              if not re.fullmatch(r'[0-9a-f]{64}\.png',filename):
-                  raise ValueError('Invalid historical local filename')
-              target=snapshot_dir/filename
-              if target.is_symlink() or not target.is_file():
-                  raise ValueError('Missing previously published historical PNG')
-              with Image.open(target) as im:
-                  if im.format!='PNG': raise ValueError('Invalid historical PNG')
-                  im.verify()
-              local_history.append({'url':url,'name':row['name'],'source':'iOS','category':'','published_name':row['name']})
-              known_local.add(url)
-          core+=local_history
-          print('Apple historical local alternatives:',len(local_history))
+
+          archive='Personal-Icon-Libraries/Apple-Series/History-Archive/'
+          history_assets=archive+'Apple-App-Store-History-Assets/'
+          history_pack=archive+'Apple-App-Store-History-Icon-Library.json'
+          history_record='Personal-Icon-Libraries/Apple-Series/Apple-Icon-History-Record.json'
+          retired_assets=dict((read(history_record) or {}).get('retired_local_assets', {}))
+          sources={
+              hashlib.sha256(row['url'].encode()).hexdigest()+'.png':row['url']
+              for row in current+historical
+          }
+          prior_record=read('Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-App-Store-History-Record.json') or {}
+          for item in prior_record.get('records', []):
+              old_url=item.get('selectable_url', '')
+              original=item.get('original_remote_url', '')
+              if old_url.startswith(BASE+history_assets) and valid_url('iOS',original):
+                  filename=old_url.rsplit('/',1)[-1]
+                  if filename==hashlib.sha256(original.encode()).hexdigest()+'.png':
+                      sources[filename]=original
+          for asset in sorted(safe_path(history_assets).glob('*.png')):
+              if asset.is_symlink() or not asset.is_file() or asset.name not in sources:
+                  raise ValueError('Unmapped Apple history asset: '+str(asset))
+              retired_assets[asset.name]={
+                  'original_remote_url':sources[asset.name],
+                  'sha256':hashlib.sha256(asset.read_bytes()).hexdigest()
+              }
 
           flag_snapshot_dir=Path('Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets')
           flag_snapshot_dir.mkdir(parents=True,exist_ok=True)
@@ -1815,7 +1766,6 @@ jobs:
               ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json','Apple Emoji 现有图库',emoji+local_emoji),
               ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json','Apple 国家地区旗帜现有图库',apple_flags+local_flags),
               ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json','Apple App Store 现有图库',current+local_current),
-              ('Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json','Apple App Store 历史图库存档',visible_history+local_history),
               ('Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json','Google Play 现有图库',google_current),
               ('Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Icon-Library.json','Google Play 历史图库存档',google_history),
           ]+[
@@ -1829,6 +1779,7 @@ jobs:
               for u in versions
           }
 
+          apple_current_urls={unquote(r['url']) for r in current}
           google_archive_urls=set(google_by_url)
 
           aggregate_outputs={
@@ -1874,6 +1825,7 @@ jobs:
 
               if file in aggregate_outputs|apple_outputs:
                   exempt|=apple_archive_urls
+                  exempt|={BASE+history_assets+name for name in retired_assets}
 
               if file in aggregate_outputs|google_outputs:
                   exempt|=google_archive_urls
@@ -1883,9 +1835,6 @@ jobs:
 
               additions=new_urls-old_urls
               additions-=official_urls
-              # Only verified local historical alternatives may bypass the growth guard.
-              if file in {'All.json','Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json'}:
-                  additions-={unquote(r['url']) for r in local_history}
               if file in {'All.json','Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json'}:
                   additions-={unquote(r['url']) for r in local_flags}
               if file in {'All.json','Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json'}:
@@ -1902,7 +1851,7 @@ jobs:
           # Per-library indexes and history records are managed centrally by series.
           index_root='Personal-Icon-Libraries/Apple-Series/Index-Management/'
           apple_libraries=[
-              ('Apple-App-Store',current+local_current+historical+local_history),
+              ('Apple-App-Store',current+local_current),
               ('Apple-Emoji',emoji+local_emoji),
               ('Apple-Flags',apple_flags+local_flags),
           ]
@@ -1915,9 +1864,6 @@ jobs:
           for original,row in current_snapshot_rows.items():
               filename=hashlib.sha256(original.encode()).hexdigest()+'.png'
               apple_original_by_local[BASE+'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/'+filename]=original
-          for original,row in snapshot_rows.items():
-              filename=hashlib.sha256(original.encode()).hexdigest()+'.png'
-              apple_original_by_local[BASE+'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets/'+filename]=original
           for original,row in emoji_snapshot_rows.items():
               filename=hashlib.sha256(original.encode()).hexdigest()+'.png'
               apple_original_by_local[BASE+'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Assets/'+filename]=original
@@ -1933,7 +1879,7 @@ jobs:
                   if isinstance(r.get('url'),str) and r['url'].startswith('https://')
               }
           }
-          for rows in (current+historical+local_current+local_history+emoji+local_emoji+apple_flags+local_flags,):
+          for rows in (current+historical+local_current+emoji+local_emoji+apple_flags+local_flags,):
               for row in rows:
                   local_url=row.get('url','')
                   filename=local_url.rsplit('/',1)[-1]
@@ -1942,7 +1888,7 @@ jobs:
                       if original:
                           apple_original_by_local.setdefault(local_url,original)
           apple_history_records={
-              'Apple-App-Store':current+historical+local_current+local_history,
+              'Apple-App-Store':current+historical+local_current,
               'Apple-Emoji':emoji+local_emoji,
               'Apple-Flags':apple_flags+local_flags,
           }
@@ -1989,7 +1935,7 @@ jobs:
                   if any('/img/apple/64/' in r['url'] for r in icons):
                       raise ValueError('Legacy low resolution Apple icon blocked')
                   previous=read(file)
-                  if previous and not {migration.get(r['url'],r['url']) for r in previous['icons'] if '/img/apple/64/' not in r['url']}.issubset({r['url'] for r in icons}):
+                  if previous and not {migration.get(r['url'],r['url']) for r in previous['icons'] if '/img/apple/64/' not in r['url'] and (file!='All.json' or (unquote(r['url']) not in apple_archive_urls or unquote(r['url']) in apple_current_urls) and not r['url'].startswith(BASE+history_assets))}.issubset({r['url'] for r in icons}):
                       raise ValueError('Acceptance blocked: existing icon URL missing in '+file)
               changes(file,icons)
 
@@ -2001,7 +1947,7 @@ jobs:
 
           # Transitional unified catalog: preserve every existing selectable URL.
           for series,rows in (
-              ('Apple',current+local_current+visible_history+local_history+emoji+local_emoji+apple_flags+local_flags),
+              ('Apple',current+local_current+emoji+local_emoji+apple_flags+local_flags),
               ('Google',google_current+google_history+google_local),
           ):
               file=f'Personal-Icon-Libraries/{series}-Series/{series}-Icon-Library-Index.json'
@@ -2011,12 +1957,28 @@ jobs:
                   raise ValueError('Unified catalog coverage failed: '+series)
 
           # Historical records are maintenance metadata, not subscription packs.
-          prepared['Personal-Icon-Libraries/Apple-Series/Apple-Icon-History-Record.json']={
+          prepared[history_record]={
               'name':'Apple 历史图库记录',
               'apps':history,
               'archived_icons':[{'name':r['name'],'url':r['url']} for r in historical],
-              'local_assets':[{'name':r['name'],'url':r['url']} for r in local_history]
+              'retired_local_assets':retired_assets
           }
+          prepared[history_pack]={
+              'name':'Apple App Store 历史记录',
+              'description':'History metadata. Original image URLs are kept for provenance.',
+              'records':historical,
+              'retired_local_assets':retired_assets
+          }
+          for file,payload in prepared.items():
+              for row in payload.get('icons', []) if isinstance(payload,dict) else []:
+                  if file.startswith('Workflow-Data/'):
+                      break
+                  url=unquote(row['url'])
+                  if url.startswith(BASE+history_assets):
+                      raise ValueError('Retired Apple PNG still referenced in '+file)
+                  if file=='All.json' and url in apple_archive_urls-apple_current_urls:
+                      raise ValueError('Apple historical artwork still selectable: '+url)
+
           prepared['Personal-Icon-Libraries/Google-Series/Google-Icon-History-Record.json']={
               'name':'Google 历史图库记录',
               'archived_icons':[{'name':r['name'],'url':r['url'],'category':r.get('category','')} for r in google_archive],
@@ -2086,7 +2048,7 @@ jobs:
           from collections import defaultdict
           local_hash_groups=defaultdict(list)
           for asset in sorted(Path('Icon').rglob('*.png')):
-              if asset.is_file() and not asset.is_symlink():
+              if asset.is_file() and not asset.is_symlink() and not asset.is_relative_to(safe_path(history_assets)):
                   local_hash_groups[hashlib.sha256(asset.read_bytes()).hexdigest()].append(str(asset))
           duplicate_groups=[paths for paths in local_hash_groups.values() if len(paths)>1]
           print('Local PNG exact-content audit:',len(local_hash_groups),'unique hashes;',len(duplicate_groups),'duplicate groups;',sum(len(g)-1 for g in duplicate_groups),'additional copies')
@@ -2174,7 +2136,7 @@ jobs:
                   f'| {file} | {len(prepared[file]["icons"])} | [JSON]({BASE+file}) |'
               )
 
-          lines+=['','## Directory Structure','','- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.','- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.','- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.','- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.','- Current-Icon-Libraries and History-Archive contain selectable icon packs; Registration-Index contains updater input data, not an icon pack.','- All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.','','## Storage Rules','','- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.','- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json.','- Apple Emoji, Apple flags and current Apple App Store artwork are current libraries. Previous Apple App Store artwork belongs in the Apple history archive.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork remains in the Google history archive.','- Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.',
+          lines+=['','## Directory Structure','','- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.','- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.','- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.','- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.','- Apple Current-Icon-Libraries contains selectable packs; Apple History-Archive stores source and version metadata. Registration-Index contains updater input data.','- All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.','','## Storage Rules','','- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.','- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json.','- Apple Emoji, Apple flags and current Apple App Store artwork are current libraries. Previous Apple App Store artwork belongs in the Apple history archive.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork remains in the Google history archive.','- Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.',
               '- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.','- Deduplicate identical image URLs only. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Preserve original external image URLs except licensed Icons8 SVG-to-PNG compatibility assets.','','## Sources','']+[
               f'- [{s}]({u})'
               for s,u in SOURCES+EXTRA
@@ -2321,7 +2283,6 @@ jobs:
             Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Assets/*.png
             Icon/Personal-Icon-Libraries/**/*.json
             Icon/Personal-Icon-Libraries/Google-Series/Local-Icon-Assets/*.png
-            Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets/*.png
             Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/*.png
             Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Assets/*.png
             Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/*.png
@@ -2355,7 +2316,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 
           python3 - <<'PY'
-          import subprocess
+          import hashlib, json, subprocess
           from pathlib import Path
 
           files=[
@@ -2416,7 +2377,26 @@ jobs:
 
           files += [str(p) for p in Path('Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Assets').glob('*.png') if p.is_file() and not p.is_symlink()]
           import re
-          files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
+          apple=Path('Icon/Personal-Icon-Libraries/Apple-Series')
+          archive=apple/'History-Archive'
+          history_assets=archive/'Apple-App-Store-History-Assets'
+          manifest=json.loads((apple/'Apple-Icon-History-Record.json').read_text())['retired_local_assets']
+          retired=[]
+          for asset in sorted(archive.rglob('*.png')):
+              if (asset.parent!=history_assets or asset.is_symlink() or not asset.is_file()
+                      or not re.fullmatch(r'[0-9a-f]{64}[.]png', asset.name)
+                      or hashlib.sha256(asset.read_bytes()).hexdigest()!=manifest.get(asset.name, {}).get('sha256')):
+                  raise SystemExit('Unexpected Apple history asset: '+str(asset))
+              retired.append(str(asset))
+          # Check the working tree after artifact extraction, including untouched JSON and docs.
+          if retired:
+              search=subprocess.run([
+                  'git','grep','-l','-I','-F','History-Archive/Apple-App-Store-History-Assets/',
+                  '--',':(exclude).github/workflows/BuildIcons.yml'
+              ],capture_output=True,text=True)
+              if search.returncode!=1:
+                  raise SystemExit('Retired Apple PNG references remain: '+search.stdout+search.stderr)
+              subprocess.check_call(['git','rm','--',*retired])
           files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
           files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
           files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
@@ -2440,7 +2420,7 @@ jobs:
               if p
           }
 
-          if not staged.issubset(files):
+          if not staged.issubset(set(files)|set(retired)):
               raise SystemExit('Unexpected staged files')
 
           PY
