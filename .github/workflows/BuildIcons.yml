@@ -1779,7 +1779,7 @@ jobs:
           legacy_history_files={r['url'][len(legacy_history_prefix):] for r in prior_all['icons'] if r.get('url','').startswith(legacy_history_prefix)}
           missing_legacy_assets=[]
           for filename in sorted(legacy_history_files):
-              if not re.fullmatch(r'[0-9a-f]{64}\\.png',filename):
+              if not re.fullmatch(r'[0-9a-f]{64}\.png',filename):
                   raise ValueError('Invalid legacy history asset URL in All.json')
               if filename not in current_snapshot_files:
                   missing_legacy_assets.append(filename)
