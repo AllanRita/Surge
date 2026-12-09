@@ -1775,8 +1775,14 @@ jobs:
                   migration[history_asset_prefix+filename]=current_asset_prefix+filename
           # Remap legacy All.json entries that still point at historical PNG paths.
           prior_all=read('All.json') or {'icons':[]}
+          prior_history_index=read('Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json') or {'icons':[]}
           legacy_history_prefix=history_asset_prefix
-          legacy_history_files={r['url'][len(legacy_history_prefix):] for r in prior_all['icons'] if r.get('url','').startswith(legacy_history_prefix)}
+          legacy_history_files={
+              r['url'][len(legacy_history_prefix):]
+              for source in (prior_all,prior_history_index)
+              for r in source['icons']
+              if r.get('url','').startswith(legacy_history_prefix)
+          }
           missing_legacy_assets=[]
           for filename in sorted(legacy_history_files):
               if not re.fullmatch(r'[0-9a-f]{64}\.png',filename):
@@ -1862,6 +1868,12 @@ jobs:
 
               old_urls-=exempt
               new_urls-=exempt
+
+              # History index intentionally drops local PNG rows only after their
+              # files are verified in Current. Permit exactly these mapped removals.
+              if file=='Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json':
+                  migrated_current_urls=set(migration.values())
+                  old_urls-=migrated_current_urls
 
               additions=new_urls-old_urls
               additions-=official_urls
