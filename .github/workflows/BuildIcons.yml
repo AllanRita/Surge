@@ -2487,3 +2487,5 @@ jobs:
       - name: Failure notice
         if: failure()
         run: echo 'Icon update failed; review logs. Previous committed indexes retained unless a push already succeeded.' >> "$GITHUB_STEP_SUMMARY"
+
+# Manual continuation trigger: preserve workflow behavior; this comment-only commit starts a fresh run.
