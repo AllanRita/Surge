@@ -1488,83 +1488,18 @@ jobs:
           if len(emoji)<1000 or len(apple_flags)<200:
               raise ValueError('Incomplete Emoji source')
 
-          # Owner-requested historical image snapshot; retain original subscription URLs.
-          import hashlib
-          from PIL import Image
-          from io import BytesIO
+          # History is metadata-only: never store or publish local PNG assets here.
           snapshot_dir=Path('Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets')
           snapshot_dir.mkdir(parents=True,exist_ok=True)
-          snapshot_saved=snapshot_failed=0
-          snapshot_rows={row['url']:row for row in visible_history}
-          for row in snapshot_rows.values():
-              url=row['url']
-              if not valid_url('iOS',url):
-                  raise ValueError('Unsafe Apple snapshot URL')
-              target=snapshot_dir/(hashlib.sha256(url.encode()).hexdigest()+'.png')
-              try:
-                  if target.is_symlink():
-                      raise ValueError('Snapshot symlink')
-                  if target.is_file():
-                      with Image.open(target) as im:
-                          if im.format!='PNG': raise ValueError('Invalid snapshot format')
-                          im.verify()
-                      snapshot_saved+=1
-                      continue
-                  with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'image/*'}),timeout=8) as response:
-                      if response.geturl()!=url or response.headers.get_content_type() not in {'image/png','image/jpeg','image/webp'}:
-                          raise ValueError('Unexpected image response')
-                      raw=response.read(4*1024*1024+1)
-                  if len(raw)>4*1024*1024: raise ValueError('Image too large')
-                  with Image.open(BytesIO(raw)) as im:
-                      if im.format not in {'PNG','JPEG','WEBP'} or max(im.size)>4096 or min(im.size)<64:
-                          raise ValueError('Invalid image dimensions or format')
-                      im.load()
-                      im.convert('RGBA').save(target,format='PNG')
-                  snapshot_saved+=1
-              except Exception as exc:
-                  snapshot_failed+=1
-                  print('Apple snapshot deferred:',url,type(exc).__name__)
-          snapshot_files={p.name for p in snapshot_dir.glob('*.png') if p.is_file() and not p.is_symlink()}
-          snapshot_expected={hashlib.sha256(u.encode()).hexdigest()+'.png' for u in snapshot_rows}
-          snapshot_covered=len(snapshot_expected & snapshot_files)
-          if snapshot_covered<snapshot_saved:
-              raise ValueError('Apple snapshot count mismatch')
-          print('Apple historical snapshot:',snapshot_saved,'unique validated;',snapshot_failed,'deferred;',len(snapshot_files),'total files;',len(visible_history)-len(snapshot_rows),'duplicate input rows')
-          # Expose verified local copies as alternate selectable icons, without removing original URLs.
+          removed_history_png=0
+          for target in snapshot_dir.glob('*.png'):
+              if target.is_symlink():
+                  raise ValueError('Historical asset symlink; refusing cleanup')
+              if target.is_file():
+                  target.unlink()
+                  removed_history_png+=1
           local_history=[]
-          for url,row in snapshot_rows.items():
-              filename=hashlib.sha256(url.encode()).hexdigest()+'.png'
-              if filename not in snapshot_files:
-                  continue
-              target=snapshot_dir/filename
-              try:
-                  with Image.open(target) as im:
-                      if im.format!='PNG': continue
-                      im.verify()
-              except Exception:
-                  continue
-              local_history.append(dict(row,url=BASE+'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets/'+filename,name=row['name']+' · Local'))
-          # Preserve already published local history even when its upstream row becomes hidden.
-          prior_history=read('Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json') or {'icons':[]}
-          history_prefix=BASE+'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets/'
-          known_local={r['url'] for r in local_history}
-          for row in prior_history['icons']:
-              url=row['url']
-              if not url.startswith(history_prefix) or url in known_local:
-                  continue
-              filename=url[len(history_prefix):]
-              if not re.fullmatch(r'[0-9a-f]{64}\.png',filename):
-                  raise ValueError('Invalid historical local filename')
-              target=snapshot_dir/filename
-              if target.is_symlink() or not target.is_file():
-                  raise ValueError('Missing previously published historical PNG')
-              with Image.open(target) as im:
-                  if im.format!='PNG': raise ValueError('Invalid historical PNG')
-                  im.verify()
-              local_history.append({'url':url,'name':row['name'],'source':'iOS','category':'','published_name':row['name']})
-              known_local.add(url)
-          core+=local_history
-          print('Apple historical local alternatives:',len(local_history))
+          print('Apple history metadata-only cleanup:',removed_history_png,'local PNG files removed; historical URLs retained')
 
           flag_snapshot_dir=Path('Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets')
           flag_snapshot_dir.mkdir(parents=True,exist_ok=True)
@@ -2321,7 +2256,6 @@ jobs:
             Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Assets/*.png
             Icon/Personal-Icon-Libraries/**/*.json
             Icon/Personal-Icon-Libraries/Google-Series/Local-Icon-Assets/*.png
-            Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets/*.png
             Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/*.png
             Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Assets/*.png
             Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/*.png
@@ -2427,6 +2361,8 @@ jobs:
               '--',
               *files
           ])
+          history_assets='Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets'
+          subprocess.check_call(['git','add','-A','--',history_assets])
 
           staged={
               p.decode()
@@ -2440,7 +2376,11 @@ jobs:
               if p
           }
 
-          if not staged.issubset(files):
+          allowed_history_deletions={
+              p for p in staged
+              if p.startswith(history_assets+'/') and p.endswith('.png')
+          }
+          if not staged.issubset(set(files)|allowed_history_deletions):
               raise SystemExit('Unexpected staged files')
 
           PY
