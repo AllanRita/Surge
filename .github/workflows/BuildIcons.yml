@@ -2097,10 +2097,10 @@ jobs:
           # assets are classified separately and no file or selectable URL is removed.
           apple_duplicate_groups=[]
           for digest,paths in local_hash_groups.items():
-              apple_paths=[p for p in paths if '/Apple-Series/' in p]
+              apple_paths=[p for p in paths if '/Apple-Series/Current-Icon-Libraries/' in p]
               if len(apple_paths)>1:
-                  current_paths=[p for p in apple_paths if '/Current-Icon-Libraries/' in p]
-                  history_paths=[p for p in apple_paths if '/History-Archive/' in p]
+                  current_paths=apple_paths
+                  history_paths=[]
                   if current_paths and history_paths:
                       classification='current-history'
                   elif len(current_paths)>1:
@@ -2316,6 +2316,7 @@ jobs:
             Icon/Workflow-Data/Source-Cache.json
             Icon/Workflow-Data/Emoji-Retry-State.json
             Icon/Workflow-Data/HD-Coverage-Report.json
+            Icon/Workflow-Data/Apple-PNG-Duplicate-Audit.json
             Icon/Authors-Icon-Libraries/**/*.json
             Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Assets/*.png
             Icon/Personal-Icon-Libraries/**/*.json
@@ -2368,7 +2369,8 @@ jobs:
                   'Workflow-Data/Google-Play-Discovery-Candidates.json',
                   'Workflow-Data/Source-Cache.json',
                   'Workflow-Data/Emoji-Retry-State.json',
-                  'Workflow-Data/HD-Coverage-Report.json'
+                  'Workflow-Data/HD-Coverage-Report.json',
+                  'Workflow-Data/Apple-PNG-Duplicate-Audit.json'
               )
           ]
 
