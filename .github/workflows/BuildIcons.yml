@@ -1807,46 +1807,6 @@ jobs:
           core+=google_local
           print('Google local pilot:',len(google_local),'mapped rows')
 
-          # Per-library indexes and history records are managed centrally by series.
-          index_root='Personal-Icon-Libraries/Apple-Series/Index-Management/'
-          apple_libraries=[
-              ('Apple-App-Store',current+local_current+historical+local_history),
-              ('Apple-Emoji',emoji+local_emoji),
-              ('Apple-Flags',apple_flags+local_flags),
-          ]
-          for library,rows in apple_libraries:
-              prepared[index_root+library+'-Icon-Library-Index.json']={
-                  'name':library+' 图库索引','icons':pack(rows)
-              }
-          apple_history_records={
-              'Apple-App-Store':current+historical+local_current+local_history,
-              'Apple-Emoji':emoji+local_emoji,
-              'Apple-Flags':apple_flags+local_flags,
-          }
-          for library,rows in apple_history_records.items():
-              record_rows=[]
-              seen=set()
-              for row in rows:
-                  key=(row.get('name',''),unquote(row['url']))
-                  if key in seen: continue
-                  seen.add(key)
-                  record_rows.append({
-                      'name':row.get('name',''),
-                      'original_remote_url':row['url'] if 'raw.githubusercontent.com/AllanRita/Surge/main/' not in row['url'] else '',
-                      'selectable_url':row['url'],
-                      'source':row.get('source',''),
-                      'category':row.get('category','')
-                  })
-              prepared[index_root+library+'-History-Record.json']={
-                  'name':library+' 历史图库记录',
-                  'description':'维护记录；原始远程链接仅记录，不参与图库索引或订阅。',
-                  'records':record_rows
-              }
-          prepared[index_root+'Apple-Series-Icon-Library-Index.json']={
-              'name':'Apple 系列总索引',
-              'libraries':[{'name':library,'index':index_root+library+'-Icon-Library-Index.json'} for library,_ in apple_libraries]
-          }
-
           # Generate indexes.
 
           plans=[
@@ -1938,6 +1898,47 @@ jobs:
                   raise ValueError('SECURITY BLOCK: abnormal change in '+file)
 
           prepared={'Workflow-Data/Source-Cache.json':dict(data,**{'Icons8-Flat-Color':upstream_icons8}),retry_file:retry_state}
+
+          # Per-library indexes and history records are managed centrally by series.
+          index_root='Personal-Icon-Libraries/Apple-Series/Index-Management/'
+          apple_libraries=[
+              ('Apple-App-Store',current+local_current+historical+local_history),
+              ('Apple-Emoji',emoji+local_emoji),
+              ('Apple-Flags',apple_flags+local_flags),
+          ]
+          for library,rows in apple_libraries:
+              prepared[index_root+library+'-Icon-Library-Index.json']={
+                  'name':library+' 图库索引','icons':pack(rows)
+              }
+          apple_history_records={
+              'Apple-App-Store':current+historical+local_current+local_history,
+              'Apple-Emoji':emoji+local_emoji,
+              'Apple-Flags':apple_flags+local_flags,
+          }
+          for library,rows in apple_history_records.items():
+              record_rows=[]
+              seen=set()
+              for row in rows:
+                  key=(row.get('name',''),unquote(row['url']))
+                  if key in seen: continue
+                  seen.add(key)
+                  record_rows.append({
+                      'name':row.get('name',''),
+                      'original_remote_url':row['url'] if 'raw.githubusercontent.com/AllanRita/Surge/main/' not in row['url'] else '',
+                      'selectable_url':row['url'],
+                      'source':row.get('source',''),
+                      'category':row.get('category','')
+                  })
+              prepared[index_root+library+'-History-Record.json']={
+                  'name':library+' 历史图库记录',
+                  'description':'维护记录；原始远程链接仅记录，不参与图库索引或订阅。',
+                  'records':record_rows
+              }
+          prepared[index_root+'Apple-Series-Icon-Library-Index.json']={
+              'name':'Apple 系列总索引',
+              'libraries':[{'name':library,'index':index_root+library+'-Icon-Library-Index.json'} for library,_ in apple_libraries]
+          }
+
           prepared['Workflow-Data/HD-Coverage-Report.json']={
               'version':VERSION,
               'original_emoji_count':original_emoji_count,
