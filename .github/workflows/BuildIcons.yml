@@ -2093,6 +2093,47 @@ jobs:
           for paths in duplicate_groups:
               print('Exact duplicate PNG group:',json.dumps(paths,ensure_ascii=True))
 
+          # Apple-only duplicate report. This is strictly read-only: current and historical
+          # assets are classified separately and no file or selectable URL is removed.
+          apple_duplicate_groups=[]
+          for digest,paths in local_hash_groups.items():
+              apple_paths=[p for p in paths if '/Apple-Series/' in p]
+              if len(apple_paths)>1:
+                  current_paths=[p for p in apple_paths if '/Current-Icon-Libraries/' in p]
+                  history_paths=[p for p in apple_paths if '/History-Archive/' in p]
+                  if current_paths and history_paths:
+                      classification='current-history'
+                  elif len(current_paths)>1:
+                      classification='within-current'
+                  elif len(history_paths)>1:
+                      classification='within-history'
+                  else:
+                      classification='other-apple'
+                  apple_duplicate_groups.append({
+                      'sha256':digest,
+                      'classification':classification,
+                      'paths':sorted(apple_paths),
+                      'copies':len(apple_paths)
+                  })
+          apple_duplicate_groups.sort(key=lambda x:(x['classification'],x['sha256']))
+          apple_duplicate_summary={
+              'schema_version':1,
+              'mode':'read-only-no-deletion',
+              'groups':len(apple_duplicate_groups),
+              'additional_copies':sum(x['copies']-1 for x in apple_duplicate_groups),
+              'by_classification':{
+                  k:sum(1 for x in apple_duplicate_groups if x['classification']==k)
+                  for k in ('current-history','within-current','within-history','other-apple')
+              },
+              'items':apple_duplicate_groups
+          }
+          prepared['Workflow-Data/Apple-PNG-Duplicate-Audit.json']=apple_duplicate_summary
+          print('Apple PNG duplicate audit:',json.dumps({
+              'groups':apple_duplicate_summary['groups'],
+              'additional_copies':apple_duplicate_summary['additional_copies'],
+              'by_classification':apple_duplicate_summary['by_classification']
+          },ensure_ascii=False))
+
           if subscription_count*100>=MAX_ICONS*80:
               print('::warning::Icon subscription capacity at '+str(subscription_count)+'/'+str(MAX_ICONS))
           apple_localization_counts={}
