@@ -1967,6 +1967,8 @@ jobs:
               }
               missing_original=[r for r in record_rows if not r['original_remote_url']]
               print('Apple history source audit:',library,'records:',len(record_rows),'original URLs:',len(record_rows)-len(missing_original),'missing:',len(missing_original))
+              if missing_original:
+                  raise ValueError('Acceptance blocked: Apple history records missing original remote URLs: '+library+' ('+str(len(missing_original))+')')
           prepared[index_root+'Apple-Series-Icon-Library-Index.json']={
               'name':'Apple 系列总索引',
               'libraries':[{'name':library,'index':index_root+library+'-Icon-Library-Index.json'} for library,_ in apple_libraries]
