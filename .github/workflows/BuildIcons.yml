@@ -1965,6 +1965,8 @@ jobs:
                   'description':'维护记录；原始远程链接仅记录，不参与图库索引或订阅。',
                   'records':record_rows
               }
+              missing_original=[r for r in record_rows if not r['original_remote_url']]
+              print('Apple history source audit:',library,'records:',len(record_rows),'original URLs:',len(record_rows)-len(missing_original),'missing:',len(missing_original))
           prepared[index_root+'Apple-Series-Icon-Library-Index.json']={
               'name':'Apple 系列总索引',
               'libraries':[{'name':library,'index':index_root+library+'-Icon-Library-Index.json'} for library,_ in apple_libraries]
