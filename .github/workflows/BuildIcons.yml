@@ -1764,6 +1764,49 @@ jobs:
           core+=local_current
           print('Apple current local alternatives:',len(local_current))
 
+          # Bounded Google localization pilot; retain previously published URLs.
+          google_asset_rel='Personal-Icon-Libraries/Google-Series/Local-Icon-Assets/'
+          google_asset_dir=Path('Icon')/google_asset_rel
+          google_asset_dir.mkdir(parents=True,exist_ok=True)
+          google_local_state=read('Personal-Icon-Libraries/Google-Series/Google-Local-Asset-Record.json') or {}
+          def google_snapshot(row):
+              url=row['url']
+              try:
+                  if not valid_url('Google Play',url): return None
+                  with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'image/*'}),timeout=8) as response:
+                      if response.geturl()!=url or response.headers.get_content_type() not in {'image/png','image/jpeg','image/webp'}: return None
+                      raw=response.read(4*1024*1024+1)
+                  if len(raw)>4*1024*1024: return None
+                  with Image.open(BytesIO(raw)) as im:
+                      if im.format not in {'PNG','JPEG','WEBP'} or max(im.size)>4096 or min(im.size)<64: return None
+                      im.load()
+                      buf=BytesIO()
+                      im.convert('RGBA').save(buf,format='PNG')
+                  return url,buf.getvalue()
+              except Exception:
+                  return None
+          pending_google_assets=[r for r in google_current+google_history if r['url'] not in google_local_state]
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              for result in pool.map(google_snapshot,pending_google_assets[:60]):
+                  if result is None: continue
+                  url,raw=result
+                  filename=hashlib.sha256(raw).hexdigest()+'.png'
+                  target=google_asset_dir/filename
+                  if target.is_symlink(): raise ValueError('Google asset symlink')
+                  if not target.exists(): target.write_bytes(raw)
+                  if hashlib.sha256(target.read_bytes()).hexdigest()!=filename[:-4]: raise ValueError('Google asset hash mismatch')
+                  google_local_state[url]=filename
+          google_local=[]
+          for row in google_current+google_history:
+              filename=google_local_state.get(row['url'])
+              if not filename: continue
+              if not re.fullmatch(r'[0-9a-f]{64}\\.png',filename): raise ValueError('Invalid Google asset name')
+              target=google_asset_dir/filename
+              if target.is_symlink() or not target.is_file(): raise ValueError('Missing Google asset')
+              google_local.append(dict(row,url=BASE+google_asset_rel+filename,name=row['name']+' · Local'))
+          core+=google_local
+          print('Google local pilot:',len(google_local),'mapped rows')
+
           # Generate indexes.
 
           plans=[
@@ -1883,7 +1926,7 @@ jobs:
           # Transitional unified catalog: preserve every existing selectable URL.
           for series,rows in (
               ('Apple',current+local_current+visible_history+local_history+emoji+local_emoji+apple_flags+local_flags),
-              ('Google',google_current+google_history),
+              ('Google',google_current+google_history+google_local),
           ):
               file=f'Personal-Icon-Libraries/{series}-Series/{series}-Icon-Library-Index.json'
               icons=pack(rows)
@@ -1904,6 +1947,7 @@ jobs:
               'current_urls':[r['url'] for r in google_current]
           }
 
+          prepared['Personal-Icon-Libraries/Google-Series/Google-Local-Asset-Record.json']=google_local_state
           verified_discovered=[a for a in discovered if a['country']+':'+str(a['app_id']) in cache]
           apple_registration['ios_apps']=[a for a in apps if a not in discovered or a in verified_discovered]
           prepared['Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json']=apple_registration
@@ -2158,6 +2202,7 @@ jobs:
             Icon/Authors-Icon-Libraries/**/*.json
             Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Assets/*.png
             Icon/Personal-Icon-Libraries/**/*.json
+            Icon/Personal-Icon-Libraries/Google-Series/Local-Icon-Assets/*.png
             Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets/*.png
             Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/*.png
             Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Assets/*.png
@@ -2211,6 +2256,7 @@ jobs:
           ]
 
           personal_packs=[
+              'Google-Series/Google-Local-Asset-Record.json',
               'Apple-Series/Apple-Icon-History-Record.json',
               'Google-Series/Google-Icon-History-Record.json',
               'Apple-Series/Apple-Icon-Library-Index.json',
@@ -2248,6 +2294,7 @@ jobs:
           files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
           files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
           files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
+          files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Google-Series/Local-Icon-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
           subprocess.check_call([
               'git',
               'add',
