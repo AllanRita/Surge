@@ -1491,15 +1491,9 @@ jobs:
           # History is metadata-only: never store or publish local PNG assets here.
           snapshot_dir=Path('Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets')
           snapshot_dir.mkdir(parents=True,exist_ok=True)
-          removed_history_png=0
-          for target in snapshot_dir.glob('*.png'):
-              if target.is_symlink():
-                  raise ValueError('Historical asset symlink; refusing cleanup')
-              if target.is_file():
-                  target.unlink()
-                  removed_history_png+=1
+          # Keep historical PNGs temporarily until each one is migrated or safely accounted for.
           local_history=[]
-          print('Apple history metadata-only cleanup:',removed_history_png,'local PNG files removed; historical URLs retained')
+          print('Apple history migration source files:',sum(1 for p in snapshot_dir.glob('*.png') if p.is_file()))
 
           flag_snapshot_dir=Path('Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets')
           flag_snapshot_dir.mkdir(parents=True,exist_ok=True)
@@ -1622,7 +1616,10 @@ jobs:
           current_snapshot_dir.mkdir(parents=True,exist_ok=True)
           current_snapshot_files_initial=list(current_snapshot_dir.glob('*.png'))
           current_snapshot_saved=current_snapshot_failed=0
-          current_snapshot_rows={row['url']:row for row in current}
+          # Every historical App Store icon must also have a local selectable copy.
+          # Current and historical URLs are distinct after the earlier partition.
+          current_snapshot_rows={row['url']:row for row in current+historical}
+          print('Apple local migration plan:',len(current_snapshot_rows),'current + historical unique source URLs')
           # Validate existing files and attempt every remaining unique current URL once.
           def save_current_snapshot(row):
               url=row['url']
@@ -1636,6 +1633,18 @@ jobs:
                       with Image.open(target) as im:
                           if im.format!='PNG': raise ValueError('Invalid snapshot format')
                           im.verify()
+                      return True
+                  # Migrate an existing historical local PNG before attempting the remote source.
+                  historical_file=snapshot_dir/(hashlib.sha256(url.encode()).hexdigest()+'.png')
+                  if historical_file.is_symlink():
+                      raise ValueError('Historical migration source is a symlink')
+                  if historical_file.is_file():
+                      with Image.open(historical_file) as im:
+                          if im.format!='PNG': raise ValueError('Invalid historical migration PNG')
+                          im.verify()
+                      temporary=target.with_suffix('.tmp')
+                      shutil.copyfile(historical_file,temporary)
+                      temporary.replace(target)
                       return True
                   with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'image/*'}),timeout=8) as response:
                       if response.geturl()!=url or response.headers.get_content_type() not in {'image/png','image/jpeg','image/webp'}:
@@ -1663,6 +1672,20 @@ jobs:
           if current_snapshot_covered<current_snapshot_saved:
               raise ValueError('Apple snapshot count mismatch')
           print('Apple current snapshot:',current_snapshot_saved,'unique validated;',current_snapshot_failed,'deferred;',len(current_snapshot_files),'total files;',len(current)-len(current_snapshot_rows),'duplicate input rows')
+          # Only remove historical PNGs after every historical URL has a verified Current asset.
+          historical_source_urls={r['url'] for r in historical}
+          migrated_history_urls={r['url'] for r in local_current}
+          missing_history_local=historical_source_urls-migrated_history_urls
+          if missing_history_local:
+              raise ValueError('Historical migration incomplete; refusing to delete source PNGs: '+str(len(missing_history_local))+' URLs lack verified local copies')
+          removed_history_png=0
+          for target in snapshot_dir.glob('*.png'):
+              if target.is_symlink():
+                  raise ValueError('Historical asset symlink; refusing cleanup')
+              if target.is_file():
+                  target.unlink()
+                  removed_history_png+=1
+          print('Apple history migration:',len(historical_source_urls),'historical URLs; verified local copies:',len(historical_source_urls)-len(missing_history_local),'; old history PNGs removed:',removed_history_png)
           # Expose verified local copies as alternate selectable icons, without removing original URLs.
           local_current=[]
           for url,row in current_snapshot_rows.items():
