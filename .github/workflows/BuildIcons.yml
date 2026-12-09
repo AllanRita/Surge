@@ -1954,8 +1954,15 @@ jobs:
                   if any('/img/apple/64/' in r['url'] for r in icons):
                       raise ValueError('Legacy low resolution Apple icon blocked')
                   previous=read(file)
-                  if previous and not {migration.get(r['url'],r['url']) for r in previous['icons'] if '/img/apple/64/' not in r['url']}.issubset({r['url'] for r in icons}):
-                      raise ValueError('Acceptance blocked: existing icon URL missing in '+file)
+                  if previous:
+                      previous_urls={migration.get(r['url'],r['url']) for r in previous['icons'] if '/img/apple/64/' not in r['url']}
+                      next_urls={r['url'] for r in icons}
+                      missing_urls=previous_urls-next_urls
+                      if missing_urls:
+                          print('Existing URL coverage gaps in',file,':',len(missing_urls))
+                          for missing_url in sorted(missing_urls)[:100]:
+                              print('COVERAGE GAP:',missing_url)
+                          raise ValueError('Acceptance blocked: existing icon URL missing in '+file)
               changes(file,icons)
 
               prepared[file]={
