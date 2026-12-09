@@ -1800,7 +1800,7 @@ jobs:
           for row in google_current+google_history:
               filename=google_local_state.get(row['url'])
               if not filename: continue
-              if not re.fullmatch(r'[0-9a-f]{64}\\.png',filename): raise ValueError('Invalid Google asset name')
+              if not re.fullmatch(r'[0-9a-f]{64}[.]png',filename): raise ValueError('Invalid Google asset name')
               target=google_asset_dir/filename
               if target.is_symlink() or not target.is_file(): raise ValueError('Missing Google asset')
               google_local.append(dict(row,url=BASE+google_asset_rel+filename,name=row['name']+' · Local'))
