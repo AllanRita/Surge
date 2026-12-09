@@ -1891,6 +1891,19 @@ jobs:
               if not {unquote(r['url']) for r in icons}.issubset({unquote(r['url']) for r in prepared['All.json']['icons']}):
                   raise ValueError('Unified catalog coverage failed: '+series)
 
+          # Historical records are maintenance metadata, not subscription packs.
+          prepared['Personal-Icon-Libraries/Apple-Series/Apple-Icon-History-Record.json']={
+              'name':'Apple 历史图库记录',
+              'apps':history,
+              'archived_icons':[{'name':r['name'],'url':r['url']} for r in historical],
+              'local_assets':[{'name':r['name'],'url':r['url']} for r in local_history]
+          }
+          prepared['Personal-Icon-Libraries/Google-Series/Google-Icon-History-Record.json']={
+              'name':'Google 历史图库记录',
+              'archived_icons':[{'name':r['name'],'url':r['url'],'category':r.get('category','')} for r in google_archive],
+              'current_urls':[r['url'] for r in google_current]
+          }
+
           verified_discovered=[a for a in discovered if a['country']+':'+str(a['app_id']) in cache]
           apple_registration['ios_apps']=[a for a in apps if a not in discovered or a in verified_discovered]
           prepared['Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json']=apple_registration
@@ -2198,6 +2211,8 @@ jobs:
           ]
 
           personal_packs=[
+              'Apple-Series/Apple-Icon-History-Record.json',
+              'Google-Series/Google-Icon-History-Record.json',
               'Apple-Series/Apple-Icon-Library-Index.json',
               'Google-Series/Google-Icon-Library-Index.json',
               'Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json',
