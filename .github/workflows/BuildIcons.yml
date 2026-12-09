@@ -1910,6 +1910,19 @@ jobs:
               prepared[index_root+library+'-Icon-Library-Index.json']={
                   'name':library+' 图库索引','icons':pack(rows)
               }
+          # Map every generated local URL back to its original remote source URL.
+          apple_original_by_local={}
+          for original,row in current_snapshot_rows.items():
+              filename=hashlib.sha256(original.encode()).hexdigest()+'.png'
+              apple_original_by_local[BASE+'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/'+filename]=original
+          for original,row in snapshot_rows.items():
+              filename=hashlib.sha256(original.encode()).hexdigest()+'.png'
+              apple_original_by_local[BASE+'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets/'+filename]=original
+          for original,row in emoji_snapshot_rows.items():
+              filename=hashlib.sha256(original.encode()).hexdigest()+'.png'
+              apple_original_by_local[BASE+'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Assets/'+filename]=original
+          for original,local_url in flag_local_by_original.items():
+              apple_original_by_local[local_url]=original
           apple_history_records={
               'Apple-App-Store':current+historical+local_current+local_history,
               'Apple-Emoji':emoji+local_emoji,
@@ -1924,7 +1937,7 @@ jobs:
                   seen.add(key)
                   record_rows.append({
                       'name':row.get('name',''),
-                      'original_remote_url':row['url'] if 'raw.githubusercontent.com/AllanRita/Surge/main/' not in row['url'] else '',
+                      'original_remote_url':apple_original_by_local.get(row['url'],row['url'] if 'raw.githubusercontent.com/AllanRita/Surge/main/' not in row['url'] else ''),
                       'selectable_url':row['url'],
                       'source':row.get('source',''),
                       'category':row.get('category','')
