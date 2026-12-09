@@ -1850,9 +1850,7 @@ jobs:
           for original,row in current_snapshot_rows.items():
               filename=hashlib.sha256(original.encode()).hexdigest()+'.png'
               apple_original_by_local[BASE+'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/'+filename]=original
-          for original,row in snapshot_rows.items():
-              filename=hashlib.sha256(original.encode()).hexdigest()+'.png'
-              apple_original_by_local[BASE+'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets/'+filename]=original
+          # History is metadata-only; no historical local-asset mappings are generated.
           for original,row in emoji_snapshot_rows.items():
               filename=hashlib.sha256(original.encode()).hexdigest()+'.png'
               apple_original_by_local[BASE+'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Assets/'+filename]=original
