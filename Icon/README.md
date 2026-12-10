@@ -2,7 +2,7 @@
 
 Version: V3.7.0
 
-External icon links and local PNG compatibility assets. The MIT notice below applies only to the stated Icons8 / ZenLabs sources.
+Apple and Google selectable icons use repository-local PNG assets. Other author packs retain their respective source links. The MIT notice below applies only to the stated Icons8 / ZenLabs sources.
 
 ## 使用声明 / Disclaimer
 
@@ -52,12 +52,12 @@ SOFTWARE.
 
 | Index | Icons | Link |
 |---|---:|---|
-| All.json | 37194 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
+| All.json | 24990 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
 | Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json | 1 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json | 7081 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json | 530 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 2650 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
-| Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json | 14623 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) |
+| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json | 3523 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) |
+| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json | 260 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) |
+| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 1311 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
+| Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json | 7316 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) |
 | Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json | 7159 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json) |
 | Authors-Icon-Libraries/Qure-Color-Icon-Library.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Qure-Color-Icon-Library.json) |
 | Authors-Icon-Libraries/Qure-Mini-Icon-Library.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Qure-Mini-Icon-Library.json) |
@@ -83,11 +83,11 @@ SOFTWARE.
 
 | Series | Current icon records | History records | Total records | Verified local Current rows | External Current rows |
 |---|---:|---:|---:|---:|---:|
-| Apple App Store | 2650 | 692 | 3342 | 1311 | 1339 |
-| Apple Emoji | 7081 | 0 | 7081 | 3523 | 3558 |
-| Apple Flags | 530 | 0 | 530 | 260 | 270 |
-| Google Play | 14623 | 0 | 14623 | 7278 | 7345 |
-| **Total** | **24884** | **692** | **25576** | **12372** | **12512** |
+| Apple App Store | 1311 | 694 | 2005 | 1311 | 0 |
+| Apple Emoji | 3523 | 0 | 3523 | 3523 | 0 |
+| Apple Flags | 260 | 0 | 260 | 260 | 0 |
+| Google Play | 7316 | 0 | 7316 | 7316 | 0 |
+| **Total** | **12410** | **694** | **13104** | **12410** | **0** |
 
 ## Directory Structure
 
@@ -95,7 +95,7 @@ SOFTWARE.
 - Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.
 - Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.
 - Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.
-- Current-Icon-Libraries contains selectable packs; Index-Management contains indexes and history records; Registration-Index contains updater input data.
+- Current-Icon-Libraries contains selectable packs; Index-Management contains current library indexes; History-Archive contains metadata records only; Registration-Index contains updater input data.
 - All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.
 
 ## Storage Rules
@@ -108,7 +108,7 @@ SOFTWARE.
 - Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.
 - Deduplicate identical image URLs and byte-identical Apple PNGs; retain source identities. Keep different artwork for the same app, including regional, alternate and seasonal icons.
 - Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.
-- Preserve original external image URLs except licensed Icons8 SVG-to-PNG compatibility assets.
+- Apple and Google source URLs remain in maintenance metadata; only verified canonical local PNGs appear in their selectable libraries. Other author packs retain their original source URLs except licensed Icons8 SVG-to-PNG compatibility assets.
 
 ## Sources
 
@@ -2140,18 +2140,18 @@ SOFTWARE.
 ## Apple icon history
 
 Current app records before packing: 2000
-Visible current icons: 2650
-Visible historical URLs: 692
+Visible current icons: 1311
+Visible historical URLs: 694
 Hidden historical URLs: 0
-Archived versions: 2869
+Archived versions: 2880
 
 ## Google Play
 
-Registered URLs (automatic and existing): 7345
-Visible current URLs: 7345
+Registered URLs (automatic and existing): 7383
+Visible current URLs: 7383
 Visible historical URLs: 0
 Hidden URLs: 0
-Archived URLs: 7345
+Archived URLs: 7383
 
 Google Play search discovery writes unverified candidates to Workflow-Data/Google-Play-Discovery-Candidates.json. Candidates are not published into the selectable icon library until app identity and artwork are verified. Verified artwork is then registered in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. Removing a registered URL makes it historical; the archive is retained.
 
