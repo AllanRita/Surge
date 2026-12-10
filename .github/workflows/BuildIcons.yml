@@ -2277,7 +2277,7 @@ jobs:
 
           deletion_manifest_path=Path('Icon/Workflow-Data/Apple-History-Asset-Deletion-Manifest.json')
           deletion_manifest_path.write_text(
-              json.dumps(history_deletion_manifest,ensure_ascii=False,indent=2)+'\\n',
+              json.dumps(history_deletion_manifest,ensure_ascii=False,indent=2),
               encoding='utf-8'
           )
 
@@ -2401,7 +2401,7 @@ jobs:
           orphans=set(manifest.get('orphan_files',[]))
           if not isinstance(names,list) or len(names)!=len(set(names)) or set(names)!=(verified|orphans) or verified&orphans:
               raise SystemExit('Invalid Apple history deletion manifest')
-          if any(not isinstance(n,str) or not re.fullmatch(r'[0-9a-f]{64}\\.png',n) for n in names):
+          if any(not isinstance(n,str) or not re.fullmatch(r'[0-9a-f]{64}\.png',n) for n in names):
               raise SystemExit('Unsafe Apple history asset filename in deletion manifest')
           history_assets=Path('Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets')
           current_assets=Path('Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets')
