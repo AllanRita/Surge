@@ -2069,16 +2069,19 @@ jobs:
                       original=apple_original_by_digest.get(filename[:-4])
                       if original:
                           apple_original_by_local.setdefault(local_url,original)
-          # History is a record-only ledger. Only superseded App Store source rows belong here.
-          # Current Emoji and Flags are current libraries, not historical records.
+          # History is metadata only; Emoji and Flags retain verified source observations.
           apple_history_records={
               'Apple-App-Store':historical,
+              'Apple-Emoji':emoji,
+              'Apple-Flags':apple_flags,
           }
           history_root='Personal-Icon-Libraries/Apple-Series/History-Archive/'
           for library,rows in apple_history_records.items():
               record_rows=[]
               seen=set()
               for row in rows:
+                  if library!='Apple-App-Store' and row['url'] not in local_source_map:
+                      raise ValueError('Missing verified history source mapping: '+library)
                   key=(row.get('name',''),unquote(row['url']))
                   if key in seen: continue
                   seen.add(key)
@@ -2376,22 +2379,25 @@ jobs:
           google_history_records=prepared['Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Record.json']['records']
           count_rows=[
               ('Apple App Store',app_current,len(app_history_records)),
-              ('Apple Emoji',emoji_current,0),
-              ('Apple Flags',flags_current,0),
+              ('Apple Emoji',emoji_current,len(prepared[history_root+'Apple-Emoji-History-Record.json']['records'])),
+              ('Apple Flags',flags_current,len(prepared[history_root+'Apple-Flags-History-Record.json']['records'])),
               ('Google Play',google_current_pack,len(google_history_records))
           ]
           lines+=['','## Current / History / Total record counts','','- Current count: selectable rows in Current libraries; alternate artwork variants remain separate.','- History count: metadata records only; no icon entities, no history indexes, and no subscription entries.','- Total records: Current rows + History metadata records; this is not a unique physical-image count.','- Localized: Current rows whose repository-local PNG exists and has passed validation. External: Current rows still using remote source URLs.','',
-              '| Series | Current icon records | History records | Total records | Verified local Current rows | External Current rows |',
-              '|---|---:|---:|---:|---:|---:|']
+              '| Series | Current icon records | History records | Total records | Verified local Current rows | External Current rows | Unique referenced local assets |',
+              '|---|---:|---:|---:|---:|---:|---:|']
           for label,current_rows,history_count in count_rows:
               current_count=len(current_rows)
               local_count=sum(1 for row in current_rows if row['url'].startswith(BASE))
               external_count=current_count-local_count
-              lines.append(f'| {label} | {current_count} | {history_count} | {current_count+history_count} | {local_count} | {external_count} |')
+              unique_local=len({row['url'] for row in current_rows if row['url'].startswith(BASE)})
+              lines.append(f'| {label} | {current_count} | {history_count} | {current_count+history_count} | {local_count} | {external_count} | {unique_local} |')
           total_current=sum(len(rows) for _,rows,_ in count_rows)
           total_history=sum(history_count for _,_,history_count in count_rows)
           total_local=sum(sum(1 for row in rows if row['url'].startswith(BASE)) for _,rows,_ in count_rows)
-          lines.append(f'| **Total** | **{total_current}** | **{total_history}** | **{total_current+total_history}** | **{total_local}** | **{total_current-total_local}** |')
+          unique_total=len({row['url'] for _,rows,_ in count_rows for row in rows if row['url'].startswith(BASE)})
+          lines.append(f'| **Total** | **{total_current}** | **{total_history}** | **{total_current+total_history}** | **{total_local}** | **{total_current-total_local}** | **{unique_total}** |')
+          lines+=['','History counts include verified Emoji and Flags source observations. Multiple source records can map to one local asset. Unique referenced assets are deduplicated across the four packs.']
           lines+=['','## Directory Structure','','- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.','- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.','- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.','- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.','- Current-Icon-Libraries contains selectable packs; Index-Management contains current library indexes; History-Archive contains metadata records only; Registration-Index contains updater input data.','- All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.','','## Storage Rules','','- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.','- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json.','- Apple Emoji, Apple flags and current Apple App Store artwork are current libraries. Previous Apple App Store artwork is selectable via verified local Current assets; original source URLs remain history metadata.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork is retained in history metadata and verified local Current assets.','- Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.',
               '- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.','- Deduplicate identical image URLs and byte-identical Apple PNGs; retain source identities. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Apple and Google source URLs remain in maintenance metadata; only verified canonical local PNGs appear in their selectable libraries. Other author packs retain their original source URLs except licensed Icons8 SVG-to-PNG compatibility assets.','','## Sources','']+[
               f'- [{s}]({u})'
@@ -2710,6 +2716,8 @@ jobs:
               'Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json',
               'Apple-Series/History-Archive/Apple-App-Store-History-Record.json',
               'Apple-Series/History-Archive/Apple-App-Store-Version-History-Record.json',
+              'Apple-Series/History-Archive/Apple-Emoji-History-Record.json',
+              'Apple-Series/History-Archive/Apple-Flags-History-Record.json',
               'Google-Series/History-Archive/Google-Play-History-Record.json',
               'Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json',
               'Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json',
