@@ -1827,7 +1827,7 @@ jobs:
               ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json','Apple Emoji 现有图库',emoji+local_emoji),
               ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json','Apple 国家地区旗帜现有图库',apple_flags+local_flags),
               ('Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json','Apple App Store 现有图库',current+local_current),
-              ('Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json','Apple App Store 历史图库存档',visible_history+local_history),
+              ('Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json','Apple App Store 历史图库存档',[]),
               ('Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json','Google Play 现有图库',google_current),
               ('Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Icon-Library.json','Google Play 历史图库存档',google_history),
           ]+[
@@ -1849,7 +1849,8 @@ jobs:
 
           apple_outputs={
               'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json',
-              'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json'
+              'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json',
+              'Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-App-Store-Icon-Library-Index.json'
           }
 
           google_outputs={
@@ -1920,7 +1921,7 @@ jobs:
           # Per-library indexes and history records are managed centrally by series.
           index_root='Personal-Icon-Libraries/Apple-Series/Index-Management/'
           apple_libraries=[
-              ('Apple-App-Store',current+local_current+historical+local_history),
+              ('Apple-App-Store',current+local_current),
               ('Apple-Emoji',emoji+local_emoji),
               ('Apple-Flags',apple_flags+local_flags),
           ]
@@ -1949,7 +1950,7 @@ jobs:
                   if isinstance(r.get('url'),str) and r['url'].startswith('https://')
               }
           }
-          for rows in (current+historical+local_current+local_history+emoji+local_emoji+apple_flags+local_flags,):
+          for rows in (current+local_current+emoji+local_emoji+apple_flags+local_flags,):
               for row in rows:
                   local_url=row.get('url','')
                   filename=local_url.rsplit('/',1)[-1]
@@ -1958,7 +1959,7 @@ jobs:
                       if original:
                           apple_original_by_local.setdefault(local_url,original)
           apple_history_records={
-              'Apple-App-Store':current+historical+local_current+local_history,
+              'Apple-App-Store':current+local_current,
               'Apple-Emoji':emoji+local_emoji,
               'Apple-Flags':apple_flags+local_flags,
           }
@@ -2024,7 +2025,7 @@ jobs:
 
           # Transitional unified catalog: preserve every existing selectable URL.
           for series,rows in (
-              ('Apple',current+local_current+visible_history+local_history+emoji+local_emoji+apple_flags+local_flags),
+              ('Apple',current+local_current+emoji+local_emoji+apple_flags+local_flags),
               ('Google',google_current+google_history+google_local),
           ):
               file=f'Personal-Icon-Libraries/{series}-Series/{series}-Icon-Library-Index.json'
