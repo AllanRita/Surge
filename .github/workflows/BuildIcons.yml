@@ -1807,11 +1807,10 @@ jobs:
                   migration[history_asset_prefix+filename]=current_asset_prefix+filename
           # Remap legacy All.json entries that still point at historical PNG paths.
           prior_all=read('All.json') or {'icons':[]}
-          prior_history_index=read('Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json') or {'icons':[]}
           legacy_history_prefix=history_asset_prefix
           legacy_history_files={
               r['url'][len(legacy_history_prefix):]
-              for source in (prior_all,prior_history_index)
+              for source in (prior_all,)
               for r in source['icons']
               if r.get('url','').startswith(legacy_history_prefix)
           }
@@ -1924,18 +1923,14 @@ jobs:
 
           apple_outputs={
               'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json',
-              'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json',
               'Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-App-Store-Icon-Library-Index.json'
           }
 
           google_outputs={
               'Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json',
-              'Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Icon-Library.json'
           }
 
-          empty_allowed={
-              'Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json'
-          }|google_outputs
+          empty_allowed=set()|google_outputs
 
           def changes(file,icons):
               if (not icons and file not in empty_allowed) or len(icons)>MAX_ICONS:
@@ -1969,17 +1964,9 @@ jobs:
               old_urls-=exempt
               new_urls-=exempt
 
-              # History index intentionally drops local PNG rows only after their
-              # files are verified in Current. Permit exactly these mapped removals.
-              if file=='Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json':
-                  migrated_current_urls=set(migration.values())
-                  old_urls-=migrated_current_urls
-
               additions=new_urls-old_urls
               additions-=official_urls
               # Only verified local historical alternatives may bypass the growth guard.
-              if file in {'All.json','Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Icon-Library.json'}:
-                  additions-={unquote(r['url']) for r in local_history}
               if file in {'All.json','Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json'}:
                   additions-={unquote(r['url']) for r in local_flags}
               if file in {'All.json','Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json'}:
