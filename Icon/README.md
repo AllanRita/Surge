@@ -50,9 +50,9 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-| Index | Icons | Link |
+| Library file | Current selectable entries (rows) | Link |
 |---|---:|---|
-| All.json | 30815 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
+| All.json | 30,815 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
 | Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json | 1 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json | 7081 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json | 530 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) |
@@ -74,13 +74,33 @@ SOFTWARE.
 | Authors-Icon-Libraries/fmz200-Icon-Library.json | 2290 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/fmz200-Icon-Library.json) |
 | Authors-Icon-Libraries/KeLee-Flags-Icon-Library.json | 262 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/KeLee-Flags-Icon-Library.json) |
 
+## 图标数量统计口径（必须区分）
+
+- **当前图标数量**：Current-Icon-Libraries 中可供 Surge 选择的记录行数；同一 App 的不同图案/活动/版本仍分别计数。
+- **历史记录数量**：History-Archive 中的历史元数据记录数；它不是图标数量，不保存图片、不建立图库索引、不进入 All.json。
+- **总记录量**：当前图标记录行数 + 历史元数据记录数。该数字是记录量，不代表去重后的实体图标数；如需实体图标数，必须按图片内容哈希去重后单独报告。
+- **已本地化实体数**：Current 中 URL 指向仓库本地 PNG，且文件存在、可解码、校验通过的唯一实体数。不能把历史记录中的 URL 映射计入当前图库数量。
+- **未本地化数量**：当前可选记录中仍指向外部远程来源的记录数。必须与已本地化数量并列展示，不能只展示一个“本地化数量”而隐藏缺口。
+
+### 当前核对基线（2026-12-10，需由下一次工作流重建后刷新）
+
+| 系列/图库 | 当前可选记录 | 历史记录 | 当前已验证本地资源引用 | 仍为外部来源的当前记录 |
+|---|---:|---:|---:|---:|
+| Apple App Store | 2,651 | 691 个历史图标（版本记录另计） | 1,311 | 1,340 |
+| Apple Emoji | 7,081 | 不建立历史图库记录 | 3,523 | 3,558 |
+| Apple Flags | 530 | 不建立历史图库记录 | 260 | 270 |
+| Google Play | 8,243 | 7,283 | 960 | 7,283 |
+| **合计** | **18,505** | **7,974** | **6,054** | **12,451** |
+
+> 说明：以上“历史记录”按现有版本记录中的历史图标/URL 计数；Apple App Store 的 4,570 条应用元数据记录、2,000 个 App 版本状态属于维护元数据，不得再标成历史图标数量。当前行数与历史记录数不可直接宣称为唯一实体图标数。上表的本地资源引用是当时的基线，不代表本地化已完成；工作流已调整为持续处理全部 Google 待本地化资源，Apple 仍须按实际文件校验结果报告缺口。
+
 ## Directory Structure
 
 - Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.
 - Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.
 - Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.
 - Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.
-- Current-Icon-Libraries contains selectable packs; Index-Management contains indexes and history records; Registration-Index contains updater input data.
+- Current-Icon-Libraries contains selectable packs and local image entities; Index-Management contains Current-series indexes only; History-Archive contains metadata records only; Registration-Index contains updater input data.
 - All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.
 
 ## Storage Rules
