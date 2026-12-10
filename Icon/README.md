@@ -84,13 +84,13 @@ SOFTWARE.
 
 ### 当前核对基线（2026-12-10，需由下一次工作流重建后刷新）
 
-| 系列/图库 | 当前可选记录 | 历史记录 | 当前已验证本地资源引用 | 仍为外部来源的当前记录 |
+| 系列/图库 | 当前图标记录 | 历史记录 | 总记录量（当前+历史） | 已验证本地资源引用 | 未本地化当前记录 |
 |---|---:|---:|---:|---:|
-| Apple App Store | 2,651 | 691 个历史图标（版本记录另计） | 1,311 | 1,340 |
-| Apple Emoji | 7,081 | 不建立历史图库记录 | 3,523 | 3,558 |
-| Apple Flags | 530 | 不建立历史图库记录 | 260 | 270 |
-| Google Play | 8,243 | 7,283 | 960 | 7,283 |
-| **合计** | **18,505** | **7,974** | **6,054** | **12,451** |
+| Apple App Store | 2,651 | 691 | 3,342 | 1,311 | 1,340 |
+| Apple Emoji | 7,081 | 0 | 7,081 | 3,523 | 3,558 |
+| Apple Flags | 530 | 0 | 530 | 260 | 270 |
+| Google Play | 8,243 | 7,283 | 15,526 | 960 | 7,283 |
+| **合计** | **18,505** | **7,974** | **26,479** | **6,054** | **12,451** |
 
 > 说明：以上“历史记录”按现有版本记录中的历史图标/URL 计数；Apple App Store 的 4,570 条应用元数据记录、2,000 个 App 版本状态属于维护元数据，不得再标成历史图标数量。当前行数与历史记录数不可直接宣称为唯一实体图标数。上表的本地资源引用是当时的基线，不代表本地化已完成；工作流已调整为持续处理全部 Google 待本地化资源，Apple 仍须按实际文件校验结果报告缺口。
 
@@ -100,7 +100,7 @@ SOFTWARE.
 - Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.
 - Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.
 - Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.
-- Current-Icon-Libraries contains selectable packs and local image entities; Index-Management contains Current-series indexes only; History-Archive contains metadata records only; Registration-Index contains updater input data.
+- Current-Icon-Libraries contains selectable packs and local image entities; Index-Management contains Current-series indexes only; History-Archive contains metadata records only, with no index JSON or physical image files; Registration-Index contains updater input data.
 - All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.
 
 ## Storage Rules
