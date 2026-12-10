@@ -1,6 +1,6 @@
 # Surge Icon Library — Project Handoff
 
-Last verified: 2026-12-10 07:50 UTC  
+Last verified: 2026-12-10 07:51 UTC  
 Repository: AllanRita/Surge · branch: main  
 Declared project version: 3.7.0 (accepted)
 
@@ -24,7 +24,7 @@ Declared project version: 3.7.0 (accepted)
 - Run #181 promoted 57 of 60 newly discovered Google Play candidates. There are 431 unregistered candidate records remaining; they are not published until identity and artwork are verified.
 - The README count table and generated indexes match the published output. The only combined Surge subscription endpoint remains `Icon/All.json`.
 - **Protection status after acceptance:** the abnormal-change/volume guard is enforced; stale-artifact/anti-overwrite protection is active. The #181 build log explicitly reports `V3.7.0 volume guard: enforced`; Publish's build-base verification passed. Do not weaken either protection after acceptance.
-- Latest verified main commit: `c6ac2e02c8af9aac47de508f25860d8ed1402da4`.
+- Latest published output commit: `c6ac2e02c8af9aac47de508f25860d8ed1402da4`; post-run acceptance audit commit: `4c5c9d6bb1646962554e6be4a02903d0818fce84`.
 
 ## 2. User-approved permanent rules
 
