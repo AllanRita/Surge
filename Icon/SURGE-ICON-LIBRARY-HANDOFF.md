@@ -8,17 +8,16 @@ Declared project version: 3.6.2
 
 ## 1. Current verified status
 
-- Workflow: `.github/workflows/BuildIcons.yml` (Build Icon Library).
-- Schedule: hourly at minute 17 UTC (`17 * * * *`), plus manual dispatch and push when the workflow file changes.
-- Concurrency: `surge-icon-library-main`, cancel-in-progress disabled.
-- Previous accepted run: #175 / ID `48447386661`, commit `3c2ce45177a28904cbbf6115069d552bd9d7920b`; build and publish both succeeded.
-- Run #176 / ID `48453846363` (commit `751c12ef3548bc4def407fca90436f6a8589d6da`): build succeeded, publish failed. Root cause confirmed in publish logs: `git add -A -- <History-Assets child>` failed because that legacy PNG directory does not exist (consistent with metadata-only History policy). No asset deletion occurred; publish was not accepted.
-- Corrective workflow commit: `2c2ad7e598d2e92f63ef7da33c41494cc6ca73f8` stages the existing `History-Archive` parent instead of the absent legacy PNG child. Run #177 / ID `48457259477` is validating this fix; status was in progress at the last check.
-- Run #174 was cancelled; it is not the latest successful run.
-- Latest subsequent commit observed: `ad2ac26140e1b4946e867c075589f2893b92bb84`, “Update Surge icon library validated indexes”.
-- Run link: https://github.com/AllanRita/Surge/actions/runs/48447386661
-- A green workflow proves workflow execution and publishing, not that every content-cleanup objective is accepted.
-
+- Baseline version: **V3.6.2**. Target upgrade: **V3.7.0**, not yet accepted.
+- Workflow: `.github/workflows/BuildIcons.yml` (Build Icon Library); state is active.
+- Schedule: hourly at minute 17 UTC (`17 * * * *`), plus manual dispatch and push when the workflow file changes. Preserve this cadence.
+- Latest completed run: **#178 / ID `48464522631`**, commit `281d39328d2dac4a7215ac5b0e5afd3c5e82303a`. Build failed; Publish was skipped; no output from this run was published.
+- Run #178 failed at `SECURITY BLOCK: abnormal change in Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json`. The generator omitted the 840 existing `google_local` rows from the Google Current output plan, so the guard interpreted the 840 local entries as removals. Fix the generator to build Google Current from `google_current + google_local`; never use the failed run's uncommitted output.
+- Previous accepted run: **#175 / ID `48447386661`**, commit `3c2ce45177a28904cbbf6115069d552bd9d7920b`; Build and Publish both succeeded.
+- #176 failed at Publish because a legacy History PNG child directory was absent; #177 failed the stale-artifact guard after the handoff changed during the run. Neither published output.
+- Latest main commit after #178: `210c755b263dc1e1001a1e8a5e27cdaf20d8d1bb`, “Document icon library audit and duplicate reference map”. It updated audit/documentation only; the workflow file and selectable output were not changed.
+- Latest run check: no active Build/Publish job. The current subscription remains the previously published `Icon/All.json`; do not claim V3.7.0 acceptance from a build-only or failed run.
+- A green run is not sufficient. Verify Build and Publish, generated indexes, asset references, exact changed files and the published subscription.
 ## 2. User-approved permanent rules
 
 ### Subscription and directory structure
@@ -263,3 +262,37 @@ This is the user's explicit mandatory instruction. It supersedes the earlier bat
 ### Execution rule reaffirmed
 
 Complete project-side data, indexes, documentation and duplicate-reference work first. Then make one coherent workflow refactor, execute Build + Publish once, inspect the actual outputs, repair any root cause and rerun until final acceptance. Do not ask for step-by-step confirmation for already-approved safe changes. Do not edit repository files while a run is active.
+
+---
+
+## 2026-12-10 — Chat window 13: verified resume state and optimization plan
+
+### Fresh repository re-verification
+- Verified latest main commit before this handoff update: `210c755b263dc1e1001a1e8a5e27cdaf20d8d1bb`.
+- Full Git tree: 15,095 entries, not truncated.
+- `Icon/All.json`: 31,646 rows, 31,646 unique URLs.
+- Apple App Store Current: 3,180 rows and 1,847 tracked local PNG assets.
+- Apple Emoji: 7,116 rows; 3,288 local Emoji PNGs plus 270 shared Flags PNGs; 29 unresolved source URLs remain on hold. Source-chain specification is 240px; do not restart retrieval.
+- Apple Flags: 540 rows; 270 tracked local PNGs at the user-approved 160px.
+- Google Play Current: 7,996 rows, including 7,156 registered upstream URLs and 840 local PNG rows. All 840 mapped files exist and all 840 local rows are present in All.
+- Apple legacy History pack: 514 remote URLs. Every one maps to exactly one local asset in Apple App Store Current; all 514 local files exist and are present in Current and All. The 514 remote URLs still appear in All and the legacy History pack, so the final generator must remove those remote selectable entries while preserving the original URLs and migration records in metadata.
+- Apple duplicate audit: 430 exact-byte groups, 1,001 physical files and 571 extra copies; 355 same-identity groups, 75 multi-identity groups and 7 cross-pack groups. All 1,001 referenced paths and all canonical paths exist. Reference map is complete. This remains read-only; no duplicate PNG has been deleted.
+- The current Apple and Google root-level index/record files still need consolidation into their series-level Index-Management directories. Do not move/delete files ahead of the coordinated workflow path update if the current generator still references the old paths.
+
+### Temporary security-guard instruction for V3.7.0
+- User requests that the security mechanism be temporarily disabled until the V3.7.0 optimization and acceptance are complete, then restored.
+- The specific guard that blocked #178 is the percentage-based abnormal-change threshold (`SECURITY BLOCK: abnormal change`). During the final V3.7.0 workflow refactor, bypass this threshold only for the approved migration window, after the generator omissions are fixed and hard regression gates cover preservation of all 840 Google local rows, all 514 Apple local History migrations, unique All URLs, Current/History separation and pack-to-All coverage.
+- Keep independent protections active: trusted HTTPS/source/path validation, Apple app-ID checks, redirect and size limits, image decode/hash checks, History-to-Current content verification, no-restore protections, stale-artifact protection, least-privilege Build/Publish permissions and restricted staging.
+- Restore the abnormal-change threshold immediately after V3.7.0 passes final acceptance. Do not disable the stale-artifact guard or the verified-history deletion checks.
+
+### Required execution order — one complete pass
+1. Finish all remaining project-side data, index, reference-map, documentation and regression-test work first.
+2. Then make one coherent Build/Publish workflow refactor containing all known fixes; do not trigger separate runs for individual symptoms.
+3. Freeze `Icon/` and `.github/workflows/` while Build/Publish runs.
+4. Run the complete workflow, inspect both jobs and the published output; if it fails, group all related root-cause fixes into one patch and rerun.
+5. Accept V3.7.0 only after all data, path, subscription, preservation and publication checks pass; then restore the abnormal-change threshold and verify that the restored guard is active.
+6. Complete the work end-to-end without asking for step-by-step confirmation for already-approved changes. Report the final result and update this handoff automatically.
+
+### Immediate resume point
+- Complete the final project-side index/reference consolidation plan, confirm the 514 Apple History local mappings and 840 Google local entries remain protected, finish the 430-group duplicate classification/cleanup plan without deleting distinct artwork, and reconcile the HD report's Flags-160px / Emoji-240px labels.
+- Only after the project-side checklist is complete, update the workflow and run the final V3.7.0 Build + Publish acceptance cycle.

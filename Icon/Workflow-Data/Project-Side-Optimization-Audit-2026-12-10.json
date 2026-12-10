@@ -1,5 +1,5 @@
 {
-  "report": "Project-side audit — 2026-12-10, Surge Icon Library chat window 12",
+  "report": "Project-side audit — 2026-12-10, Surge Icon Library chat window 13",
   "scope": "Verified current repository state and documented remaining project-side work after Build #178. No workflow code changed in this batch.",
   "verified_counts": {
     "All.json": {
@@ -108,6 +108,67 @@
     "subscription": "Keep one All.json subscription endpoint; do not change its path.",
     "duplicate_policy": "Deduplicate only exact-byte-identical artwork. Never merge different artwork variants merely because app names match. Multiple library records may reference one canonical asset where appropriate.",
     "execution_order": "Complete all project-side optimization first, then make one coherent workflow refactor, then execute Build and Publish. If a run fails, fix the root cause and rerun through final acceptance. Do not ask for step-by-step confirmations; complete safe work end-to-end and report the final result.",
-    "active_run_freeze": "Do not edit Icon/ or workflow files while Build/Publish is active."
+    "active_run_freeze": "Do not edit Icon/ or workflow files while Build/Publish is active.",
+    "temporary_security_guard": "For V3.7.0 only, bypass the percentage-based abnormal-change threshold during the coordinated migration after hard preservation/coverage regressions are in place. Keep all independent URL, image, History, no-restore, stale-artifact, permission and staging safeguards. Restore the threshold immediately after final acceptance."
+  },
+  "latest_reverification": {
+    "checked_at": "2026-12-10",
+    "repository_head": "210c755b263dc1e1001a1e8a5e27cdaf20d8d1bb",
+    "git_tree": {
+      "entries": 15095,
+      "blobs": 14374,
+      "truncated": false
+    },
+    "local_assets": {
+      "apple_app_store": {
+        "current_manifest_rows": 3180,
+        "tracked_png_files": 1847
+      },
+      "apple_emoji": {
+        "manifest_rows": 7116,
+        "emoji_png_files": 3288,
+        "shared_flags_png_files": 270,
+        "unresolved_urls_on_hold": 29,
+        "source_chain_spec_px": 240
+      },
+      "apple_flags": {
+        "manifest_rows": 540,
+        "png_files": 270,
+        "verified_dimensions_px": 160
+      },
+      "google_play": {
+        "current_rows": 7996,
+        "local_rows": 840,
+        "mapped_files": 840,
+        "tracked_local_files": 840,
+        "local_rows_in_all": 840
+      }
+    },
+    "apple_history_migration": {
+      "legacy_history_pack_rows": 514,
+      "legacy_remote_urls_in_all": 514,
+      "original_urls_mapped_to_local_current_assets": 514,
+      "local_current_assets_present_in_git_tree": 514,
+      "local_current_rows_present_in_all": 514,
+      "missing_mappings": 0,
+      "missing_local_files": 0,
+      "pending": "Remove the 514 remote History URLs from All and remove the selectable History pack in the coordinated workflow refactor; preserve original URLs and migration metadata."
+    },
+    "duplicate_audit": {
+      "groups": 430,
+      "physical_files": 1001,
+      "extra_copies": 571,
+      "same_identity_groups": 355,
+      "multi_identity_groups": 75,
+      "cross_pack_groups": 7,
+      "audited_paths_present": 1001,
+      "canonical_paths_present": true,
+      "reference_map_complete": true,
+      "deletion_mode": "read-only; no files deleted"
+    },
+    "subscription": {
+      "all_rows": 31646,
+      "unique_urls": 31646
+    }
   }
 }
