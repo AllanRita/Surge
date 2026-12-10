@@ -107,5 +107,20 @@
     },
     "subscription": "One All.json subscription only.",
     "workflow_order": "Finish all project-side optimization first; modify workflow only after project optimization is complete; run workflow last. Freeze Icon/ and workflow files while a run is active."
+  },
+  "completed_changes": [
+    "Google-Play-Current-Icon-Library.json updated in commit 43cc1c1af3e9676e29c585460ca0958e858233ac: added 840 local selectable rows using the 840 verified URL-to-file mappings. Existing upstream rows retained.",
+    "Google-Icon-Library-Index.json already contained all 840 Google local asset rows; no update needed.",
+    "Verified Local-Icon-Assets directory has exactly 840 PNG files, matching 840 unique filenames in Google-Local-Asset-Record.json; no missing or untracked asset filenames.",
+    "Attempted to remove 514 Apple historical source-URL rows from All.json while retaining local Current copies. GitHub update request failed at transport level; re-read confirmed All.json unchanged. No claim of completion. Defer this large-file rewrite until an appropriate atomic update path is available."
+  ],
+  "current_verification": {
+    "google_current_rows": 7996,
+    "google_current_local_rows": 840,
+    "google_series_index_rows": 7996,
+    "google_series_index_local_rows": 840,
+    "all_rows": 31646,
+    "all_google_local_rows": 840,
+    "apple_history_original_rows_still_in_all": 514
   }
 }
