@@ -22,8 +22,13 @@ jobs:
       - name: Secure checkout
         uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
         with:
-          ref: ${{ github.sha }}
+          ref: main
           persist-credentials: false
+
+      - name: Record build base commit
+        run: |
+          mkdir -p Icon/Workflow-Data
+          git rev-parse HEAD > Icon/Workflow-Data/Build-Base-SHA.txt
 
       - name: Install SVG rasterizer
         run: sudo apt-get update && sudo apt-get install -y librsvg2-bin python3-pil
@@ -2465,6 +2470,7 @@ jobs:
             Icon/Workflow-Data/HD-Coverage-Report.json
             Icon/Workflow-Data/Apple-PNG-Duplicate-Audit.json
             Icon/Workflow-Data/Apple-PNG-Canonical-Map.json
+            Icon/Workflow-Data/Build-Base-SHA.txt
             Icon/Workflow-Data/Apple-History-Asset-Deletion-Manifest.json
             Icon/Authors-Icon-Libraries/**/*.json
             Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Assets/*.png
@@ -2486,13 +2492,23 @@ jobs:
       - name: Secure checkout
         uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
         with:
-          ref: ${{ github.sha }}
+          ref: main
           persist-credentials: false
       - name: Download validated indexes
         uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
         with:
           name: validated-indexes
           path: Icon
+      - name: Verify build base commit
+        run: |
+          set -euo pipefail
+          build_sha="$(cat Icon/Workflow-Data/Build-Base-SHA.txt)"
+          checkout_sha="$(git rev-parse HEAD)"
+          if [[ "$build_sha" != "$checkout_sha" ]]; then
+            echo "::error::Build artifact base commit differs from publish checkout."
+            exit 1
+          fi
+
       - name: Commit validated indexes only
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -2701,11 +2717,12 @@ jobs:
 
             # The build can finish after another workflow or manual edit has updated main.
             # Rebase onto the latest main and retry instead of failing with a non-fast-forward push.
+            build_base_sha=$(cat Icon/Workflow-Data/Build-Base-SHA.txt)
             pushed=false
             for attempt in 1 2 3 4 5; do
               git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" fetch origin main
               # Never publish stale artifacts over newer icon inputs or outputs.
-              if ! git diff --quiet "$GITHUB_SHA" FETCH_HEAD -- Icon .github/workflows/BuildIcons.yml; then
+              if ! git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon .github/workflows/BuildIcons.yml; then
                 echo "Icon inputs or outputs changed during build; rebuild from latest main." >&2
                 exit 1
               fi
