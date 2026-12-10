@@ -13,13 +13,9 @@ Declared project version: 3.7.0 (accepted)
 - Run #180 Build succeeded but Publish correctly rejected stale artifacts because main had moved after the build. The coordinated fix records the actual main checkout SHA during Build and verifies that Publish checks out the same base commit. Run #181 passed this verification and published successfully.
 - Workflow: `.github/workflows/BuildIcons.yml` (Build Icon Library), active. Schedule remains hourly at minute 17 UTC (`17 * * * *`), plus manual dispatch and push when the workflow file changes. Preserve this cadence.
 - Published `Icon/All.json`: **30,815 rows, 30,815 unique URLs**. Full subscription coverage passed for every selectable pack; no History-Archive asset path appears in All.
-- Current selectable packs after #181:
-  - Apple App Store: 2,651 rows (1,311 local canonical assets + 1,340 current source URLs).
-  - Apple Emoji: 7,081 rows (3,523 local canonical URLs + 3,558 original source URLs); 29 unresolved source URLs remain on hold and must not be retried.
-  - Apple Flags: 530 rows (260 local canonical URLs + 270 original source URLs); all 270 source images passed 160×160 validation.
-  - Google Play: 8,243 rows (960 local assets + 7,283 current source URLs).
-- Apple history: 4,570 metadata records, all with original remote URLs; 522 historical App Store URLs have verified local Current mappings. No History PNGs remain. Version-history metadata covers 2,000 apps, 691 archived icons and 1,862 local-asset mappings.
-- Google history: 7,283 archived/current URL records and 960 verified local asset mappings. Google local asset record also contains 960 mappings.
+- Current selectable record rows after #181: Apple App Store 2,651; Apple Emoji 7,081; Apple Flags 530; Google Play 8,243. These are Current records, not historical counts or unique image-entity totals.
+- Current verified local resource references at the #181 baseline: Apple App Store 1,311; Apple Emoji 3,523; Apple Flags 260; Google Play 960. Remaining external-source current rows: 1,340; 3,558; 270; and 7,283 respectively. Localization was therefore partial, not complete. The workflow has now been changed to process the full Google pending backlog rather than only 60 assets per run; Apple/Google reports must continue to expose localized, pending and failed counts.
+- Historical metadata baseline: Apple App Store 691 archived icon records plus 4,570 application/version metadata records (2,000 apps); Google Play 7,283 historical URL records. These are records, not selectable icon rows or local image files. No History PNGs are allowed.
 - Apple canonicalization: 586 persistent aliases; `migration_accepted=true`. Final local PNG audit: 12,953 unique hashes, zero duplicate groups and zero additional copies. Apple duplicate audit: zero groups and zero additional copies. Distinct artwork variants remain preserved.
 - Run #181 promoted 57 of 60 newly discovered Google Play candidates. There are 431 unregistered candidate records remaining; they are not published until identity and artwork are verified.
 - The README count table and generated indexes match the published output. The only combined Surge subscription endpoint remains `Icon/All.json`.
@@ -31,7 +27,7 @@ Declared project version: 3.7.0 (accepted)
 ### Subscription and directory structure
 - Exactly one Surge subscription entry point: `Icon/All.json`. Never add another subscription link.
 - Keep `Icon/Authors-Icon-Libraries/` (other authors' icon packs) separate from `Icon/Personal-Icon-Libraries/` (personal/project-maintained packs).
-- Apple and Google series remain independently organized into Current-Icon-Libraries, History-Archive and Registration-Index.
+- Apple and Google series remain independently organized into Current-Icon-Libraries and Registration-Index. History-Archive contains metadata records only, never an icon library or index.
 - Registration-Index is workflow registration/input data, not a selectable icon pack.
 - `Icon/Workflow-Data/` contains workflow caches, reports and state, not selectable icon packs.
 - `Icon/All.json` is the only combined Surge subscription output. No separate category subscriptions/indexes for AI, streaming, country, etc.
@@ -39,8 +35,8 @@ Declared project version: 3.7.0 (accepted)
 
 ### Current library vs History-Archive — user-confirmed rules
 - **Current-Icon-Libraries is the active local selectable collection.** It contains the actual local icon assets needed for Surge use, including older artwork that is still intended to remain selectable.
-- **History-Archive is a historical record, not another icon library.** It stores metadata only: original remote subscription URL, source/provider, app/icon identity, original name, version or historical context, content hash/checksum where available, Current asset mapping/path where relevant, and migration/verification status.
-- History-Archive must not contain local PNG asset copies. It is not an image backup folder, selectable pack, index, or part of Surge subscription output. Preserve the original remote URL for traceability/recovery, but never make active subscription output depend on History-Archive.
+- **History-Archive is a historical record, not another icon library or index.** It stores metadata only: original remote subscription URL, source/provider, app/icon identity, original name, version or historical context, content hash/checksum where available, Current asset mapping/path where relevant, and migration/verification status.
+- History-Archive must not contain local PNG asset copies or selectable/history index JSON files. It is not an image backup folder, selectable pack, index, or part of Surge subscription output. Store only descriptive history record files and workflow metadata. Preserve the original remote URL for traceability/recovery, but never make active subscription output depend on History-Archive.
 - **History-to-Current migration:** for every historical icon still intended to be selectable, compare its actual image content with local assets in Current. If the identical image already exists in Current, reuse that one asset and record the mapping; do not create another local copy. If absent, recover/migrate it into the appropriate Current local asset directory, update Current library references and ensure it appears in the intended published output.
 - Only after the Current local asset exists, decodes correctly, is referenced by the Current library and intended published output, and its mapping/verification is recorded may a legacy PNG copy be removed from History-Archive. Preserve the historical metadata record and original remote URL; do not delete them during cleanup.
 - If a historical image cannot be recovered, retain its metadata record and mark it unresolved/unavailable. Do not fabricate an asset or discard the record.
@@ -50,7 +46,7 @@ Declared project version: 3.7.0 (accepted)
 - Never restore content the user explicitly asked to delete. A historical record is not authorization to restore.
 
 ### Local assets and resolution
-- Apple series uses local assets; do not rely on third-party links remaining available.
+- Apple and Google personal Current libraries must localize all selectable icons. External URLs are not local assets. Report verified local, pending external and failed counts separately; never imply partial localization is complete.
 - **Apple Flags: 160px.** The user explicitly confirmed on 2026-12-08: “Flags已经明确是160的”.
 - **Apple Emoji: the source-chain documentation/link specifies 240px.** The user explicitly clarified on 2026-12-08: “emoji链上说的是240。所以不需要再管了”.
 - Do not swap these two rules: 160px belongs to Apple Flags; 240px is the stated source-chain specification for Apple Emoji.
@@ -381,3 +377,15 @@ Complete project-side data, indexes, documentation and duplicate-reference work 
 - 29 Apple Emoji source URLs remain on hold until the recorded cooldown date (2026-12-19); do not retry automatically.
 - Two Apple App Store source checks used the validated cache fallback in #181; no acceptance gate failed.
 - Continue the existing hourly maintenance cadence. Do not create extra subscription endpoints, alter the directory layout, merge distinct artwork, or mix in the Surge rules project.
+
+## 2026-12-10 — User-directed correction: History records only / accurate counts / full localization
+
+- User reiterated: History only records; no History index, no selectable historical icon library, and no physical icon entities stored under History-Archive.
+- Workflow commit `d3eac823ae0b08100750e9d360509fe797529450`: Apple history records now include only superseded App Store source rows; Emoji and Flags do not generate history ledgers; Apple historical records moved from Index-Management into History-Archive; Google localization processing cap of 60 per run removed.
+- Workflow commit `11b1184a5adc3e6bbeab24af410c8533de414b4f`: historical selectable icon-library index outputs removed from workflow validation/output. Legacy history library JSON files are scheduled for cleanup by the workflow's existing legacy-path cleanup.
+- README commit `e288f8e55c6e29ead47a2d3d5076f95eff41c46c`: statistics now distinguish Current selectable rows, History metadata records, total record volume, verified local asset references, and external-source pending rows. No generic “icon count” may mix these categories.
+- Localization baseline from #181 was incomplete: App Store 1,311/2,651; Emoji 3,523/7,081; Flags 260/530; Google Play 960/8,243. These figures must be displayed as partial verified-local coverage, not as completed localization.
+- Required target: every selectable personal Current icon must have a verified local physical asset. Report current rows, history records, unique physical assets, verified localized rows/assets, pending external rows, and failed rows separately. Never store historical physical images under History-Archive; a historical image retained for user selection must be placed in Current.
+- The user's temporary protection suspension remains in force. Do not restore volume guard, anti-overwrite guard or no-restore protection without explicit user instruction.
+- No manual workflow run was launched by this correction. Workflow file pushes may trigger its existing push trigger; inspect the resulting run and verify generated output before declaring completion.
+
