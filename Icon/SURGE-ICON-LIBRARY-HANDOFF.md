@@ -1,23 +1,31 @@
 # Surge Icon Library — Project Handoff
 
-Last verified: 2026-12-10 UTC  
+Last verified: 2026-12-10 07:50 UTC  
 Repository: AllanRita/Surge · branch: main  
-Declared project version: 3.6.2
+Declared project version: 3.7.0 (accepted)
 
 > This is the authoritative handoff for future Surge icon-library chats. Read this file first, then inspect the latest GitHub Actions run and linked reports. Do not rely on chat history or repeat completed work without checking current repository state.
 
 ## 1. Current verified status
 
-- Baseline version: **V3.6.2**. Target upgrade: **V3.7.0**, not yet accepted.
-- Workflow: `.github/workflows/BuildIcons.yml` (Build Icon Library); state is active.
-- Schedule: hourly at minute 17 UTC (`17 * * * *`), plus manual dispatch and push when the workflow file changes. Preserve this cadence.
-- Latest completed run: **#178 / ID `48464522631`**, commit `281d39328d2dac4a7215ac5b0e5afd3c5e82303a`. Build failed; Publish was skipped; no output from this run was published.
-- Run #178 failed at `SECURITY BLOCK: abnormal change in Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json`. The generator omitted the 840 existing `google_local` rows from the Google Current output plan, so the guard interpreted the 840 local entries as removals. Fix the generator to build Google Current from `google_current + google_local`; never use the failed run's uncommitted output.
-- Previous accepted run: **#175 / ID `48447386661`**, commit `3c2ce45177a28904cbbf6115069d552bd9d7920b`; Build and Publish both succeeded.
-- #176 failed at Publish because a legacy History PNG child directory was absent; #177 failed the stale-artifact guard after the handoff changed during the run. Neither published output.
-- Latest main commit after #178: `210c755b263dc1e1001a1e8a5e27cdaf20d8d1bb`, “Document icon library audit and duplicate reference map”. It updated audit/documentation only; the workflow file and selectable output were not changed.
-- Latest run check: no active Build/Publish job. The current subscription remains the previously published `Icon/All.json`; do not claim V3.7.0 acceptance from a build-only or failed run.
-- A green run is not sufficient. Verify Build and Publish, generated indexes, asset references, exact changed files and the published subscription.
+- **Accepted version: V3.7.0.** Final acceptance run: **#181 / ID `48496309947`**. Build and Publish both succeeded.
+- Build commit: `75dd5070a2dcceb116ae61dfcd1f6240f031c117`; published output commit: `c6ac2e02c8af9aac47de508f25860d8ed1402da4` (2026-12-10 07:50 UTC).
+- Run #180 Build succeeded but Publish correctly rejected stale artifacts because main had moved after the build. The coordinated fix records the actual main checkout SHA during Build and verifies that Publish checks out the same base commit. Run #181 passed this verification and published successfully.
+- Workflow: `.github/workflows/BuildIcons.yml` (Build Icon Library), active. Schedule remains hourly at minute 17 UTC (`17 * * * *`), plus manual dispatch and push when the workflow file changes. Preserve this cadence.
+- Published `Icon/All.json`: **30,815 rows, 30,815 unique URLs**. Full subscription coverage passed for every selectable pack; no History-Archive asset path appears in All.
+- Current selectable packs after #181:
+  - Apple App Store: 2,651 rows (1,311 local canonical assets + 1,340 current source URLs).
+  - Apple Emoji: 7,081 rows (3,523 local canonical URLs + 3,558 original source URLs); 29 unresolved source URLs remain on hold and must not be retried.
+  - Apple Flags: 530 rows (260 local canonical URLs + 270 original source URLs); all 270 source images passed 160×160 validation.
+  - Google Play: 8,243 rows (960 local assets + 7,283 current source URLs).
+- Apple history: 4,570 metadata records, all with original remote URLs; 522 historical App Store URLs have verified local Current mappings. No History PNGs remain. Version-history metadata covers 2,000 apps, 691 archived icons and 1,862 local-asset mappings.
+- Google history: 7,283 archived/current URL records and 960 verified local asset mappings. Google local asset record also contains 960 mappings.
+- Apple canonicalization: 586 persistent aliases; `migration_accepted=true`. Final local PNG audit: 12,953 unique hashes, zero duplicate groups and zero additional copies. Apple duplicate audit: zero groups and zero additional copies. Distinct artwork variants remain preserved.
+- Run #181 promoted 57 of 60 newly discovered Google Play candidates. There are 431 unregistered candidate records remaining; they are not published until identity and artwork are verified.
+- The README count table and generated indexes match the published output. The only combined Surge subscription endpoint remains `Icon/All.json`.
+- **Protection status after acceptance:** the abnormal-change/volume guard is enforced; stale-artifact/anti-overwrite protection is active. The #181 build log explicitly reports `V3.7.0 volume guard: enforced`; Publish's build-base verification passed. Do not weaken either protection after acceptance.
+- Latest verified main commit: `c6ac2e02c8af9aac47de508f25860d8ed1402da4`.
+
 ## 2. User-approved permanent rules
 
 ### Subscription and directory structure
@@ -336,3 +344,31 @@ Complete project-side data, indexes, documentation and duplicate-reference work 
 - Coordinated generator and publisher patch: history URL substitutions with verified local copies, Apple byte-identical canonical aliases with persistent source mapping, restricted hash-verified deletion, old index and history-pack retirement, frozen unresolved Emoji retrieval, Flags 160px / Emoji source 240px.
 - Temporary volume guard audit-only until the validated migration map is published; later runs enforce it automatically. Other gates remain active. Version 3.7.0 is a candidate, not accepted until Build and Publish both pass and outputs are checked.
 - Do not edit Icon or workflow while the acceptance run is active. Verify canonical map, old metadata, Current/All coverage, no duplicate Apple PNGs, one subscription, and restored guard on subsequent run.
+
+
+---
+
+## 2026-12-10 — Chat window 14 final V3.7.0 acceptance
+
+### Acceptance evidence
+- Run #181 / ID `48496309947`: Build **success**, Publish **success**.
+- Build used main commit `75dd5070a2dcceb116ae61dfcd1f6240f031c117`; Publish verified the same build base and committed generated outputs as `c6ac2e02c8af9aac47de508f25860d8ed1402da4`.
+- Published `All.json`: 30,815 rows / 30,815 unique URLs; every selectable pack passed full coverage.
+- Apple history: 522 historical App Store URLs mapped to verified local Current assets; all 4,570 original-source metadata records retained; no History PNGs and no History-Archive URLs in All.
+- Google Play: 960 local assets mapped; 57 newly verified candidates promoted.
+- Apple canonical map: 586 aliases; local PNG exact-content audit: 12,953 unique hashes, zero duplicate groups; Apple duplicate audit zero groups.
+- The output commit changed 77 files (4,835 insertions, 1,033 deletions). The changes were generated indexes, metadata, README and 57 new Google local PNG assets; no workflow file was changed by the publish commit.
+- Apple Flags remain 160×160. Apple Emoji source-chain specification remains 240px; do not restart the 29 unresolved URLs or change the existing local asset state.
+
+### Temporary protection request and final state
+- The user requested a temporary suspension of security and anti-overwrite protections until V3.7.0 acceptance, followed by restoration.
+- At the start of this chat, run #181 was already active. The repository freeze rule was followed; no `Icon/` or workflow files were changed while Build/Publish was running.
+- The migration-only abnormal-change volume gate had already transitioned from audit-only to enforced after the validated canonical map was published. Run #181 passed with the volume guard **enforced**.
+- The stale-artifact/anti-overwrite guard was not disabled. It correctly rejected #180's stale artifact; after the Build-Base-SHA alignment fix, #181 passed the base-commit verification and published successfully.
+- Therefore, after V3.7.0 acceptance, both protections are confirmed **active**. No further bypass is required.
+
+### Remaining non-blocking backlog
+- 431 Google Play discovery candidates remain unregistered pending app-identity and artwork verification.
+- 29 Apple Emoji source URLs remain on hold until the recorded cooldown date (2026-12-19); do not retry automatically.
+- Two Apple App Store source checks used the validated cache fallback in #181; no acceptance gate failed.
+- Continue the existing hourly maintenance cadence. Do not create extra subscription endpoints, alter the directory layout, merge distinct artwork, or mix in the Surge rules project.
