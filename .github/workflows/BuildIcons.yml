@@ -1680,10 +1680,12 @@ jobs:
           if missing_history_local:
               raise ValueError('Historical migration incomplete; refusing to delete source PNGs: '+str(len(missing_history_local))+' URLs lack verified local copies')
           removed_history_png=0
+          history_png_deletion_manifest=[]
           for target in snapshot_dir.glob('*.png'):
               if target.is_symlink():
                   raise ValueError('Historical asset symlink; refusing cleanup')
               if target.is_file():
+                  history_png_deletion_manifest.append(target.name)
                   target.unlink()
                   removed_history_png+=1
           print('Apple history migration:',len(historical_source_urls),'historical URLs; verified local copies:',len(historical_source_urls)-len(missing_history_local),'; old history PNGs removed:',removed_history_png)
@@ -1794,6 +1796,28 @@ jobs:
           if missing_legacy_assets:
               raise ValueError('Legacy All.json history assets lack verified Current copies: '+str(len(missing_legacy_assets)))
           print('Legacy All.json history asset URLs remapped:',len(legacy_history_files))
+
+          # Pass the verified cleanup manifest to the isolated publish job.
+          history_asset_names=sorted(set(history_png_deletion_manifest))
+          tracked_history_names={
+              hashlib.sha256(u.encode()).hexdigest()+'.png'
+              for u in historical_source_urls
+          }|legacy_history_files
+          verified_current_names=sorted(
+              name for name in history_asset_names
+              if name in current_snapshot_files
+          )
+          orphan_history_names=sorted(set(history_asset_names)-tracked_history_names)
+          if not set(history_asset_names)-set(verified_current_names)-set(orphan_history_names)==set():
+              raise ValueError('History cleanup manifest has unclassified files')
+          if not (set(history_asset_names)&tracked_history_names).issubset(current_snapshot_files):
+              raise ValueError('Tracked history PNG lacks a verified Current copy')
+          history_deletion_manifest={
+              'schema_version':1,
+              'files':history_asset_names,
+              'verified_current_files':verified_current_names,
+              'orphan_files':orphan_history_names
+          }
 
           # Generate indexes.
 
@@ -2251,6 +2275,12 @@ jobs:
 
               path.write_bytes(blob)
 
+          deletion_manifest_path=Path('Icon/Workflow-Data/Apple-History-Asset-Deletion-Manifest.json')
+          deletion_manifest_path.write_text(
+              json.dumps(history_deletion_manifest,ensure_ascii=False,indent=2)+'\\n',
+              encoding='utf-8'
+          )
+
           # Update report.
 
           report=[
@@ -2316,6 +2346,7 @@ jobs:
             Icon/Workflow-Data/Emoji-Retry-State.json
             Icon/Workflow-Data/HD-Coverage-Report.json
             Icon/Workflow-Data/Apple-PNG-Duplicate-Audit.json
+            Icon/Workflow-Data/Apple-History-Asset-Deletion-Manifest.json
             Icon/Authors-Icon-Libraries/**/*.json
             Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Assets/*.png
             Icon/Personal-Icon-Libraries/**/*.json
@@ -2354,7 +2385,49 @@ jobs:
 
           python3 - <<'PY'
           import subprocess
+          import hashlib
+          import json
+          import re
           from pathlib import Path
+
+          manifest_path=Path('Icon/Workflow-Data/Apple-History-Asset-Deletion-Manifest.json')
+          if not manifest_path.is_file() or manifest_path.is_symlink():
+              raise SystemExit('Missing or unsafe Apple history deletion manifest')
+          manifest=json.loads(manifest_path.read_text(encoding='utf-8'))
+          if manifest.get('schema_version')!=1:
+              raise SystemExit('Unsupported Apple history deletion manifest')
+          names=manifest.get('files')
+          verified=set(manifest.get('verified_current_files',[]))
+          orphans=set(manifest.get('orphan_files',[]))
+          if not isinstance(names,list) or len(names)!=len(set(names)) or set(names)!=(verified|orphans) or verified&orphans:
+              raise SystemExit('Invalid Apple history deletion manifest')
+          if any(not isinstance(n,str) or not re.fullmatch(r'[0-9a-f]{64}\\.png',n) for n in names):
+              raise SystemExit('Unsafe Apple history asset filename in deletion manifest')
+          history_assets=Path('Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets')
+          current_assets=Path('Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets')
+          if history_assets.is_symlink() or current_assets.is_symlink():
+              raise SystemExit('Unsafe Apple asset directory')
+          actual=set()
+          for p in history_assets.glob('*.png'):
+              if p.is_symlink() or not p.is_file():
+                  raise SystemExit('Unsafe Apple history asset entry: '+p.name)
+              actual.add(p.name)
+          if actual!=set(names):
+              raise SystemExit('Apple history deletion manifest does not cover the checked-out history assets')
+          for name in verified:
+              old=history_assets/name
+              new=current_assets/name
+              if new.is_symlink() or not new.is_file():
+                  raise SystemExit('Verified Current asset is missing: '+name)
+              if hashlib.sha256(old.read_bytes()).digest()!=hashlib.sha256(new.read_bytes()).digest():
+                  raise SystemExit('History/Current asset mismatch; refusing deletion: '+name)
+          if orphans & verified:
+              raise SystemExit('History orphan classification conflict')
+          for name in names:
+              (history_assets/name).unlink()
+          if any(history_assets.glob('*.png')):
+              raise SystemExit('Apple history PNG cleanup incomplete')
+          print('Apple history asset cleanup: removed',len(names),'PNG files; byte-verified Current copies:',len(verified),'; unreferenced orphan files:',len(orphans))
 
           files=[
               'Icon/'+x
