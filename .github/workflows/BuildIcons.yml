@@ -2159,6 +2159,7 @@ jobs:
               assert old in archive
               assert [u for u in archive if u not in active]==[old]
           archive_partition_test()
+          prior_google_history=read('Workflow-Data/Google-Play-History-State.json',{'icons':[]})
           google_archive_urls={unquote(r['url']) for r in google_archive}
           google_current_urls={unquote(r['url']) for r in google_current}
           google_history_urls={unquote(r['url']) for r in google_history}
