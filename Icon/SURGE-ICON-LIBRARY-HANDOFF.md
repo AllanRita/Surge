@@ -329,3 +329,10 @@ Complete project-side data, indexes, documentation and duplicate-reference work 
 - Remove the 514 Apple History URLs from All and delete the legacy selectable History pack only in the coordinated generated-output refactor; preserve original URLs and Current local mappings in metadata.
 - Apply the 430-group exact-byte duplicate map to all Current packs and indexes, remove 571 duplicate PNG copies only after every reference has been rewritten, and preserve different artwork.
 - Refactor the workflow's `ios`, `google_current`, `google_local`, `core`, output plans, generated indexes and change guard as one batch.
+
+
+## Chat 14 — V3.7.0 coordinated migration
+- Google series index relocation completed (9cac302). Workflow now generates Google Current with local assets, series index and history metadata in Index-Management.
+- Coordinated generator and publisher patch: history URL substitutions with verified local copies, Apple byte-identical canonical aliases with persistent source mapping, restricted hash-verified deletion, old index and history-pack retirement, frozen unresolved Emoji retrieval, Flags 160px / Emoji source 240px.
+- Temporary volume guard audit-only until the validated migration map is published; later runs enforce it automatically. Other gates remain active. Version 3.7.0 is a candidate, not accepted until Build and Publish both pass and outputs are checked.
+- Do not edit Icon or workflow while the acceptance run is active. Verify canonical map, old metadata, Current/All coverage, no duplicate Apple PNGs, one subscription, and restored guard on subsequent run.
