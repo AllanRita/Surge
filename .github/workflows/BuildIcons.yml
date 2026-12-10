@@ -2520,8 +2520,12 @@ jobs:
               '--',
               *files
           ])
-          history_assets='Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets'
-          subprocess.check_call(['git','add','-A','--',history_assets])
+          # Stage History-Archive changes from the existing parent directory.
+          # The legacy PNG subdirectory may already be absent (metadata-only policy);
+          # git add on that absent child path fails with pathspec did not match.
+          history_archive='Icon/Personal-Icon-Libraries/Apple-Series/History-Archive'
+          subprocess.check_call(['git','add','-A','--',history_archive])
+          history_assets=history_archive+'/Apple-App-Store-History-Assets'
 
           staged={
               p.decode()
