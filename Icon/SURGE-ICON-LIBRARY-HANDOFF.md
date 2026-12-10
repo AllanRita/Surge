@@ -29,12 +29,16 @@ Declared project version: 3.6.2
 - `Icon/All.json` is the only combined Surge subscription output. No separate category subscriptions/indexes for AI, streaming, country, etc.
 - Preserve directory layout and naming unless the user explicitly approves a change.
 
-### Duplicate / variant rules
-- Deduplicate only when the underlying image asset is proven identical (exact URL or verified identical content).
-- Same App name, display name, package identity or filename is not sufficient evidence to delete.
-- Keep different artwork for the same App, including alternate, regional, seasonal/event and activity icons. User chooses among them in Surge.
-- Do not delete a record just because its name repeats.
-- For Current vs History, verify actual image content and app/region identity. If a historical icon is needed in the active local collection and is absent from Current, migrate/copy it to Current before removing its History copy. The active subscription must not depend on History-Archive.
+### Current library vs History-Archive — user-confirmed rules
+- **Current-Icon-Libraries is the active local selectable collection.** It contains the actual local icon assets needed for Surge use, including older artwork that is still intended to remain selectable.
+- **History-Archive is a historical record, not another icon library.** It stores metadata only: original remote subscription URL, source/provider, app/icon identity, original name, version or historical context, content hash/checksum where available, Current asset mapping/path where relevant, and migration/verification status.
+- History-Archive must not contain local PNG asset copies. It is not an image backup folder, selectable pack, index, or part of Surge subscription output. Preserve the original remote URL for traceability/recovery, but never make active subscription output depend on History-Archive.
+- **History-to-Current migration:** for every historical icon still intended to be selectable, compare its actual image content with local assets in Current. If the identical image already exists in Current, reuse that one asset and record the mapping; do not create another local copy. If absent, recover/migrate it into the appropriate Current local asset directory, update Current library references and ensure it appears in the intended published output.
+- Only after the Current local asset exists, decodes correctly, is referenced by the Current library and intended published output, and its mapping/verification is recorded may a legacy PNG copy be removed from History-Archive. Preserve the historical metadata record and original remote URL; do not delete them during cleanup.
+- If a historical image cannot be recovered, retain its metadata record and mark it unresolved/unavailable. Do not fabricate an asset or discard the record.
+- Current and History must never be mixed. A historical PNG must not remain in History merely because it is old: migrate it to Current if still required; otherwise retain only its historical record.
+- Deduplicate only when the underlying image is proven identical (exact URL or verified identical image content). One identical image has one local file entity; multiple App/library records may reference that same asset where appropriate.
+- Same App name, display name, package identity, app ID or filename is not sufficient evidence to delete or merge icons. Keep different artwork for the same App, including alternate, regional, seasonal/event, activity and version variants. The user chooses among them in Surge.
 - Never restore content the user explicitly asked to delete. A historical record is not authorization to restore.
 
 ### Local assets and resolution
@@ -102,11 +106,15 @@ These commit messages indicate fixes were attempted; verify source code and run 
 6. Add regression coverage proving same App/name with different image bytes is retained.
 7. Inspect exact changed-file list and regenerated output.
 
-### P2 — verify History-to-Current policy
-- Check History items that should remain selectable have corresponding Current assets, or are explicitly archive-only.
-- No deletion based solely on app ID, name or filename.
-- Require content verification and proof the Current copy is in the published output.
-- Preserve alternate/regional/seasonal variants.
+### P2 — enforce History metadata-only / Current local-asset policy
+1. Inventory all legacy PNGs physically stored under History-Archive; History must end with records/metadata only and no local PNG assets.
+2. For each historical icon still intended to be selectable, compare actual image content against Current local assets.
+3. If the identical asset already exists in Current, reuse it and record the mapping; do not create another local file.
+4. If absent, recover/migrate it into the correct Current local asset directory, update Current library references and ensure the intended output includes it.
+5. Verify file decoding, image content/hash, Current manifest reference and published output before deleting the legacy History PNG copy.
+6. Preserve the History metadata record and original remote URL after migration; record source/version, status and Current mapping.
+7. If recovery fails, retain the metadata record and mark unresolved; do not discard it or invent an image.
+8. Keep genuinely different regional/seasonal/activity/version artwork as separate selectable assets.
 
 ### P3 — verify Apple local resolution/assets
 - Apple Flags: 160px. Apple Emoji: original source-chain specification is 240px; this does not authorize a new 240px retrieval campaign.
@@ -137,6 +145,7 @@ These commit messages indicate fixes were attempted; verify source code and run 
 - User corrected the chat-window number: this session is **Surge Icon Library chat window 11**, not 10. Future handoff references must use 11 as the current window.
 - User corrected the resolution rule: one of Apple Flags / Apple Emoji follows the original/source-chain specification at 240px, while the other is 160px. The previous blanket claim that both are 160px is superseded. Exact mapping must be checked against the original/source-chain instruction before any asset changes; do not guess.
 - Corrected the resolution mapping using the user's earlier direct statement from 2026-12-08: Apple Flags = 160px; Apple Emoji source-chain specification = 240px (“Flags已经明确是160的，emoji链上说的是240。所以不需要再管了”). This does not authorize restarting 240px retrieval or changing existing local assets.
+- Recovered and documented the user's explicit Current vs History rules from prior Surge Icon Library conversations (especially 2026-12-09): History-Archive is metadata-only and retains original remote URLs; no local PNGs, no index and no subscription role. Current-Icon-Libraries holds actual local selectable assets. Historical artwork still needed must be migrated into Current if absent; if an identical local asset already exists, reuse it without another copy. Verify the Current file, manifest and published output before removing any legacy History PNG; preserve the History metadata and original remote URL. One identical image = one local file entity; distinct artwork variants remain separate.
 - Began P1: confirmed the Apple duplicate report contains 430 groups / 571 additional copies, all within Current and based on exact SHA-256 file-byte matches. No files were deleted.
 - Updated `.github/workflows/BuildIcons.yml` in commit `751c12e` to attach each duplicate asset's selectable library references (pack, icon name and URL) to the read-only audit. This allows review of cross-App reuse before any cleanup. Run #176 (`48453846363`) was in progress at last check; acceptance pending.
 - Confirmed current Apple App Store pack has 3,180 records; Apple Emoji pack 7,116 records; Flags pack 540 records. These counts include local and external selectable variants and are not counts of unique underlying apps.
