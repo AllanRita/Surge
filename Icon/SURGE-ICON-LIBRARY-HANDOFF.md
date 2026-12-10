@@ -23,7 +23,7 @@ Declared project version: 3.7.0 (accepted)
 - Apple canonicalization: 586 persistent aliases; `migration_accepted=true`. Final local PNG audit: 12,953 unique hashes, zero duplicate groups and zero additional copies. Apple duplicate audit: zero groups and zero additional copies. Distinct artwork variants remain preserved.
 - Run #181 promoted 57 of 60 newly discovered Google Play candidates. There are 431 unregistered candidate records remaining; they are not published until identity and artwork are verified.
 - The README count table and generated indexes match the published output. The only combined Surge subscription endpoint remains `Icon/All.json`.
-- **Protection status after acceptance:** the abnormal-change/volume guard is enforced; stale-artifact/anti-overwrite protection is active. The #181 build log explicitly reports `V3.7.0 volume guard: enforced`; Publish's build-base verification passed. Do not weaken either protection after acceptance.
+- **Protection status (latest user instruction supersedes prior acceptance state): TEMPORARILY DISABLED until the user explicitly asks to restore.** The volume-change threshold is warning-only; stale-artifact anti-overwrite comparison is bypassed; history-based Google no-restore suppression is bypassed. Do not re-enable any of these automatically at version acceptance or a new chat. Low-level input/path/image integrity checks required to avoid malformed writes remain in place.
 - Latest published output commit: `c6ac2e02c8af9aac47de508f25860d8ed1402da4`; post-run acceptance audit commit: `4c5c9d6bb1646962554e6be4a02903d0818fce84`.
 
 ## 2. User-approved permanent rules
@@ -347,6 +347,15 @@ Complete project-side data, indexes, documentation and duplicate-reference work 
 
 
 ---
+
+## 2026-12-10 — User override: temporarily disable protections
+
+- User explicitly corrected the prior assistant: do not restore any protection until the user personally asks.
+- Workflow commit `7279c8aabd0a4fa9322bb48a702033507beb7373`: volume-change threshold changed to warning-only; stale-artifact anti-overwrite comparison disabled.
+- Workflow commit `677cb27d9d1064b56ad5ce049979e1f9917cb656`: history-based Google no-restore suppression disabled (previously archived entries no longer block rediscovery/re-registration after verification).
+- These temporary bypasses remain in force indefinitely until an explicit user instruction to restore them. Do not infer permission to restore from a successful build, version acceptance, scheduled workflow, or new chat.
+- Low-level URL/path/image decoding and file-write integrity validation remains active because it prevents malformed inputs and filesystem corruption; it is not the volume/anti-overwrite/no-restore policy layer.
+- Current state is a workflow code change on main; the next workflow run will use it. No manual workflow run was started.
 
 ## 2026-12-10 — Chat window 14 final V3.7.0 acceptance
 
