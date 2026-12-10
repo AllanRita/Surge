@@ -39,12 +39,12 @@ Declared project version: 3.6.2
 
 ### Local assets and resolution
 - Apple series uses local assets; do not rely on third-party links remaining available.
-- **Do not incorrectly generalize one resolution rule to both Apple Flags and Apple Emoji.** The user has clarified that one of these two follows the original/source-chain specification at **240px**, while the other uses **160px**.
-- The exact mapping (which of Flags or Emoji is 240px, and which is 160px) must be confirmed against the original/source-chain instruction before any asset conversion, replacement, cleanup, or resolution audit. Until then, preserve existing files and do not apply a blanket 160px or 240px rule to both.
-- The previous handoff statement that both Flags and Emoji are 160px, and the blanket instruction not to process 240px artwork, is **superseded and must not be repeated as a confirmed rule**.
+- **Apple Flags: 160px.** The user explicitly confirmed on 2026-12-08: “Flags已经明确是160的”.
+- **Apple Emoji: the source-chain documentation/link specifies 240px.** The user explicitly clarified on 2026-12-08: “emoji链上说的是240。所以不需要再管了”.
+- Do not swap these two rules: 160px belongs to Apple Flags; 240px is the stated source-chain specification for Apple Emoji.
+- The 240px source-chain specification is not an instruction to restart retrieval or change the existing local assets. The user said there was no need to pursue this further. Preserve the previously agreed local-library state; do not launch a new 240px collection/conversion task unless explicitly requested.
 - Do not reintroduce blurry assets the user asked to remove. Validate image decoding, dimensions and manifest references.
 - PNG dimensions alone do not prove native Apple provenance.
-
 ### Other constraints
 - Icon-library work only; do not mix Surge rule-set maintenance into this project.
 - User has already renamed icon sets; do not repeat Icons8 name comparison/renaming without a verified defect.
@@ -136,6 +136,7 @@ These commit messages indicate fixes were attempted; verify source code and run 
 - This document creation does not change icon assets, library contents, subscription path or workflow schedule.
 - User corrected the chat-window number: this session is **Surge Icon Library chat window 11**, not 10. Future handoff references must use 11 as the current window.
 - User corrected the resolution rule: one of Apple Flags / Apple Emoji follows the original/source-chain specification at 240px, while the other is 160px. The previous blanket claim that both are 160px is superseded. Exact mapping must be checked against the original/source-chain instruction before any asset changes; do not guess.
+- Corrected the resolution mapping using the user's earlier direct statement from 2026-12-08: Apple Flags = 160px; Apple Emoji source-chain specification = 240px (“Flags已经明确是160的，emoji链上说的是240。所以不需要再管了”). This does not authorize restarting 240px retrieval or changing existing local assets.
 
 ## 7. Mandatory checklist for every new chat
 
