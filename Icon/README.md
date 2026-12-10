@@ -1,5 +1,7 @@
 # AllanRita Icon Library
 
+> Project handoff and continuation record: [SURGE-ICON-LIBRARY-HANDOFF.md](SURGE-ICON-LIBRARY-HANDOFF.md). New chat windows should read the handoff first.
+
 Version: V3.6.2
 
 External icon links and local PNG compatibility assets. The MIT notice below applies only to the stated Icons8 / ZenLabs sources.
