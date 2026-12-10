@@ -10,7 +10,7 @@ Different artwork variants for the same app remain separate. Exact-byte duplicat
 
 ## History-Archive
 
-History-Archive is **metadata-only by policy**. The current Apple App Store History JSON is a legacy selectable output with 514 rows and is still present pending the final workflow refactor. All 514 historical URLs have verified local Current copies. The final refactor must remove the History pack and its remote URLs from All.json, while retaining original URLs, app/icon identity, names, history context and Current asset mappings in metadata.
+History-Archive is **metadata-only by policy**. The legacy Apple App Store History JSON has 514 rows in the pre-refactor generated snapshot. All 514 historical URLs have verified local Current copies. The V3.7.0 workflow refactor removes the selectable History pack and its remote URLs from All.json, while retaining original URLs, app/icon identity, names, history context and Current asset mappings in metadata.
 
 Historical artwork still needed for selection belongs in Current-Icon-Libraries. If an identical Current asset already exists, reuse that asset rather than creating another PNG.
 

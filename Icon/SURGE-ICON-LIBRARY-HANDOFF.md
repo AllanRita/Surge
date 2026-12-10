@@ -296,3 +296,36 @@ Complete project-side data, indexes, documentation and duplicate-reference work 
 ### Immediate resume point
 - Complete the final project-side index/reference consolidation plan, confirm the 514 Apple History local mappings and 840 Google local entries remain protected, finish the 430-group duplicate classification/cleanup plan without deleting distinct artwork, and reconcile the HD report's Flags-160px / Emoji-240px labels.
 - Only after the project-side checklist is complete, update the workflow and run the final V3.7.0 Build + Publish acceptance cycle.
+
+
+---
+
+## 2026-12-10 — Chat window 13 continuation
+
+### User directive and temporary safety setting
+- User instructed that the safety mechanism be temporarily suspended until the V3.7.0 optimization is complete and accepted, then restored.
+- During the upgrade, suspend only the blocking anomaly/change-volume gate that incorrectly classifies the expected Google localization and library migration as a security incident. Keep HTTPS/trusted-host and path validation, redirect blocking, byte/size limits, JSON/schema checks, image/hash verification, Current/History consistency, and publish-staging integrity active.
+- After the upgraded outputs pass final acceptance, restore the full anomaly/change-volume gate and verify the restored workflow on the stable output set.
+
+### Verified current baseline
+- Accepted baseline V3.6.2; target V3.7.0 is not yet accepted.
+- Latest Actions run #178 / ID 48464522631 failed in Build; Publish was skipped. The actual error was `SECURITY BLOCK: abnormal change in Google-Play-Current-Icon-Library.json`, caused by the expected local asset expansion being compared against an output plan that omitted the existing `google_local` rows. This was a false-positive change-volume block, not evidence of malicious artwork or damaged files.
+- The 840 Google local assets are present in the repository and Current library; 840 registration mappings are active. Build #178 discovered 60 more local candidates and promoted 70 verified Google candidates in runner-only output; none of those uncommitted changes were published.
+- Apple App Store History has 514 legacy selectable remote URLs. All 514 have verified local Current asset mappings; original remote URLs must remain in metadata only.
+- Apple duplicate audit identifies 430 exact-byte groups and 571 additional PNG copies. Cleanup must canonicalize by SHA-256, update every Current/index/All reference, then remove only the byte-identical extra files. Keep all distinct artwork variants and all meaningful app/library records.
+- Apple Emoji source-chain specification remains 240px; do not restart the 29 unresolved URLs. Apple Flags remain 160px local.
+- Google Current has 7,996 rows (7,156 registered upstream + 840 local PNGs). Keep all 840 local assets in Current and in the one combined subscription.
+- The only subscription endpoint remains `Icon/All.json`; do not change its path or create additional subscriptions.
+
+### Chat window 13 execution order
+1. Finish and verify project-side records, indexes, folder layout and documentation first.
+2. Refactor the complete workflow once in a coordinated change. Include Apple History exclusion from subscription, Google local Current inclusion, series-level index managers, exact-byte canonicalization, duplicate cleanup, and publish staging fixes.
+3. Run Build + Publish after all related edits are complete. Do not edit Icon or workflow files while the run is active. If it fails, fix all related root causes together and rerun.
+4. Accept V3.7.0 only after both jobs succeed and the generated files, All coverage, Current/History separation, local asset references, and duplicate cleanup are independently verified.
+5. Restore the temporarily suspended anomaly/change-volume guard after acceptance and verify the stable output with the guard enabled.
+
+### Pending work
+- Complete the Google index relocation/series manager and align all README/handoff paths.
+- Remove the 514 Apple History URLs from All and delete the legacy selectable History pack only in the coordinated generated-output refactor; preserve original URLs and Current local mappings in metadata.
+- Apply the 430-group exact-byte duplicate map to all Current packs and indexes, remove 571 duplicate PNG copies only after every reference has been rewritten, and preserve different artwork.
+- Refactor the workflow's `ios`, `google_current`, `google_local`, `core`, output plans, generated indexes and change guard as one batch.

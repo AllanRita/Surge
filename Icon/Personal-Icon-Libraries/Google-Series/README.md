@@ -16,7 +16,7 @@ Registration-Index/Google-Play-Registration-Index.json is the registration data 
 
 ## Index-Management
 
-The Google per-library index is currently at the series root. Move it into Google-Series/Index-Management and add a Google Series index manager in the final workflow refactor.
+The Google per-library index is maintained at Google-Series/Index-Management/Google-Play-Icon-Library-Index.json. Google-Series-Icon-Library-Index.json is the series-level index manager. Neither index is a subscription endpoint.
 
 ## Subscription
 

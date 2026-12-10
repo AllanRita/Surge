@@ -2,7 +2,9 @@
 
 > Project handoff and continuation record: [SURGE-ICON-LIBRARY-HANDOFF.md](SURGE-ICON-LIBRARY-HANDOFF.md). New chat windows should read the handoff first.
 
-Version: V3.6.2
+Accepted baseline: V3.6.2
+
+Target version: V3.7.0 (optimization in progress; not yet accepted)
 
 External icon links and local PNG compatibility assets. The MIT notice below applies only to the stated Icons8 / ZenLabs sources.
 
@@ -84,18 +86,18 @@ SOFTWARE.
 - Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.
 - Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.
 - Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.
-- Current-Icon-Libraries contains selectable current artwork. History-Archive is metadata-only and has no independent subscription role; Registration-Index contains updater input data, not an icon pack.
+- Current-Icon-Libraries contains selectable artwork and verified local assets, including historical artwork deliberately retained for selection. History-Archive stores metadata only; original remote URLs and migration context never enter subscription output. Registration-Index contains updater input data, not an icon pack.
 - All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.
 
 ## Storage Rules
 
 - Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.
 - Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json.
-- Apple Emoji, Apple flags and current Apple App Store artwork are current libraries. Previous Apple App Store artwork belongs in the Apple history archive.
+- Apple Emoji, Apple Flags and Apple App Store artwork intended for selection belong in Current. History-Archive is metadata-only; any historical artwork still selectable must be stored locally in Current.
 - Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork remains in the Google history archive.
 - Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.
 - Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.
-- Deduplicate identical image URLs only. Keep different artwork for the same app, including regional, alternate and seasonal icons.
+- Deduplicate exact-byte-identical image files by one canonical local asset while preserving all app/library records that refer to that artwork. Never merge different artwork for the same app, including regional, alternate and seasonal icons.
 - Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.
 - Preserve original external image URLs except licensed Icons8 SVG-to-PNG compatibility assets.
 
