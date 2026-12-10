@@ -2423,6 +2423,8 @@ jobs:
                   raise SystemExit('History/Current asset mismatch; refusing deletion: '+name)
           if orphans & verified:
               raise SystemExit('History orphan classification conflict')
+          if orphans:
+              raise SystemExit('Unverified Apple history PNGs remain; refusing deletion: '+str(len(orphans)))
           for name in names:
               (history_assets/name).unlink()
           if any(history_assets.glob('*.png')):
