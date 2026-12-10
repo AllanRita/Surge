@@ -1,0 +1,111 @@
+{
+  "report": "Project-side audit — 2026-12-10, Surge Icon Library chat window 11",
+  "scope": "Read-only audit of current repository JSON manifests and index references. No icon assets, subscription data, or workflow files modified; no Actions run started.",
+  "verified_counts": {
+    "All.json": {
+      "rows": 31646,
+      "unique_urls": 31646,
+      "duplicate_url_rows": 0
+    },
+    "Apple_App_Store_Current": {
+      "rows": 3180
+    },
+    "Apple_App_Store_History_Library": {
+      "rows": 514
+    },
+    "Apple_Icon_History_Record": {
+      "archived_icons": 683
+    },
+    "Apple_History_Library_URLs_in_All": {
+      "rows": 514
+    },
+    "Apple_History_named_rows_in_All": {
+      "rows": 1033,
+      "local_current_asset_rows": 514
+    },
+    "Google_Play_Current": {
+      "rows": 7156
+    },
+    "Google_Play_History_Library": {
+      "rows": 0
+    },
+    "Google_Icon_History_Record": {
+      "archived_icons": 7156,
+      "current_urls": 7156,
+      "archived_current_url_overlap": 7156
+    },
+    "Google_Local_Asset_Record": {
+      "url_to_asset_mappings": 840,
+      "unique_asset_filenames": 840
+    },
+    "Google_Current_Library_rows_with_local_github_urls": {
+      "rows": 0
+    },
+    "Google_All_rows_referencing_Google_Local_Icon_Assets": {
+      "rows": 840
+    },
+    "Apple_PNG_Duplicate_Audit": {
+      "exact_hash_groups": 430,
+      "additional_copies": 571,
+      "classification": {
+        "within-current": 430,
+        "current-history": 0,
+        "within-history": 0,
+        "other-apple": 0
+      },
+      "mode": "read-only-no-deletion"
+    },
+    "Apple_HD_Coverage_Report": {
+      "emoji_source_chain_original_count": 3587,
+      "hd_count": 3558,
+      "unresolved": 29,
+      "flags_reported": 270,
+      "flag_dimensions": [
+        160
+      ]
+    }
+  },
+  "findings": [
+    {
+      "id": "A1",
+      "severity": "high",
+      "finding": "Apple History library contains 514 original remote URLs, and all 514 are still referenced by All.json. Their historical metadata is also represented in Apple-Icon-History-Record. The handoff policy says History-Archive is metadata-only and not a subscription source. Need refactor the generated output so historical artwork that remains selectable is referenced through verified Current local assets, while original remote URLs remain only in History metadata."
+    },
+    {
+      "id": "A2",
+      "severity": "medium",
+      "finding": "Apple duplicate audit has 430 exact-byte duplicate groups and 571 additional copies, all classified within Current. It is read-only. Do not delete until every path is mapped to selectable library rows and the user's distinct-artwork variants are preserved."
+    },
+    {
+      "id": "G1",
+      "severity": "high",
+      "finding": "Google History library JSON is empty, while Google-Icon-History-Record has 7,156 archived records and all 7,156 URLs overlap Google Current. This is a metadata-record architecture, not 7,156 missing history assets. Preserve the archive record; do not populate History as a selectable pack."
+    },
+    {
+      "id": "G2",
+      "severity": "high",
+      "finding": "Google-Local-Asset-Record maps 840 upstream URLs to 840 unique local PNG filenames. All.json contains 840 references to Google Local-Icon-Assets, but Google Current library JSON contains zero GitHub-local asset URLs. Need inspect generator/source of these 840 All rows and align Current index/series index without duplicating image files."
+    },
+    {
+      "id": "R1",
+      "severity": "medium",
+      "finding": "HD-Coverage-Report is a legacy mixed-resolution report: emoji source-chain target is 240px; Apple Flags are 160px. It reports 3,558/3,587 emoji assets covered with 29 unresolved, and 270 flags at 160px. Do not interpret the flag report as an error or launch a new 240px retrieval campaign."
+    }
+  ],
+  "next_actions_before_workflow_refactor": [
+    "Inspect All.json rows for Apple History URLs and their corresponding Current local asset rows; separate subscription-selectable local copies from History-only metadata.",
+    "Inspect generator logic and Google local asset rows; add local variants to the correct Current library and series index only if the current workflow source confirms they are intended selectable assets.",
+    "Review all 430 exact duplicate groups against pack references; only remove extra copies after confirming one canonical file remains and no distinct artwork is merged.",
+    "Validate Apple Flags 160px and Emoji 240px source-chain requirement separately.",
+    "After project data/index/documentation changes are complete, refactor workflow once as a whole, then run one full acceptance cycle."
+  ],
+  "user_rules": {
+    "current_vs_history": "Current-Icon-Libraries contains selectable current/local assets. History-Archive is metadata-only, retains original source URLs and has no independent subscription/index role. Historical artwork still needed for selection must be copied/migrated into Current, reusing identical existing files and preserving distinct variants. Verify current file, manifest and published output before deleting legacy History PNG copies.",
+    "resolutions": {
+      "Apple_Flags": "160px",
+      "Apple_Emoji": "240px source-chain specification; do not restart 240px retrieval solely because of this rule."
+    },
+    "subscription": "One All.json subscription only.",
+    "workflow_order": "Finish all project-side optimization first; modify workflow only after project optimization is complete; run workflow last. Freeze Icon/ and workflow files while a run is active."
+  }
+}
