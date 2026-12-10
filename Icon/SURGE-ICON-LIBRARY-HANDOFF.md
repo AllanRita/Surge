@@ -224,3 +224,42 @@ This is the user's explicit mandatory instruction. It supersedes the earlier bat
 - Confirmed Google Current already contains the 840 local rows, while the README was stale at 7,156. Updated Icon/README.md in commit 014b746e1a9ab084c909ab47a7ce898bddd1eb2c to show 7,996 and clarify Current vs metadata-only History semantics. Also corrected the Apple/Google history policy wording and labeled the 514-row Apple History pack as legacy output pending migration; no subscription JSON, assets or workflow files were changed in this documentation commit.
 - No Actions run was started. Workflow remains deliberately untouched until all project-side checks and manifest corrections are complete.
 - Next project-side tasks: map Apple History's 514 remote URLs to the 514 existing local Current assets and all references; establish safe large-file update strategy for All.json; inspect asset/manifest references for the 430 exact duplicate groups before any deletion; verify Apple Emoji 240px source-chain vs Flags 160px local assets; then update this handoff with each verified batch.
+
+
+---
+
+## 2026-12-10 update — chat window 12 continuation
+
+### Latest workflow run
+
+- Commit: 281d39328d2dac4a7215ac5b0e5afd3c5e82303a
+- Run: #178 (48464522631), triggered by push to .github/workflows/BuildIcons.yml.
+- Result: Build failed; Publish was skipped. No generated outputs from this run were published.
+- Root cause: the Google Play Current output plan contained google_current but omitted the 840 existing google_local rows. The change guard correctly blocked the attempted removal. The runner also discovered 60 additional local candidates and promoted 70 verified Google candidates, but those changes were not published.
+- The same run found 520 Apple historical source URLs and verified 520 local Current copies, with 1,859 App Store local assets in its uncommitted build output. These runner-only counts are not yet repository counts.
+
+### Repository facts reverified
+
+- All.json: 31,646 rows and 31,646 unique URLs. It still includes 514 legacy Apple History remote URLs; all 514 have verified local Current mappings.
+- Apple App Store Current: 3,180 rows and 1,847 local PNG assets. The legacy History pack has 514 rows; original URLs and local mappings remain in history metadata.
+- Apple legacy history record: 683 archived icon rows and 2,000 app entries.
+- Apple Emoji: 7,116 rows; 3,558 local selectable rows, composed of 3,288 Emoji PNGs and 270 shared Flags PNGs. Source-chain specification remains 240px. The 29 unresolved URLs remain on hold; no new 240px retrieval is authorized.
+- Apple Flags: 540 rows; 270 local PNG assets verified at 160px.
+- Google Play Current: 7,996 rows, including 7,156 registered upstream URLs and 840 local PNGs. All 840 mapping keys are active in Registration-Index; all 840 files exist and are present in Current, Google index and All.
+- Personal additions: one selectable icon. Existing author libraries remain separate; all 15 author packs are covered by All.
+- Apple duplicate audit: 430 exact-byte groups, 1,001 files and 571 extra copies. Per-file pack references and deterministic canonical paths have been added to the audit. No duplicate files have been deleted yet; the final content-hash workflow must preserve distinct app/library records and never merge different artwork variants.
+
+### Required workflow corrections
+
+1. Exclude visible_history and google_history from All subscription inputs. Keep original historical URLs in metadata only.
+2. Build Google Play Current and its per-library index from google_current + google_local.
+3. Keep per-library records capable of referencing one canonical asset; keep All.json unique by asset URL.
+4. Use content-hash canonicalization for Apple local PNGs so exact duplicate bytes reuse one physical file; retain all distinct artwork.
+5. Remove selectable History pack outputs and transitional root indexes; move Google index management into Google-Series/Index-Management.
+6. Label Flags as 160px verified and Emoji source chain as 240px; freeze the 29 unresolved Emoji URLs until explicit user request.
+7. Add regression checks for History exclusion, Google local Current coverage, canonical duplicate references, one All.json endpoint and publish staging integrity.
+8. Preserve the existing hourly schedule and the existing Icon/All.json subscription path.
+
+### Execution rule reaffirmed
+
+Complete project-side data, indexes, documentation and duplicate-reference work first. Then make one coherent workflow refactor, execute Build + Publish once, inspect the actual outputs, repair any root cause and rerun until final acceptance. Do not ask for step-by-step confirmation for already-approved safe changes. Do not edit repository files while a run is active.

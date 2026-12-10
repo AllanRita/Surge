@@ -1,126 +1,113 @@
 {
-  "report": "Project-side audit — 2026-12-10, Surge Icon Library chat window 11",
-  "scope": "Read-only audit of current repository JSON manifests and index references. No icon assets, subscription data, or workflow files modified; no Actions run started.",
+  "report": "Project-side audit — 2026-12-10, Surge Icon Library chat window 12",
+  "scope": "Verified current repository state and documented remaining project-side work after Build #178. No workflow code changed in this batch.",
   "verified_counts": {
     "All.json": {
       "rows": 31646,
       "unique_urls": 31646,
-      "duplicate_url_rows": 0
+      "apple_history_urls_still_in_all": 514
     },
     "Apple_App_Store_Current": {
-      "rows": 3180
+      "rows": 3180,
+      "local_png_assets": 1847
     },
-    "Apple_App_Store_History_Library": {
-      "rows": 514
+    "Apple_App_Store_History": {
+      "legacy_selectable_rows": 514,
+      "verified_local_current_mappings": 514,
+      "legacy_archived_icon_rows": 683
     },
-    "Apple_Icon_History_Record": {
-      "archived_icons": 683
+    "Apple_Emoji_Current": {
+      "rows": 7116,
+      "local_selectable_rows": 3558,
+      "emoji_asset_png_files": 3288,
+      "source_chain_spec_px": 240,
+      "unresolved_urls": 29
     },
-    "Apple_History_Library_URLs_in_All": {
-      "rows": 514
-    },
-    "Apple_History_named_rows_in_All": {
-      "rows": 1033,
-      "local_current_asset_rows": 514
+    "Apple_Flags_Current": {
+      "rows": 540,
+      "local_png_files": 270,
+      "verified_dimensions_px": 160
     },
     "Google_Play_Current": {
-      "rows": 7156
-    },
-    "Google_Play_History_Library": {
-      "rows": 0
-    },
-    "Google_Icon_History_Record": {
-      "archived_icons": 7156,
-      "current_urls": 7156,
-      "archived_current_url_overlap": 7156
+      "rows": 7996,
+      "local_selectable_rows": 840,
+      "upstream_registration_urls": 7156
     },
     "Google_Local_Asset_Record": {
       "url_to_asset_mappings": 840,
-      "unique_asset_filenames": 840
+      "unique_asset_filenames": 840,
+      "missing_files": 0,
+      "all_mappings_active": true
     },
-    "Google_Current_Library_rows_with_local_github_urls": {
-      "rows": 0
+    "Personal_Additions": {
+      "selectable_rows": 1
     },
-    "Google_All_rows_referencing_Google_Local_Icon_Assets": {
-      "rows": 840
+    "Author_Libraries": {
+      "library_files": 15,
+      "missing_from_All": 0
     },
     "Apple_PNG_Duplicate_Audit": {
-      "exact_hash_groups": 430,
-      "additional_copies": 571,
-      "classification": {
-        "within-current": 430,
-        "current-history": 0,
-        "within-history": 0,
-        "other-apple": 0
-      },
-      "mode": "read-only-no-deletion"
+      "groups": 430,
+      "physicalFiles": 1001,
+      "extraCopies": 571,
+      "sameIdentityGroups": 355,
+      "sameIdentityExtra": 431,
+      "multiIdentityGroups": 75,
+      "multiIdentityExtra": 140,
+      "crossPackGroups": 7,
+      "crossPackExtra": 10,
+      "referenceMapComplete": true
     },
-    "Apple_HD_Coverage_Report": {
-      "emoji_source_chain_original_count": 3587,
-      "hd_count": 3558,
-      "unresolved": 29,
-      "flags_reported": 270,
-      "flag_dimensions": [
-        160
-      ]
+    "Workflow_Run_178": {
+      "status": "failure",
+      "build": "failed",
+      "publish": "skipped",
+      "cause": "Google Current generator omitted existing local rows; 840 local entries were treated as removals. No repository output was published."
     }
   },
   "findings": [
     {
       "id": "A1",
-      "severity": "high",
-      "finding": "Apple History library contains 514 original remote URLs, and all 514 are still referenced by All.json. Their historical metadata is also represented in Apple-Icon-History-Record. The handoff policy says History-Archive is metadata-only and not a subscription source. Need refactor the generated output so historical artwork that remains selectable is referenced through verified Current local assets, while original remote URLs remain only in History metadata."
-    },
-    {
-      "id": "A2",
-      "severity": "medium",
-      "finding": "Apple duplicate audit has 430 exact-byte duplicate groups and 571 additional copies, all classified within Current. It is read-only. Do not delete until every path is mapped to selectable library rows and the user's distinct-artwork variants are preserved."
+      "status": "pending",
+      "finding": "All.json still contains 514 legacy Apple History URLs. Each has a verified local Current copy. The final workflow must remove the remote History URLs from All while retaining original URLs and migration mappings in metadata."
     },
     {
       "id": "G1",
-      "severity": "high",
-      "finding": "Google History library JSON is empty, while Google-Icon-History-Record has 7,156 archived records and all 7,156 URLs overlap Google Current. This is a metadata-record architecture, not 7,156 missing history assets. Preserve the archive record; do not populate History as a selectable pack."
+      "status": "metadata_only_target",
+      "finding": "Google History has zero selectable rows; retain the 7,156-record history metadata and remove the empty History pack output in the final workflow."
     },
     {
       "id": "G2",
-      "severity": "high",
-      "finding": "Google-Local-Asset-Record maps 840 upstream URLs to 840 unique local PNG filenames. All.json contains 840 references to Google Local-Icon-Assets, but Google Current library JSON contains zero GitHub-local asset URLs. Need inspect generator/source of these 840 All rows and align Current index/series index without duplicating image files."
+      "status": "workflow_regression",
+      "finding": "Google Current contains 7,996 rows including 840 local assets. Build #178 failed because its output plan omitted google_local."
+    },
+    {
+      "id": "D1",
+      "status": "reference_map_built_cleanup_pending",
+      "finding": "430 exact-byte duplicate groups (571 extra PNG copies) now have per-file pack references and deterministic canonical paths. No different artwork is merged; physical cleanup must be implemented by the content-hash workflow refactor."
     },
     {
       "id": "R1",
-      "severity": "medium",
-      "finding": "HD-Coverage-Report is a legacy mixed-resolution report: emoji source-chain target is 240px; Apple Flags are 160px. It reports 3,558/3,587 emoji assets covered with 29 unresolved, and 270 flags at 160px. Do not interpret the flag report as an error or launch a new 240px retrieval campaign."
+      "status": "verified",
+      "finding": "Apple Flags target 160px; Apple Emoji source-chain specification 240px. The 29 unresolved Emoji URLs remain on hold and must not be automatically retried without explicit user request."
     }
   ],
-  "next_actions_before_workflow_refactor": [
-    "Inspect All.json rows for Apple History URLs and their corresponding Current local asset rows; separate subscription-selectable local copies from History-only metadata.",
-    "Inspect generator logic and Google local asset rows; add local variants to the correct Current library and series index only if the current workflow source confirms they are intended selectable assets.",
-    "Review all 430 exact duplicate groups against pack references; only remove extra copies after confirming one canonical file remains and no distinct artwork is merged.",
-    "Validate Apple Flags 160px and Emoji 240px source-chain requirement separately.",
-    "After project data/index/documentation changes are complete, refactor workflow once as a whole, then run one full acceptance cycle."
+  "next_actions": [
+    "Complete Current/History separation in All.json and remove selectable History pack outputs.",
+    "Move Google per-library index into Google-Series/Index-Management and create the Google Series index manager; remove transitional root indexes.",
+    "Finish canonical-content deduplication while preserving distinct app/library records and all different artwork variants.",
+    "Refactor the workflow to exclude Apple visible_history and Google history from All and to include google_local in Google Current.",
+    "Add regression checks, correct HD report labels, freeze the 29 unresolved Emoji URLs, then run Build and Publish to final acceptance."
   ],
   "user_rules": {
-    "current_vs_history": "Current-Icon-Libraries contains selectable current/local assets. History-Archive is metadata-only, retains original source URLs and has no independent subscription/index role. Historical artwork still needed for selection must be copied/migrated into Current, reusing identical existing files and preserving distinct variants. Verify current file, manifest and published output before deleting legacy History PNG copies.",
+    "current_vs_history": "Current contains selectable artwork and local assets. History-Archive is metadata-only. Historical artwork still needed for selection must be local in Current. Original URLs and historical context stay in metadata.",
     "resolutions": {
-      "Apple_Flags": "160px",
-      "Apple_Emoji": "240px source-chain specification; do not restart 240px retrieval solely because of this rule."
+      "Apple_Flags": "160px local",
+      "Apple_Emoji": "240px source-chain specification; no further retrieval unless explicitly requested."
     },
-    "subscription": "One All.json subscription only.",
-    "workflow_order": "Finish all project-side optimization first; modify workflow only after project optimization is complete; run workflow last. Freeze Icon/ and workflow files while a run is active."
-  },
-  "completed_changes": [
-    "Google-Play-Current-Icon-Library.json updated in commit 43cc1c1af3e9676e29c585460ca0958e858233ac: added 840 local selectable rows using the 840 verified URL-to-file mappings. Existing upstream rows retained.",
-    "Google-Icon-Library-Index.json already contained all 840 Google local asset rows; no update needed.",
-    "Verified Local-Icon-Assets directory has exactly 840 PNG files, matching 840 unique filenames in Google-Local-Asset-Record.json; no missing or untracked asset filenames.",
-    "Attempted to remove 514 Apple historical source-URL rows from All.json while retaining local Current copies. GitHub update request failed at transport level; re-read confirmed All.json unchanged. No claim of completion. Defer this large-file rewrite until an appropriate atomic update path is available."
-  ],
-  "current_verification": {
-    "google_current_rows": 7996,
-    "google_current_local_rows": 840,
-    "google_series_index_rows": 7996,
-    "google_series_index_local_rows": 840,
-    "all_rows": 31646,
-    "all_google_local_rows": 840,
-    "apple_history_original_rows_still_in_all": 514
+    "subscription": "Keep one All.json subscription endpoint; do not change its path.",
+    "duplicate_policy": "Deduplicate only exact-byte-identical artwork. Never merge different artwork variants merely because app names match. Multiple library records may reference one canonical asset where appropriate.",
+    "execution_order": "Complete all project-side optimization first, then make one coherent workflow refactor, then execute Build and Publish. If a run fails, fix the root cause and rerun through final acceptance. Do not ask for step-by-step confirmations; complete safe work end-to-end and report the final result.",
+    "active_run_freeze": "Do not edit Icon/ or workflow files while Build/Publish is active."
   }
 }

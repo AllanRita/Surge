@@ -2126,19 +2126,17 @@ SOFTWARE.
 - [6468566085](https://apps.apple.com/fi/app/id6468566085)
 - [6758667154](https://apps.apple.com/fi/app/id6758667154)
 
-## Apple icon history
+## Apple App Store history
 
-Current app records before packing: 2000
-Visible current icons: 3180
-Visible historical URLs: 683
-Hidden historical URLs: 0
-Archived versions: 2845
+History metadata contains 683 archived icon rows across 2,000 app entries. The current legacy History pack still contains 514 rows, and All.json still includes those 514 remote URLs. All 514 have verified local Current mappings. The final workflow refactor must remove the selectable History pack and remote History URLs from All.json while retaining original URLs, app identity and migration mappings in metadata.
+
+Apple Flags remain 160px local assets. Apple Emoji follows its 240px source-chain specification; existing local assets are retained and the 29 unresolved URLs remain on hold unless explicitly requested.
 
 ## Google Play
 
 Google Play Current library rows: 7996 (7156 upstream URLs + 840 verified local selectable assets)
-Google Play History selectable pack rows: 0
-Google Play History metadata records: 7156
+Google Play History selectable pack rows: 0 (empty legacy output; remove in final workflow refactor)
+Google Play History metadata records: 7,156; metadata only
 Note: all 7156 archived source URLs currently overlap Current; retain the metadata record and do not publish a separate History pack.
 
 Google Play search discovery writes unverified candidates to Workflow-Data/Google-Play-Discovery-Candidates.json. Candidates are not published into the selectable icon library until app identity and artwork are verified. Verified artwork is then registered in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. Removing a registered URL makes it historical; the archive is retained.

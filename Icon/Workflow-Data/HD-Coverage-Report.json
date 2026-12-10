@@ -178,7 +178,11 @@
       "until": "2026-12-19"
     }
   ],
-  "flags_below_256_or_unverified": [
+  "note": "Third-party PNG header verification does not establish native Apple resolution.",
+  "emoji_source_chain_target_px": 240,
+  "emoji_retry_policy": "Hold unresolved 29 URLs; no automatic retry without explicit user request.",
+  "flags_target_px": 160,
+  "flags_verified_160px": [
     {
       "image": "1f1e6-1f1e8.png",
       "name": "AC · Ascension Island Flag",
@@ -2880,5 +2884,5 @@
       "status": "verified"
     }
   ],
-  "note": "Third-party PNG header verification does not establish native Apple resolution."
+  "flags_unverified_or_invalid": []
 }
