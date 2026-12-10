@@ -50,14 +50,14 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 
-| Library file | Current selectable entries (rows) | Link |
+| Index | Icons | Link |
 |---|---:|---|
-| All.json | 30,815 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
+| All.json | 37194 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
 | Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json | 1 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json | 7081 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json | 530 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 2651 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
-| Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json | 8243 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) |
+| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 2650 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
+| Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json | 14623 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) |
 | Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json | 7159 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json) |
 | Authors-Icon-Libraries/Qure-Color-Icon-Library.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Qure-Color-Icon-Library.json) |
 | Authors-Icon-Libraries/Qure-Mini-Icon-Library.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Qure-Mini-Icon-Library.json) |
@@ -74,25 +74,20 @@ SOFTWARE.
 | Authors-Icon-Libraries/fmz200-Icon-Library.json | 2290 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/fmz200-Icon-Library.json) |
 | Authors-Icon-Libraries/KeLee-Flags-Icon-Library.json | 262 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/KeLee-Flags-Icon-Library.json) |
 
-## 图标数量统计口径（必须区分）
+## Current / History / Total record counts
 
-- **当前图标数量**：Current-Icon-Libraries 中可供 Surge 选择的记录行数；同一 App 的不同图案/活动/版本仍分别计数。
-- **历史记录数量**：History-Archive 中的历史元数据记录数；它不是图标数量，不保存图片、不建立图库索引、不进入 All.json。
-- **总记录量**：当前图标记录行数 + 历史元数据记录数。该数字是记录量，不代表去重后的实体图标数；如需实体图标数，必须按图片内容哈希去重后单独报告。
-- **已本地化实体数**：Current 中 URL 指向仓库本地 PNG，且文件存在、可解码、校验通过的唯一实体数。不能把历史记录中的 URL 映射计入当前图库数量。
-- **未本地化数量**：当前可选记录中仍指向外部远程来源的记录数。必须与已本地化数量并列展示，不能只展示一个“本地化数量”而隐藏缺口。
+- Current count: selectable rows in Current libraries; alternate artwork variants remain separate.
+- History count: metadata records only; no icon entities, no history indexes, and no subscription entries.
+- Total records: Current rows + History metadata records; this is not a unique physical-image count.
+- Localized: Current rows whose repository-local PNG exists and has passed validation. External: Current rows still using remote source URLs.
 
-### 当前核对基线（2026-12-10，需由下一次工作流重建后刷新）
-
-| 系列/图库 | 当前图标记录 | 历史记录 | 总记录量（当前+历史） | 已验证本地资源引用 | 未本地化当前记录 |
-|---|---:|---:|---:|---:|
-| Apple App Store | 2,651 | 691 | 3,342 | 1,311 | 1,340 |
-| Apple Emoji | 7,081 | 0 | 7,081 | 3,523 | 3,558 |
+| Series | Current icon records | History records | Total records | Verified local Current rows | External Current rows |
+|---|---:|---:|---:|---:|---:|
+| Apple App Store | 2650 | 692 | 3342 | 1311 | 1339 |
+| Apple Emoji | 7081 | 0 | 7081 | 3523 | 3558 |
 | Apple Flags | 530 | 0 | 530 | 260 | 270 |
-| Google Play | 8,243 | 7,283 | 15,526 | 960 | 7,283 |
-| **合计** | **18,505** | **7,974** | **26,479** | **6,054** | **12,451** |
-
-> 说明：以上“历史记录”按现有版本记录中的历史图标/URL 计数；Apple App Store 的 4,570 条应用元数据记录、2,000 个 App 版本状态属于维护元数据，不得再标成历史图标数量。当前行数与历史记录数不可直接宣称为唯一实体图标数。上表的本地资源引用是当时的基线，不代表本地化已完成；工作流已调整为持续处理全部 Google 待本地化资源，Apple 仍须按实际文件校验结果报告缺口。
+| Google Play | 14623 | 0 | 14623 | 7278 | 7345 |
+| **Total** | **24884** | **692** | **25576** | **12372** | **12512** |
 
 ## Directory Structure
 
@@ -100,7 +95,7 @@ SOFTWARE.
 - Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.
 - Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.
 - Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.
-- Current-Icon-Libraries contains selectable packs and local image entities; Index-Management contains Current-series indexes only; History-Archive contains metadata records only, with no index JSON or physical image files; Registration-Index contains updater input data.
+- Current-Icon-Libraries contains selectable packs; Index-Management contains indexes and history records; Registration-Index contains updater input data.
 - All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.
 
 ## Storage Rules
@@ -2145,18 +2140,18 @@ SOFTWARE.
 ## Apple icon history
 
 Current app records before packing: 2000
-Visible current icons: 2651
-Visible historical URLs: 691
+Visible current icons: 2650
+Visible historical URLs: 692
 Hidden historical URLs: 0
 Archived versions: 2869
 
 ## Google Play
 
-Registered URLs (automatic and existing): 7283
-Visible current URLs: 7283
+Registered URLs (automatic and existing): 7345
+Visible current URLs: 7345
 Visible historical URLs: 0
 Hidden URLs: 0
-Archived URLs: 7283
+Archived URLs: 7345
 
 Google Play search discovery writes unverified candidates to Workflow-Data/Google-Play-Discovery-Candidates.json. Candidates are not published into the selectable icon library until app identity and artwork are verified. Verified artwork is then registered in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. Removing a registered URL makes it historical; the archive is retained.
 
