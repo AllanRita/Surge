@@ -92,6 +92,24 @@ Recent commits observed:
 - `ad2ac26`: update validated indexes.
 These commit messages indicate fixes were attempted; verify source code and run logs before concluding behavior is correct.
 
+## Mandatory execution order — finish project optimization before workflow work
+This is the user's explicit mandatory instruction. It supersedes the earlier batch-first workflow policy wherever they conflict.
+
+1. Do not edit or trigger GitHub Actions at the start of an optimization cycle.
+2. First inspect the entire icon-library project and produce one complete optimization checklist covering directory structure, Current/History, Apple App Store, Apple Flags (160px), Apple Emoji (source-chain specification 240px), Google Play, personal additions, author libraries, exact duplicate and variant rules, registration indexes, generated indexes, the single `All.json`, source/security checks, documentation and regression tests.
+3. Complete all project-side asset, data, structure, index and documentation optimizations first, in a coordinated batch. Verify every change locally/by repository reads. Preserve the approved directory layout, source separation, one subscription URL, history metadata/original URLs, distinct artwork variants and deleted-content protection. Never delete an asset until the correct Current asset and published reference are verified.
+4. Only after the project-side optimization checklist is complete, inspect and refactor the entire GitHub Actions workflow. Collect all known defects and implement their fixes together in one coherent workflow change; do not make one-line fixes that each trigger a new run.
+5. Include preflight validation for every publish path, required/optional directory checks, build/publish manifest agreement, JSON/schema/image/hash validation, Current/History safeguards, idempotent staging and regression tests.
+6. Once the workflow refactor is committed, freeze all files under `Icon/` and `.github/workflows/` for the full duration of the run. Do not edit the handoff, reports, indexes, assets or workflow while Build/Publish is running; concurrent changes under `Icon/` trigger the stale-artifact protection.
+7. Then run the full workflow once and wait for both Build and Publish. If it fails, diagnose all root causes, group all related corrections into one patch, and only rerun when the full correction batch is ready.
+8. Accept only when Build and Publish both succeed, outputs and changed files are checked, and no unintended icon/index changes occurred. Record commit, run ID, changed files and unresolved issues.
+9. Preserve the existing hourly schedule; do not weaken checks or bypass safety guards to save time.
+
+### Confirmed latest failure
+- Run #177 / ID `48457259477`: Build succeeded; Publish failed at the stale-artifact guard with `Icon inputs or outputs changed during build; rebuild from latest main.`
+- The handoff file under `Icon/` was edited while the run was active. This changed `main` after the build artifact was produced. The guard correctly rejected stale output. No publication was accepted.
+- Do not bypass the guard. Apply the freeze rule above.
+
 ## Workflow optimization policy — batch-first maintenance
 - Do not make one-line workflow edits that each trigger a separate Actions run. First inspect the complete build and publish pipeline, enumerate related defects, and prepare one coherent patch covering the whole related change set.
 - Separate code editing from workflow validation: make all related edits in one workflow-file commit, then use the single resulting Actions run to validate the complete change set.
@@ -165,6 +183,8 @@ These commit messages indicate fixes were attempted; verify source code and run 
 - Updated `.github/workflows/BuildIcons.yml` in commit `751c12e` to attach each duplicate asset's selectable library references (pack, icon name and URL) to the read-only audit. This allows review of cross-App reuse before any cleanup.
 - Fixed #176 publish failure in workflow commit `2c2ad7e`: stage the History-Archive parent directory, because the legacy History PNG subdirectory is absent. This prevents `git add` pathspec failure without changing History metadata or subscription content. Verification pending.
 - Confirmed current Apple App Store pack has 3,180 records; Apple Emoji pack 7,116 records; Flags pack 540 records. These counts include local and external selectable variants and are not counts of unique underlying apps.
+
+- User explicitly reset the execution order: complete and verify all project-side optimizations first; only then refactor the entire workflow in one coordinated change; only after that run the workflow and batch-fix any failures. This is now a mandatory handoff rule.
 
 ## 7. Mandatory checklist for every new chat
 
