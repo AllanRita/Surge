@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "mode": "read-only-no-deletion",
-  "groups": 420,
-  "additional_copies": 558,
+  "groups": 430,
+  "additional_copies": 571,
   "by_classification": {
     "current-history": 0,
-    "within-current": 420,
+    "within-current": 430,
     "within-history": 0,
     "other-apple": 0
   },
@@ -163,12 +163,13 @@
       "sha256": "0d0f2d89439595bf361912fffb1f612f4f048e3fc7882ac9a69004fe0d0bc625",
       "classification": "within-current",
       "paths": [
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6854729386c8acf4ea3c1634a139f7f41d7e0c977de6de46e1a902c4d50153ea.png",
         "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a9b5a13f84f6fb3c413323cf0151f2519d8f70baa5347f23547691e65681daf3.png",
         "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b85f2e2ca54fa0532f0cb4aca181720f4e9674bd344149fa05cc97335f5e0f9c.png",
         "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/d7e730005209bbbfd4f84e9367f25cf71dfbad9d8d04020118670a19117fff7f.png",
         "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e6757dc64ea4e23a9fe414175ea1eb36d20dac7cbc60c17014198bebd2b3d81c.png"
       ],
-      "copies": 4
+      "copies": 5
     },
     {
       "sha256": "0d1b41456fb86520dc82867937191518810ded089636332cfa744c451d5b1c4b",
@@ -740,6 +741,15 @@
       "copies": 2
     },
     {
+      "sha256": "2da2282d1e67408877ed690f536ad069acb5d51d310f18bd19f1bee7d47bb569",
+      "classification": "within-current",
+      "paths": [
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/238b6efd47175739f95024854ef5bbe546148f9785293c8bad04689fc2d945a6.png",
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/8021efa80c74787cf77ab491487b886099bc15c8498e181dcf91d020cccd68b5.png"
+      ],
+      "copies": 2
+    },
+    {
       "sha256": "2dba9e837b055c673801fc836daec71c62d9db5bc708e98fdf26e0091879d6a1",
       "classification": "within-current",
       "paths": [
@@ -998,13 +1008,23 @@
       "copies": 2
     },
     {
+      "sha256": "3b5b5ad2ebbdd9c10aa2b0bdb5069d72a706b0be30ac877a98be7cc93acdc985",
+      "classification": "within-current",
+      "paths": [
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/69b8c8b10243516516b1b8f25010550a8740b628bcbc599c68b7e5f8c061937a.png",
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/8d097a5d173ffee2cddfdb4ad7c9abefe3fc42bafe4d5d57899e72ee86457d65.png"
+      ],
+      "copies": 2
+    },
+    {
       "sha256": "3c02f5ba70511be9385ed9510d6177da7df9afa00396e62df716f7b2becb383b",
       "classification": "within-current",
       "paths": [
         "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/022d49921414875c6fa3c43d6f682c2883d3cf00f05fea1f97a8ce55d488e008.png",
-        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/233ac1e56cdc782529a1d40261d14668e13da293acff452eff8e1b348888aae3.png"
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/233ac1e56cdc782529a1d40261d14668e13da293acff452eff8e1b348888aae3.png",
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4e29110ba192428f23efcbdcfe3d2c496811bfdeed89ec5a7de4df9619bd16e8.png"
       ],
-      "copies": 2
+      "copies": 3
     },
     {
       "sha256": "3ca399153a38fba4ae50634ad96d9e3943d93ac41ba36d550d6d3047a8ff1fa8",
@@ -1881,6 +1901,15 @@
       "copies": 3
     },
     {
+      "sha256": "78a96a1babaffaa74c06de2b92ff382dfe2b1b088387deca42c8da5150e676f8",
+      "classification": "within-current",
+      "paths": [
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/28bfdf0d8b3b9e1e897c9b1e18f0713e754098033c8b5d6113433131131a394c.png",
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9eb57d7cab0d74902b9172d5e7a1c8adba85444bd4553345c7a3845734d547bd.png"
+      ],
+      "copies": 2
+    },
+    {
       "sha256": "7948de6f4bce9fa25639c7d930ec0773d9010b8afcdd37d295deafbeaea0734b",
       "classification": "within-current",
       "paths": [
@@ -2619,6 +2648,15 @@
       "copies": 2
     },
     {
+      "sha256": "a58f224ccf27f411060b49b206d3bae0681aa610ea82a7e8a7f0a4a0b67f24d2",
+      "classification": "within-current",
+      "paths": [
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9f02e93ddbee8a1224567a9a718e7e942afa3c2542392bf7e30173e48af7dd7c.png",
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/c9f59b88cdff3320dcd8dda5a02355e77edcf30c37d55df6aa307055a5ad2691.png"
+      ],
+      "copies": 2
+    },
+    {
       "sha256": "a6a2cc65c01084162d4199c8a64ffdce048136e1215812694a6d6e3f7c1d4c4f",
       "classification": "within-current",
       "paths": [
@@ -2719,6 +2757,15 @@
       "paths": [
         "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/45ed04abe7f4090eef81c2601180a6177a67458b1de5583441e56a1f7790e136.png",
         "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9fb09103cd9b3403048caf8c407d44cf07e87f5480655e5517ea12e187264b9d.png"
+      ],
+      "copies": 2
+    },
+    {
+      "sha256": "aac8d58b67ec7568d5e74c81b060ad17175b2a3c448fb3a3f8fc17d219841209",
+      "classification": "within-current",
+      "paths": [
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/06208f27b0557a41161c977b8b9118eee691ab80bfccccc2fee686cc7437901c.png",
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6e4cc3be1da3cea57cdc19f44944f21203bf4968e708942647f9487e69975575.png"
       ],
       "copies": 2
     },
@@ -2953,6 +3000,15 @@
       "copies": 2
     },
     {
+      "sha256": "be79061f8e78b197202770dd27daaba078be986d081ff298b19d4b8ff72072ae",
+      "classification": "within-current",
+      "paths": [
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b839c8ab8f6ef527833bc86cab5c45d99b4615cc2470338823435f7f3c11c8ea.png",
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/c2648927d10b978b7ff0dbac03274ffd2658c89f99759cbe3f99a937d5478b37.png"
+      ],
+      "copies": 2
+    },
+    {
       "sha256": "be99d6ae8bab0d7bc6eb33eaeebe00e3b6559171729bad8dca7f5c345b52fcb9",
       "classification": "within-current",
       "paths": [
@@ -3111,6 +3167,15 @@
       "copies": 2
     },
     {
+      "sha256": "cce36bcdbfc7e9485b558513b81d0bd5626901283c061d11709d8d0a6a6ab0a2",
+      "classification": "within-current",
+      "paths": [
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/ae51e2c1767583b827f21b57b0c39689e2c8807c9b340de8f9229cbff13908e0.png",
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b1a875b0e70ecc214ae03096001bd53015d07acef025827b0051edfadcf0fa87.png"
+      ],
+      "copies": 2
+    },
+    {
       "sha256": "cd67394ca7e0554b6c182dc4b3133b8da1d0ffdecb4cb3573f18e4d2eae3c3f3",
       "classification": "within-current",
       "paths": [
@@ -3125,6 +3190,15 @@
       "paths": [
         "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1a627d91ffa3c6ebef5758cda885d15d418d41e6d659d33557018c912e8fcebd.png",
         "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/3f9208138970a4d4622ad49014757c966c766584d96c6ab68835c8eee8066242.png"
+      ],
+      "copies": 2
+    },
+    {
+      "sha256": "ce54bf1f73d62dfe50813ef5953e82160c2604534217038ad5178cf50a3aa530",
+      "classification": "within-current",
+      "paths": [
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a6917071a601d5717380b7ac4f2acd042045a1027d6a13526955e20bf3d7940a.png",
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/bace3e7d5e54ad406b1ba7bd7d5118e983a82aba8c005d847fecfd770c74a43c.png"
       ],
       "copies": 2
     },
@@ -3323,9 +3397,10 @@
       "classification": "within-current",
       "paths": [
         "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/039fc652c90f889b6c962698aa13367dae5cbcbe524a7d1cf3e8875fa7a46f7d.png",
-        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/dc3dcf1af1e1b20410c8046d4f74cedb26ac7132f257dcd228fb708ff14d8e6b.png"
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/dc3dcf1af1e1b20410c8046d4f74cedb26ac7132f257dcd228fb708ff14d8e6b.png",
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/f489048cba46826a7ecf63a4e04c8da5f70dd60aef092421ee1c0f45aa59ee27.png"
       ],
-      "copies": 2
+      "copies": 3
     },
     {
       "sha256": "de7f9910bdd07c4bef4bb9100ac6e385786403c7ddca67bd68de3cd685f352b6",
@@ -3670,6 +3745,15 @@
       "copies": 5
     },
     {
+      "sha256": "f59123d89a45575022cdf25f4de997aa400cf15f348b47d6415d075d8e33a93e",
+      "classification": "within-current",
+      "paths": [
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2eb2ac62597a14932d10d755f63c7adbfc6c2fb27878e8dab8297cadb918e6ca.png",
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a7e09aa941d5ec1d56c472b1bb5617191a3df2cd83924a1cbb72c71c952fe053.png"
+      ],
+      "copies": 2
+    },
+    {
       "sha256": "f5a58a214646d0cdf16e8ba79654a8c7d5815f0438697cd063143a0f68dd6553",
       "classification": "within-current",
       "paths": [
@@ -3779,6 +3863,15 @@
         "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/f868fc26f2d8834a0ac176e58407713f9ce105fb580091001bd8611b53e82a0f.png"
       ],
       "copies": 3
+    },
+    {
+      "sha256": "fb79ae6088ffcfdf171b94551fbc2873da04832594fc554d6e1aaacb0b3a9a9c",
+      "classification": "within-current",
+      "paths": [
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/488b8e1bef6054ecd42d89d83679bb56fa569edd04b8c56a84b0a63663d365c4.png",
+        "Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/c5a97a913733b1889625cbdd782e7126e2ead80c4a295209ac9964626431beb1.png"
+      ],
+      "copies": 2
     },
     {
       "sha256": "fbcc806a85619cfb189e24e9d8ec09fb775d35f3706d77cd4c9debad9c233000",
