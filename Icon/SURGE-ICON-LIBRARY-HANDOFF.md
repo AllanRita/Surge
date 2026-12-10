@@ -11,8 +11,8 @@ Declared project version: 3.6.2
 - Workflow: `.github/workflows/BuildIcons.yml` (Build Icon Library).
 - Schedule: hourly at minute 17 UTC (`17 * * * *`), plus manual dispatch and push when the workflow file changes.
 - Concurrency: `surge-icon-library-main`, cancel-in-progress disabled.
-- Latest inspected run: #175 / ID `48447386661`, commit `3c2ce45177a28904cbbf6115069d552bd9d7920b`.
-- Run #175 build and publish jobs both succeeded; required steps passed.
+- Previous accepted run: #175 / ID `48447386661`, commit `3c2ce45177a28904cbbf6115069d552bd9d7920b`; build and publish both succeeded.
+- **Current optimization run: #176 / ID `48453846363`, commit `751c12ef3548bc4def407fca90436f6a8589d6da`; build job was in progress at the latest check.** This run adds selectable-library references to the Apple duplicate audit. Do not mark it successful until build and publish both complete.
 - Run #174 was cancelled; it is not the latest successful run.
 - Latest subsequent commit observed: `ad2ac26140e1b4946e867c075589f2893b92bb84`, “Update Surge icon library validated indexes”.
 - Run link: https://github.com/AllanRita/Surge/actions/runs/48447386661
@@ -108,11 +108,11 @@ These commit messages indicate fixes were attempted; verify source code and run 
 - Require content verification and proof the Current copy is in the published output.
 - Preserve alternate/regional/seasonal variants.
 
-### P3 — verify Apple local 160px assets
-- Check Flags and Emoji local PNG files for existence, decoding, dimensions, missing files and manifest references.
-- Confirm current libraries and `All.json` reference local assets.
-- Do not fetch 240px assets. Report gaps separately; do not silently substitute.
-- Reconcile the legacy HD coverage report with the final 160px policy.
+### P3 — verify Apple local resolution/assets
+- Apple Flags: 160px. Apple Emoji: original source-chain specification is 240px; this does not authorize a new 240px retrieval campaign.
+- Check each series separately for local PNG existence, decoding, actual dimensions, missing files and manifest references.
+- Confirm current libraries and `All.json` reference the correct local assets; do not apply one resolution to both series.
+- Reconcile the legacy HD coverage report with these distinct requirements.
 
 ### P4 — verify Google and combined output
 - Verify Google current/history/registration records and no unintended History-only dependency.
@@ -127,7 +127,7 @@ These commit messages indicate fixes were attempted; verify source code and run 
 
 ## 6. Change log
 
-### 2026-12-10 — Chat window 11 handoff created and corrected
+### 2026-12-10 — Chat window 11 handoff created, corrected and optimization resumed
 - Read repository README, Icon README, workflow, latest commits, run list and run #175 jobs/artifacts.
 - Verified run #175 build and publish succeeded.
 - Recorded fixed user rules and remaining work.
@@ -137,6 +137,9 @@ These commit messages indicate fixes were attempted; verify source code and run 
 - User corrected the chat-window number: this session is **Surge Icon Library chat window 11**, not 10. Future handoff references must use 11 as the current window.
 - User corrected the resolution rule: one of Apple Flags / Apple Emoji follows the original/source-chain specification at 240px, while the other is 160px. The previous blanket claim that both are 160px is superseded. Exact mapping must be checked against the original/source-chain instruction before any asset changes; do not guess.
 - Corrected the resolution mapping using the user's earlier direct statement from 2026-12-08: Apple Flags = 160px; Apple Emoji source-chain specification = 240px (“Flags已经明确是160的，emoji链上说的是240。所以不需要再管了”). This does not authorize restarting 240px retrieval or changing existing local assets.
+- Began P1: confirmed the Apple duplicate report contains 430 groups / 571 additional copies, all within Current and based on exact SHA-256 file-byte matches. No files were deleted.
+- Updated `.github/workflows/BuildIcons.yml` in commit `751c12e` to attach each duplicate asset's selectable library references (pack, icon name and URL) to the read-only audit. This allows review of cross-App reuse before any cleanup. Run #176 (`48453846363`) was in progress at last check; acceptance pending.
+- Confirmed current Apple App Store pack has 3,180 records; Apple Emoji pack 7,116 records; Flags pack 540 records. These counts include local and external selectable variants and are not counts of unique underlying apps.
 
 ## 7. Mandatory checklist for every new chat
 
