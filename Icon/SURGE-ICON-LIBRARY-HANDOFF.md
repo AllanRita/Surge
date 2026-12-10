@@ -195,3 +195,12 @@ This is the user's explicit mandatory instruction. It supersedes the earlier bat
 5. Continue the highest-priority unfinished item above.
 6. Append a dated change-log entry and update status after each meaningful batch.
 7. Never claim a workflow is running, a fix is complete or an asset changed unless confirmed by tool results.
+
+### 2026-12-10 — Project-side audit executed (before workflow changes)
+- Added `Workflow-Data/Project-Side-Optimization-Audit-2026-12-10.json` with verified repository counts and unresolved structural issues. No Actions run was started and no workflow file was edited.
+- Verified `All.json`: 31,646 rows, 31,646 unique URLs, zero duplicate URL rows.
+- Apple: Current App Store 3,180; History selectable JSON 514; Apple history record 683. All 514 History JSON source URLs are still in `All.json`; 514 corresponding local Current-asset rows also appear in `All.json`. This conflicts with the metadata-only History policy and must be resolved in the generator after asset/reference mapping.
+- Google: Current 7,156; History selectable JSON empty; history metadata record 7,156, all 7,156 URLs also in Current. Google local asset record has 840 URL-to-filename mappings and 840 unique filenames; `All.json` references 840 Google local assets, but Google Current JSON currently has zero GitHub-local URLs. Inspect generator before changing indexes.
+- Apple exact-content duplicate audit: 430 groups / 571 additional copies, all within Current; audit is read-only. No duplicate assets deleted.
+- Resolution report: Emoji source-chain target remains 240px (3,558/3,587 reported covered; 29 unresolved); Flags are 160px (270 report entries at 160px). Do not confuse the two or initiate a new 240px retrieval campaign.
+- Next: inspect the workflow's data-generation logic as read-only source evidence (do not edit it yet), then finish the project-side index/asset corrections and duplicate review. Workflow refactor remains last.
