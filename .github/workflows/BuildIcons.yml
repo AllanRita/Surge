@@ -2118,6 +2118,22 @@ jobs:
 
           # Apple-only duplicate report. This is strictly read-only: current and historical
           # assets are classified separately and no file or selectable URL is removed.
+          # Add exact selectable-library references so reviewers can distinguish a shared
+          # identical asset from multiple App records. This report never removes assets.
+          apple_asset_references=defaultdict(list)
+          for pack_path,pack_payload in prepared.items():
+              if not isinstance(pack_payload,dict) or not isinstance(pack_payload.get('icons'),list):
+                  continue
+              for row in pack_payload['icons']:
+                  url=row.get('url','')
+                  if isinstance(url,str) and url.startswith(BASE):
+                      rel='Icon/'+unquote(url[len(BASE):])
+                      if '/Apple-Series/' in rel:
+                          apple_asset_references[rel].append({
+                              'pack':pack_path,
+                              'name':row.get('name',''),
+                              'url':url
+                          })
           apple_duplicate_groups=[]
           for digest,paths in local_hash_groups.items():
               apple_paths=[p for p in paths if '/Apple-Series/' in p]
@@ -2136,7 +2152,11 @@ jobs:
                       'sha256':digest,
                       'classification':classification,
                       'paths':sorted(apple_paths),
-                      'copies':len(apple_paths)
+                      'copies':len(apple_paths),
+                      'references':{
+                          path:apple_asset_references.get(path,[])
+                          for path in sorted(apple_paths)
+                      }
                   })
           apple_duplicate_groups.sort(key=lambda x:(x['classification'],x['sha256']))
           apple_duplicate_summary={
