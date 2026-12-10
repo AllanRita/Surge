@@ -13,7 +13,7 @@ Declared project version: 3.6.2
 - Concurrency: `surge-icon-library-main`, cancel-in-progress disabled.
 - Previous accepted run: #175 / ID `48447386661`, commit `3c2ce45177a28904cbbf6115069d552bd9d7920b`; build and publish both succeeded.
 - Run #176 / ID `48453846363` (commit `751c12ef3548bc4def407fca90436f6a8589d6da`): build succeeded, publish failed. Root cause confirmed in publish logs: `git add -A -- <History-Assets child>` failed because that legacy PNG directory does not exist (consistent with metadata-only History policy). No asset deletion occurred; publish was not accepted.
-- Corrective workflow commit: `2c2ad7e598d2e92f63ef7da33c41494cc6ca73f8` stages the existing `History-Archive` parent instead of the absent legacy PNG child. New run result must be checked before acceptance.
+- Corrective workflow commit: `2c2ad7e598d2e92f63ef7da33c41494cc6ca73f8` stages the existing `History-Archive` parent instead of the absent legacy PNG child. Run #177 / ID `48457259477` is validating this fix; status was in progress at the last check.
 - Run #174 was cancelled; it is not the latest successful run.
 - Latest subsequent commit observed: `ad2ac26140e1b4946e867c075589f2893b92bb84`, “Update Surge icon library validated indexes”.
 - Run link: https://github.com/AllanRita/Surge/actions/runs/48447386661
@@ -92,6 +92,16 @@ Recent commits observed:
 - `ad2ac26`: update validated indexes.
 These commit messages indicate fixes were attempted; verify source code and run logs before concluding behavior is correct.
 
+## Workflow optimization policy — batch-first maintenance
+- Do not make one-line workflow edits that each trigger a separate Actions run. First inspect the complete build and publish pipeline, enumerate related defects, and prepare one coherent patch covering the whole related change set.
+- Separate code editing from workflow validation: make all related edits in one workflow-file commit, then use the single resulting Actions run to validate the complete change set.
+- Treat build and publish as stages/jobs of the same workflow run, not as separate validation cycles. A run is accepted only when both jobs succeed.
+- Add a pre-publish validation gate in the build stage for every path that publish will stage, including optional/legacy asset directories. Publish should consume only a validated manifest of changed files and must not assume optional directories exist.
+- Make staging idempotent and existence-aware: skip absent optional paths, fail clearly for required missing paths, and ensure History-Archive metadata is preserved while legacy History PNGs are never republished.
+- Use the read-only audit and local checks to catch schema, path, JSON, image, manifest, and output errors before the publish job. Avoid triggering a full run merely to discover an obvious path/schema defect.
+- Do not reduce the hourly schedule or disable normal automatic maintenance as a shortcut. Keep the existing cadence and single subscription output.
+- After a coherent patch, run once; if it fails, diagnose logs and group all related corrections into the next single patch rather than patching one symptom per run.
+
 ## 5. Work queue — continue in order
 
 ### P0 — maintain this handoff
@@ -128,7 +138,10 @@ These commit messages indicate fixes were attempted; verify source code and run 
 - Confirm `All.json` includes intended current local collections and author collections without unintended duplicates.
 - Preserve artwork variants.
 
-### P5 — regression and acceptance
+### P5 — optimize workflow efficiency and regression acceptance
+- Apply the batch-first workflow optimization policy above. Build a pre-publish path/manifest validation gate and existence-aware staging so predictable publish errors are caught in the same run.
+- Keep all related workflow changes in one coherent commit/run; do not trigger one Actions run per small edit.
+- Then continue the regression and acceptance checks:
 - Run scheduled/manual workflow without changing cadence.
 - Inspect build/publish logs, indexes, state files, reports and exact changed files.
 - Acceptance requires valid JSON, decodable assets, no unintended removals, preserved variants, correct Current/History handling, one subscription endpoint and successful publication.
