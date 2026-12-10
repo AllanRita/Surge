@@ -127,13 +127,14 @@ These commit messages indicate fixes were attempted; verify source code and run 
 
 ## 6. Change log
 
-### 2026-12-10 — Chat window 10 handoff created
+### 2026-12-10 — Chat window 11 handoff created
 - Read repository README, Icon README, workflow, latest commits, run list and run #175 jobs/artifacts.
 - Verified run #175 build and publish succeeded.
 - Recorded fixed user rules and remaining work.
 - Identified Apple duplicate audit as read-only with 430 `within-current` items; no deletion claimed.
 - Recorded HD report as legacy relative to final 160px policy.
 - This document creation does not change icon assets, library contents, subscription path or workflow schedule.
+- User corrected the chat-window number: this session is **Surge Icon Library chat window 11**, not 10. Future handoff references must use 11 as the current window.
 
 ## 7. Mandatory checklist for every new chat
 
