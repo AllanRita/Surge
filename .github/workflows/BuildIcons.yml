@@ -1807,7 +1807,7 @@ jobs:
               name for name in history_asset_names
               if name in current_snapshot_files
           )
-          orphan_history_names=sorted(set(history_asset_names)-tracked_history_names)
+          orphan_history_names=sorted(set(history_asset_names)-set(verified_current_names))
           if not set(history_asset_names)-set(verified_current_names)-set(orphan_history_names)==set():
               raise ValueError('History cleanup manifest has unclassified files')
           if not (set(history_asset_names)&tracked_history_names).issubset(current_snapshot_files):
