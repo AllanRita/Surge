@@ -2111,10 +2111,9 @@ jobs:
               'local_assets':[{'name':r['name'],'url':migration.get(r['url'],r['url'])} for r in local_current]
           }
           prepared['Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Record.json']={
-              'name':'Google 历史图库记录',
-              'archived_icons':[{'name':r['name'],'url':r['url'],'category':r.get('category','')} for r in google_archive],
-              'current_urls':[r['url'] for r in google_current],
-              'local_assets':google_local_state
+              'name':'Google Play 历史记录（仅元数据）',
+              'description':'仅记录已退出 Current 的历史 URL 与来源信息；不含当前 URL、索引或实体图片。',
+              'records':[{'name':r['name'],'original_remote_url':r['url'],'category':r.get('category','')} for r in google_history]
           }
 
           prepared['Personal-Icon-Libraries/Google-Series/Google-Local-Asset-Record.json']=google_local_state
@@ -2582,7 +2581,12 @@ jobs:
               'Apple-Series/Apple-Icon-Library-Index.json',
               'Google-Series/Google-Icon-Library-Index.json',
               'Apple-Series/Apple-Icon-History-Record.json',
-              'Google-Series/Google-Icon-History-Record.json'
+              'Google-Series/Google-Icon-History-Record.json',
+              'Apple-Series/Index-Management/Apple-App-Store-History-Record.json',
+              'Apple-Series/Index-Management/Apple-Emoji-History-Record.json',
+              'Apple-Series/Index-Management/Apple-Flags-History-Record.json',
+              'Apple-Series/Index-Management/Apple-App-Store-Version-History-Record.json',
+              'Google-Series/Index-Management/Google-Play-History-Record.json'
           ]
           legacy_deletions=[]
           for rel in legacy_paths:
@@ -2611,15 +2615,10 @@ jobs:
 
           personal_packs=[
               'Apple-Series/Index-Management/Apple-App-Store-Icon-Library-Index.json',
-              'Apple-Series/Index-Management/Apple-App-Store-History-Record.json',
               'Apple-Series/Index-Management/Apple-Emoji-Icon-Library-Index.json',
-              'Apple-Series/Index-Management/Apple-Emoji-History-Record.json',
               'Apple-Series/Index-Management/Apple-Flags-Icon-Library-Index.json',
-              'Apple-Series/Index-Management/Apple-Flags-History-Record.json',
               'Apple-Series/Index-Management/Apple-Series-Icon-Library-Index.json',
               'Google-Series/Google-Local-Asset-Record.json',
-              'Apple-Series/Index-Management/Apple-App-Store-Version-History-Record.json',
-              'Google-Series/Index-Management/Google-Play-History-Record.json',
               'Google-Series/Index-Management/Google-Play-Icon-Library-Index.json',
               'Google-Series/Index-Management/Google-Series-Icon-Library-Index.json',
               'Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json',
