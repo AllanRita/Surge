@@ -12,7 +12,8 @@ Declared project version: 3.6.2
 - Schedule: hourly at minute 17 UTC (`17 * * * *`), plus manual dispatch and push when the workflow file changes.
 - Concurrency: `surge-icon-library-main`, cancel-in-progress disabled.
 - Previous accepted run: #175 / ID `48447386661`, commit `3c2ce45177a28904cbbf6115069d552bd9d7920b`; build and publish both succeeded.
-- **Current optimization run: #176 / ID `48453846363`, commit `751c12ef3548bc4def407fca90436f6a8589d6da`; build job was in progress at the latest check.** This run adds selectable-library references to the Apple duplicate audit. Do not mark it successful until build and publish both complete.
+- Run #176 / ID `48453846363` (commit `751c12ef3548bc4def407fca90436f6a8589d6da`): build succeeded, publish failed. Root cause confirmed in publish logs: `git add -A -- <History-Assets child>` failed because that legacy PNG directory does not exist (consistent with metadata-only History policy). No asset deletion occurred; publish was not accepted.
+- Corrective workflow commit: `2c2ad7e598d2e92f63ef7da33c41494cc6ca73f8` stages the existing `History-Archive` parent instead of the absent legacy PNG child. New run result must be checked before acceptance.
 - Run #174 was cancelled; it is not the latest successful run.
 - Latest subsequent commit observed: `ad2ac26140e1b4946e867c075589f2893b92bb84`, “Update Surge icon library validated indexes”.
 - Run link: https://github.com/AllanRita/Surge/actions/runs/48447386661
@@ -147,7 +148,9 @@ These commit messages indicate fixes were attempted; verify source code and run 
 - Corrected the resolution mapping using the user's earlier direct statement from 2026-12-08: Apple Flags = 160px; Apple Emoji source-chain specification = 240px (“Flags已经明确是160的，emoji链上说的是240。所以不需要再管了”). This does not authorize restarting 240px retrieval or changing existing local assets.
 - Recovered and documented the user's explicit Current vs History rules from prior Surge Icon Library conversations (especially 2026-12-09): History-Archive is metadata-only and retains original remote URLs; no local PNGs, no index and no subscription role. Current-Icon-Libraries holds actual local selectable assets. Historical artwork still needed must be migrated into Current if absent; if an identical local asset already exists, reuse it without another copy. Verify the Current file, manifest and published output before removing any legacy History PNG; preserve the History metadata and original remote URL. One identical image = one local file entity; distinct artwork variants remain separate.
 - Began P1: confirmed the Apple duplicate report contains 430 groups / 571 additional copies, all within Current and based on exact SHA-256 file-byte matches. No files were deleted.
-- Updated `.github/workflows/BuildIcons.yml` in commit `751c12e` to attach each duplicate asset's selectable library references (pack, icon name and URL) to the read-only audit. This allows review of cross-App reuse before any cleanup. Run #176 (`48453846363`) was in progress at last check; acceptance pending.
+- Run #176 build succeeded but publish failed on a pathspec for the absent legacy History PNG subdirectory; logs confirm zero PNG files removed. Fixed staging to use the existing History-Archive parent in commit `2c2ad7e`. Re-run and verify before accepting.
+- Updated `.github/workflows/BuildIcons.yml` in commit `751c12e` to attach each duplicate asset's selectable library references (pack, icon name and URL) to the read-only audit. This allows review of cross-App reuse before any cleanup.
+- Fixed #176 publish failure in workflow commit `2c2ad7e`: stage the History-Archive parent directory, because the legacy History PNG subdirectory is absent. This prevents `git add` pathspec failure without changing History metadata or subscription content. Verification pending.
 - Confirmed current Apple App Store pack has 3,180 records; Apple Emoji pack 7,116 records; Flags pack 540 records. These counts include local and external selectable variants and are not counts of unique underlying apps.
 
 ## 7. Mandatory checklist for every new chat
