@@ -39,9 +39,9 @@ Declared project version: 3.6.2
 
 ### Local assets and resolution
 - Apple series uses local assets; do not rely on third-party links remaining available.
-- Apple Flags: local 160px PNG.
-- Apple Emoji: local 160px PNG.
-- Do not source/process 240px artwork; user explicitly said 240 is no longer needed.
+- **Do not incorrectly generalize one resolution rule to both Apple Flags and Apple Emoji.** The user has clarified that one of these two follows the original/source-chain specification at **240px**, while the other uses **160px**.
+- The exact mapping (which of Flags or Emoji is 240px, and which is 160px) must be confirmed against the original/source-chain instruction before any asset conversion, replacement, cleanup, or resolution audit. Until then, preserve existing files and do not apply a blanket 160px or 240px rule to both.
+- The previous handoff statement that both Flags and Emoji are 160px, and the blanket instruction not to process 240px artwork, is **superseded and must not be repeated as a confirmed rule**.
 - Do not reintroduce blurry assets the user asked to remove. Validate image decoding, dimensions and manifest references.
 - PNG dimensions alone do not prove native Apple provenance.
 
@@ -127,7 +127,7 @@ These commit messages indicate fixes were attempted; verify source code and run 
 
 ## 6. Change log
 
-### 2026-12-10 — Chat window 11 handoff created
+### 2026-12-10 — Chat window 11 handoff created and corrected
 - Read repository README, Icon README, workflow, latest commits, run list and run #175 jobs/artifacts.
 - Verified run #175 build and publish succeeded.
 - Recorded fixed user rules and remaining work.
@@ -135,6 +135,7 @@ These commit messages indicate fixes were attempted; verify source code and run 
 - Recorded HD report as legacy relative to final 160px policy.
 - This document creation does not change icon assets, library contents, subscription path or workflow schedule.
 - User corrected the chat-window number: this session is **Surge Icon Library chat window 11**, not 10. Future handoff references must use 11 as the current window.
+- User corrected the resolution rule: one of Apple Flags / Apple Emoji follows the original/source-chain specification at 240px, while the other is 160px. The previous blanket claim that both are 160px is superseded. Exact mapping must be checked against the original/source-chain instruction before any asset changes; do not guess.
 
 ## 7. Mandatory checklist for every new chat
 
