@@ -1,174 +1,174 @@
 {
-  "report": "Project-side audit — 2026-12-10, Surge Icon Library chat window 13",
-  "scope": "Verified current repository state and documented remaining project-side work after Build #178. No workflow code changed in this batch.",
+  "schema_version": 2,
+  "report": "Post-run V3.7.0 acceptance audit — 2026-12-10, Surge Icon Library chat window 14",
+  "scope": "Reverified the published repository after Build Icon Library run #181. Build and Publish both succeeded. This report supersedes the pre-run audit after #178.",
+  "acceptance": {
+    "version": "V3.7.0",
+    "status": "accepted",
+    "workflow": "Build Icon Library",
+    "run_number": 181,
+    "run_id": 48496309947,
+    "build": "success",
+    "publish": "success",
+    "build_base_commit": "75dd5070a2dcceb116ae61dfcd1f6240f031c117",
+    "published_output_commit": "c6ac2e02c8af9aac47de508f25860d8ed1402da4",
+    "output_commit_files_changed": 77,
+    "output_commit_insertions": 4835,
+    "output_commit_deletions": 1033,
+    "base_commit_verification": "passed",
+    "full_subscription_coverage": "passed",
+    "accepted_at_utc": "2026-12-10T07:50:11Z"
+  },
   "verified_counts": {
     "All.json": {
-      "rows": 31646,
-      "unique_urls": 31646,
-      "apple_history_urls_still_in_all": 514
+      "rows": 30815,
+      "unique_urls": 30815,
+      "history_archive_asset_urls": 0
     },
     "Apple_App_Store_Current": {
-      "rows": 3180,
-      "local_png_assets": 1847
+      "rows": 2651,
+      "local_canonical_urls": 1311,
+      "current_source_urls": 1340
     },
     "Apple_App_Store_History": {
-      "legacy_selectable_rows": 514,
-      "verified_local_current_mappings": 514,
-      "legacy_archived_icon_rows": 683
+      "metadata_records": 4570,
+      "original_remote_urls_present": 4570,
+      "verified_historical_urls_mapped_to_current": 522,
+      "missing_local_mappings": 0,
+      "archived_icons": 691,
+      "version_history_apps": 2000,
+      "local_asset_mappings": 1862,
+      "history_png_files": 0
     },
     "Apple_Emoji_Current": {
-      "rows": 7116,
-      "local_selectable_rows": 3558,
-      "emoji_asset_png_files": 3288,
-      "source_chain_spec_px": 240,
-      "unresolved_urls": 29
+      "rows": 7081,
+      "local_canonical_urls": 3523,
+      "source_urls": 3558,
+      "unresolved_urls_on_hold": 29,
+      "source_chain_spec_px": 240
     },
     "Apple_Flags_Current": {
-      "rows": 540,
-      "local_png_files": 270,
+      "rows": 530,
+      "local_canonical_urls": 260,
+      "source_urls": 270,
+      "source_images_validated": 270,
       "verified_dimensions_px": 160
     },
     "Google_Play_Current": {
-      "rows": 7996,
-      "local_selectable_rows": 840,
-      "upstream_registration_urls": 7156
+      "rows": 8243,
+      "local_assets": 960,
+      "current_source_urls": 7283
+    },
+    "Google_Play_History": {
+      "archived_icons": 7283,
+      "current_urls": 7283,
+      "local_asset_mappings": 960
     },
     "Google_Local_Asset_Record": {
-      "url_to_asset_mappings": 840,
-      "unique_asset_filenames": 840,
-      "missing_files": 0,
-      "all_mappings_active": true
+      "url_to_asset_mappings": 960,
+      "missing_files": 0
     },
-    "Personal_Additions": {
-      "selectable_rows": 1
+    "Apple_PNG_Canonicalization": {
+      "aliases": 586,
+      "migration_accepted": true,
+      "duplicate_groups": 0,
+      "additional_copies": 0
+    },
+    "Local_PNG_Exact_Content_Audit": {
+      "unique_hashes": 12953,
+      "duplicate_groups": 0,
+      "additional_copies": 0
     },
     "Author_Libraries": {
-      "library_files": 15,
-      "missing_from_All": 0
+      "selectable_packs": 15,
+      "full_subscription_coverage_missing_urls": 0
     },
-    "Apple_PNG_Duplicate_Audit": {
-      "groups": 430,
-      "physicalFiles": 1001,
-      "extraCopies": 571,
-      "sameIdentityGroups": 355,
-      "sameIdentityExtra": 431,
-      "multiIdentityGroups": 75,
-      "multiIdentityExtra": 140,
-      "crossPackGroups": 7,
-      "crossPackExtra": 10,
-      "referenceMapComplete": true
+    "Google_Play_Discovery": {
+      "new_candidates": 60,
+      "verified_promoted": 57,
+      "remaining_unregistered_candidates": 431
     },
-    "Workflow_Run_178": {
-      "status": "failure",
-      "build": "failed",
-      "publish": "skipped",
-      "cause": "Google Current generator omitted existing local rows; 840 local entries were treated as removals. No repository output was published."
+    "Apple_App_Store_Discovery": {
+      "current_apps": 2000,
+      "visible_history": 691,
+      "new_versions": 2,
+      "head_checks": 60,
+      "cache_fallbacks_used": 2
+    },
+    "Subscription_Coverage": {
+      "selectable_packs_checked": 20,
+      "missing_urls": 0
     }
   },
-  "findings": [
+  "acceptance_checks": {
+    "only_subscription_endpoint": "Icon/All.json",
+    "all_urls_unique": true,
+    "all_selectable_packs_covered_by_all": true,
+    "history_archive_metadata_only": true,
+    "history_archive_pngs_present": false,
+    "historical_original_urls_preserved_in_metadata": true,
+    "historical_apple_urls_mapped_to_verified_current_assets": true,
+    "history_archive_urls_in_all": false,
+    "google_local_assets_preserved": true,
+    "apple_flags_160px_verified": true,
+    "apple_emoji_240px_source_chain_specification_preserved": true,
+    "unresolved_emoji_retrieval_frozen": true,
+    "exact_byte_identical_png_duplicates": 0,
+    "distinct_artwork_variants_preserved": true,
+    "directory_layout_and_subscription_path_unchanged": true
+  },
+  "security_status": {
+    "abnormal_change_volume_guard": "enforced",
+    "stale_artifact_anti_overwrite_guard": "active",
+    "build_base_sha_verification": "passed",
+    "url_source_path_and_image_validation": "active",
+    "history_current_mapping_and_hash_checks": "active",
+    "no_restore_protection": "active",
+    "notes": "Run #181 passed with the volume guard enforced and stale-artifact protection active. The migration-only volume-guard audit window had ended after the validated canonical map was published. Run #180's stale artifact was correctly rejected; #181 passed after Build/Publish base-commit alignment. No protection was disabled during the active #181 run."
+  },
+  "remaining_items": [
     {
-      "id": "A1",
-      "status": "pending",
-      "finding": "All.json still contains 514 legacy Apple History URLs. Each has a verified local Current copy. The final workflow must remove the remote History URLs from All while retaining original URLs and migration mappings in metadata."
+      "id": "G-DISCOVERY",
+      "status": "pending_verification",
+      "count": 431,
+      "description": "Google Play discovery candidates remain unregistered until app identity and artwork are verified; do not publish unverified candidates."
     },
     {
-      "id": "G1",
-      "status": "metadata_only_target",
-      "finding": "Google History has zero selectable rows; retain the 7,156-record history metadata and remove the empty History pack output in the final workflow."
+      "id": "APPLE-EMOJI-HOLD",
+      "status": "on_hold",
+      "count": 29,
+      "until": "2026-12-19",
+      "description": "Unresolved Apple Emoji source URLs remain on hold; do not retry automatically."
     },
     {
-      "id": "G2",
-      "status": "workflow_regression",
-      "finding": "Google Current contains 7,996 rows including 840 local assets. Build #178 failed because its output plan omitted google_local."
-    },
-    {
-      "id": "D1",
-      "status": "reference_map_built_cleanup_pending",
-      "finding": "430 exact-byte duplicate groups (571 extra PNG copies) now have per-file pack references and deterministic canonical paths. No different artwork is merged; physical cleanup must be implemented by the content-hash workflow refactor."
-    },
-    {
-      "id": "R1",
-      "status": "verified",
-      "finding": "Apple Flags target 160px; Apple Emoji source-chain specification 240px. The 29 unresolved Emoji URLs remain on hold and must not be automatically retried without explicit user request."
+      "id": "APPLE-CACHE-FALLBACK",
+      "status": "monitor",
+      "count": 2,
+      "description": "Two App Store source checks used validated cache fallback during run #181; no acceptance gate failed."
     }
-  ],
-  "next_actions": [
-    "Complete Current/History separation in All.json and remove selectable History pack outputs.",
-    "Move Google per-library index into Google-Series/Index-Management and create the Google Series index manager; remove transitional root indexes.",
-    "Finish canonical-content deduplication while preserving distinct app/library records and all different artwork variants.",
-    "Refactor the workflow to exclude Apple visible_history and Google history from All and to include google_local in Google Current.",
-    "Add regression checks, correct HD report labels, freeze the 29 unresolved Emoji URLs, then run Build and Publish to final acceptance."
   ],
   "user_rules": {
-    "current_vs_history": "Current contains selectable artwork and local assets. History-Archive is metadata-only. Historical artwork still needed for selection must be local in Current. Original URLs and historical context stay in metadata.",
+    "current_vs_history": "Current contains selectable artwork and verified local assets. History-Archive stores metadata and original remote URLs only; it is not an index or subscription pack.",
+    "historical_migration": "Historical artwork still intended for selection must exist in Current and All via a verified local asset mapping; original remote URLs remain in History metadata only.",
+    "local_and_original_variants": "Keep original current-source URLs and local selectable copies as separate options where the established library policy calls for both; never rely on History-Archive for subscription output.",
     "resolutions": {
       "Apple_Flags": "160px local",
-      "Apple_Emoji": "240px source-chain specification; no further retrieval unless explicitly requested."
+      "Apple_Emoji": "240px source-chain specification; do not restart retrieval or change existing local assets."
     },
-    "subscription": "Keep one All.json subscription endpoint; do not change its path.",
-    "duplicate_policy": "Deduplicate only exact-byte-identical artwork. Never merge different artwork variants merely because app names match. Multiple library records may reference one canonical asset where appropriate.",
-    "execution_order": "Complete all project-side optimization first, then make one coherent workflow refactor, then execute Build and Publish. If a run fails, fix the root cause and rerun through final acceptance. Do not ask for step-by-step confirmations; complete safe work end-to-end and report the final result.",
-    "active_run_freeze": "Do not edit Icon/ or workflow files while Build/Publish is active.",
-    "temporary_security_guard": "For V3.7.0 only, bypass the percentage-based abnormal-change threshold during the coordinated migration after hard preservation/coverage regressions are in place. Keep all independent URL, image, History, no-restore, stale-artifact, permission and staging safeguards. Restore the threshold immediately after final acceptance."
+    "duplicate_policy": "Deduplicate only exact-byte-identical images. Keep different artwork variants even when app names or identities match.",
+    "subscription": "Only Icon/All.json is the combined Surge subscription endpoint.",
+    "execution_order": "Complete project-side changes first, make one coordinated workflow change, run Build and Publish, verify actual outputs, and update this handoff. Do not edit Icon or workflow files while a run is active.",
+    "maintenance_schedule": "Preserve hourly schedule at minute 17 UTC."
   },
   "latest_reverification": {
-    "checked_at": "2026-12-10",
-    "repository_head": "210c755b263dc1e1001a1e8a5e27cdaf20d8d1bb",
-    "git_tree": {
-      "entries": 15095,
-      "blobs": 14374,
-      "truncated": false
-    },
-    "local_assets": {
-      "apple_app_store": {
-        "current_manifest_rows": 3180,
-        "tracked_png_files": 1847
-      },
-      "apple_emoji": {
-        "manifest_rows": 7116,
-        "emoji_png_files": 3288,
-        "shared_flags_png_files": 270,
-        "unresolved_urls_on_hold": 29,
-        "source_chain_spec_px": 240
-      },
-      "apple_flags": {
-        "manifest_rows": 540,
-        "png_files": 270,
-        "verified_dimensions_px": 160
-      },
-      "google_play": {
-        "current_rows": 7996,
-        "local_rows": 840,
-        "mapped_files": 840,
-        "tracked_local_files": 840,
-        "local_rows_in_all": 840
-      }
-    },
-    "apple_history_migration": {
-      "legacy_history_pack_rows": 514,
-      "legacy_remote_urls_in_all": 514,
-      "original_urls_mapped_to_local_current_assets": 514,
-      "local_current_assets_present_in_git_tree": 514,
-      "local_current_rows_present_in_all": 514,
-      "missing_mappings": 0,
-      "missing_local_files": 0,
-      "pending": "Remove the 514 remote History URLs from All and remove the selectable History pack in the coordinated workflow refactor; preserve original URLs and migration metadata."
-    },
-    "duplicate_audit": {
-      "groups": 430,
-      "physical_files": 1001,
-      "extra_copies": 571,
-      "same_identity_groups": 355,
-      "multi_identity_groups": 75,
-      "cross_pack_groups": 7,
-      "audited_paths_present": 1001,
-      "canonical_paths_present": true,
-      "reference_map_complete": true,
-      "deletion_mode": "read-only; no files deleted"
-    },
-    "subscription": {
-      "all_rows": 31646,
-      "unique_urls": 31646
-    }
+    "repository": "AllanRita/Surge",
+    "branch": "main",
+    "published_output_commit": "c6ac2e02c8af9aac47de508f25860d8ed1402da4",
+    "published_at_utc": "2026-12-10T07:50:11Z",
+    "icon_readme_version": "V3.7.0",
+    "all_rows": 30815,
+    "all_unique_urls": 30815,
+    "volume_guard_enforced": true,
+    "stale_artifact_guard_active": true
   }
 }
