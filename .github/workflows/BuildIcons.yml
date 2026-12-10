@@ -2308,6 +2308,32 @@ jobs:
                   f'| {file} | {len(prepared[file]["icons"])} | [JSON]({BASE+file}) |'
               )
 
+          # Explicit count semantics: current selectable rows, metadata-only history records,
+          # their combined record volume, and verified local vs external Current rows.
+          app_current=prepared['Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json']['icons']
+          emoji_current=prepared['Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json']['icons']
+          flags_current=prepared['Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json']['icons']
+          google_current_pack=prepared['Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json']['icons']
+          app_history_records=prepared[history_root+'Apple-App-Store-History-Record.json']['records']
+          google_history_records=prepared['Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Record.json']['records']
+          count_rows=[
+              ('Apple App Store',app_current,len(app_history_records)),
+              ('Apple Emoji',emoji_current,0),
+              ('Apple Flags',flags_current,0),
+              ('Google Play',google_current_pack,len(google_history_records))
+          ]
+          lines+=['','## Current / History / Total record counts','','- Current count: selectable rows in Current libraries; alternate artwork variants remain separate.','- History count: metadata records only; no icon entities, no history indexes, and no subscription entries.','- Total records: Current rows + History metadata records; this is not a unique physical-image count.','- Localized: Current rows whose repository-local PNG exists and has passed validation. External: Current rows still using remote source URLs.','',
+              '| Series | Current icon records | History records | Total records | Verified local Current rows | External Current rows |',
+              '|---|---:|---:|---:|---:|---:|']
+          for label,current_rows,history_count in count_rows:
+              current_count=len(current_rows)
+              local_count=sum(1 for row in current_rows if row['url'].startswith(BASE))
+              external_count=current_count-local_count
+              lines.append(f'| {label} | {current_count} | {history_count} | {current_count+history_count} | {local_count} | {external_count} |')
+          total_current=sum(len(rows) for _,rows,_ in count_rows)
+          total_history=sum(history_count for _,_,history_count in count_rows)
+          total_local=sum(sum(1 for row in rows if row['url'].startswith(BASE)) for _,rows,_ in count_rows)
+          lines.append(f'| **Total** | **{total_current}** | **{total_history}** | **{total_current+total_history}** | **{total_local}** | **{total_current-total_local}** |')
           lines+=['','## Directory Structure','','- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.','- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.','- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.','- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.','- Current-Icon-Libraries contains selectable packs; Index-Management contains indexes and history records; Registration-Index contains updater input data.','- All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.','','## Storage Rules','','- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.','- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json.','- Apple Emoji, Apple flags and current Apple App Store artwork are current libraries. Previous Apple App Store artwork is selectable via verified local Current assets; original source URLs remain history metadata.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork is retained in history metadata and verified local Current assets.','- Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.',
               '- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.','- Deduplicate identical image URLs and byte-identical Apple PNGs; retain source identities. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Preserve original external image URLs except licensed Icons8 SVG-to-PNG compatibility assets.','','## Sources','']+[
               f'- [{s}]({u})'
