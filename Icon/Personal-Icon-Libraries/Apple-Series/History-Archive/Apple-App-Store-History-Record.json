@@ -3,666 +3,15 @@
   "description": "维护记录；原始远程链接仅记录，不参与图库索引或订阅。",
   "records": [
     {
-      "name": "MobilePay (FI)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/74/b8/2374b8f1-d78e-5e50-2cd1-77a3a4556b41/VippsBlue-PROD-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6854729386c8acf4ea3c1634a139f7f41d7e0c977de6de46e1a902c4d50153ea.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "MobilePay (FI)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/7a/7b/047a7bbe-bbbe-c6cb-50af-c72e42633a80/VippsBlue-PROD-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6854729386c8acf4ea3c1634a139f7f41d7e0c977de6de46e1a902c4d50153ea.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Threads (FI)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/a0/95/7da09558-b065-df5f-6d00-2d75f7e1b1cd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/df349c7f1cac2274269e3306b04df38976c838cf3bfdb8a2af6a2855ae440d31.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "WhatsApp (DK)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/42/4f/ea424f0c-4c75-0d57-a153-41937b4cb6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/ae51e2c1767583b827f21b57b0c39689e2c8807c9b340de8f9229cbff13908e0.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "CEWE: Photo Book & Photo Print (DK)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/c5/a9/4fc5a91c-8159-af73-8cd7-737c32578fd4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b3315de1a908fb1cd2ae897b789ded0bbfded891cbfb5b341dc149d5efd2caff.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Booking.com: Hotel Angebote (CH)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/97/d9/4497d96e-bc41-3bba-729c-ed8e2acc1a06/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/37b8e11e503813221e0de3ea6930614593bec98459f2d0c1a3b46974e75e4859.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Booking.com: Hotel Angebote (CH)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/30/00/1c30000f-c9f4-66d8-241f-64f34a2c8c5c/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/37b8e11e503813221e0de3ea6930614593bec98459f2d0c1a3b46974e75e4859.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "AliExpress Shopping App (CH)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/18/12/6c18127a-8456-3646-9302-2be98319d818/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "AliExpress Shopping App (CH)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/3a/75/b13a7585-aff6-006a-ce55-4a8ef83b3181/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "MSpeech - Burmese Voice Typing (SG)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/08/fd/5d08fd9e-43c7-64e0-e175-6150a772152c/MSpeechIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/039fc652c90f889b6c962698aa13367dae5cbcbe524a7d1cf3e8875fa7a46f7d.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "MSpeech - Burmese Voice Typing (SG)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/6f/89/206f8963-45e8-5440-50f2-371e1cbd1661/MSpeechIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/039fc652c90f889b6c962698aa13367dae5cbcbe524a7d1cf3e8875fa7a46f7d.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "rednote (SG)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/ec/d2/40ecd24a-b558-aef4-ff4a-c87c9b202511/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9f1a431edbf094d9f2d466e308b06a795018ef230e3d05ef635830a6c5c8660b.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Taobao - Online Shopping App (MY)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/90/f1/d390f174-dd28-9b27-eefd-df98d67fe764/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/95ca395919ce5b8ac9f1059aa220083a87b0862f41b9f5efe854fb63011c9c7a.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "blueplus+ (TH)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/11/49/9e11497f-35dc-698a-1ab2-47bc97d2e259/AppIconPRD-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/8d588df9670d46ed58cd4aac151aecea07c71d8a366284158c620a063fd1bc8a.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Instants – an Instagram app (PH)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/e8/56/8ce856ba-33cc-6087-72ed-641630243508/Prod-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a6d4d777d6f329216185d9ee4d1b202822ff71d4b0f412bf1199a94e14879768.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Truecaller: Premium Caller ID (IN)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/5a/86/e65a86d1-438d-e7d0-2a95-ad04f3d77b08/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/95e44c36cb67f0df4498f0f5cd210569a529d8e2a93d755504a5ba3e80114593.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Dominos Pizza (IN)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/dc/01/26dc01d7-89ff-6120-a36b-a78ff037b5ba/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6185fd958c282423ee83267d86f030e5f613958b9bdc6b26da73d4307be76fd1.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "MAF Carrefour Online Shopping (AE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/c3/0a/a7c30a09-da9f-c218-99b7-fbb2cf3626f9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1b6aa6de5676c65ff6890fdc0026a87f3aed4d9ab0519de2cc28e7c3595f6947.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "VPN - Super Unlimited Proxy ™ (AE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/88/7f/2f887f2f-fd19-218e-65d3-43c76eba76cb/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/438eec2d5e8b073ca42ab18b3c3274b693025fe8d9ee6e1b865f8b6f340ff7b1.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Netflix (AE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/252fb4290455e7f101a6c64669c0c94b1c0186fe96540fdecdb5fe0de72ca3ad.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "VPN - Super Unlimited Proxy ™ (SA)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/88/7f/2f887f2f-fd19-218e-65d3-43c76eba76cb/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/438eec2d5e8b073ca42ab18b3c3274b693025fe8d9ee6e1b865f8b6f340ff7b1.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "oraimo health (KE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/63/88/6f63883b-c2c9-9935-695d-a6004ef79d14/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/238b6efd47175739f95024854ef5bbe546148f9785293c8bad04689fc2d945a6.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Voxa : Translator App (KE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/d9/51/1fd9517e-cb34-4a2d-238a-f44d44de915f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/28bfdf0d8b3b9e1e897c9b1e18f0713e754098033c8b5d6113433131131a394c.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Tinder Dating App: Meet & Date (KE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/2b/d9/f92bd925-386b-3c11-df66-199f0bda2745/AppIcon-BrandFlame-0-0-1x_U007ephone-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/5cbadb50695d06f4ad22290fc6131d3ea6358ce57e45aa938dd571b40b954394.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Bumpy - International Dating (KE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/ee/a0/9eeea02e-5ade-cfb4-a5b1-a517104ef55e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/09d7259ac0dc2ca1eeb10ab7af863dff41a1bbad1510599fbc7b070623dfa022.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Google Translate (NG)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/26/3b/0f263b8f-6007-8b07-135b-df171761e641/TranslateApp-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/8561743756527033754d3ff97a34874e2d0387a5cebf24547c6cd0d0377ecbb7.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Tinder Dating App: Meet & Date (NG)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/2b/d9/f92bd925-386b-3c11-df66-199f0bda2745/AppIcon-BrandFlame-0-0-1x_U007ephone-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/5cbadb50695d06f4ad22290fc6131d3ea6358ce57e45aa938dd571b40b954394.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "NINAuth (NG)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/52/83/445283e8-a8b3-6ec0-97c4-0084bedcb34d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/c52c8b179065a977860bb088bfe4427df27ab9ad81b3c58e8f983de6f419b616.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "NINAuth (NG)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/9d/f4/1f9df499-e26b-b9a5-230f-71229e19811b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b839c8ab8f6ef527833bc86cab5c45d99b4615cc2470338823435f7f3c11c8ea.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Truecaller: Premium Caller ID (ZA)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/5a/86/e65a86d1-438d-e7d0-2a95-ad04f3d77b08/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/95e44c36cb67f0df4498f0f5cd210569a529d8e2a93d755504a5ba3e80114593.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "ShopBack: Shop & Earn Cashback (NZ)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/83/73/f68373b6-9800-4fc0-03e3-400c132d5bc7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/76df596f8b4fa941d8c8046997a0ea7cd1610d222c997e3a673ca8b565f42546.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Messenger (NZ)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/8d/60/628d6050-939d-a84a-03a7-c5e22e85f9c6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1b75fedd8bbf4271ca9c1931fc244bfae7fd031edd7aed4ba6acf704cc6a5fce.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "FreeDrama: Watch Short Stories (NZ)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/00/01/e2000135-fc41-ee3a-67e1-8faebe5d1cdd/appIconFreeDrama-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/04a50559f5b91cc114aaa6f4b7b4570dd495f84b7231c1f8a2bbbe32fc337643.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Entur - Travel and tickets (NO)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/64/06/a1640610-6868-a586-3ad4-d8fe44cca51a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/28cc8675f971a809422473556da42a94d35cfa2aa9d9584f140cc01a5a61eaca.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "CEWE: Photo Book & Photo Print (NO)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/c5/a9/4fc5a91c-8159-af73-8cd7-737c32578fd4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b3315de1a908fb1cd2ae897b789ded0bbfded891cbfb5b341dc149d5efd2caff.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Tori.fi (FI)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/c5/e6/54c5e6d0-a86f-cd6a-a64f-b0a20c2a71c0/AppIcon_Tori_Release-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/401ff6a738d4d447870c919e9c3e7608da1b3f3df8ac40c58e35b2a745c711d5.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Duolingo: Language & Chess (FI)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/50/9d/fc509d4d-8151-69a3-f19f-f87a176aa1ed/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1bfa217fdd0dc0014dbd3202249f17cefc591d1de3667c7db9278cdc51a8131e.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Tradera – buy & sell (DK)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/81/40/ac814081-a3ea-eaef-42d2-b7f5f0469ca4/AppIcon-0-0-1x_U007epad-0-11-0-P3-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/23f4b2b1e1b0dc53ad26b49c6928c1a724ba4b7b942fcef50d78adeea10f97b4.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "SmartThings (DK)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/73/d2/a073d200-46c9-cd20-5f1d-7c66fcf931e3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e98f94a237d2f38576a5698ee4e7b572f19940bf4107b439e949dfdc27e32a3c.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Burger King Danmark (DK)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/c5/b7/76c5b767-bd5c-2426-a84f-d0c4a184e0e6/AppIcon-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/833e292a891352b74ee4597135394a4d7fd1ccd439137cc199feed2b997791d2.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Netflix (CH)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/252fb4290455e7f101a6c64669c0c94b1c0186fe96540fdecdb5fe0de72ca3ad.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Hinge Dating App: Date & Meet (CH)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/b6/6b/b6b66b09-5782-9028-b474-7c2ef6e533ff/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/19adbee32c91e956144b57be239d5eb5b075055c39bd3f345f2665966d530c87.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Depop - Buy & Sell Clothing (AU)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/5b/08/ab5b08e8-7178-90ab-f6b2-8a03a55191f7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e638ed0c8ce921405e48b0b433ecd98cf9c4e135970d40b024d9c8f1ae552c94.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "mise - meal planner (AU)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/77/5f/5c775f9f-3fc3-1a95-8bef-b108179b8d59/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/80a4fe64fdf5e562c840eb44d7e9dba51fc3e54e3fa3a1d4ef67a6de9b810e7d.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Netflix (AU)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/252fb4290455e7f101a6c64669c0c94b1c0186fe96540fdecdb5fe0de72ca3ad.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "ShopBack: Cashback & Rewards (TH)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/83/73/f68373b6-9800-4fc0-03e3-400c132d5bc7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/76df596f8b4fa941d8c8046997a0ea7cd1610d222c997e3a673ca8b565f42546.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "UAEICP (AE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/48/27/814827de-43a2-bd1c-ceea-eea337b61a06/NationalDay-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/cb3d1d9cf9182fbdd1cb4f6e97ae49e66e28e852b580fcd37a7e6d37cb894f52.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "UAEICP (AE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/7f/82/aa7f82c0-87c9-2eb7-ccb4-2f320f82bc14/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4137ad5d7d53760239abb8abdb8ff24745e98781d3e0d5558f43910aef3c8a65.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Al-Dawaa - صيدليات الدواء (SA)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/fa/d0/b5fad034-1608-6a00-a804-d24c3ca2be2d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e3e20deb77dcf0790b02f6cab06086f32ef6b06ab512bbaad6e1642bd173fd15.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "VPN - Super Unlimited Proxy ™ (KE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/88/7f/2f887f2f-fd19-218e-65d3-43c76eba76cb/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/438eec2d5e8b073ca42ab18b3c3274b693025fe8d9ee6e1b865f8b6f340ff7b1.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Booking.com Travel Deals (KE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/97/d9/4497d96e-bc41-3bba-729c-ed8e2acc1a06/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/37b8e11e503813221e0de3ea6930614593bec98459f2d0c1a3b46974e75e4859.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Booking.com Travel Deals (KE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/30/00/1c30000f-c9f4-66d8-241f-64f34a2c8c5c/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/37b8e11e503813221e0de3ea6930614593bec98459f2d0c1a3b46974e75e4859.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Booking.com Travel Deals (ZA)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/97/d9/4497d96e-bc41-3bba-729c-ed8e2acc1a06/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/37b8e11e503813221e0de3ea6930614593bec98459f2d0c1a3b46974e75e4859.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Booking.com Travel Deals (ZA)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/30/00/1c30000f-c9f4-66d8-241f-64f34a2c8c5c/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/37b8e11e503813221e0de3ea6930614593bec98459f2d0c1a3b46974e75e4859.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "SEEK: Jobs & Work Finder (NZ)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/42/aa/ff42aa79-4f1c-7f5e-bd32-283102b77d17/Pink-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/70d77a5e1604bdd28ccb2a655521dcd82d4f13a388da0b7bfd68219dba55c576.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "WhatsApp (NO)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/42/4f/ea424f0c-4c75-0d57-a153-41937b4cb6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/ae51e2c1767583b827f21b57b0c39689e2c8807c9b340de8f9229cbff13908e0.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "AliExpress Shopping App (NO)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/18/12/6c18127a-8456-3646-9302-2be98319d818/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "AliExpress Shopping App (NO)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/3a/75/b13a7585-aff6-006a-ce55-4a8ef83b3181/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Revolut — Mobile Finance (FI)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/0f/5c/d50f5c86-c0cd-4350-fa99-8a540f8dcf99/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1b8df3dd987a719ec95415e44d453d115394043c56b91562f506ad04167274b4.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Andel Energi (DK)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/d5/19/98d519fa-0444-d9de-42d1-8bb0a4231ff9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/38568d5ad262a68fb0aa97c9e6d6187b563bd0b07051596d534caa912b12f3fb.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "GoWish (NL)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/35/02/103502fd-2d11-d50a-b239-6bd08646cc99/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1024a39b3f60b1ea2ca8097ef98d1147748123e6d78f59b3979152f94f3485b7.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "GoWish (NL)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/dc/90/b6dc9080-1de2-8c2e-dfd6-576cbfd1e143/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1024a39b3f60b1ea2ca8097ef98d1147748123e6d78f59b3979152f94f3485b7.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Notino: Parfüms und Kosmetik (CH)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/46/b9/2346b927-60a1-b032-3042-393e2a569799/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/25c21c2ce74ed734487b8dfd8a80083ca6fa6779e5b763ddfa1051c9ec38de4c.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "AliExpress Shopping App (AE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/18/12/6c18127a-8456-3646-9302-2be98319d818/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "AliExpress Shopping App (AE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/3a/75/b13a7585-aff6-006a-ce55-4a8ef83b3181/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Bolt: Request a Ride (AE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/4d/4c/6c4d4cd9-09c3-94eb-60d9-06e4c6a83c40/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b9514a30b2e56e8b2a2c164c7a76879d8fb629e22376a15250bf9d1097eb383d.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Dott – Moving us closer (AE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/36/4f/bf364f88-f8b2-1047-d8ea-56ced826ed9a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1ad3da0ac52d910eee4d1e8c7a1e376e3fc45339335b558cab55f96fd4bd36c9.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "TAMM - Abu Dhabi Government (AE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/66/1a/01661abd-7dfa-4771-1d3d-c98bebef83d3/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/7ced95185ab64f0ef616c94002f7de6b368b5718bb67469b705ea954bd6683f6.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "DramaBox - Stream Drama Shorts (KE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/aa/c4/e0aac44f-7c18-0137-0cfb-161aa4a6708e/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/01619b9d22d9896577475f00848205c7fdbbb30e44d02006815a44fa58fd1bda.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Duolingo: Language & Chess (KE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/50/9d/fc509d4d-8151-69a3-f19f-f87a176aa1ed/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1bfa217fdd0dc0014dbd3202249f17cefc591d1de3667c7db9278cdc51a8131e.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Hollywoodbets - Sport & Casino (ZA)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/97/8c/6c978c98-d9f8-b1fe-7faf-dd756f78f8db/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/05e47a4176ac51aac0a9b7d92eb4e77cd3173be64821c8c6cda314d01f9468d0.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Messenger (ZA)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/8d/60/628d6050-939d-a84a-03a7-c5e22e85f9c6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1b75fedd8bbf4271ca9c1931fc244bfae7fd031edd7aed4ba6acf704cc6a5fce.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Tezza: Aesthetic Photo Editor (ZA)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/63/17/d66317cb-a4d0-62e3-997f-f7e7d0380de8/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/06208f27b0557a41161c977b8b9118eee691ab80bfccccc2fee686cc7437901c.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "REMA 1000 (DK)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/d7/65/e7d76541-7396-a2df-b783-cfc84f3ac596/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/488b8e1bef6054ecd42d89d83679bb56fa569edd04b8c56a84b0a63663d365c4.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "REMA 1000 (DK)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/45/b1/2645b15c-737c-be68-613b-f28812180c7e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/488b8e1bef6054ecd42d89d83679bb56fa569edd04b8c56a84b0a63663d365c4.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Deal.dk – The best deals (DK)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/5d/dd/6b5dddc4-3556-8a8b-83de-ea87ba549121/AppIcon-Dealdk-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/174060eaa1f1597657d2ee79bb8b62124f7299a4a9528ce669f5a749119e1a48.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "DramaBox - Stream Drama Shorts (IN)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/aa/c4/e0aac44f-7c18-0137-0cfb-161aa4a6708e/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/01619b9d22d9896577475f00848205c7fdbbb30e44d02006815a44fa58fd1bda.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "DramaBox - Stream Drama Shorts (IN)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/de/f6/3bdef618-7e9d-7dad-cace-1ea999e08e5e/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/01619b9d22d9896577475f00848205c7fdbbb30e44d02006815a44fa58fd1bda.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Ownly: Food Delivery App (IN)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/93/c1/8793c180-cf2d-b4a7-d9cc-eef2dcb8a711/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/8b18f2fe448679af9c324299e018c5540e31c156df9064784574ccce0f39b8a7.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Instants – an Instagram app (KE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/e8/56/8ce856ba-33cc-6087-72ed-641630243508/Prod-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a6d4d777d6f329216185d9ee4d1b202822ff71d4b0f412bf1199a94e14879768.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "imo-International Calls & Chat (KE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/34/99/803499e5-49d5-c3ee-eb64-bbdd5ac996a8/imo-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4a8f57d3138a50efe9131f2c57b8ca98c454632759d28ef395f8e0956d4c927a.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "TV 2 Play (NO)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/5a/ae/c35aaebc-6d26-9d91-8b75-4587b4053e8b/App_Icon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2a42d311817b599848630cd1830b5a2591daeb653740d658b4ed855f37497f46.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "FINN.no (NO)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/04/d6/6a04d68b-3bb1-d014-ce42-28e7f584ca18/AppIcon_FINN_Release-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/01de02dba364bb16d1fd8468fdde643b5c8766ed81f08cecfb7a4e1188856cf4.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Uber Eats: Food & Groceries (FI)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/07/84/2807846d-0317-d505-f8ff-ae810f8990f1/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4428776f50b5538e96d8ef3501fff4448d1dfc5e26afa44d708bdf270fbfd17d.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Duolingo: Language & Chess (DK)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/50/9d/fc509d4d-8151-69a3-f19f-f87a176aa1ed/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1bfa217fdd0dc0014dbd3202249f17cefc591d1de3667c7db9278cdc51a8131e.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Virgin Australia (AU)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/15/54/7a15544e-58b8-6531-caf9-45a4c86c6ac7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/69b8c8b10243516516b1b8f25010550a8740b628bcbc599c68b7e5f8c061937a.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "maxim — order taxi & delivery (PH)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/07/62/a40762bd-79df-0ba0-385a-8f62283153dc/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/002d040250077a753a6480629e155acf8021dd6bcb80ecc13a2f7c7de504db0c.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "GlobeOne: Get More from Globe (PH)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/b1/1c/b8b11c85-e5ef-ccf5-9058-99c1e1e74f24/GlobeOne-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/7b87ab94ba42d96411d3899722e8f372f08464875b1c25b7748c3ee4fb27d8b6.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Uber: Rides, eats, and more (AE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/51/38/8351389b-b96b-626f-38c7-1ae11a7d7f99/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1a8cf94048c90a358ec63263f7a64ebf0d014fe9abf1e52f3b14c558b53db215.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Smiles: Food, Groceries & More (AE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/50/f1/cd50f19a-2725-49ac-bcd8-f3a9462694eb/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6c5a06874b4c689f1b8d0ff069c20c09f6a51e8e37f72686dd80cc5ad646e4c9.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "AliExpress Shopping App (SA)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/18/12/6c18127a-8456-3646-9302-2be98319d818/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "AliExpress Shopping App (SA)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/3a/75/b13a7585-aff6-006a-ce55-4a8ef83b3181/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "Mobily - موبايلي (SA)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/28/7c/ab287c23-431c-526a-d596-a0c0ae4c0174/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/39bf3fce3f4e102c049a7d6d64c3bc8cdbaf44cf155d16d34a6d91b0d78544d4.png",
-      "source": "iOS",
-      "category": "Lifestyle / Entertainment"
-    },
-    {
-      "name": "MBC Shahid (SA)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/d1/79/d4d179c9-e761-203c-1d5b-529084d3a80c/AppIcon-0-0-1x_U007emarketing-0-0-0-11-0-0-85-220.png/512x512bb.jpg",
-      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4fe5852e94af23139a79837bcbc1f5f9c350dfc7d2d74736f069c4a43212938d.png",
+      "name": "Buna: AI Voice Typing Keyboard (KE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/e0/b4/44e0b4ec-101e-3ad2-433a-7054d71709b5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/51163d4b0a70db0e8643f63b7473c9dc8e6f50e244c0a4c21a17c4d223a99d68.png",
       "source": "iOS",
       "category": "Lifestyle / Entertainment"
     },
     {
       "name": "Buna: AI Voice Typing Keyboard (KE)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/e0/b4/44e0b4ec-101e-3ad2-433a-7054d71709b5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/5e/cf/735ecf46-288b-b370-82c7-8714cf65b7d8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/51163d4b0a70db0e8643f63b7473c9dc8e6f50e244c0a4c21a17c4d223a99d68.png",
       "source": "iOS",
       "category": "Lifestyle / Entertainment"
@@ -689,6 +38,13 @@
       "category": "Lifestyle / Entertainment"
     },
     {
+      "name": "CommBank (AU)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/34/c4/3034c4ba-43c4-fdc9-3ffe-f726a0768441/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/95c43a3c050c7be3aa8803288a7f5ead6af339796de1910aa9b64ead0bfdb9b2.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
       "name": "PayPal - Send, Manage, Pay (AU)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/e6/c3/3fe6c335-d3fb-467e-6e50-fac77503295e/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/566292a8496698279f657d52f6084873c1c496f334167e088a41273ccf8e1eaf.png",
@@ -699,6 +55,20 @@
       "name": "Google Translate (SG)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/26/3b/0f263b8f-6007-8b07-135b-df171761e641/TranslateApp-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/8561743756527033754d3ff97a34874e2d0387a5cebf24547c6cd0d0377ecbb7.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Rakuten Viber Messenger (PH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/33/dd/2633ddd9-5d28-a25b-8352-9f1f199ccfc7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4081b13fc2290372ab433b35ffc3e6e1c13e4d339f60adec68fbe37c93fa7019.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Bayut – UAE Property Search (AE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/d3/1f/8fd31fbf-c9b2-101e-0311-f073a1ba7c99/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-0-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/803547d865dba017e1b6e97e27cb221682268626968c6be80777d03d54a364b3.png",
       "source": "iOS",
       "category": "Lifestyle / Entertainment"
     },
@@ -724,6 +94,13 @@
       "category": "Lifestyle / Entertainment"
     },
     {
+      "name": "Netflix Game Controller (ZA)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/c8/f8/ebc8f82e-e60b-8a43-3001-ee89ff7273d3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/450f0dc901851e3689ebc3e2d1d7e99741b5027851936c21c69fef1c62fc2b85.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
       "name": "Booking.com Travel Deals (NZ)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/97/d9/4497d96e-bc41-3bba-729c-ed8e2acc1a06/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/37b8e11e503813221e0de3ea6930614593bec98459f2d0c1a3b46974e75e4859.png",
@@ -745,6 +122,13 @@
       "category": "Lifestyle / Entertainment"
     },
     {
+      "name": "Bump - real life is happening (NO)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/e9/97/e9e997f6-f9d5-cf7a-7c75-e87c3fbbdb9f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/35a58713167ceb9f0ce4559060fa0286649f41ecd83e1d8cb515571e6bf00a5e.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
       "name": "TikTok - Videos, Music & LIVE (FI)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/77/89/e67789c8-c97f-af69-019c-499f2f0454be/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/257fa813c424bd724d4b9e4ad69a6624e1caa2c053659088bd33cab2ff9a109a.png",
@@ -755,6 +139,13 @@
       "name": "Hinge Dating App: Meet & Date (FI)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/b6/6b/b6b66b09-5782-9028-b474-7c2ef6e533ff/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/19adbee32c91e956144b57be239d5eb5b075055c39bd3f345f2665966d530c87.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "e-Boks.dk (DK)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/10/0a/82100a30-5a86-aa02-2dcb-ca2dcf728da5/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2d168c8c29e7b7966a752942d481992ca48dd97d44cafb00441d0b6af469f6b2.png",
       "source": "iOS",
       "category": "Lifestyle / Entertainment"
     },
@@ -788,8 +179,22 @@
     },
     {
       "name": "Tabelog: Food planner in Japan (SG)",
-      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/f4/cc/8ef4cc24-1897-c56c-ec4c-7c22609fc331/Inbound-AppIcon-iOS-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/c9/e7/51c9e715-a7e3-6d03-4d03-e37d35bc7362/Inbound-AppIcon-iOS-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4fe22b0af416373e68185ab8063f564e26ae666e555cdb8f5544143b1e5e8e75.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Billease - Buy Now, Pay Later (PH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/93/c4/a593c4fe-eafc-c224-e41e-511875d86cc0/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2b45e8e293aad58df355d9b62bddb1fce17df6e5a88837a0c45bd1e4d7053c71.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Sundhedskortet (DK)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/b9/d7/ffb9d7b8-b50b-1a78-acb1-f5855431b03f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/23885c29d250e85fa0387f7d75314c0ae454f628db5dd14844d6b040d75c0493.png",
       "source": "iOS",
       "category": "Lifestyle / Entertainment"
     },
@@ -797,6 +202,20 @@
       "name": "Threads (DK)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/a0/95/7da09558-b065-df5f-6d00-2d75f7e1b1cd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/df349c7f1cac2274269e3306b04df38976c838cf3bfdb8a2af6a2855ae440d31.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Decathlon Shopping App (SG)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/4d/75/ac4d75f7-d446-0157-cc89-97c700e59c97/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/42da4f585e95f44ac5f6f92cdec19e3136bceb57b0b55ad6f54fd318ba474c56.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "eight Telecom (SG)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/25/90/702590f1-13a9-e37c-eae2-7744087eceb9/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/d5cc9e2b5871ffd8ecf0994118be72c11a154fc4c1edbe93b357d5a429f612d0.png",
       "source": "iOS",
       "category": "Lifestyle / Entertainment"
     },
@@ -822,6 +241,13 @@
       "category": "Lifestyle / Entertainment"
     },
     {
+      "name": "LokBox: Films, Series (PH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/da/29/4dda2959-339b-0dd4-1457-f79f7e558318/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e8f2ece405dfc66bfda0eb5cad925c1c023ab11557082852d1f39fc0cea5e373.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
       "name": "Bumpy - International Dating (NG)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/ee/a0/9eeea02e-5ade-cfb4-a5b1-a517104ef55e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/09d7259ac0dc2ca1eeb10ab7af863dff41a1bbad1510599fbc7b070623dfa022.png",
@@ -836,6 +262,27 @@
       "category": "Lifestyle / Entertainment"
     },
     {
+      "name": "status - sims but social media (ZA)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/13/0a/47130ae0-7fa3-b0a6-b647-6d02043915c7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b946a6b0a852eec9574bf0a83de2240e5e6b6f85726b3796585c64df635782a3.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "status - sims but social media (NZ)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/13/0a/47130ae0-7fa3-b0a6-b647-6d02043915c7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b946a6b0a852eec9574bf0a83de2240e5e6b6f85726b3796585c64df635782a3.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Finnair (FI)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fa/4f/27/fa4f27ec-e8b8-ed27-c67f-503b4e570781/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/08aed4900a9d984e36dcc88413c82f7ace9a4f8d94ed535a70c75eb0dd4f5ceb.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
       "name": "Aimo – Park & Charge (FI)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/fe/f0/fffef025-1999-9bd1-5f8a-33b0d346c725/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/72ba595b9b95fdd7ee8389050c33623638120872a1cff5297b63b7e88a5f4456.png",
@@ -846,6 +293,13 @@
       "name": "Reddit (FI)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/1b/f9/851bf92c-131e-9a01-4733-fcd0db4e21dd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/019d1c8ea44f2714e49214e51ebfd2e8da741c8b10609a4a02a80a85e13ab7f3.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Helpling SG: Home Services App (SG)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/6a/f9/106af941-863d-fce4-532d-ac637080352d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/c6e391c22a887d5e6e00e246747901f920c7a53d5d63322131c297a9ea817f3f.png",
       "source": "iOS",
       "category": "Lifestyle / Entertainment"
     },
@@ -871,8 +325,29 @@
       "category": "Lifestyle / Entertainment"
     },
     {
+      "name": "Nykaa Man-Men's Shopping App (IN)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/eb/a1/baeba161-821d-1c58-a1c5-d5631e5402f7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2c561be52b09c385f92fcf117a28b8122602d97dc4a223de8d2e97160a6b4e60.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "MOI UAE (AE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/09/6e/5c096ecd-8ac6-39b8-a3fc-2f18a01fd702/AppIcon-pride-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/74555e8a9f2d7a5465f025e224988ad6e8e78ae7a56636f8cf0af893dc784f2e.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
       "name": "Liwa International Festival (AE)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/49/5f/8c495f76-c849-b4e2-f0e4-80ab885d4e6e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/89cb65a1283342e774f67f5967421d740e64128cc654bfa2702af83bcec123e7.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Liwa International Festival (AE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/08/9f/21089f15-c4df-27f0-628b-b736b77aab8f/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/89cb65a1283342e774f67f5967421d740e64128cc654bfa2702af83bcec123e7.png",
       "source": "iOS",
       "category": "Lifestyle / Entertainment"
@@ -888,6 +363,13 @@
       "name": "فضفض صداقات - شات تعارف اصدقاء (SA)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/18/05/5318051a-fc92-3d21-8e6c-85b24b59d495/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/0a54e79271bd927c6d98ead6eb9c14324b44de3668a52867840fa3cf7b7a6cdd.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "SPAR2U (ZA)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/0b/16/ec0b1632-ad1b-9be6-0660-3f63c5dcd956/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/cefcb7cb7118f9607acff1f0a8c2041c1b101c529539897d12f623eb5594ebd1.png",
       "source": "iOS",
       "category": "Lifestyle / Entertainment"
     },
@@ -920,9 +402,23 @@
       "category": "Lifestyle / Entertainment"
     },
     {
+      "name": "Tise | Reuse fashion (NO)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/92/0d/77/920d77c4-0d25-82f8-fc37-c0e6b9467ea1/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/0ea3f280d73e1094c46a42c6dda626f04561ce7b030f16ec6920355f56be90d3.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
       "name": "Indeed Job Search (AU)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/3b/10/0f3b10ec-5f50-2610-2cd8-c887b8df1f44/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/596697b6cd8f2f55a4b05001a781465173903ce4e180a1eca93b12d4391170ae.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Bunnings (AU)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/72/06/2372066b-45ae-c1f8-e0e0-ec64f95cb7b6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/921349733a3d81fca1755069e806345b87e30eeb91a88515f6aac229048f9ace.png",
       "source": "iOS",
       "category": "Lifestyle / Entertainment"
     },
@@ -937,6 +433,13 @@
       "name": "FirstClub: Quality in minutes (IN)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/f9/6c/1ff96c54-e0d3-c2b9-bb53-4e2b85d6634f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1d684a109cec2625343a61a4443bbcc086d27b17af67f3e22f551f2d7245f5e6.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Digi Yatra (IN)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/20/af/9020afd3-755b-93e1-bac2-4dabc5c2f684/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/22dc192b9a1f73e70727cdf673c4275afc41cf07bcdd956cece07a7ecec84c38.png",
       "source": "iOS",
       "category": "Lifestyle / Entertainment"
     },
@@ -965,6 +468,34 @@
       "name": "Duolingo: Language & Chess (NZ)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/50/9d/fc509d4d-8151-69a3-f19f-f87a176aa1ed/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1bfa217fdd0dc0014dbd3202249f17cefc591d1de3667c7db9278cdc51a8131e.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Skyss (NO)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/60/5b/a0605bbc-fd9c-2699-9ba0-efbd8869f9ed/Skyss_Prod-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/535c959296759901c17fe36cc1bfab27c6f13eae4b0f7f935313e94aba71fae2.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Starlink (AU)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/0f/3b/cb0f3b9c-c057-bd3e-2a26-3b0f8ad4ee0c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/20c004c257121e820c00feec27ea655b85bd634a734804c024b7d56cbbe17a24.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Pie VAT (SG)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/a7/5b/aca75b74-7fb8-bc55-0a9e-d4ccab23617a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/685d8161899fbcff1686f1eeba67f8c9178528dc02a47f38b6afdacc5da70315.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Swish: 10-Min Food Delivery (IN)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/f3/71/22f371c8-bb99-d23e-dd2b-fcfd31d5c90c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2463e94b522e44c22b0483f37b6b3d2645dc57dec41ba1589fa523e0c964cca9.png",
       "source": "iOS",
       "category": "Lifestyle / Entertainment"
     },
@@ -3839,6 +3370,13 @@
       "category": "Lifestyle / Entertainment"
     },
     {
+      "name": "Netflix Game Controller (NZ)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/c8/f8/ebc8f82e-e60b-8a43-3001-ee89ff7273d3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/450f0dc901851e3689ebc3e2d1d7e99741b5027851936c21c69fef1c62fc2b85.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
       "name": "Revolut Bank (NZ)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/0f/5c/d50f5c86-c0cd-4350-fa99-8a540f8dcf99/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1b8df3dd987a719ec95415e44d453d115394043c56b91562f506ad04167274b4.png",
@@ -3912,6 +3450,13 @@
       "name": "SmartThings (CH)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/73/d2/a073d200-46c9-cd20-5f1d-7c66fcf931e3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e98f94a237d2f38576a5698ee4e7b572f19940bf4107b439e949dfdc27e32a3c.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Netflix Game Controller (AU)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/c8/f8/ebc8f82e-e60b-8a43-3001-ee89ff7273d3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/450f0dc901851e3689ebc3e2d1d7e99741b5027851936c21c69fef1c62fc2b85.png",
       "source": "iOS",
       "category": "Lifestyle / Entertainment"
     },
@@ -4920,6 +4465,685 @@
       "name": "Bolt: Request a Ride (NZ)",
       "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/4d/4c/6c4d4cd9-09c3-94eb-60d9-06e4c6a83c40/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b9514a30b2e56e8b2a2c164c7a76879d8fb629e22376a15250bf9d1097eb383d.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "MobilePay (FI)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/74/b8/2374b8f1-d78e-5e50-2cd1-77a3a4556b41/VippsBlue-PROD-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6854729386c8acf4ea3c1634a139f7f41d7e0c977de6de46e1a902c4d50153ea.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "MobilePay (FI)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/7a/7b/047a7bbe-bbbe-c6cb-50af-c72e42633a80/VippsBlue-PROD-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6854729386c8acf4ea3c1634a139f7f41d7e0c977de6de46e1a902c4d50153ea.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Threads (FI)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/a0/95/7da09558-b065-df5f-6d00-2d75f7e1b1cd/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/df349c7f1cac2274269e3306b04df38976c838cf3bfdb8a2af6a2855ae440d31.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "WhatsApp (DK)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/42/4f/ea424f0c-4c75-0d57-a153-41937b4cb6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/ae51e2c1767583b827f21b57b0c39689e2c8807c9b340de8f9229cbff13908e0.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "CEWE: Photo Book & Photo Print (DK)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/c5/a9/4fc5a91c-8159-af73-8cd7-737c32578fd4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b3315de1a908fb1cd2ae897b789ded0bbfded891cbfb5b341dc149d5efd2caff.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Booking.com: Hotel Angebote (CH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/97/d9/4497d96e-bc41-3bba-729c-ed8e2acc1a06/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/37b8e11e503813221e0de3ea6930614593bec98459f2d0c1a3b46974e75e4859.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AliExpress Shopping App (CH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/18/12/6c18127a-8456-3646-9302-2be98319d818/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "MSpeech - Burmese Voice Typing (SG)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/08/fd/5d08fd9e-43c7-64e0-e175-6150a772152c/MSpeechIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/039fc652c90f889b6c962698aa13367dae5cbcbe524a7d1cf3e8875fa7a46f7d.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "MSpeech - Burmese Voice Typing (SG)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/6f/89/206f8963-45e8-5440-50f2-371e1cbd1661/MSpeechIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/039fc652c90f889b6c962698aa13367dae5cbcbe524a7d1cf3e8875fa7a46f7d.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "rednote (SG)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/ec/d2/40ecd24a-b558-aef4-ff4a-c87c9b202511/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/9f1a431edbf094d9f2d466e308b06a795018ef230e3d05ef635830a6c5c8660b.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Taobao - Online Shopping App (MY)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/90/f1/d390f174-dd28-9b27-eefd-df98d67fe764/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/95ca395919ce5b8ac9f1059aa220083a87b0862f41b9f5efe854fb63011c9c7a.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "blueplus+ (TH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/11/49/9e11497f-35dc-698a-1ab2-47bc97d2e259/AppIconPRD-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/8d588df9670d46ed58cd4aac151aecea07c71d8a366284158c620a063fd1bc8a.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Instants – an Instagram app (PH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/e8/56/8ce856ba-33cc-6087-72ed-641630243508/Prod-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a6d4d777d6f329216185d9ee4d1b202822ff71d4b0f412bf1199a94e14879768.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Truecaller: Premium Caller ID (IN)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/5a/86/e65a86d1-438d-e7d0-2a95-ad04f3d77b08/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/95e44c36cb67f0df4498f0f5cd210569a529d8e2a93d755504a5ba3e80114593.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Dominos Pizza (IN)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/dc/01/26dc01d7-89ff-6120-a36b-a78ff037b5ba/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6185fd958c282423ee83267d86f030e5f613958b9bdc6b26da73d4307be76fd1.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "MAF Carrefour Online Shopping (AE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/c3/0a/a7c30a09-da9f-c218-99b7-fbb2cf3626f9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1b6aa6de5676c65ff6890fdc0026a87f3aed4d9ab0519de2cc28e7c3595f6947.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "VPN - Super Unlimited Proxy ™ (AE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/88/7f/2f887f2f-fd19-218e-65d3-43c76eba76cb/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/438eec2d5e8b073ca42ab18b3c3274b693025fe8d9ee6e1b865f8b6f340ff7b1.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Netflix (AE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/252fb4290455e7f101a6c64669c0c94b1c0186fe96540fdecdb5fe0de72ca3ad.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "VPN - Super Unlimited Proxy ™ (SA)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/88/7f/2f887f2f-fd19-218e-65d3-43c76eba76cb/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/438eec2d5e8b073ca42ab18b3c3274b693025fe8d9ee6e1b865f8b6f340ff7b1.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "oraimo health (KE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/63/88/6f63883b-c2c9-9935-695d-a6004ef79d14/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/238b6efd47175739f95024854ef5bbe546148f9785293c8bad04689fc2d945a6.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Voxa : Translator App (KE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/d9/51/1fd9517e-cb34-4a2d-238a-f44d44de915f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/28bfdf0d8b3b9e1e897c9b1e18f0713e754098033c8b5d6113433131131a394c.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Tinder Dating App: Meet & Date (KE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/2b/d9/f92bd925-386b-3c11-df66-199f0bda2745/AppIcon-BrandFlame-0-0-1x_U007ephone-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/5cbadb50695d06f4ad22290fc6131d3ea6358ce57e45aa938dd571b40b954394.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Bumpy - International Dating (KE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/ee/a0/9eeea02e-5ade-cfb4-a5b1-a517104ef55e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/09d7259ac0dc2ca1eeb10ab7af863dff41a1bbad1510599fbc7b070623dfa022.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Translate (NG)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/26/3b/0f263b8f-6007-8b07-135b-df171761e641/TranslateApp-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/8561743756527033754d3ff97a34874e2d0387a5cebf24547c6cd0d0377ecbb7.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Tinder Dating App: Meet & Date (NG)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/2b/d9/f92bd925-386b-3c11-df66-199f0bda2745/AppIcon-BrandFlame-0-0-1x_U007ephone-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/5cbadb50695d06f4ad22290fc6131d3ea6358ce57e45aa938dd571b40b954394.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "NINAuth (NG)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/52/83/445283e8-a8b3-6ec0-97c4-0084bedcb34d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/c52c8b179065a977860bb088bfe4427df27ab9ad81b3c58e8f983de6f419b616.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "NINAuth (NG)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/9d/f4/1f9df499-e26b-b9a5-230f-71229e19811b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b839c8ab8f6ef527833bc86cab5c45d99b4615cc2470338823435f7f3c11c8ea.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Truecaller: Premium Caller ID (ZA)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/5a/86/e65a86d1-438d-e7d0-2a95-ad04f3d77b08/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/95e44c36cb67f0df4498f0f5cd210569a529d8e2a93d755504a5ba3e80114593.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ShopBack: Shop & Earn Cashback (NZ)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/83/73/f68373b6-9800-4fc0-03e3-400c132d5bc7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/76df596f8b4fa941d8c8046997a0ea7cd1610d222c997e3a673ca8b565f42546.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Messenger (NZ)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/8d/60/628d6050-939d-a84a-03a7-c5e22e85f9c6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1b75fedd8bbf4271ca9c1931fc244bfae7fd031edd7aed4ba6acf704cc6a5fce.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Entur - Travel and tickets (NO)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/64/06/a1640610-6868-a586-3ad4-d8fe44cca51a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/28cc8675f971a809422473556da42a94d35cfa2aa9d9584f140cc01a5a61eaca.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "CEWE: Photo Book & Photo Print (NO)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/c5/a9/4fc5a91c-8159-af73-8cd7-737c32578fd4/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b3315de1a908fb1cd2ae897b789ded0bbfded891cbfb5b341dc149d5efd2caff.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Tori.fi (FI)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/c5/e6/54c5e6d0-a86f-cd6a-a64f-b0a20c2a71c0/AppIcon_Tori_Release-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/401ff6a738d4d447870c919e9c3e7608da1b3f3df8ac40c58e35b2a745c711d5.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Duolingo: Language & Chess (FI)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/50/9d/fc509d4d-8151-69a3-f19f-f87a176aa1ed/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1bfa217fdd0dc0014dbd3202249f17cefc591d1de3667c7db9278cdc51a8131e.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Tradera – buy & sell (DK)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/81/40/ac814081-a3ea-eaef-42d2-b7f5f0469ca4/AppIcon-0-0-1x_U007epad-0-11-0-P3-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/23f4b2b1e1b0dc53ad26b49c6928c1a724ba4b7b942fcef50d78adeea10f97b4.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "SmartThings (DK)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/73/d2/a073d200-46c9-cd20-5f1d-7c66fcf931e3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e98f94a237d2f38576a5698ee4e7b572f19940bf4107b439e949dfdc27e32a3c.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Burger King Danmark (DK)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/c5/b7/76c5b767-bd5c-2426-a84f-d0c4a184e0e6/AppIcon-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/833e292a891352b74ee4597135394a4d7fd1ccd439137cc199feed2b997791d2.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Netflix (CH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/252fb4290455e7f101a6c64669c0c94b1c0186fe96540fdecdb5fe0de72ca3ad.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Hinge Dating App: Date & Meet (CH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/b6/6b/b6b66b09-5782-9028-b474-7c2ef6e533ff/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/19adbee32c91e956144b57be239d5eb5b075055c39bd3f345f2665966d530c87.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Depop - Buy & Sell Clothing (AU)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/5b/08/ab5b08e8-7178-90ab-f6b2-8a03a55191f7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e638ed0c8ce921405e48b0b433ecd98cf9c4e135970d40b024d9c8f1ae552c94.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "mise - meal planner (AU)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5c/77/5f/5c775f9f-3fc3-1a95-8bef-b108179b8d59/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/80a4fe64fdf5e562c840eb44d7e9dba51fc3e54e3fa3a1d4ef67a6de9b810e7d.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Netflix (AU)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/1b/31/051b3174-4b39-6722-718b-c039767e5551/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/252fb4290455e7f101a6c64669c0c94b1c0186fe96540fdecdb5fe0de72ca3ad.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ShopBack: Cashback & Rewards (TH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/83/73/f68373b6-9800-4fc0-03e3-400c132d5bc7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/76df596f8b4fa941d8c8046997a0ea7cd1610d222c997e3a673ca8b565f42546.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "status - sims but social media (PH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/13/0a/47130ae0-7fa3-b0a6-b647-6d02043915c7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b946a6b0a852eec9574bf0a83de2240e5e6b6f85726b3796585c64df635782a3.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "UAEICP (AE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/81/48/27/814827de-43a2-bd1c-ceea-eea337b61a06/NationalDay-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/cb3d1d9cf9182fbdd1cb4f6e97ae49e66e28e852b580fcd37a7e6d37cb894f52.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "UAEICP (AE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/7f/82/aa7f82c0-87c9-2eb7-ccb4-2f320f82bc14/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4137ad5d7d53760239abb8abdb8ff24745e98781d3e0d5558f43910aef3c8a65.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Al-Dawaa - صيدليات الدواء (SA)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/fa/d0/b5fad034-1608-6a00-a804-d24c3ca2be2d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/e3e20deb77dcf0790b02f6cab06086f32ef6b06ab512bbaad6e1642bd173fd15.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "VPN - Super Unlimited Proxy ™ (KE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/88/7f/2f887f2f-fd19-218e-65d3-43c76eba76cb/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/438eec2d5e8b073ca42ab18b3c3274b693025fe8d9ee6e1b865f8b6f340ff7b1.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Booking.com Travel Deals (KE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/97/d9/4497d96e-bc41-3bba-729c-ed8e2acc1a06/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/37b8e11e503813221e0de3ea6930614593bec98459f2d0c1a3b46974e75e4859.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Booking.com Travel Deals (ZA)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/97/d9/4497d96e-bc41-3bba-729c-ed8e2acc1a06/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/37b8e11e503813221e0de3ea6930614593bec98459f2d0c1a3b46974e75e4859.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Bunnings (NZ)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/72/06/2372066b-45ae-c1f8-e0e0-ec64f95cb7b6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/921349733a3d81fca1755069e806345b87e30eeb91a88515f6aac229048f9ace.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "SEEK: Jobs & Work Finder (NZ)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/42/aa/ff42aa79-4f1c-7f5e-bd32-283102b77d17/Pink-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/70d77a5e1604bdd28ccb2a655521dcd82d4f13a388da0b7bfd68219dba55c576.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "WhatsApp (NO)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/42/4f/ea424f0c-4c75-0d57-a153-41937b4cb6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/ae51e2c1767583b827f21b57b0c39689e2c8807c9b340de8f9229cbff13908e0.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AliExpress Shopping App (NO)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/18/12/6c18127a-8456-3646-9302-2be98319d818/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Revolut — Mobile Finance (FI)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/0f/5c/d50f5c86-c0cd-4350-fa99-8a540f8dcf99/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1b8df3dd987a719ec95415e44d453d115394043c56b91562f506ad04167274b4.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Andel Energi (DK)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/d5/19/98d519fa-0444-d9de-42d1-8bb0a4231ff9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/38568d5ad262a68fb0aa97c9e6d6187b563bd0b07051596d534caa912b12f3fb.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "GoWish (NL)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/35/02/103502fd-2d11-d50a-b239-6bd08646cc99/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1024a39b3f60b1ea2ca8097ef98d1147748123e6d78f59b3979152f94f3485b7.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "GoWish (NL)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/dc/90/b6dc9080-1de2-8c2e-dfd6-576cbfd1e143/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1024a39b3f60b1ea2ca8097ef98d1147748123e6d78f59b3979152f94f3485b7.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Notino: Parfüms und Kosmetik (CH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/46/b9/2346b927-60a1-b032-3042-393e2a569799/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/25c21c2ce74ed734487b8dfd8a80083ca6fa6779e5b763ddfa1051c9ec38de4c.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AliExpress Shopping App (AE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/18/12/6c18127a-8456-3646-9302-2be98319d818/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Bolt: Request a Ride (AE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/4d/4c/6c4d4cd9-09c3-94eb-60d9-06e4c6a83c40/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/b9514a30b2e56e8b2a2c164c7a76879d8fb629e22376a15250bf9d1097eb383d.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Dott – Moving us closer (AE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/36/4f/bf364f88-f8b2-1047-d8ea-56ced826ed9a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1ad3da0ac52d910eee4d1e8c7a1e376e3fc45339335b558cab55f96fd4bd36c9.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "TAMM - Abu Dhabi Government (AE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/66/1a/01661abd-7dfa-4771-1d3d-c98bebef83d3/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/7ced95185ab64f0ef616c94002f7de6b368b5718bb67469b705ea954bd6683f6.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "DramaBox - Stream Drama Shorts (KE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/aa/c4/e0aac44f-7c18-0137-0cfb-161aa4a6708e/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/01619b9d22d9896577475f00848205c7fdbbb30e44d02006815a44fa58fd1bda.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Duolingo: Language & Chess (KE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/50/9d/fc509d4d-8151-69a3-f19f-f87a176aa1ed/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1bfa217fdd0dc0014dbd3202249f17cefc591d1de3667c7db9278cdc51a8131e.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Hollywoodbets - Sport & Casino (ZA)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/97/8c/6c978c98-d9f8-b1fe-7faf-dd756f78f8db/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/05e47a4176ac51aac0a9b7d92eb4e77cd3173be64821c8c6cda314d01f9468d0.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Messenger (ZA)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/8d/60/628d6050-939d-a84a-03a7-c5e22e85f9c6/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1b75fedd8bbf4271ca9c1931fc244bfae7fd031edd7aed4ba6acf704cc6a5fce.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Tezza: Aesthetic Photo Editor (ZA)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/63/17/d66317cb-a4d0-62e3-997f-f7e7d0380de8/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/06208f27b0557a41161c977b8b9118eee691ab80bfccccc2fee686cc7437901c.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "REMA 1000 (DK)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/d7/65/e7d76541-7396-a2df-b783-cfc84f3ac596/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/488b8e1bef6054ecd42d89d83679bb56fa569edd04b8c56a84b0a63663d365c4.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "REMA 1000 (DK)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/45/b1/2645b15c-737c-be68-613b-f28812180c7e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/488b8e1bef6054ecd42d89d83679bb56fa569edd04b8c56a84b0a63663d365c4.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Deal.dk – The best deals (DK)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/5d/dd/6b5dddc4-3556-8a8b-83de-ea87ba549121/AppIcon-Dealdk-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/174060eaa1f1597657d2ee79bb8b62124f7299a4a9528ce669f5a749119e1a48.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "DramaBox - Stream Drama Shorts (IN)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/aa/c4/e0aac44f-7c18-0137-0cfb-161aa4a6708e/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/01619b9d22d9896577475f00848205c7fdbbb30e44d02006815a44fa58fd1bda.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "DramaBox - Stream Drama Shorts (IN)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/de/f6/3bdef618-7e9d-7dad-cace-1ea999e08e5e/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/01619b9d22d9896577475f00848205c7fdbbb30e44d02006815a44fa58fd1bda.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Ownly: Food Delivery App (IN)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/93/c1/8793c180-cf2d-b4a7-d9cc-eef2dcb8a711/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/8b18f2fe448679af9c324299e018c5540e31c156df9064784574ccce0f39b8a7.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Instants – an Instagram app (KE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/e8/56/8ce856ba-33cc-6087-72ed-641630243508/Prod-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/a6d4d777d6f329216185d9ee4d1b202822ff71d4b0f412bf1199a94e14879768.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "imo-International Calls & Chat (KE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/34/99/803499e5-49d5-c3ee-eb64-bbdd5ac996a8/imo-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4a8f57d3138a50efe9131f2c57b8ca98c454632759d28ef395f8e0956d4c927a.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "TV 2 Play (NO)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/5a/ae/c35aaebc-6d26-9d91-8b75-4587b4053e8b/App_Icon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/2a42d311817b599848630cd1830b5a2591daeb653740d658b4ed855f37497f46.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "FINN.no (NO)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/04/d6/6a04d68b-3bb1-d014-ce42-28e7f584ca18/AppIcon_FINN_Release-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/01de02dba364bb16d1fd8468fdde643b5c8766ed81f08cecfb7a4e1188856cf4.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Uber Eats: Food & Groceries (FI)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/07/84/2807846d-0317-d505-f8ff-ae810f8990f1/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4428776f50b5538e96d8ef3501fff4448d1dfc5e26afa44d708bdf270fbfd17d.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Duolingo: Language & Chess (DK)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/50/9d/fc509d4d-8151-69a3-f19f-f87a176aa1ed/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1bfa217fdd0dc0014dbd3202249f17cefc591d1de3667c7db9278cdc51a8131e.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Virgin Australia (AU)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/15/54/7a15544e-58b8-6531-caf9-45a4c86c6ac7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/69b8c8b10243516516b1b8f25010550a8740b628bcbc599c68b7e5f8c061937a.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "maxim — order taxi & delivery (PH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/07/62/a40762bd-79df-0ba0-385a-8f62283153dc/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/002d040250077a753a6480629e155acf8021dd6bcb80ecc13a2f7c7de504db0c.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "GlobeOne: Get More from Globe (PH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/b1/1c/b8b11c85-e5ef-ccf5-9058-99c1e1e74f24/GlobeOne-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/7b87ab94ba42d96411d3899722e8f372f08464875b1c25b7748c3ee4fb27d8b6.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Uber: Rides, eats, and more (AE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/51/38/8351389b-b96b-626f-38c7-1ae11a7d7f99/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/1a8cf94048c90a358ec63263f7a64ebf0d014fe9abf1e52f3b14c558b53db215.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Smiles: Food, Groceries & More (AE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/50/f1/cd50f19a-2725-49ac-bcd8-f3a9462694eb/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/6c5a06874b4c689f1b8d0ff069c20c09f6a51e8e37f72686dd80cc5ad646e4c9.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AliExpress Shopping App (SA)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/18/12/6c18127a-8456-3646-9302-2be98319d818/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Mobily - موبايلي (SA)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/28/7c/ab287c23-431c-526a-d596-a0c0ae4c0174/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/39bf3fce3f4e102c049a7d6d64c3bc8cdbaf44cf155d16d34a6d91b0d78544d4.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "MBC Shahid (SA)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/d1/79/d4d179c9-e761-203c-1d5b-529084d3a80c/AppIcon-0-0-1x_U007emarketing-0-0-0-11-0-0-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4fe5852e94af23139a79837bcbc1f5f9c350dfc7d2d74736f069c4a43212938d.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Booking.com: Hotel Angebote (CH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/30/00/1c30000f-c9f4-66d8-241f-64f34a2c8c5c/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/37b8e11e503813221e0de3ea6930614593bec98459f2d0c1a3b46974e75e4859.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AliExpress Shopping App (CH)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/3a/75/b13a7585-aff6-006a-ce55-4a8ef83b3181/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "FreeDrama: Watch Short Stories (NZ)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/00/01/e2000135-fc41-ee3a-67e1-8faebe5d1cdd/appIconFreeDrama-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/04a50559f5b91cc114aaa6f4b7b4570dd495f84b7231c1f8a2bbbe32fc337643.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Booking.com Travel Deals (KE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/30/00/1c30000f-c9f4-66d8-241f-64f34a2c8c5c/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/37b8e11e503813221e0de3ea6930614593bec98459f2d0c1a3b46974e75e4859.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Booking.com Travel Deals (ZA)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/30/00/1c30000f-c9f4-66d8-241f-64f34a2c8c5c/AppIcon-0-0-1x_U007epad-0-9-0-85-220.jpeg/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/37b8e11e503813221e0de3ea6930614593bec98459f2d0c1a3b46974e75e4859.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AliExpress Shopping App (NO)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/3a/75/b13a7585-aff6-006a-ce55-4a8ef83b3181/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AliExpress Shopping App (AE)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/3a/75/b13a7585-aff6-006a-ce55-4a8ef83b3181/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AliExpress Shopping App (SA)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/3a/75/b13a7585-aff6-006a-ce55-4a8ef83b3181/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/604da148c9b96bbdd71cca8203cea4da695ac604ef0f08bee7e2da85569b8133.png",
+      "source": "iOS",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Tabelog: Food planner in Japan (SG)",
+      "original_remote_url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/f4/cc/8ef4cc24-1897-c56c-ec4c-7c22609fc331/Inbound-AppIcon-iOS-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/4fe22b0af416373e68185ab8063f564e26ae666e555cdb8f5544143b1e5e8e75.png",
       "source": "iOS",
       "category": "Lifestyle / Entertainment"
     },
