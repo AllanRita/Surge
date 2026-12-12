@@ -29,3 +29,8 @@
 - 构建日志：2,192 个源地址文件（含还原的 canonical aliases）完成转换，最终 1,470 个可选实体圆角与透明度检测 PASS；异常阈值 enforced，永久删除、SHA/尺寸/时间、实体历史一对一、Publish base 检查均通过。其他图库、订阅入口和安全机制保持原规则。
 - 官方规格复核：Apple HIG 要求提交未遮罩的方形图层，由系统应用圆角；官方 Icon Composer iPhone/iPad/Mac 设计画布示例为 1024×1024。图库 512×512 CDN 图片是 Surge 使用的已渲染素材，非 App Store 开发者上传资产。现行近似超椭圆透明遮罩不是 Apple 官方精确遮罩，不能声称逐像素相同；仅符合用户要求的 Apple 风格显示。来源：https://developer.apple.com/design/human-interface-guidelines/app-icons/ 与 https://developer.apple.com/documentation/xcode/creating-your-app-icon-using-icon-composer
 - 不再重复转换已经合规的图标；新增 App Store 图标采相同样式和入库门禁，其他图库不变。后续正常维护。
+
+## Apple Flags 搜索身份修复与 myTV SUPER 排查（2026-12-12，待验收）
+- #199 显示 262 个 Unicode 旗帜序列全覆盖，另 8 个特殊旗帜，270 个来源映射到 260 个物理 PNG；US/UM、FR/CP/MF、NO/BV/SJ、ES/EA、AU/HM、SH/AC/TA、IO/DG 共 7 组同字节共享实体，去重仅显示首个名称导致 US 等搜索失效，并非图片丢失。核验原 US/UM PNG 为 160×160、四角透明。修复全部共享名称，保留 URL、实体和源账本；在 All/Flags/Emoji 及对应内部索引强制审核逻辑来源与名称覆盖。
+- myTV SUPER 总订阅共 8 项：iOS 当前及历史 2 项（512×512，实测四角 alpha=0，已圆角），Google Play 2 项（240×240 和 512×512，实测四角 alpha=255，保留官方 Google 原图），第三方 Qure Color/Light/Mini 及 Oasisic 4 项。截图第三张黑底方图可能是旧 iOS 缓存，不能确认设备缓存；仓库实际 iOS 历史 PNG 已圆角。现行 Apple 样式只适用 App Store，不擅自改 Google/作者。此次仅修复旗帜命名和验证。
+- 单一工作流提交待验收；安全机制和唯一订阅不变。

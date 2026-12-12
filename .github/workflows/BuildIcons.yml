@@ -162,6 +162,7 @@ jobs:
               return out
 
           canonical_urls={}
+          flag_display_names={}
           def pack(rows):
               # Deduplicate by exact image URL only. Never deduplicate by app name:
               # the same app may intentionally have alternate, regional or seasonal artwork.
@@ -174,7 +175,7 @@ jobs:
                   if key in urls:
                       continue
                   urls.add(key)
-                  base=r.get('published_name') or (r['name']+' · '+r['source'])
+                  base=flag_display_names.get(r['url']) or r.get('published_name') or (r['name']+' · '+r['source'])
                   if 'history_version' in r and not r.get('published_name'):
                       base+=f" · History {r['history_version']:02d}"
                   name=base
@@ -2277,6 +2278,34 @@ jobs:
           migration.update(local_source_map)
           print('Apple/Google local-only migration: mapped',len(local_source_map),'source URLs')
           print('Apple canonical aliases:',len(aliases),'Google local coverage: PASS')
+          # Byte-identical flags can represent different countries or territories.
+          # Retain one selectable URL/physical PNG, but preserve EVERY original search identity.
+          def build_flag_display_names(rows,source_map):
+              grouped={}
+              for row in rows:
+                  original=row['url']
+                  if original not in source_map:
+                      raise ValueError('Unmapped flag identity: '+original)
+                  grouped.setdefault(source_map[original],set()).add(row['name'])
+              result={}
+              preferred={'US','NO','FR','ES','AU','SH','IO'}
+              suffix=' · HD 160x160 · Third-party'
+              for url,names in grouped.items():
+                  if len(names)==1:
+                      continue
+                  labels=[s.removesuffix(suffix) for s in names]
+                  labels.sort(key=lambda s:(s.split(' · ',1)[0] not in preferred,s.casefold()))
+                  label=' / '.join(labels)+suffix+' · Apple Emoji'
+                  if not name_ok(label) or any(s not in label for s in labels):
+                      raise ValueError('Flag search identity lost: '+url)
+                  result[url]=label
+              return result
+
+          expected_flag_sources={hd_prefix+r['url'].rsplit('/',1)[-1] for r in flag_candidates}
+          if not expected_flag_sources.issubset(flag_snapshot_rows):
+              raise ValueError('Apple flag identity coverage incomplete: '+str(sorted(expected_flag_sources-set(flag_snapshot_rows))))
+          flag_display_names.update(build_flag_display_names(apple_flags,local_source_map))
+          print('Apple flag logical source identities:',len(expected_flag_sources),'shared assets with search aliases:',len(flag_display_names))
           # Generate indexes.
 
           plans=[
@@ -2484,6 +2513,19 @@ jobs:
           print('Google history preservation and registration membership: PASS')
 
           all_coverage={r['url'] for r in prepared['All.json']['icons']}
+          flag_identity_packs=['All.json',
+              'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json',
+              'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json',
+              index_root+'Apple-Flags-Icon-Library-Index.json',
+              index_root+'Apple-Emoji-Icon-Library-Index.json']
+          for file in flag_identity_packs:
+              by_url={row['url']:row['name'] for row in prepared[file]['icons']}
+              if not {local_source_map[u] for u in expected_flag_sources}.issubset(by_url):
+                  raise ValueError('Missing flag identity URL: '+file)
+              for url,label in flag_display_names.items():
+                  if by_url.get(url)!=label:
+                      raise ValueError('Missing flag search aliases: '+file+' '+url)
+          print('Apple flag search identity coverage: PASS',len(expected_flag_sources),'logical identities;',len(flag_display_names),'shared asset labels')
           for original in (historical_source_urls-{r['url'] for r in current})|{r['url'] for r in google_history}:
               if original in all_coverage or migration.get(original) not in all_coverage:
                   raise ValueError('History source not mapped exclusively to Current: '+original)
@@ -2778,7 +2820,7 @@ jobs:
               total_unmapped+=unmapped
           lines.append(f'| **Total** | **{total_physical}** | **{total_records}** | **{total_refs}** | **{total_unmapped}** |')
           lines+=['','## Directory Structure','','- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.','- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.','- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.','- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.','- Current-Icon-Libraries contains selectable packs; Index-Management contains current library indexes; History-Archive contains metadata records only; Registration-Index contains updater input data.','- All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.','','## Storage Rules','','- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.','- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json.','- Apple App Store, Emoji, Flags, Google Play and personal additions each have a metadata-only history record per owned local physical icon; all source observations and historical versions are retained within its record. Shared assets are recorded only by their physical owning library.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork is retained in history metadata and verified local Current assets.','- Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.',
-              '- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.','- Deduplicate identical image URLs and byte-identical Apple PNGs; retain source identities. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Apple App Store artwork uses an Apple-like rounded-square PNG mask with transparent corners; existing and new images are validated before publication.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Apple, Google and personal additions source URLs remain in maintenance metadata; only verified canonical local PNGs appear in their selectable libraries. Other author packs retain their original source URLs except licensed Icons8 SVG-to-PNG compatibility assets.','','## Sources','']+[
+              '- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.','- Deduplicate identical image URLs and byte-identical Apple PNGs; retain source identities. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Apple App Store artwork uses an Apple-like rounded-square PNG mask with transparent corners; existing and new images are validated before publication.','- Identical flag PNGs may share one URL; all corresponding country/territory names and codes must remain searchable in the combined display label.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Apple, Google and personal additions source URLs remain in maintenance metadata; only verified canonical local PNGs appear in their selectable libraries. Other author packs retain their original source URLs except licensed Icons8 SVG-to-PNG compatibility assets.','','## Sources','']+[
               f'- [{s}]({u})'
               for s,u in SOURCES+EXTRA
           ]

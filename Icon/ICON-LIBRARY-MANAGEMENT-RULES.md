@@ -16,6 +16,8 @@
 
 - Apple App Store 全部既有与新增可选图标统一 Apple 风格圆角方形（近似 Apple superellipse、抗锯齿、四角真实透明），PNG；不加白底、边框、水印，不拉伸、不放大冒充清晰度；原有透明区保留，非正方形仅透明补边，不改变图标命名、应用身份、地区或版本。仅 App Store 适用，不处理 Emoji、Flags、Google 或其他图库。转换须可重复执行而不反复修改图片；入库及总发布校验尺寸、透明角和遮罩。首次授权样式迁移核对原 SHA-256，记录转换前后哈希及时间，同步历史账本；未经授权的其他字节变更仍拦截。不得因裁切后相似而丢弃原始不同版本。
 
+- Apple Flags 同字节实体共享 PNG/URL 时，必须在统一可选显示名称中保留全部对应国家、地区代码及全名（如 US / UM），不得仅保留首个来源名称。总订阅、Flags、Emoji 及系列内部索引须检查所有源身份映射及搜索名称；历史仍按物理实体一条记录，禁止为了名称重复存图片。国家旗帜（含特殊旗帜）按实际来源清单检查完整性，缺失不得发布。
+
 ## 3. 历史记录
 - Apple App Store、Emoji、Flags、Google Play、个人补充各拥有一个 schema-v3 历史账本。History-Archive 只存元数据，绝不存 PNG、不作索引或订阅。每个物理拥有目录内的实体一条记录，source_records 保存多个来源/原 URL/名称/类别/可用版本；selectable_url 对应本地实体。未映射源单列 unmapped_source_records，不计入实体数。App Store 版本明细是辅助数据。每条实体记录统一添加 sha256（本地 PNG 实际字节）、first_fetched_at（可核实的首次下载 UTC 时间）、first_recorded_at（首次生成该字段时间）、last_verified_at（实际校验 UTC 时间）、width、height、first_fetch_evidence。既往首次抓取时间无法验证的为 null / legacy_unknown，不用迁移日期冒充历史下载时间；新抓取记录真实日期。已记录 SHA-256 不得无授权改变。
 - 本地实体数量与历史 records 精确相等，集合相等；同一 Flags 被 Emoji 引用不重复统计。验证本地 PNG、当前图库引用、All.json 覆盖、映射一致性。仅在实体验证及映射完成后清理旧 History PNG；无法恢复则保留原始记录并标明未映射。
