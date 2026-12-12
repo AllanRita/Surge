@@ -52,11 +52,11 @@ SOFTWARE.
 
 | Index | Icons | Link |
 |---|---:|---|
-| All.json | 25392 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
+| All.json | 25424 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
 | Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json | 1 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json | 3542 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json | 260 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 1401 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
+| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 1433 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
 | Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json | 7609 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) |
 | Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json | 7159 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json) |
 | Authors-Icon-Libraries/Qure-Color-Icon-Library.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Qure-Color-Icon-Library.json) |
@@ -82,11 +82,11 @@ SOFTWARE.
 
 | Series | Local physical icons | History records | Selectable references | Unmapped source observations |
 |---|---:|---:|---:|---:|
-| Apple-App-Store | 1401 | 1401 | 1401 | 0 |
+| Apple-App-Store | 1433 | 1433 | 1433 | 0 |
 | Apple-Emoji | 3282 | 3282 | 3542 | 0 |
 | Apple-Flags | 260 | 260 | 260 | 0 |
 | Google-Play | 7609 | 7609 | 7609 | 0 |
-| **Total** | **12552** | **12552** | **12812** | **0** |
+| **Total** | **12584** | **12584** | **12844** | **0** |
 
 ## Directory Structure
 
@@ -2341,14 +2341,75 @@ SOFTWARE.
 - [6777930608](https://apps.apple.com/dk/app/id6777930608)
 - [585027354](https://apps.apple.com/dk/app/id585027354)
 - [6762978272](https://apps.apple.com/dk/app/id6762978272)
+- [1087780386](https://apps.apple.com/de/app/id1087780386)
+- [524943492](https://apps.apple.com/de/app/id524943492)
+- [6740224837](https://apps.apple.com/de/app/id6740224837)
+- [714121079](https://apps.apple.com/de/app/id714121079)
+- [1058959277](https://apps.apple.com/de/app/id1058959277)
+- [1115120118](https://apps.apple.com/it/app/id1115120118)
+- [1001501844](https://apps.apple.com/it/app/id1001501844)
+- [1076895831](https://apps.apple.com/it/app/id1076895831)
+- [1261812151](https://apps.apple.com/it/app/id1261812151)
+- [6793283116](https://apps.apple.com/it/app/id6793283116)
+- [944875099](https://apps.apple.com/id/app/id944875099)
+- [416048305](https://apps.apple.com/id/app/id416048305)
+- [6514312894](https://apps.apple.com/id/app/id6514312894)
+- [898244857](https://apps.apple.com/id/app/id898244857)
+- [6477489729](https://apps.apple.com/id/app/id6477489729)
+- [1072038396](https://apps.apple.com/vn/app/id1072038396)
+- [1173985273](https://apps.apple.com/vn/app/id1173985273)
+- [647268330](https://apps.apple.com/vn/app/id647268330)
+- [1521647264](https://apps.apple.com/vn/app/id1521647264)
+- [1086505626](https://apps.apple.com/vn/app/id1086505626)
+- [1454358771](https://apps.apple.com/tr/app/id1454358771)
+- [6761867072](https://apps.apple.com/tr/app/id6761867072)
+- [1644664646](https://apps.apple.com/tr/app/id1644664646)
+- [429047995](https://apps.apple.com/tr/app/id429047995)
+- [1234494259](https://apps.apple.com/tr/app/id1234494259)
+- [6445905219](https://apps.apple.com/il/app/id6445905219)
+- [412802326](https://apps.apple.com/il/app/id412802326)
+- [6478287397](https://apps.apple.com/il/app/id6478287397)
+- [6759491629](https://apps.apple.com/il/app/id6759491629)
+- [1317978215](https://apps.apple.com/il/app/id1317978215)
+- [1662451643](https://apps.apple.com/qa/app/id1662451643)
+- [368677368](https://apps.apple.com/qa/app/id368677368)
+- [284815942](https://apps.apple.com/qa/app/id284815942)
+- [1370293473](https://apps.apple.com/qa/app/id1370293473)
+- [1457458384](https://apps.apple.com/qa/app/id1457458384)
+- [6810800576](https://apps.apple.com/kw/app/id6810800576)
+- [1662451643](https://apps.apple.com/kw/app/id1662451643)
+- [6477489729](https://apps.apple.com/kw/app/id6477489729)
+- [368677368](https://apps.apple.com/kw/app/id368677368)
+- [6451006397](https://apps.apple.com/kw/app/id6451006397)
+- [6739450752](https://apps.apple.com/eg/app/id6739450752)
+- [6743737857](https://apps.apple.com/eg/app/id6743737857)
+- [780125801](https://apps.apple.com/eg/app/id780125801)
+- [451001072](https://apps.apple.com/eg/app/id451001072)
+- [6446901002](https://apps.apple.com/eg/app/id6446901002)
+- [1403752831](https://apps.apple.com/sg/app/id1403752831)
+- [6766795247](https://apps.apple.com/sg/app/id6766795247)
+- [1179744119](https://apps.apple.com/nz/app/id1179744119)
+- [1666653815](https://apps.apple.com/nz/app/id1666653815)
+- [6770797849](https://apps.apple.com/nz/app/id6770797849)
+- [6798604352](https://apps.apple.com/no/app/id6798604352)
+- [363590051](https://apps.apple.com/no/app/id363590051)
+- [585027354](https://apps.apple.com/no/app/id585027354)
+- [6472725802](https://apps.apple.com/no/app/id6472725802)
+- [1446075923](https://apps.apple.com/no/app/id1446075923)
+- [954827314](https://apps.apple.com/fi/app/id954827314)
+- [1475911720](https://apps.apple.com/fi/app/id1475911720)
+- [953467181](https://apps.apple.com/dk/app/id953467181)
+- [1064216828](https://apps.apple.com/dk/app/id1064216828)
+- [1591065051](https://apps.apple.com/dk/app/id1591065051)
+- [1199780189](https://apps.apple.com/dk/app/id1199780189)
 
 ## Apple icon history
 
-Current app records before packing: 2206
-Visible current icons: 1401
+Current app records before packing: 2267
+Visible current icons: 1433
 Visible historical URLs: 800
 Hidden historical URLs: 0
-Archived versions: 3263
+Archived versions: 3326
 
 ## Google Play
 
@@ -2364,8 +2425,8 @@ Up to 60 eligible URLs per source are checked per run using four bounded workers
 
 ## Security
 
-Permanent user-directed deletion registry: [Deleted-Icon-Registry.json](Workflow-Data/Deleted-Icon-Registry.json). All selectable packs, known source mappings and local PNG hashes are checked before publication. Only explicit user authorization changes this registry. See [current management rules](ICON-LIBRARY-MANAGEMENT-RULES.md) and [current handoff](SURGE-ICON-LIBRARY-HANDOFF.md).
-
 Source cache fallback is revalidated; first-time source failures stop publication. Build and publish permissions are separated.
 
 HTTPS, trusted domains and paths, exact Apple app IDs, blocked redirects, size limits, abnormal non-archive change detection, fixed checkout and restricted staging. HD flag pilot reads only PNG headers to check dimensions and alpha-channel metadata; image bodies are not virus-scanned.
+
+Permanent user-directed deletion registry: [Deleted-Icon-Registry.json](Workflow-Data/Deleted-Icon-Registry.json). All selectable packs, known source mappings and local PNG hashes are checked before publication. Only explicit user authorization changes this registry. See [current management rules](ICON-LIBRARY-MANAGEMENT-RULES.md) and [current handoff](SURGE-ICON-LIBRARY-HANDOFF.md).
