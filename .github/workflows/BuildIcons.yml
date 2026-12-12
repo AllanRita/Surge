@@ -15,6 +15,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
+    outputs:
+      base_sha: ${{ steps.build_base.outputs.sha }}
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 120
@@ -26,9 +28,13 @@ jobs:
           persist-credentials: false
 
       - name: Record build base commit
+        id: build_base
         run: |
+          set -euo pipefail
           mkdir -p Icon/Workflow-Data
-          git rev-parse HEAD > Icon/Workflow-Data/Build-Base-SHA.txt
+          sha="$(git rev-parse HEAD)"
+          printf '%s\n' "$sha" > Icon/Workflow-Data/Build-Base-SHA.txt
+          printf 'sha=%s\n' "$sha" >> "$GITHUB_OUTPUT"
 
       - name: Install SVG rasterizer
         run: sudo apt-get update && sudo apt-get install -y librsvg2-bin python3-pil
@@ -189,7 +195,10 @@ jobs:
               return result
 
           def safe_path(file):
-              p=Path('Icon')/file
+              rel=Path(file)
+              if rel.is_absolute() or '..' in rel.parts or not rel.parts:
+                  raise ValueError('Unsafe relative path: '+str(file))
+              p=Path('Icon')/rel
               if any(x.is_symlink() for x in [p,*p.parents]):
                   raise ValueError('Unsafe file path: '+file)
               return p
@@ -201,6 +210,70 @@ jobs:
               if p.stat().st_size>MAX_BYTES:
                   raise ValueError('File too large: '+file)
               return json.loads(p.read_text(encoding='utf-8'),object_pairs_hook=unique_object)
+
+          # Permanent user-directed deletion registry: never generated or modified by automation.
+          def deletion_keys(url):
+              if not isinstance(url,str) or not url:
+                  return set()
+              decoded=unquote(url)
+              keys={'url:'+decoded}
+              p=urlsplit(decoded)
+              if p.scheme=='https' and p.netloc=='play-lh.googleusercontent.com':
+                  token=p.path.split('=')[0]
+                  if re.fullmatch(r'/[A-Za-z0-9_-]+',token): keys.add('google:'+token)
+              return keys
+
+          def deletion_registry_keys(data):
+              if not isinstance(data,dict) or data.get('schema_version')!=1 or not isinstance(data.get('entries'),list):
+                  raise ValueError('Missing or invalid permanent deletion registry')
+              keys=set()
+              ids=set()
+              for row in data['entries']:
+                  if not isinstance(row,dict) or not all(isinstance(row.get(k),str) and row[k].strip() for k in ('id','reason','user_authorization')):
+                      raise ValueError('Invalid permanent deletion record')
+                  if row['id'] in ids: raise ValueError('Duplicate permanent deletion ID')
+                  ids.add(row['id'])
+                  urls=row.get('urls',[])
+                  hashes=row.get('sha256',[])
+                  if not isinstance(urls,list) or not isinstance(hashes,list) or not (urls or hashes):
+                      raise ValueError('Deletion record requires exact URL or verified SHA-256')
+                  for u in urls:
+                      if not isinstance(u,str) or not u.startswith('https://') or len(u)>2048 or not urlsplit(u).netloc or any(ord(c)<=32 for c in u):
+                          raise ValueError('Invalid deleted-artwork URL')
+                      keys.update(deletion_keys(u))
+                  for digest in hashes:
+                      if not isinstance(digest,str) or not re.fullmatch(r'[0-9a-f]{64}',digest):
+                          raise ValueError('Invalid deleted-artwork hash')
+                      keys.add('sha256:'+digest)
+              return keys
+
+          def deletion_conflicts(keys,published,mappings,local_hashes):
+              blocked={u for u in published if keys & deletion_keys(u)}
+              for original,target in mappings.items():
+                  if target in published and keys & deletion_keys(original):
+                      blocked.add(target)
+              for digest,paths in local_hashes.items():
+                  if 'sha256:'+digest in keys:
+                      blocked.update(paths)
+              return blocked
+
+          def test_deletion_registry():
+              a='https://play-lh.googleusercontent.com/test=w160-h160'
+              b='https://play-lh.googleusercontent.com/test=w512-h512'
+              local=BASE+'Personal-Icon-Libraries/test.png'
+              remote='https://example.org/deleted.png'
+              digest='a'*64
+              keys=deletion_registry_keys({'schema_version':1,'entries':[{'id':'test','reason':'test','user_authorization':'synthetic','urls':[a,remote],'sha256':[digest]}]})
+              assert deletion_conflicts(keys,{local,b,remote},{a:local},{digest:['Icon/test.png']})=={local,b,remote,'Icon/test.png'}
+              assert not deletion_conflicts(keys,{'https://example.org/distinct-variant.png'}, {}, {'b'*64:['Icon/other.png']})
+              try:
+                  deletion_registry_keys({'schema_version':1,'entries':[{'id':'bad','reason':'test','user_authorization':'test','urls':[],'sha256':[]}]})
+              except ValueError: pass
+              else: raise AssertionError('Invalid registry entry accepted')
+          test_deletion_registry()
+          permanent_deletion_registry=read('Workflow-Data/Deleted-Icon-Registry.json')
+          permanent_deletion_keys=deletion_registry_keys(permanent_deletion_registry)
+          print('Global permanent deletion registry: enforced;',len(permanent_deletion_registry['entries']),'explicit records')
 
           additions_registration=read('Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Registration-Index.json')
           apple_registration=read('Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json')
@@ -788,7 +861,7 @@ jobs:
           def candidate_is_resolved(row,tokens):
               original=artwork_token(row.get('url',''))
               official=artwork_token(row.get('official_artwork_url',''))
-              return original in tokens or (row.get('identity_status') in {'store_listing_matched','official_artwork_verified'} and bool(official) and official in tokens)
+              return bool(permanent_deletion_keys & (deletion_keys(row.get('url',''))|deletion_keys(row.get('official_artwork_url','')))) or original in tokens or (row.get('identity_status') in {'store_listing_matched','official_artwork_verified'} and bool(official) and official in tokens)
 
           # Do not automatically rediscover archived artwork removed from registration.
           archived_tokens={artwork_token(r['url']) for r in clean('Google Play',read('Workflow-Data/Google-Play-History-State.json',{'icons':[]})['icons'])}
@@ -912,7 +985,7 @@ jobs:
           for row in verified_google:
               official=row['official_artwork_url']
               token=artwork_token(official)
-              if not token or token in existing_google_tokens or artwork_token(row.get('url','')) in archived_tokens:
+              if not token or token in existing_google_tokens or artwork_token(row.get('url','')) in archived_tokens or permanent_deletion_keys & (deletion_keys(official)|deletion_keys(row.get('url',''))|{'sha256:'+hashlib.sha256(official_prevalidated[official]).hexdigest()}):
                   continue
               title=row['official_title'].strip()
               for suffix in (' - Apps on Google Play',' – Apps on Google Play',' | Apps on Google Play',' Apps on Google Play'):
@@ -2333,6 +2406,24 @@ jobs:
           for asset in sorted(Path('Icon').rglob('*.png')):
               if asset.is_file() and not asset.is_symlink():
                   local_hash_groups[hashlib.sha256(asset.read_bytes()).hexdigest()].append(str(asset))
+          # Global final gate across all selectable packs, source aliases, and actual local PNG bytes.
+          # Do not delete files or guess prior user requests; if a confirmed deletion reappears,
+          # stop before artifact generation. Historical metadata itself is allowed to survive.
+          published_urls={row['url'] for file,payload in prepared.items()
+                          if (file=='All.json' or file.endswith('-Icon-Library.json') or file.endswith('-Icon-Library-Index.json'))
+                          and isinstance(payload,dict) for row in payload.get('icons',[])}
+          deletion_mappings=dict(migration,**local_source_map)
+          for ledger in aligned_ledgers.values():
+              for record in ledger['records']:
+                  for observation in record['source_records']:
+                      original=observation.get('original_remote_url')
+                      if original and permanent_deletion_keys & deletion_keys(original):
+                          deletion_mappings[original]=record['selectable_url']
+          conflicts=deletion_conflicts(permanent_deletion_keys,published_urls,deletion_mappings,local_hash_groups)
+          if conflicts:
+              print('SECURITY BLOCK: explicitly deleted icon would reappear:',json.dumps(sorted(conflicts)[:100],ensure_ascii=True))
+              raise ValueError('Permanent deletion registry blocks publication; reconcile the approved deletion without losing history')
+          print('Global permanent deletion validation: PASS')
           duplicate_groups=[paths for paths in local_hash_groups.values() if len(paths)>1]
           print('Local PNG exact-content audit:',len(local_hash_groups),'unique hashes;',len(duplicate_groups),'duplicate groups;',sum(len(g)-1 for g in duplicate_groups),'additional copies')
           for paths in duplicate_groups:
@@ -2506,7 +2597,9 @@ jobs:
               '',
               'Source cache fallback is revalidated; first-time source failures stop publication. Build and publish permissions are separated.',
               '',
-              'HTTPS, trusted domains and paths, exact Apple app IDs, blocked redirects, size limits, abnormal non-archive change detection, fixed checkout and restricted staging. HD flag pilot reads only PNG headers to check dimensions and alpha-channel metadata; image bodies are not virus-scanned.'
+              'HTTPS, trusted domains and paths, exact Apple app IDs, blocked redirects, size limits, abnormal non-archive change detection, fixed checkout and restricted staging. HD flag pilot reads only PNG headers to check dimensions and alpha-channel metadata; image bodies are not virus-scanned.',
+              '',
+              'Permanent user-directed deletion registry: [Deleted-Icon-Registry.json](Workflow-Data/Deleted-Icon-Registry.json). All selectable packs, known source mappings and local PNG hashes are checked before publication. Only explicit user authorization changes this registry. See [current management rules](ICON-LIBRARY-MANAGEMENT-RULES.md) and [current handoff](SURGE-ICON-LIBRARY-HANDOFF.md).'
           ]
 
           encoded={
@@ -2632,7 +2725,7 @@ jobs:
       - name: Secure checkout
         uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
         with:
-          ref: main
+          ref: ${{ needs.build.outputs.base_sha }}
           persist-credentials: false
       - name: Download validated indexes
         uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
@@ -2862,16 +2955,20 @@ jobs:
             build_base_sha=$(cat Icon/Workflow-Data/Build-Base-SHA.txt)
             pushed=false
             for attempt in 1 2 3 4 5; do
-              git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" fetch origin main
+              git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" fetch --depth=1 origin main
               # Never publish stale artifacts over newer icon inputs or outputs.
               if ! git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon .github/workflows/BuildIcons.yml; then
                 echo "Icon inputs or outputs changed during build; rebuild from latest main." >&2
                 exit 1
               fi
-              if ! git rebase FETCH_HEAD; then
-                git rebase --abort
-                echo "Concurrent changes conflict; rebuild from latest main." >&2
-                exit 1
+              # Rebase only our single publishing commit, even on a shallow checkout.
+              publish_parent=$(git rev-parse HEAD^)
+              if [ "$publish_parent" != "$(git rev-parse FETCH_HEAD)" ]; then
+                if ! git rebase --onto FETCH_HEAD "$publish_parent" HEAD; then
+                  git rebase --abort || true
+                  echo "Concurrent changes conflict; rebuild from latest main." >&2
+                  exit 1
+                fi
               fi
               if git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" push origin HEAD:main; then
                 pushed=true

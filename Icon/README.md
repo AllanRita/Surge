@@ -2364,6 +2364,8 @@ Up to 60 eligible URLs per source are checked per run using four bounded workers
 
 ## Security
 
+Permanent user-directed deletion registry: [Deleted-Icon-Registry.json](Workflow-Data/Deleted-Icon-Registry.json). All selectable packs, known source mappings and local PNG hashes are checked before publication. Only explicit user authorization changes this registry. See [current management rules](ICON-LIBRARY-MANAGEMENT-RULES.md) and [current handoff](SURGE-ICON-LIBRARY-HANDOFF.md).
+
 Source cache fallback is revalidated; first-time source failures stop publication. Build and publish permissions are separated.
 
 HTTPS, trusted domains and paths, exact Apple app IDs, blocked redirects, size limits, abnormal non-archive change detection, fixed checkout and restricted staging. HD flag pilot reads only PNG headers to check dimensions and alpha-channel metadata; image bodies are not virus-scanned.

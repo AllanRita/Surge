@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "description": "Permanent, explicitly user-authorized deleted artwork only. Empty until matching prior deletion evidence or a new explicit user instruction is verified. Automation must never edit this file. Exact HTTPS URLs (Google token normalized) and/or verified local PNG SHA-256; entries require id, reason and user_authorization.",
+  "entries": []
+}
