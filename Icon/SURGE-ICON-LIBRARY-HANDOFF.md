@@ -58,3 +58,16 @@
 ## 区域图标撤回及新版预览（2026-12-12）
 - #203 / 48975441603 Build + Publish success，发布提交 0614152341d3a78aa1311be0822594fe6da9fab0；All.json 25,560，个人补充 8，实体/历史 12,721。用户明确撤回上述七枚文字飘扬旗帜，按永久删除规则同批删除其 PNG、登记、总订阅、当前图库、相关历史源记录、映射，登记精确 URL 与 SHA-256；保留 ADN。撤回后 All.json 25,553、个人补充 1、实体/历史 12,714、可选引用 12,974。下一正常工作流复验。
 - 新版依用户提供蓝海/浅陆/橙色高亮地球参考制作预览；未经用户明确确认不上传新版，不开始登记或入库。旧图标 SHA 禁止自动恢复，新设计可在批准后以不同哈希独立登记。安全机制及唯一订阅不变。
+
+## 原创八款区域地图旗帜（2026-12-12，用户已确认）
+- 用户批准浅蓝统一底色、分区色彩及轻微飘动的八款设计，要求英文名称与 Apple Flags 结构一致；仅存个人补充，明确 Personal 来源，非 Apple 官方。以下为实际登记名及独立 SHA-256：
+  - ASIA · East, South & North Asia Flag · North Asia & SEA · HD 512x512 · Personal: 21788c3a7048b6d5418909847374b837e43e20c07532e75601dee0f4a4da157b
+  - WEST ASIA · West Asia & Middle East Flag · ME · HD 512x512 · Personal: 79905bb52bf3171b2dbde34d1cef901d832d6e5c41191a185a5fbe286a6a11c0
+  - EUROPE · Europe Flag · HD 512x512 · Personal: 8b320f79d9a16553f51dd8af7440766911f9dd441566769d8a44926aed0e4b36
+  - OCEANIA · Oceania Flag · HD 512x512 · Personal: 0e47feed90a87cdf10bcf74e8d1254ec4d5c7cbd5b9dc46c07aabc3ccf1076d2
+  - NORTH AMERICA · North America Flag · HD 512x512 · Personal: 65b20d6eb55664ec1659f9d01866311d8c14cf32f2499d2e21728856f80481a3
+  - LATAM · Latin America & Caribbean Flag · HD 512x512 · Personal: d28c6e38f325cd1f174b7440b37078ccdd1afdf62523eb176c5a2290ba0e8976
+  - AFRICA · Africa Flag · HD 512x512 · Personal: e5d2180497a00b1df37c6ec5f6974a231e42601929adb6b0103ee87b31883966
+  - OVS · Overseas Territories & Polar Regions Flag · HD 512x512 · Personal: 91bcedb943285d5e90cc560de390e4258ee8307f46288712eeca17a45d208324
+- 8 张从已批准预览分离独立 512×512 透明 PNG、四角透明；实际原生旗帜内容短边 281–283px（未放大），解码、尺寸、唯一 SHA 与删除清单检查通过；历史首次抓取 null / local_original，实际登记/验证时间已写入。原七款被拒绝设计的删除记录原样保留。All.json 25,561、个人补充 9、实体/历史各 12,722、可选引用 12,982、未映射 0。大洋洲不高亮南极，南北极单独纳入海外领地图标。订阅、Apple/Google、Rule/ 及安全机制不变。
+- 本次为协调数据提交，等待下一正常 Build + Publish 工作流正式验收；不得声称流水线已经通过。

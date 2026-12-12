@@ -12,7 +12,7 @@
 
 ## 2. 本地图库与抓取
 ### 2.1 图标存入规则
-- 自制原创个人图标允许以仓库 `Personal-Additions-Icon-Library/Local-Icon-Assets/` SHA-256 文件名 PNG 作为登记来源；严格核对同仓路径、实际字节哈希、尺寸并直接读取本地文件，不作远程抓取。区域策略组原创图标采用 512×512 PNG、四角透明；保留英文策略组名称及可搜索别名，非国家官方旗帜。历史首次实际记录时间不得伪装成下载时间，`first_fetched_at` 为 null、`first_fetch_evidence=local_original`。其他作者外链和 Apple/Google 原有规则不变。
+- 自制原创个人图标允许以仓库 `Personal-Additions-Icon-Library/Local-Icon-Assets/` SHA-256 文件名 PNG 作为登记来源；严格核对同仓路径、实际字节哈希、尺寸并直接读取本地文件，不作远程抓取。区域策略组原创图标采用 512×512 PNG、四角透明；保留英文策略组名称及可搜索别名，原创区域旗帜使用与 Apple Flags 一致的英文结构（地区简称 · English Region Flag · HD 512x512 · Personal）；不得冒用 ISO 国家代码、Apple Emoji 来源或国家官方旗帜身份。历史首次实际记录时间不得伪装成下载时间，`first_fetched_at` 为 null、`first_fetch_evidence=local_original`。其他作者外链和 Apple/Google 原有规则不变。
 - 所有新 Apple、Google、个人补充可选图标先核对官方应用身份与原始来源，检查格式、尺寸、解码、路径，精确去重，存为对应图库实体 PNG，再登记历史映射和更新 All.json；未通过的候选不得进入订阅。
 - Apple 官方地区榜单，全球地区轮换，最多 40 个榜单/轮、5 个新增登记/地区、登记上限 3000；核对应用 ID，轮询缓存与官方数据。Google 核对包名、官方页面、标题、开发者和图片；不匹配的候选保留待审，只有唯一可信官方图标可替代过期榜单图标。不得声称有限候选覆盖全世界应用市场。
 - Apple Flags 规格 160px（实际最低检查 160px）；Apple Emoji 来源链标注 240px，新高清补充最低 160px，不得为 240px 重新转换整个现有图库；保留已验收资产，Unicode 精确对应、失败重试和冷却。Apple App Store 新下载最低 240px；Google 新验证图标最低 160px且正方形，旧登记下载最低 160px；Icons8 PNG 512×512。统一最低真实短边 160px；既有更高要求保持。所有个人本地实体在发布前解码复核尺寸，低于阈值阻止发布，不能覆盖或误删旧资产；其他作者链接继续 remote，新来源须验证≥160px才入选，现存外链按批次轮检并记录不合格/未验证状态，待真实高质量替代或明确授权清理，不擅自删图。不得以放大冒充高清，不重新引入明确删除的低清内容。
