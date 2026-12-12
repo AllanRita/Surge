@@ -1,5 +1,29 @@
 {
   "schema_version": 1,
   "description": "Permanent, explicitly user-authorized deleted artwork only. Empty until matching prior deletion evidence or a new explicit user instruction is verified. Automation must never edit this file. Exact HTTPS URLs (Google token normalized) and/or verified local PNG SHA-256; entries require id, reason and user_authorization.",
-  "entries": []
+  "entries": [
+    {
+      "id": "2026-12-12-rejected-regional-flag-designs-v1",
+      "reason": "User rejected the seven original text-based waving regional flag designs; remove their exact assets, not future newly approved globe artwork.",
+      "user_authorization": "2026-12-12 user: 把这几个图标删了吧，以我发你的这个图标为基准，进行优化美化修改。完善后发我看一下，我觉得可以你再上传",
+      "urls": [
+        "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/c1e543cbdd311983ea3f4bea3d67b660c4a8d0eadefc0ed84a5cc9f56f3f7c8e.png",
+        "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/b45439420229f58efe9e14e580ae91ac4b69883e33dd49a1c973c61d8d58ddea.png",
+        "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/6ad0c37de031a104f0dfb450307c52179dc3c313243774682dfbb982b712bca8.png",
+        "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/fdea7b5afd697a7cba6279db2fe07b1a281872dc852a3dfe29817dc9be2edaf5.png",
+        "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/38d08c1800590716d819b15a2b3a3d385a8b9c6c405a4f3605628625ff08a42d.png",
+        "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/cdca168fd08e2c2fe4676280055754fdfaa4aad0e5d000070837749fd5f11c0d.png",
+        "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/f8fcd5b45a305ba82dad67ee24a88fdcf9ab74e8c6cf284239bd3607d524c7ce.png"
+      ],
+      "sha256": [
+        "c1e543cbdd311983ea3f4bea3d67b660c4a8d0eadefc0ed84a5cc9f56f3f7c8e",
+        "b45439420229f58efe9e14e580ae91ac4b69883e33dd49a1c973c61d8d58ddea",
+        "6ad0c37de031a104f0dfb450307c52179dc3c313243774682dfbb982b712bca8",
+        "fdea7b5afd697a7cba6279db2fe07b1a281872dc852a3dfe29817dc9be2edaf5",
+        "38d08c1800590716d819b15a2b3a3d385a8b9c6c405a4f3605628625ff08a42d",
+        "cdca168fd08e2c2fe4676280055754fdfaa4aad0e5d000070837749fd5f11c0d",
+        "f8fcd5b45a305ba82dad67ee24a88fdcf9ab74e8c6cf284239bd3607d524c7ce"
+      ]
+    }
+  ]
 }
