@@ -3,10 +3,6 @@
   "description": "Verified local PNG assets and external author image URLs; rights remain with their owners.",
   "icons": [
     {
-      "name": "AC · Ascension Island Flag · HD 160x160 · Third-party · Apple Emoji",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/2d7865a6b477ab2157061c6613836929bd54f0beb30b4cdb63bd81a95d18e0dc.png"
-    },
-    {
       "name": "AD · Andorra Flag · HD 160x160 · Third-party · Apple Emoji",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/8d1ead82e63cc3925265a9f87caac0c0c954c2b083182c65b58d07fd11fe52e6.png"
     },
@@ -55,7 +51,7 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/1a26bb8a51288eac6620229161de6fd847dc55969e2de062b0448645cd31bbfd.png"
     },
     {
-      "name": "AU · Australia Flag · HD 160x160 · Third-party · Apple Emoji",
+      "name": "AU · Australia Flag / HM · Heard & McDonald Islands Flag · HD 160x160 · Third-party · Apple Emoji",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/572b1211d4daff28d652a1fea3da6e5d3c0f5014a25279120787bd782efbec60.png"
     },
     {
@@ -139,10 +135,6 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/2d8773576e006ebaa2f3f2242b36b361314c268b0b810ecc328a1fce754cd147.png"
     },
     {
-      "name": "BV · Bouvet Island Flag · HD 160x160 · Third-party · Apple Emoji",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/4cf38d6d19994a1ac885c66b7dc78fe84518cb13d147eaa2fb781012cd9cb9e0.png"
-    },
-    {
       "name": "BW · Botswana Flag · HD 160x160 · Third-party · Apple Emoji",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/bab0446c71c4969415bc17a174cdb8dbce4d36e832fc6e404f83b19e640939f3.png"
     },
@@ -207,10 +199,6 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/80b747d88aec980fd3be3d84b622fbf0afd3f28f79d99540a18acba8810e706a.png"
     },
     {
-      "name": "CP · Clipperton Island Flag · HD 160x160 · Third-party · Apple Emoji",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/0ffaaa105eb1a409eef7450e2011bee784f45c0057504b85b8522c7cd89e85be.png"
-    },
-    {
       "name": "CQ · Sark Flag · HD 160x160 · Third-party · Apple Emoji",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/cdcd7412c2cc42fce06b6538d28e75e01b20f4743390c721e9e1f045830fd44c.png"
     },
@@ -251,10 +239,6 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/614e74be09d3ec8d5ff2cfa12993a565c27b682e32660ad8b7247fcec8088aba.png"
     },
     {
-      "name": "DG · Diego Garcia Flag · HD 160x160 · Third-party · Apple Emoji",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/16c368147d29ea86796a3f60ecf996bc9a0414c2af496703db8fd666191f5332.png"
-    },
-    {
       "name": "DJ · Djibouti Flag · HD 160x160 · Third-party · Apple Emoji",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/32032c0cbbaee8d7433dee1ebcbb1e30071eba7ae591b122fdfd603de63b7bd2.png"
     },
@@ -273,10 +257,6 @@
     {
       "name": "DZ · Algeria Flag · HD 160x160 · Third-party · Apple Emoji",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/3a2c90d4462bce62fdd1e5cb5eca6d314d32a6589449958e9546680f17ab8e5c.png"
-    },
-    {
-      "name": "EA · Ceuta & Melilla Flag · HD 160x160 · Third-party · Apple Emoji",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/e94476d24325f47e503e660e916e1c5139a79c02daa639b59c755da6888fc28f.png"
     },
     {
       "name": "EC · Ecuador Flag · HD 160x160 · Third-party · Apple Emoji",
@@ -301,6 +281,10 @@
     {
       "name": "ER · Eritrea Flag · HD 160x160 · Third-party · Apple Emoji",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/04d8a474f51885b58834dfff3464a6abe3a78bed2951c1b556d71253e35295d5.png"
+    },
+    {
+      "name": "ES · Spain Flag / EA · Ceuta & Melilla Flag · HD 160x160 · Third-party · Apple Emoji",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/e94476d24325f47e503e660e916e1c5139a79c02daa639b59c755da6888fc28f.png"
     },
     {
       "name": "ET · Ethiopia Flag · HD 160x160 · Third-party · Apple Emoji",
@@ -329,6 +313,10 @@
     {
       "name": "FO · Faroe Islands Flag · HD 160x160 · Third-party · Apple Emoji",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/8ca70a3b76a5ba0115fa39f3fe69b91a4290b7e5c82bcddb3b2c3d5de92c6e98.png"
+    },
+    {
+      "name": "FR · France Flag / CP · Clipperton Island Flag / MF · St. Martin Flag · HD 160x160 · Third-party · Apple Emoji",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/0ffaaa105eb1a409eef7450e2011bee784f45c0057504b85b8522c7cd89e85be.png"
     },
     {
       "name": "GA · Gabon Flag · HD 160x160 · Third-party · Apple Emoji",
@@ -449,6 +437,10 @@
     {
       "name": "IN · India Flag · HD 160x160 · Third-party · Apple Emoji",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/8c05df357d739451d3aa4290cb9608889eb72a870742dd66dddcd8060204a6d6.png"
+    },
+    {
+      "name": "IO · British Indian Ocean Territory Flag / DG · Diego Garcia Flag · HD 160x160 · Third-party · Apple Emoji",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/16c368147d29ea86796a3f60ecf996bc9a0414c2af496703db8fd666191f5332.png"
     },
     {
       "name": "IQ · Iraq Flag · HD 160x160 · Third-party · Apple Emoji",
@@ -687,6 +679,10 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/1e8ed3e902f7d0838eed9144625acb11e9fc4475b1b2583f0600abe2a9b1ae58.png"
     },
     {
+      "name": "NO · Norway Flag / BV · Bouvet Island Flag / SJ · Svalbard & Jan Mayen Flag · HD 160x160 · Third-party · Apple Emoji",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/4cf38d6d19994a1ac885c66b7dc78fe84518cb13d147eaa2fb781012cd9cb9e0.png"
+    },
+    {
       "name": "NP · Nepal Flag · HD 160x160 · Third-party · Apple Emoji",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/168ba935d6ab90f332b9860f9b438878c9be982bbccec2754d96f9694cacced5.png"
     },
@@ -823,6 +819,10 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/3502c24f99a292034a636310838ec03295561b9c02d576eec0a56d3a0b5d244e.png"
     },
     {
+      "name": "SH · St. Helena Flag / AC · Ascension Island Flag / TA · Tristan da Cunha Flag · HD 160x160 · Third-party · Apple Emoji",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/2d7865a6b477ab2157061c6613836929bd54f0beb30b4cdb63bd81a95d18e0dc.png"
+    },
+    {
       "name": "SI · Slovenia Flag · HD 160x160 · Third-party · Apple Emoji",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/e81c0f70e11bd7f21505c8e9120d7c119ef13c309dbd84f28d31d1f8c5e88d93.png"
     },
@@ -955,12 +955,12 @@
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/1e3d05750cc53587e68bf4ddb1ecb38a2503b0c8bf2f54d45f8bf1e593860d47.png"
     },
     {
-      "name": "UM · U.S. Outlying Islands Flag · HD 160x160 · Third-party · Apple Emoji",
-      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/520d26b2bb03d782afd50d876d63be41eca2c1c5f99b83bf24437293a32648ad.png"
-    },
-    {
       "name": "UN · United Nations Flag · HD 160x160 · Third-party · Apple Emoji",
       "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/5828654baca3c6744dd613e8332feaba3e474467ca6163d62b84a54efe0c99b0.png"
+    },
+    {
+      "name": "US · United States Flag / UM · U.S. Outlying Islands Flag · HD 160x160 · Third-party · Apple Emoji",
+      "url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/520d26b2bb03d782afd50d876d63be41eca2c1c5f99b83bf24437293a32648ad.png"
     },
     {
       "name": "UY · Uruguay Flag · HD 160x160 · Third-party · Apple Emoji",
