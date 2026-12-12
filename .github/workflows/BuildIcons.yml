@@ -1750,6 +1750,8 @@ jobs:
               if not isinstance(rel,str) or not re.fullmatch(alias_pattern,rel):
                   raise ValueError('Unsafe canonical asset path')
               return safe_path(rel)
+          appstore_style_prefix='Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/'
+          style_existing={p.relative_to('Icon').as_posix() for p in safe_path(appstore_style_prefix).glob('*.png')}
           for rel,record in prior_aliases.items():
               source=apple_asset_path(rel)
               target=apple_asset_path(record['target'])
@@ -2109,6 +2111,89 @@ jobs:
               'orphan_files':orphan_history_names
           }
 
+          # User-authorized App Store appearance migration, scoped to this asset directory.
+          # The mask is a deterministic Apple-like superellipse, not an official Apple mask.
+          from PIL import ImageDraw, ImageChops, PngImagePlugin
+          from functools import lru_cache
+          APPSTORE_STYLE='apple-like-rounded-square-v1'
+          @lru_cache(maxsize=8)
+          def appstore_mask(size):
+              scale=4 if size<=1024 else 2
+              n=size*scale
+              half=n/2
+              mask=Image.new('L',(n,n),0)
+              draw=ImageDraw.Draw(mask)
+              for y in range(n):
+                  dy=abs((y+0.5-half)/half)
+                  dx=half*max(0,1-dy**5)**0.2
+                  left=math.ceil(half-dx-0.5)
+                  right=math.floor(half+dx-0.5)
+                  if left<=right:
+                      draw.line((left,y,right,y),fill=255)
+              return mask.resize((size,size),Image.Resampling.LANCZOS)
+
+          def appstore_round(im):
+              rgba=im.convert('RGBA')
+              size=max(rgba.size)
+              if rgba.size!=(size,size):
+                  canvas=Image.new('RGBA',(size,size))
+                  canvas.paste(rgba,((size-rgba.width)//2,(size-rgba.height)//2))
+                  rgba=canvas
+              # min(alpha,mask) is idempotent and cannot restore originally transparent pixels.
+              alpha=rgba.getchannel('A')
+              rgba.putalpha(ImageChops.darker(alpha,appstore_mask(size)))
+              return rgba
+
+          def verify_appstore_style(path):
+              with Image.open(path) as im:
+                  im.load()
+                  if im.format!='PNG' or im.width!=im.height or min(im.size)<160:
+                      raise ValueError('Invalid App Store style dimensions/format: '+str(path))
+                  alpha=im.convert('RGBA').getchannel('A')
+                  if not alpha.getbbox() or ImageChops.subtract(alpha,appstore_mask(im.width)).getbbox():
+                      raise ValueError('App Store rounded transparency validation failed: '+str(path))
+                  if any(alpha.getpixel(p)!=0 for p in ((0,0),(0,im.height-1),(im.width-1,0),(im.width-1,im.height-1))):
+                      raise ValueError('App Store corner alpha is not transparent: '+str(path))
+
+          # Authenticate the old bytes against the existing ledger before converting.
+          style_old_ledger=read('Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.json',{'records':[]})
+          style_old_sha={r['selectable_url']:r.get('sha256') for r in style_old_ledger.get('records',[])}
+          style_changes={}
+          for asset in sorted(current_snapshot_dir.glob('*.png')):
+              rel=asset.relative_to('Icon').as_posix()
+              apple_asset_path(rel)
+              if asset.is_symlink() or not asset.is_file():
+                  raise ValueError('Unsafe App Store asset')
+              before=hashlib.sha256(asset.read_bytes()).hexdigest()
+              if 'sha256:'+before in permanent_deletion_keys:
+                  raise ValueError('Deleted pre-transform App Store artwork: '+rel)
+              old_digest=style_old_sha.get(BASE+rel)
+              if old_digest is not None and old_digest!=before:
+                  raise ValueError('Unapproved pre-transform App Store SHA change: '+rel)
+              with Image.open(asset) as im:
+                  im.load()
+                  if im.format!='PNG' or min(im.size)<160 or max(im.size)>4096:
+                      raise ValueError('Invalid original App Store PNG: '+rel)
+                  original_digest=im.info.get('surge_pre_rounding_sha256')
+                  if original_digest is not None and (not isinstance(original_digest,str) or not re.fullmatch(r'[0-9a-f]{64}',original_digest)):
+                      raise ValueError('Invalid App Store style provenance: '+rel)
+                  if original_digest and 'sha256:'+original_digest in permanent_deletion_keys:
+                      raise ValueError('Deleted original App Store artwork: '+rel)
+                  rounded=appstore_round(im)
+                  # Skip byte rewrites for already compliant pixels.
+                  changed=im.size!=rounded.size or ImageChops.difference(im.convert('RGBA').getchannel('A'),rounded.getchannel('A')).getbbox() is not None
+                  if changed:
+                      # Provenance prevents distinct original variants collapsing merely because their clipped corners match.
+                      info=PngImagePlugin.PngInfo()
+                      info.add_text('surge_style',APPSTORE_STYLE)
+                      info.add_text('surge_pre_rounding_sha256',before)
+                      temporary=asset.with_suffix('.tmp')
+                      rounded.save(temporary,format='PNG',pnginfo=info)
+                      temporary.replace(asset)
+                      style_changes[rel]={'style':APPSTORE_STYLE,'previous_sha256':before,'sha256':hashlib.sha256(asset.read_bytes()).hexdigest(),'applied_at':utc_stamp()}
+              verify_appstore_style(asset)
+          print('App Store rounded square validation:',len(list(current_snapshot_dir.glob('*.png'))),'checked;',len(style_changes),'converted')
+
           # Canonicalize identical bytes only. Keep source-addressed metadata.
           from collections import defaultdict
           canonical_groups=defaultdict(list)
@@ -2122,7 +2207,9 @@ jobs:
           aliases={}
           prior_targets={v['target'] for v in prior_aliases.values()}
           for digest,paths in canonical_groups.items():
-              target=min(paths,key=lambda p:(p not in prior_targets,'Apple-Flags-Assets/' not in p,'Apple-App-Store-Current-Assets/' not in p,p))
+              target=min(paths,key=lambda p:(p not in (style_existing & style_changes.keys()),p not in prior_targets,'Apple-Flags-Assets/' not in p,'Apple-App-Store-Current-Assets/' not in p,p))
+              if (set(paths)-{target}) & style_existing & style_changes.keys():
+                  raise ValueError('Refusing to remove a transformed existing App Store URL')
               for rel in paths:
                   if rel!=target:
                       aliases[rel]={'target':target,'sha256':digest}
@@ -2413,6 +2500,13 @@ jobs:
                   url=row.get('url','')
                   if url.startswith(BASE) and '/Apple-Series/' in url and not apple_asset_path(url[len(BASE):]).is_file():
                       raise ValueError('Missing canonical selectable asset: '+url)
+          appstore_pack='Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json'
+          for row in prepared[appstore_pack]['icons']:
+              url=row['url']
+              if not url.startswith(BASE):
+                  raise ValueError('Nonlocal App Store style asset')
+              verify_appstore_style(safe_path(url[len(BASE):]))
+          print('App Store selectable rounded square coverage: PASS',len(prepared[appstore_pack]['icons']))
           # Enforce local-only Apple/Google packs and verify all mapped source URLs are selectable.
           for file,_,_ in plans:
               if '/Apple-Series/Current-Icon-Libraries/' in file or '/Google-Series/Current-Icon-Libraries/' in file or file.endswith('/Personal-Additions-Icon-Library.json'):
@@ -2503,8 +2597,14 @@ jobs:
                   digest=hashlib.sha256(local.read_bytes()).hexdigest()
                   width,height=decode_local_png(local)
                   previous=old_by_url.get(url)
+                  style_change=style_changes.get(url[len(BASE):]) if label=='Apple-App-Store' else None
                   if previous and previous.get('sha256') not in (None,digest):
-                      raise ValueError('Previously recorded local artwork changed bytes: '+url)
+                      if not style_change or style_change['previous_sha256']!=previous['sha256'] or style_change['sha256']!=digest:
+                          raise ValueError('Previously recorded local artwork changed bytes: '+url)
+                  if style_change:
+                      record['style_transform']=style_change
+                  elif previous and previous.get('style_transform'):
+                      record['style_transform']=previous['style_transform']
                   sources=[r.get('original_remote_url') for r in record['source_records']]
                   known_new=[fetched_at[u] for u in sources if u in fetched_at]
                   first=previous.get('first_fetched_at') if previous else (min(known_new) if known_new else None)
@@ -2678,7 +2778,7 @@ jobs:
               total_unmapped+=unmapped
           lines.append(f'| **Total** | **{total_physical}** | **{total_records}** | **{total_refs}** | **{total_unmapped}** |')
           lines+=['','## Directory Structure','','- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.','- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.','- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.','- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.','- Current-Icon-Libraries contains selectable packs; Index-Management contains current library indexes; History-Archive contains metadata records only; Registration-Index contains updater input data.','- All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.','','## Storage Rules','','- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.','- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json.','- Apple App Store, Emoji, Flags, Google Play and personal additions each have a metadata-only history record per owned local physical icon; all source observations and historical versions are retained within its record. Shared assets are recorded only by their physical owning library.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork is retained in history metadata and verified local Current assets.','- Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.',
-              '- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.','- Deduplicate identical image URLs and byte-identical Apple PNGs; retain source identities. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Apple, Google and personal additions source URLs remain in maintenance metadata; only verified canonical local PNGs appear in their selectable libraries. Other author packs retain their original source URLs except licensed Icons8 SVG-to-PNG compatibility assets.','','## Sources','']+[
+              '- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.','- Deduplicate identical image URLs and byte-identical Apple PNGs; retain source identities. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Apple App Store artwork uses an Apple-like rounded-square PNG mask with transparent corners; existing and new images are validated before publication.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Apple, Google and personal additions source URLs remain in maintenance metadata; only verified canonical local PNGs appear in their selectable libraries. Other author packs retain their original source URLs except licensed Icons8 SVG-to-PNG compatibility assets.','','## Sources','']+[
               f'- [{s}]({u})'
               for s,u in SOURCES+EXTRA
           ]
@@ -2772,6 +2872,7 @@ jobs:
               '',
               *[f'- Source fallback: {x}' for x in source_warnings],
               f'All icons: {len(prepared["All.json"]["icons"])}',
+              f'App Store rounded square style: {len(prepared[appstore_pack]["icons"])} verified; {len(style_changes)} transformed (including reconstructed aliases)',
               f'Subscription capacity remaining: {capacity_remaining} / {MAX_ICONS}',
               'Capacity warnings at 70/80/90%; auto-discovery pauses near hard limits. See Workflow-Data/Capacity-Report.json.',
               'Personal additions local-only; five history ledgers validate SHA-256, dates and dimensions; remote author links remain remote and receive rolling quality checks.',

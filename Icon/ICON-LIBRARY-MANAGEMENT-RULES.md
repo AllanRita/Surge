@@ -14,6 +14,8 @@
 - Apple Flags 规格 160px（实际最低检查 160px）；Apple Emoji 来源链标注 240px，新高清补充最低 160px，不得为 240px 重新转换整个现有图库；保留已验收资产，Unicode 精确对应、失败重试和冷却。Apple App Store 新下载最低 240px；Google 新验证图标最低 160px且正方形，旧登记下载最低 160px；Icons8 PNG 512×512。统一最低真实短边 160px；既有更高要求保持。所有个人本地实体在发布前解码复核尺寸，低于阈值阻止发布，不能覆盖或误删旧资产；其他作者链接继续 remote，新来源须验证≥160px才入选，现存外链按批次轮检并记录不合格/未验证状态，待真实高质量替代或明确授权清理，不擅自删图。不得以放大冒充高清，不重新引入明确删除的低清内容。
 - 同 App 的不同地区、活动、季节、版本、不同图片保留供用户选择；只以完全相同 URL 或已验证相同图片字节进行去重；不得仅凭名称、ID、包名或相似外观删除。相同系列同字节实体复用且保留来源身份；Apple/Google 跨平台独立实体保留。原有命名不无故重新比较或改动。
 
+- Apple App Store 全部既有与新增可选图标统一 Apple 风格圆角方形（近似 Apple superellipse、抗锯齿、四角真实透明），PNG；不加白底、边框、水印，不拉伸、不放大冒充清晰度；原有透明区保留，非正方形仅透明补边，不改变图标命名、应用身份、地区或版本。仅 App Store 适用，不处理 Emoji、Flags、Google 或其他图库。转换须可重复执行而不反复修改图片；入库及总发布校验尺寸、透明角和遮罩。首次授权样式迁移核对原 SHA-256，记录转换前后哈希及时间，同步历史账本；未经授权的其他字节变更仍拦截。不得因裁切后相似而丢弃原始不同版本。
+
 ## 3. 历史记录
 - Apple App Store、Emoji、Flags、Google Play、个人补充各拥有一个 schema-v3 历史账本。History-Archive 只存元数据，绝不存 PNG、不作索引或订阅。每个物理拥有目录内的实体一条记录，source_records 保存多个来源/原 URL/名称/类别/可用版本；selectable_url 对应本地实体。未映射源单列 unmapped_source_records，不计入实体数。App Store 版本明细是辅助数据。每条实体记录统一添加 sha256（本地 PNG 实际字节）、first_fetched_at（可核实的首次下载 UTC 时间）、first_recorded_at（首次生成该字段时间）、last_verified_at（实际校验 UTC 时间）、width、height、first_fetch_evidence。既往首次抓取时间无法验证的为 null / legacy_unknown，不用迁移日期冒充历史下载时间；新抓取记录真实日期。已记录 SHA-256 不得无授权改变。
 - 本地实体数量与历史 records 精确相等，集合相等；同一 Flags 被 Emoji 引用不重复统计。验证本地 PNG、当前图库引用、All.json 覆盖、映射一致性。仅在实体验证及映射完成后清理旧 History PNG；无法恢复则保留原始记录并标明未映射。
