@@ -17,10 +17,143 @@
       "sha256": "b700612d9f6c3ebbe55291fb5205e94327e6d00b3325350ff5b58d2fd1dd5807",
       "first_fetched_at": "2026-12-12T09:11:45Z",
       "first_recorded_at": "2026-12-12T09:30:39Z",
-      "last_verified_at": "2026-12-12T12:25:10Z",
+      "last_verified_at": "2026-12-12T13:06:44Z",
       "width": 512,
       "height": 512,
       "first_fetch_evidence": "recorded_download"
+    },
+    {
+      "name": "AFRICA · 非洲 · Personal",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/38d08c1800590716d819b15a2b3a3d385a8b9c6c405a4f3605628625ff08a42d.png",
+      "source_records": [
+        {
+          "name": "AFRICA · 非洲",
+          "source": "Personal",
+          "category": "Regional Strategy",
+          "original_remote_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/38d08c1800590716d819b15a2b3a3d385a8b9c6c405a4f3605628625ff08a42d.png"
+        }
+      ],
+      "sha256": "38d08c1800590716d819b15a2b3a3d385a8b9c6c405a4f3605628625ff08a42d",
+      "first_fetched_at": null,
+      "first_recorded_at": "2026-12-12T13:06:44Z",
+      "last_verified_at": "2026-12-12T13:06:44Z",
+      "width": 512,
+      "height": 512,
+      "first_fetch_evidence": "local_original"
+    },
+    {
+      "name": "EUROPE · 欧洲 · Personal",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/c1e543cbdd311983ea3f4bea3d67b660c4a8d0eadefc0ed84a5cc9f56f3f7c8e.png",
+      "source_records": [
+        {
+          "name": "EUROPE · 欧洲",
+          "source": "Personal",
+          "category": "Regional Strategy",
+          "original_remote_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/c1e543cbdd311983ea3f4bea3d67b660c4a8d0eadefc0ed84a5cc9f56f3f7c8e.png"
+        }
+      ],
+      "sha256": "c1e543cbdd311983ea3f4bea3d67b660c4a8d0eadefc0ed84a5cc9f56f3f7c8e",
+      "first_fetched_at": null,
+      "first_recorded_at": "2026-12-12T13:06:44Z",
+      "last_verified_at": "2026-12-12T13:06:44Z",
+      "width": 512,
+      "height": 512,
+      "first_fetch_evidence": "local_original"
+    },
+    {
+      "name": "Latin America · LATAM · 拉丁美洲 · Personal",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/b45439420229f58efe9e14e580ae91ac4b69883e33dd49a1c973c61d8d58ddea.png",
+      "source_records": [
+        {
+          "name": "Latin America · LATAM · 拉丁美洲",
+          "source": "Personal",
+          "category": "Regional Strategy",
+          "original_remote_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/b45439420229f58efe9e14e580ae91ac4b69883e33dd49a1c973c61d8d58ddea.png"
+        }
+      ],
+      "sha256": "b45439420229f58efe9e14e580ae91ac4b69883e33dd49a1c973c61d8d58ddea",
+      "first_fetched_at": null,
+      "first_recorded_at": "2026-12-12T13:06:44Z",
+      "last_verified_at": "2026-12-12T13:06:44Z",
+      "width": 512,
+      "height": 512,
+      "first_fetch_evidence": "local_original"
+    },
+    {
+      "name": "ME · Middle East · 中东 · Personal",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/fdea7b5afd697a7cba6279db2fe07b1a281872dc852a3dfe29817dc9be2edaf5.png",
+      "source_records": [
+        {
+          "name": "ME · Middle East · 中东",
+          "source": "Personal",
+          "category": "Regional Strategy",
+          "original_remote_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/fdea7b5afd697a7cba6279db2fe07b1a281872dc852a3dfe29817dc9be2edaf5.png"
+        }
+      ],
+      "sha256": "fdea7b5afd697a7cba6279db2fe07b1a281872dc852a3dfe29817dc9be2edaf5",
+      "first_fetched_at": null,
+      "first_recorded_at": "2026-12-12T13:06:44Z",
+      "last_verified_at": "2026-12-12T13:06:44Z",
+      "width": 512,
+      "height": 512,
+      "first_fetch_evidence": "local_original"
+    },
+    {
+      "name": "North Asia & SEA · 北亚及东南亚 · Personal",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/6ad0c37de031a104f0dfb450307c52179dc3c313243774682dfbb982b712bca8.png",
+      "source_records": [
+        {
+          "name": "North Asia & SEA · 北亚及东南亚",
+          "source": "Personal",
+          "category": "Regional Strategy",
+          "original_remote_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/6ad0c37de031a104f0dfb450307c52179dc3c313243774682dfbb982b712bca8.png"
+        }
+      ],
+      "sha256": "6ad0c37de031a104f0dfb450307c52179dc3c313243774682dfbb982b712bca8",
+      "first_fetched_at": null,
+      "first_recorded_at": "2026-12-12T13:06:44Z",
+      "last_verified_at": "2026-12-12T13:06:44Z",
+      "width": 512,
+      "height": 512,
+      "first_fetch_evidence": "local_original"
+    },
+    {
+      "name": "OCE & AQ · Oceania & Antarctica · 大洋洲及南极洲 · Personal",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/cdca168fd08e2c2fe4676280055754fdfaa4aad0e5d000070837749fd5f11c0d.png",
+      "source_records": [
+        {
+          "name": "OCE & AQ · Oceania & Antarctica · 大洋洲及南极洲",
+          "source": "Personal",
+          "category": "Regional Strategy",
+          "original_remote_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/cdca168fd08e2c2fe4676280055754fdfaa4aad0e5d000070837749fd5f11c0d.png"
+        }
+      ],
+      "sha256": "cdca168fd08e2c2fe4676280055754fdfaa4aad0e5d000070837749fd5f11c0d",
+      "first_fetched_at": null,
+      "first_recorded_at": "2026-12-12T13:06:44Z",
+      "last_verified_at": "2026-12-12T13:06:44Z",
+      "width": 512,
+      "height": 512,
+      "first_fetch_evidence": "local_original"
+    },
+    {
+      "name": "Overseas Territories · OVS · 海外领地 · Personal",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/f8fcd5b45a305ba82dad67ee24a88fdcf9ab74e8c6cf284239bd3607d524c7ce.png",
+      "source_records": [
+        {
+          "name": "Overseas Territories · OVS · 海外领地",
+          "source": "Personal",
+          "category": "Regional Strategy",
+          "original_remote_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/f8fcd5b45a305ba82dad67ee24a88fdcf9ab74e8c6cf284239bd3607d524c7ce.png"
+        }
+      ],
+      "sha256": "f8fcd5b45a305ba82dad67ee24a88fdcf9ab74e8c6cf284239bd3607d524c7ce",
+      "first_fetched_at": null,
+      "first_recorded_at": "2026-12-12T13:06:44Z",
+      "last_verified_at": "2026-12-12T13:06:44Z",
+      "width": 512,
+      "height": 512,
+      "first_fetch_evidence": "local_original"
     }
   ],
   "unmapped_source_records": []
