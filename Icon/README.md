@@ -2,7 +2,7 @@
 
 Version: V3.7.0
 
-Apple and Google selectable icons use repository-local PNG assets. Other author packs retain their respective source links. The MIT notice below applies only to the stated Icons8 / ZenLabs sources.
+Apple, Google and personal additions selectable icons use repository-local PNG assets. Other author packs retain their respective source links. The MIT notice below applies only to the stated Icons8 / ZenLabs sources.
 
 ## 使用声明 / Disclaimer
 
@@ -52,11 +52,11 @@ SOFTWARE.
 
 | Index | Icons | Link |
 |---|---:|---|
-| All.json | 25424 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
+| All.json | 25451 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
 | Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json | 1 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json | 3542 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json | 260 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 1433 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
+| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 1460 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
 | Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json | 7609 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) |
 | Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json | 7159 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json) |
 | Authors-Icon-Libraries/Qure-Color-Icon-Library.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Qure-Color-Icon-Library.json) |
@@ -78,15 +78,17 @@ SOFTWARE.
 
 - A history record corresponds to exactly one physical local icon. Multiple source URLs and versions are grouped inside that record.
 - Shared Apple Flags assets are counted by the physical owning library; selectable references may be shared. History contains metadata only.
+- Schema v3 records carry SHA-256, real first-fetch timestamp when known, first-recorded timestamp, last verification time and actual dimensions. Unknown legacy download dates are explicitly null.
 - Unmatched legacy source observations are kept separately, not counted as local icon records. App Store version details are auxiliary metadata, not additional asset records.
 
 | Series | Local physical icons | History records | Selectable references | Unmapped source observations |
 |---|---:|---:|---:|---:|
-| Apple-App-Store | 1433 | 1433 | 1433 | 0 |
+| Personal-Additions | 1 | 1 | 1 | 0 |
+| Apple-App-Store | 1460 | 1460 | 1460 | 0 |
 | Apple-Emoji | 3282 | 3282 | 3542 | 0 |
 | Apple-Flags | 260 | 260 | 260 | 0 |
 | Google-Play | 7609 | 7609 | 7609 | 0 |
-| **Total** | **12584** | **12584** | **12844** | **0** |
+| **Total** | **12612** | **12612** | **12872** | **0** |
 
 ## Directory Structure
 
@@ -101,13 +103,13 @@ SOFTWARE.
 
 - Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.
 - Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json.
-- Apple App Store, Emoji, Flags and Google Play each have a metadata-only history record per owned local physical icon; all source observations and historical versions are retained within its record. Shared assets are recorded only by their physical owning library.
+- Apple App Store, Emoji, Flags, Google Play and personal additions each have a metadata-only history record per owned local physical icon; all source observations and historical versions are retained within its record. Shared assets are recorded only by their physical owning library.
 - Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork is retained in history metadata and verified local Current assets.
 - Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.
 - Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.
 - Deduplicate identical image URLs and byte-identical Apple PNGs; retain source identities. Keep different artwork for the same app, including regional, alternate and seasonal icons.
 - Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.
-- Apple and Google source URLs remain in maintenance metadata; only verified canonical local PNGs appear in their selectable libraries. Other author packs retain their original source URLs except licensed Icons8 SVG-to-PNG compatibility assets.
+- Apple, Google and personal additions source URLs remain in maintenance metadata; only verified canonical local PNGs appear in their selectable libraries. Other author packs retain their original source URLs except licensed Icons8 SVG-to-PNG compatibility assets.
 
 ## Sources
 
@@ -2402,14 +2404,74 @@ SOFTWARE.
 - [1064216828](https://apps.apple.com/dk/app/id1064216828)
 - [1591065051](https://apps.apple.com/dk/app/id1591065051)
 - [1199780189](https://apps.apple.com/dk/app/id1199780189)
+- [1186271926](https://apps.apple.com/de/app/id1186271926)
+- [419724490](https://apps.apple.com/de/app/id419724490)
+- [1115120118](https://apps.apple.com/de/app/id1115120118)
+- [382596778](https://apps.apple.com/de/app/id382596778)
+- [394685685](https://apps.apple.com/de/app/id394685685)
+- [1490342194](https://apps.apple.com/fr/app/id1490342194)
+- [1641486558](https://apps.apple.com/fr/app/id1641486558)
+- [756693888](https://apps.apple.com/fr/app/id756693888)
+- [1531860284](https://apps.apple.com/fr/app/id1531860284)
+- [378305156](https://apps.apple.com/fr/app/id378305156)
+- [503451073](https://apps.apple.com/it/app/id503451073)
+- [585629514](https://apps.apple.com/it/app/id585629514)
+- [1625279562](https://apps.apple.com/it/app/id1625279562)
+- [450775137](https://apps.apple.com/it/app/id450775137)
+- [1110685353](https://apps.apple.com/it/app/id1110685353)
+- [686449807](https://apps.apple.com/id/app/id686449807)
+- [324684580](https://apps.apple.com/id/app/id324684580)
+- [447188370](https://apps.apple.com/id/app/id447188370)
+- [440676901](https://apps.apple.com/id/app/id440676901)
+- [890405921](https://apps.apple.com/id/app/id890405921)
+- [1593210812](https://apps.apple.com/pl/app/id1593210812)
+- [1437787639](https://apps.apple.com/pl/app/id1437787639)
+- [723961236](https://apps.apple.com/pl/app/id723961236)
+- [363590051](https://apps.apple.com/pl/app/id363590051)
+- [1586839342](https://apps.apple.com/pl/app/id1586839342)
+- [6480077263](https://apps.apple.com/tr/app/id6480077263)
+- [503451073](https://apps.apple.com/tr/app/id503451073)
+- [6758387571](https://apps.apple.com/tr/app/id6758387571)
+- [1018207358](https://apps.apple.com/tr/app/id1018207358)
+- [397585390](https://apps.apple.com/tr/app/id397585390)
+- [6470879050](https://apps.apple.com/qa/app/id6470879050)
+- [6469515422](https://apps.apple.com/qa/app/id6469515422)
+- [6768593043](https://apps.apple.com/qa/app/id6768593043)
+- [324684580](https://apps.apple.com/qa/app/id324684580)
+- [6446901002](https://apps.apple.com/qa/app/id6446901002)
+- [6502586159](https://apps.apple.com/kw/app/id6502586159)
+- [585027354](https://apps.apple.com/kw/app/id585027354)
+- [6822442058](https://apps.apple.com/kw/app/id6822442058)
+- [451001072](https://apps.apple.com/kw/app/id451001072)
+- [6768593043](https://apps.apple.com/kw/app/id6768593043)
+- [447188370](https://apps.apple.com/eg/app/id447188370)
+- [297606951](https://apps.apple.com/eg/app/id297606951)
+- [1269038866](https://apps.apple.com/eg/app/id1269038866)
+- [422689480](https://apps.apple.com/eg/app/id422689480)
+- [448142450](https://apps.apple.com/eg/app/id448142450)
+- [6744350770](https://apps.apple.com/my/app/id6744350770)
+- [6756828162](https://apps.apple.com/my/app/id6756828162)
+- [6737513497](https://apps.apple.com/my/app/id6737513497)
+- [570060128](https://apps.apple.com/my/app/id570060128)
+- [1459645446](https://apps.apple.com/my/app/id1459645446)
+- [6502377927](https://apps.apple.com/th/app/id6502377927)
+- [1538959865](https://apps.apple.com/th/app/id1538959865)
+- [6739803432](https://apps.apple.com/th/app/id6739803432)
+- [6827997660](https://apps.apple.com/th/app/id6827997660)
+- [6766795247](https://apps.apple.com/in/app/id6766795247)
+- [6821842629](https://apps.apple.com/in/app/id6821842629)
+- [6740768613](https://apps.apple.com/sa/app/id6740768613)
+- [1641107226](https://apps.apple.com/sa/app/id1641107226)
+- [6839915491](https://apps.apple.com/sa/app/id6839915491)
+- [374050672](https://apps.apple.com/sa/app/id374050672)
 
 ## Apple icon history
 
-Current app records before packing: 2267
-Visible current icons: 1433
-Visible historical URLs: 800
+Current app records before packing: 2327
+Visible current icons: 1460
+Visible historical URLs: 829
 Hidden historical URLs: 0
-Archived versions: 3326
+Archived versions: 3413
 
 ## Google Play
 

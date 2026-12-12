@@ -1,0 +1,27 @@
+{
+  "name": "Personal-Additions 历史图库记录",
+  "schema_version": 3,
+  "description": "以本地实体图标为准，每个实体一条记录；多个原始来源及版本合并至 source_records；非订阅图库。",
+  "records": [
+    {
+      "name": "ADN · selfh.st · Personal",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/b700612d9f6c3ebbe55291fb5205e94327e6d00b3325350ff5b58d2fd1dd5807.png",
+      "source_records": [
+        {
+          "name": "ADN · selfh.st",
+          "source": "Personal",
+          "category": "Media",
+          "original_remote_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/animation-digital-network.png"
+        }
+      ],
+      "sha256": "b700612d9f6c3ebbe55291fb5205e94327e6d00b3325350ff5b58d2fd1dd5807",
+      "first_fetched_at": "2026-12-12T09:11:45Z",
+      "first_recorded_at": "2026-12-12T09:30:39Z",
+      "last_verified_at": "2026-12-12T09:30:39Z",
+      "width": 512,
+      "height": 512,
+      "first_fetch_evidence": "recorded_download"
+    }
+  ],
+  "unmapped_source_records": []
+}
