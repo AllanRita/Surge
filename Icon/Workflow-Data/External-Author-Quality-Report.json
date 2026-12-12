@@ -300,6 +300,306 @@
       "status": "unverified",
       "checked_at": "2026-12-12T09:11:46Z",
       "reason": "HTTP Error 429: Too Many Requests"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/CZ.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/DE.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/DJ.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/DK.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/DM.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/DO.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/DZ.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/EC.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/EE.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/EG.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/EH.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/ER.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/ES.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/ET.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/EU.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/FI.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/FJ.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/FK.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/FM.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:57Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/FO.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/FR.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GA.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GB-ENG.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GB-NIR.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GB-SCT.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GB-WLS.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GB-ZET.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GB.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GD.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GE.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GF.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GG.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GH.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GI.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GL.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GM.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GN.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GP.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GQ.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GR.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GS.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GT.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GU.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GW.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/GY.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/HK.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/HM.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/HN.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/HR.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/HT.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/HU.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/ID.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/IE.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/IL.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:58Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/IM.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:59Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/IN.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:59Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/IO.png": {
+      "status": "unverified",
+      "checked_at": "2026-12-12T09:55:59Z",
+      "reason": "HTTP Error 429: Too Many Requests"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/IQ.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:59Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/IR.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:59Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/IS.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T09:55:59Z",
+      "reason": "Image below 160px or invalid dimensions"
     }
   },
   "total_links": 5680,
