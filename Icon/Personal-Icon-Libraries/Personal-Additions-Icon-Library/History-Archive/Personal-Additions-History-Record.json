@@ -21,6 +21,139 @@
       "width": 512,
       "height": 512,
       "first_fetch_evidence": "recorded_download"
+    },
+    {
+      "name": "AFRICA · Africa Map · HD 512x512 · Personal",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/fa9ea291e919a1c34c212ca3fcfc4a00194e22201ba0e7bfce04e4d355385214.png",
+      "source_records": [
+        {
+          "name": "AFRICA · Africa Map · HD 512x512",
+          "source": "Personal",
+          "category": "Regional Strategy",
+          "original_remote_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/fa9ea291e919a1c34c212ca3fcfc4a00194e22201ba0e7bfce04e4d355385214.png"
+        }
+      ],
+      "sha256": "fa9ea291e919a1c34c212ca3fcfc4a00194e22201ba0e7bfce04e4d355385214",
+      "first_fetched_at": null,
+      "first_recorded_at": "2026-12-12T14:57:08Z",
+      "last_verified_at": "2026-12-12T14:57:08Z",
+      "width": 512,
+      "height": 512,
+      "first_fetch_evidence": "local_original"
+    },
+    {
+      "name": "ASIA · East, South & North Asia Map · North Asia & SEA · HD 512x512 · Personal",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/0d9d8e3124afdbb5c7536bbc651f638ea50f67c32571ac1a7558d1b3d9b136bb.png",
+      "source_records": [
+        {
+          "name": "ASIA · East, South & North Asia Map · North Asia & SEA · HD 512x512",
+          "source": "Personal",
+          "category": "Regional Strategy",
+          "original_remote_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/0d9d8e3124afdbb5c7536bbc651f638ea50f67c32571ac1a7558d1b3d9b136bb.png"
+        }
+      ],
+      "sha256": "0d9d8e3124afdbb5c7536bbc651f638ea50f67c32571ac1a7558d1b3d9b136bb",
+      "first_fetched_at": null,
+      "first_recorded_at": "2026-12-12T14:57:08Z",
+      "last_verified_at": "2026-12-12T14:57:08Z",
+      "width": 512,
+      "height": 512,
+      "first_fetch_evidence": "local_original"
+    },
+    {
+      "name": "LATAM · Latin America & Caribbean Map · HD 512x512 · Personal",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/acf48e427e3ee5633930b9607fcab885ef5d9da8d4b4d341b26572cf15dbe20a.png",
+      "source_records": [
+        {
+          "name": "LATAM · Latin America & Caribbean Map · HD 512x512",
+          "source": "Personal",
+          "category": "Regional Strategy",
+          "original_remote_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/acf48e427e3ee5633930b9607fcab885ef5d9da8d4b4d341b26572cf15dbe20a.png"
+        }
+      ],
+      "sha256": "acf48e427e3ee5633930b9607fcab885ef5d9da8d4b4d341b26572cf15dbe20a",
+      "first_fetched_at": null,
+      "first_recorded_at": "2026-12-12T14:57:08Z",
+      "last_verified_at": "2026-12-12T14:57:08Z",
+      "width": 512,
+      "height": 512,
+      "first_fetch_evidence": "local_original"
+    },
+    {
+      "name": "NORTH AMERICA · North America Map · HD 512x512 · Personal",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/2b4fa63e243ed723fdfb7b79b753ecc202526f051b9670d6c7628a4e3fef7da4.png",
+      "source_records": [
+        {
+          "name": "NORTH AMERICA · North America Map · HD 512x512",
+          "source": "Personal",
+          "category": "Regional Strategy",
+          "original_remote_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/2b4fa63e243ed723fdfb7b79b753ecc202526f051b9670d6c7628a4e3fef7da4.png"
+        }
+      ],
+      "sha256": "2b4fa63e243ed723fdfb7b79b753ecc202526f051b9670d6c7628a4e3fef7da4",
+      "first_fetched_at": null,
+      "first_recorded_at": "2026-12-12T14:57:08Z",
+      "last_verified_at": "2026-12-12T14:57:08Z",
+      "width": 512,
+      "height": 512,
+      "first_fetch_evidence": "local_original"
+    },
+    {
+      "name": "OCEANIA · Oceania Map · HD 512x512 · Personal",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/88254464a7ee51d12e9c570a48d07ffc7041ff3f4355cbd1e868b922d1abfd7a.png",
+      "source_records": [
+        {
+          "name": "OCEANIA · Oceania Map · HD 512x512",
+          "source": "Personal",
+          "category": "Regional Strategy",
+          "original_remote_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/88254464a7ee51d12e9c570a48d07ffc7041ff3f4355cbd1e868b922d1abfd7a.png"
+        }
+      ],
+      "sha256": "88254464a7ee51d12e9c570a48d07ffc7041ff3f4355cbd1e868b922d1abfd7a",
+      "first_fetched_at": null,
+      "first_recorded_at": "2026-12-12T14:57:08Z",
+      "last_verified_at": "2026-12-12T14:57:08Z",
+      "width": 512,
+      "height": 512,
+      "first_fetch_evidence": "local_original"
+    },
+    {
+      "name": "OVS · Overseas Territories & Polar Regions Map · HD 512x512 · Personal",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/7c879443a4d1428233056068c89b7d31d2152cbaa1c64139e20d49ddebe9cf23.png",
+      "source_records": [
+        {
+          "name": "OVS · Overseas Territories & Polar Regions Map · HD 512x512",
+          "source": "Personal",
+          "category": "Regional Strategy",
+          "original_remote_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/7c879443a4d1428233056068c89b7d31d2152cbaa1c64139e20d49ddebe9cf23.png"
+        }
+      ],
+      "sha256": "7c879443a4d1428233056068c89b7d31d2152cbaa1c64139e20d49ddebe9cf23",
+      "first_fetched_at": null,
+      "first_recorded_at": "2026-12-12T14:57:08Z",
+      "last_verified_at": "2026-12-12T14:57:08Z",
+      "width": 512,
+      "height": 512,
+      "first_fetch_evidence": "local_original"
+    },
+    {
+      "name": "WEST ASIA · West Asia & Middle East Map · ME · HD 512x512 · Personal",
+      "selectable_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/1fef8ca625c523b88616f36d93692460e3b5b4fc310d7c95969496ae5e6ead49.png",
+      "source_records": [
+        {
+          "name": "WEST ASIA · West Asia & Middle East Map · ME · HD 512x512",
+          "source": "Personal",
+          "category": "Regional Strategy",
+          "original_remote_url": "https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/1fef8ca625c523b88616f36d93692460e3b5b4fc310d7c95969496ae5e6ead49.png"
+        }
+      ],
+      "sha256": "1fef8ca625c523b88616f36d93692460e3b5b4fc310d7c95969496ae5e6ead49",
+      "first_fetched_at": null,
+      "first_recorded_at": "2026-12-12T14:57:08Z",
+      "last_verified_at": "2026-12-12T14:57:08Z",
+      "width": 512,
+      "height": 512,
+      "first_fetch_evidence": "local_original"
     }
   ],
   "unmapped_source_records": []

@@ -75,3 +75,14 @@
 ## 极简彩色区域旗帜撤回（2026-12-12）
 - 用户明确要求删除上一批八枚浅蓝底分区彩色旗帜，以新深蓝金色地图旗帜参考进行配色和效果优化。仅撤回这八枚旧设计，保留原 7 枚已拒绝图标的永久删除记录，并追加本批精确 URL + SHA-256；同步删除实体、当前图库、登记、映射、总订阅及历史账本。撤回后总订阅 25,553、个人补充 1、物理实体/历史各 12,714、可选引用 12,974。最新工作流 #203 成功，新版本未验收；安全机制、唯一订阅及其他图库保持不变。
 - 新版只提供设计预览，等待确认后再上传，不得自动恢复上述七枚及八枚旧版图标。
+
+## 七款原始折叠地图（2026-12-12，用户确认上传）
+- 用户提供最终优化图（浅蓝海洋、自然地形、橙色边缘折叠地图），明确授权上传；仅从该原图分离七枚图标，保留原画面，不重绘、不拉伸。欧洲继续用既有 Apple Flags，未新增欧洲图标。英文 Map 命名，个人补充，非 Apple 官方；图示边界和标记为策略组识别用途，不作精确地理边界声明。七枚 512×512 RGBA PNG，原生画面短边 306–315px，透明四角及解码合格，不以放大增加清晰度。SHA-256、登记/验证时间、历史映射同步；15 枚既往删除保护原样保留。
+  - ASIA · East, South & North Asia Map · North Asia & SEA · HD 512x512 · Personal: 0d9d8e3124afdbb5c7536bbc651f638ea50f67c32571ac1a7558d1b3d9b136bb
+  - WEST ASIA · West Asia & Middle East Map · ME · HD 512x512 · Personal: 1fef8ca625c523b88616f36d93692460e3b5b4fc310d7c95969496ae5e6ead49
+  - OCEANIA · Oceania Map · HD 512x512 · Personal: 88254464a7ee51d12e9c570a48d07ffc7041ff3f4355cbd1e868b922d1abfd7a
+  - NORTH AMERICA · North America Map · HD 512x512 · Personal: 2b4fa63e243ed723fdfb7b79b753ecc202526f051b9670d6c7628a4e3fef7da4
+  - LATAM · Latin America & Caribbean Map · HD 512x512 · Personal: acf48e427e3ee5633930b9607fcab885ef5d9da8d4b4d341b26572cf15dbe20a
+  - AFRICA · Africa Map · HD 512x512 · Personal: fa9ea291e919a1c34c212ca3fcfc4a00194e22201ba0e7bfce04e4d355385214
+  - OVS · Overseas Territories & Polar Regions Map · HD 512x512 · Personal: 7c879443a4d1428233056068c89b7d31d2152cbaa1c64139e20d49ddebe9cf23
+- 协调提交后总订阅 25,560、个人补充 8、实体/历史各 12,721、可选引用 12,981、未映射 0；唯一订阅、其他图库、Rule/、工作流及所有安全机制不变。等待正常 Build + Publish 工作流正式验收；不将静态检查当作工作流已成功。
