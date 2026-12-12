@@ -86,3 +86,6 @@
   - AFRICA · Africa Map · HD 512x512 · Personal: fa9ea291e919a1c34c212ca3fcfc4a00194e22201ba0e7bfce04e4d355385214
   - OVS · Overseas Territories & Polar Regions Map · HD 512x512 · Personal: 7c879443a4d1428233056068c89b7d31d2152cbaa1c64139e20d49ddebe9cf23
 - 协调提交后总订阅 25,560、个人补充 8、实体/历史各 12,721、可选引用 12,981、未映射 0；唯一订阅、其他图库、Rule/、工作流及所有安全机制不变。等待正常 Build + Publish 工作流正式验收；不将静态检查当作工作流已成功。
+
+## 个人补充图库自动触发修复（2026-12-12）
+- 最终七款折叠地图上传提交 e9da42245cf5308b1a675ad3bac71503aef8c2e6 未触发工作流，排查确认 BuildIcons.yml 原 push 路径仅自身，定时任务尚未启动。精确增加个人补充登记文件 Personal-Additions-Registration-Index.json 的 push 触发路径；下一次手动新增/删除应与数据统一提交后触发一次。保留 schedule、dispatch、串行、保护和发布逻辑，排除生成产物、Rule/ 和文档，不增加无关任务。此次工作流文件变动触发一轮正式验收，以实际 Actions 记录为准。

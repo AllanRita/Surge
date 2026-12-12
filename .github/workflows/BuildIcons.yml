@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/BuildIcons.yml'
+      # Trigger once for manual personal additions/removals; generated output and Rule/ are excluded.
+      - 'Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Registration-Index.json'
 permissions:
   contents: read
 concurrency:

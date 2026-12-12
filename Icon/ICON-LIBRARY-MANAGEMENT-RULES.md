@@ -47,7 +47,7 @@
 - 容量限制 40000 个订阅 URL，Apple 地区登记 3000，Apple/Google 历史状态各 10000，Google 候选 50000、每轮候选队列 1200，单个 JSON 12 MiB。各数量及输出字节容量 70%关注、80%预警、90%临界；接近临界时限制新发现/自动登记以保留历史更新空间，生成 Capacity-Report.json；提前审查扩容，不任意删图。
 
 ## 5. 自动维护与验收
-- Build Icon Library 每小时 UTC :17、工作流文件变更 push、手动 dispatch；串行、不取消运行任务；Build 120 分钟、Publish 10 分钟。不要为节约时间跳过保护。
+- Build Icon Library 每小时 UTC :17、工作流文件或个人补充图库登记文件（Personal-Additions-Registration-Index.json）变更 push、手动 dispatch；只监听这些输入，不监听生成产物、交班或 Rule/ 路径，以免重复触发；串行、不取消运行任务；Build 120 分钟、Publish 10 分钟。不要为节约时间跳过保护。
 - 在优化开始时读整库并列出全部问题；先完成项目数据/结构/文档，再集中修正工作流，检查测试，单一协调提交并使用自动推送触发一次。不得反复只改一行触发多轮。
 - Build/Publish 期间冻结 Icon/ 和 .github/workflows/BuildIcons.yml；不在运行中编辑交班文档。失败时读日志、统一修复、再执行；不要强制发布。
 - 旗帜验收须分别报告逻辑来源数量、物理实体数量、共享身份组和完整性结果；不能用 URL 无遗漏替代名称检查。
