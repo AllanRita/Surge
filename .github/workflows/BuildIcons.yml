@@ -2657,6 +2657,80 @@ jobs:
           history_sources={'Personal-Additions':custom_icons,'Apple-App-Store':current+historical,'Apple-Emoji':[r for r in emoji if r.get('category')!='Country'],'Apple-Flags':apple_flags,'Google-Play':google_archive}
           old_ledgers={label:read(path,{'records':[]}) for label,_,path,_ in history_specs}
           aligned_ledgers=build_aligned_history(history_specs,prepared,history_sources,old_ledgers,local_source_map,migration)
+          # Preserve logical source names after canonical URL deduplication. Keep the current
+          # primary display label, add missing complete titles, never create duplicate PNGs.
+          APPLE_ALIAS_MARKER=' · Aliases: '
+          MAX_APPLE_AGGREGATE_NAME=2048
+          def apple_search_label(primary,observations):
+              base=primary.split(APPLE_ALIAS_MARKER,1)[0]
+              labels={s.get('name') for s in observations}
+              if not labels or any(not name_ok(s) or APPLE_ALIAS_MARKER in s for s in labels):
+                  raise ValueError('Invalid Apple source name for alias validation')
+              missing=sorted((s for s in labels if s not in base),key=lambda s:(s.casefold(),s))
+              result=base+(APPLE_ALIAS_MARKER+' / '.join(missing) if missing else '')
+              if len(result)>MAX_APPLE_AGGREGATE_NAME or re.search(r'[\x00-\x1f\x7f]',result) or any(s not in result for s in labels):
+                  raise ValueError('Apple combined search label exceeds bound or loses identity: '+base)
+              return result
+
+          def apple_observation_key(observation):
+              return (observation.get('original_remote_url',''),observation.get('name'),observation.get('source'),observation.get('category'),observation.get('history_version'))
+
+          apple_ledgers={label:aligned_ledgers[path] for label,_,path,_ in history_specs if label.startswith('Apple-')}
+          apple_records={record['selectable_url']:record for ledger in apple_ledgers.values() for record in ledger['records']}
+          apple_observations={url:{apple_observation_key(s) for s in r['source_records']} for url,r in apple_records.items()}
+          # Compare current and previous source observations independently of PNG counts.
+          for label,ledger in apple_ledgers.items():
+              for row in history_sources[label]:
+                  original=row['url']
+                  target=local_source_map.get(original)
+                  item=dict(row,original_remote_url=original)
+                  if apple_observation_key(item) not in apple_observations.get(target,set()):
+                      raise ValueError('Current Apple source identity lost or misdirected: '+label+' '+original)
+              for previous in old_ledgers[label].get('records',[]):
+                  url=previous['selectable_url']
+                  for item in previous.get('source_records',[]):
+                      target=local_source_map.get(item.get('original_remote_url')) or migration.get(url,url)
+                      if apple_observation_key(item) not in apple_observations.get(target,set()):
+                          raise ValueError('Previously recorded Apple identity lost: '+label+' '+str(item.get('original_remote_url')))
+
+          apple_search_names={}
+          for label in ('Apple-App-Store','Apple-Emoji'):
+              count=0
+              for record in apple_ledgers[label]['records']:
+                  url=record['selectable_url']
+                  label_name=apple_search_label(record['name'],record['source_records'])
+                  if label_name!=record['name']:
+                      count+=1
+                  apple_search_names[url]=label_name
+                  record['name']=label_name
+              apple_ledgers[label]['records'].sort(key=lambda r:(r['name'].casefold(),r['selectable_url']))
+              print('Apple search names:',label,len(apple_ledgers[label]['records']),'physical labels;',count,'updated')
+          # Synchronize the same authoritative name wherever an Apple selectable URL occurs.
+          for file,payload in prepared.items():
+              if not (file=='All.json' or file.endswith('-Icon-Library.json') or file.endswith('-Icon-Library-Index.json')):
+                  continue
+              if not isinstance(payload,dict) or not isinstance(payload.get('icons'),list):
+                  continue
+              rows=payload['icons']
+              required={r['url'] for r in rows if r['url'] in apple_search_names}
+              if not required:
+                  continue
+              for row in rows:
+                  if row['url'] in required:
+                      row['name']=apple_search_names[row['url']]
+              if len({r['name'].casefold() for r in rows})!=len(rows):
+                  raise ValueError('Apple alias display name collides with another selectable item: '+file)
+              rows.sort(key=lambda r:(r['name'].casefold(),r['url']))
+
+          for label in ('Apple-App-Store','Apple-Emoji'):
+              pack_path=next(item[1] for item in history_specs if item[0]==label)
+              files=('All.json',pack_path,index_root+label+'-Icon-Library-Index.json')
+              for file in files:
+                  by_url={r['url']:r['name'] for r in prepared[file]['icons']}
+                  for record in apple_ledgers[label]['records']:
+                      if by_url.get(record['selectable_url'])!=record['name'] or any(s['name'] not in record['name'] for s in record['source_records']):
+                          raise ValueError('Apple searchable source identity missing: '+file+' '+record['selectable_url'])
+          print('Apple App Store, Emoji, Flags current/prior source identity mapping and searchable labels: PASS')
           # A5: revalidate real PNG bytes; no fabricated timestamps for legacy artwork.
           verified_stamp=utc_stamp()
           for label,_,path,_ in history_specs:
@@ -2861,7 +2935,7 @@ jobs:
               total_unmapped+=unmapped
           lines.append(f'| **Total** | **{total_physical}** | **{total_records}** | **{total_refs}** | **{total_unmapped}** |')
           lines+=['','## Directory Structure','','- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.','- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.','- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.','- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.','- Current-Icon-Libraries contains selectable packs; Index-Management contains current library indexes; History-Archive contains metadata records only; Registration-Index contains updater input data.','- All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.','','## Storage Rules','','- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.','- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json.','- Apple App Store, Emoji, Flags, Google Play and personal additions each have a metadata-only history record per owned local physical icon; all source observations and historical versions are retained within its record. Shared assets are recorded only by their physical owning library.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork is retained in history metadata and verified local Current assets.','- Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.',
-              '- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.','- Deduplicate identical image URLs and byte-identical Apple PNGs; retain source identities. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Apple App Store artwork uses an Apple-like rounded-square PNG mask with transparent corners; existing and new images are validated before publication.','- Identical flag PNGs may share one URL; all corresponding country/territory names and codes must remain searchable in the combined display label. Current source inventory, prior history source identities, every flag display label and ledger mapping are mandatory publication checks.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Apple, Google and personal additions source URLs remain in maintenance metadata; only verified canonical local PNGs appear in their selectable libraries. Other author packs retain their original source URLs except licensed Icons8 SVG-to-PNG compatibility assets.','','## Sources','']+[
+              '- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.','- Deduplicate identical image URLs and byte-identical Apple PNGs; retain source identities. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Apple App Store artwork uses an Apple-like rounded-square PNG mask with transparent corners; existing and new images are validated before publication.','- Identical flag PNGs may share one URL; all corresponding country/territory names and codes must remain searchable in the combined display label. Current source inventory, prior history source identities, every flag display label and ledger mapping are mandatory publication checks.','- Apple App Store and Emoji selectable labels retain all distinct original source names (including regional versions); alias labels are validated against the current and previous source observations in their history ledgers.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Apple, Google and personal additions source URLs remain in maintenance metadata; only verified canonical local PNGs appear in their selectable libraries. Other author packs retain their original source URLs except licensed Icons8 SVG-to-PNG compatibility assets.','','## Sources','']+[
               f'- [{s}]({u})'
               for s,u in SOURCES+EXTRA
           ]
