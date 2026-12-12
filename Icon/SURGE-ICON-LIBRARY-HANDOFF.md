@@ -24,6 +24,8 @@
 - 同批代码已通过 YAML/Bash/Python 语法、像素边界和容量阈值测试；#197 修复持续保留，无关 Rule 提交可安全重放发布提交，Icon 或 workflow 输入变化仍强制阻止。实际本地化、五个历史账本、本地图标尺寸检测与容量报告已在 #198 验收；远程作者图标质量轮检持续进行。
 - #197 已完成，独立分支 fc886319a91b91421713e6940fd5eeeed2bfa81d 经核对无管理/工作流冲突，A2–A7 统一整合到最新 main，保留 #197 全部发布成果。此次提交仅修改工作流、永久规则、交班文档；推送自动触发一次工作流。两阶段成功并验证发布结果，A2–A7 本地化和新账本已验收。运行期间不要编辑主分支图库/工作流。
 
-## Apple App Store 样式统一（2026-12-12，待工作流验收）
-- 用户确认仅统一图标本身：Apple 风格圆角方形、PNG 四角透明。现有与新增 App Store 图标均在发布前校验；名称、订阅、Emoji/Flags/Google/Rule 不变。仅授权确定性透明遮罩导致的 SHA 变更，核验原哈希并记录前后哈希及时间；保留原有首次抓取记录，其他安全门不关闭。采用近似 Apple 超椭圆，非官方遮罩。
-- 本轮单一提交触发 Build Icon Library；待 Build + Publish 均成功后核实样式覆盖、实际实体及历史数量、保护状态并记录 run 和发布提交。运行中冻结相关路径。
+## Apple App Store 样式统一（2026-12-12，#199 已验收）
+- #199 / 48959804601：Build 和 Publish 均 success；发布提交 b0934fb77ef6d3858852b207f9d83802da289b94。All.json 25,461；App Store 1,470 个实体及 1,470 条历史记录（较 #198 增加 10），未映射 0；全部 512×512 PNG，1,470 条均记录转换前后 SHA-256（转换后哈希与账本一致）。4,130 条原始来源观察均为 Apple mzstatic 512×512 图像地址。全库实体/历史各 12,622。
+- 构建日志：2,192 个源地址文件（含还原的 canonical aliases）完成转换，最终 1,470 个可选实体圆角与透明度检测 PASS；异常阈值 enforced，永久删除、SHA/尺寸/时间、实体历史一对一、Publish base 检查均通过。其他图库、订阅入口和安全机制保持原规则。
+- 官方规格复核：Apple HIG 要求提交未遮罩的方形图层，由系统应用圆角；官方 Icon Composer iPhone/iPad/Mac 设计画布示例为 1024×1024。图库 512×512 CDN 图片是 Surge 使用的已渲染素材，非 App Store 开发者上传资产。现行近似超椭圆透明遮罩不是 Apple 官方精确遮罩，不能声称逐像素相同；仅符合用户要求的 Apple 风格显示。来源：https://developer.apple.com/design/human-interface-guidelines/app-icons/ 与 https://developer.apple.com/documentation/xcode/creating-your-app-icon-using-icon-composer
+- 不再重复转换已经合规的图标；新增 App Store 图标采相同样式和入库门禁，其他图库不变。后续正常维护。
