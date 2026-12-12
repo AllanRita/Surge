@@ -5,17 +5,17 @@
 ## 1. 项目边界及订阅
 - 仅维护 Icon/；不得修改 Rule/ 或用户 Surge 配置。唯一订阅：https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json ，不得更改。
 - Authors-Icon-Libraries 与 Personal-Icon-Libraries 分开；个人补充、Apple、Google 独立维护。Current-Icon-Libraries 为可选图库，Index-Management 为系列内部当前索引，Registration-Index 为更新输入，Workflow-Data 为缓存/报告/状态。不得新增分类订阅，不得无授权改变目录、命名或已验收数据。
-- Apple App Store、Emoji、Flags、Google Play 及 Icons8/已存 Surge 官方资产使用本地 PNG；其他作者保留各自来源链接；个人补充目前允许可信外部链接。不得擅自全面本地化第三方或个人补充图库。
+- Apple App Store、Emoji、Flags、Google Play、个人补充及已存 Icons8/Surge 官方资产使用本地 PNG；其他作者继续使用作者原始链接，不开展全面本地化。个人补充所有图标必须本地化并同步历史记录，外部来源仅作为登记和追溯信息。
 - 保留明确的来源、权利、许可声明；仅个人学习、技术研究及非商业使用，尊重第三方权利。学习用途并不自动取得公开分发授权。
 
 ## 2. 本地图库与抓取
-- 所有新 Apple、Google 可选图标先核对官方应用身份与原始来源，检查格式、尺寸、解码、路径，精确去重，存为对应图库实体 PNG，再登记历史映射和更新 All.json；未通过的候选不得进入订阅。
+- 所有新 Apple、Google、个人补充可选图标先核对官方应用身份与原始来源，检查格式、尺寸、解码、路径，精确去重，存为对应图库实体 PNG，再登记历史映射和更新 All.json；未通过的候选不得进入订阅。
 - Apple 官方地区榜单，全球地区轮换，最多 40 个榜单/轮、5 个新增登记/地区、登记上限 3000；核对应用 ID，轮询缓存与官方数据。Google 核对包名、官方页面、标题、开发者和图片；不匹配的候选保留待审，只有唯一可信官方图标可替代过期榜单图标。不得声称有限候选覆盖全世界应用市场。
-- Apple Flags 规格 160px（实际最低检查 160px）；Apple Emoji 来源链标注 240px，新高清补充最低 160px，不得为 240px 重新转换整个现有图库；保留已验收资产，Unicode 精确对应、失败重试和冷却。Apple App Store 新下载最低 240px；Google 新验证图标最低 160px且正方形，旧登记兼容下载最低 64px；Icons8 PNG 512×512。不得以放大冒充高清，不重新引入明确删除的低清内容。
+- Apple Flags 规格 160px（实际最低检查 160px）；Apple Emoji 来源链标注 240px，新高清补充最低 160px，不得为 240px 重新转换整个现有图库；保留已验收资产，Unicode 精确对应、失败重试和冷却。Apple App Store 新下载最低 240px；Google 新验证图标最低 160px且正方形，旧登记下载最低 160px；Icons8 PNG 512×512。统一最低真实短边 160px；既有更高要求保持。所有个人本地实体在发布前解码复核尺寸，低于阈值阻止发布，不能覆盖或误删旧资产；其他作者链接继续 remote，新来源须验证≥160px才入选，现存外链按批次轮检并记录不合格/未验证状态，待真实高质量替代或明确授权清理，不擅自删图。不得以放大冒充高清，不重新引入明确删除的低清内容。
 - 同 App 的不同地区、活动、季节、版本、不同图片保留供用户选择；只以完全相同 URL 或已验证相同图片字节进行去重；不得仅凭名称、ID、包名或相似外观删除。相同系列同字节实体复用且保留来源身份；Apple/Google 跨平台独立实体保留。原有命名不无故重新比较或改动。
 
 ## 3. 历史记录
-- Apple App Store、Emoji、Flags、Google Play 各拥有一个 schema-v2 历史账本。History-Archive 只存元数据，绝不存 PNG、不作索引或订阅。每个物理拥有目录内的实体一条记录，source_records 保存多个来源/原 URL/名称/类别/可用版本；selectable_url 对应本地实体。未映射源单列 unmapped_source_records，不计入实体数。App Store 版本明细是辅助数据。
+- Apple App Store、Emoji、Flags、Google Play、个人补充各拥有一个 schema-v3 历史账本。History-Archive 只存元数据，绝不存 PNG、不作索引或订阅。每个物理拥有目录内的实体一条记录，source_records 保存多个来源/原 URL/名称/类别/可用版本；selectable_url 对应本地实体。未映射源单列 unmapped_source_records，不计入实体数。App Store 版本明细是辅助数据。每条实体记录统一添加 sha256（本地 PNG 实际字节）、first_fetched_at（可核实的首次下载 UTC 时间）、first_recorded_at（首次生成该字段时间）、last_verified_at（实际校验 UTC 时间）、width、height、first_fetch_evidence。既往首次抓取时间无法验证的为 null / legacy_unknown，不用迁移日期冒充历史下载时间；新抓取记录真实日期。已记录 SHA-256 不得无授权改变。
 - 本地实体数量与历史 records 精确相等，集合相等；同一 Flags 被 Emoji 引用不重复统计。验证本地 PNG、当前图库引用、All.json 覆盖、映射一致性。仅在实体验证及映射完成后清理旧 History PNG；无法恢复则保留原始记录并标明未映射。
 - 旧版不同图标仍需可选的保存在 Current；上游失效不删除已验证本地资产。历史记录不是恢复用户删除内容的授权。普通失效与明确删除须区分。
 - 显示实体、历史记录、可选引用、未映射来源、候选及失败数量分别统计，不混淆。
@@ -28,7 +28,7 @@
 - **永久删除保护：** 用户明确要求删除的内容须登记于 Workflow-Data/Deleted-Icon-Registry.json（精确 URL 或经过验证的 SHA-256；记录原因、授权、ID），所有图库适用。Google artwork token 统一尺寸变体匹配；Google 候选拦截原始/官方 URL及下载后的哈希。所有可选输出、已知原始至本地映射、历史 source_records 映射、全库本地 PNG SHA-256 最终检查，命中拒绝发布，并报告冲突；不自动删除现存文件，也不把源失效或旧版本当作用户明确删除。不在无依据时补录历史删除项。用户明确授权才可解除记录。
 - 未来明确删除须同一批次协调登记、当前图标/来源登记、关联映射、订阅和历史记录；不得仅删除一份 JSON 后放任恢复。若暂未清理干净，安全门阻止发布，保留原有发布。精确 URL、已知映射和本地哈希可保护；第三方外链内容未下载，不保证检测到换 URL 后的同字节远程图片。不要声称全量远程内容扫描。
 - 全局 registry 为人工授权数据，工作流只读，不生成、不覆盖；旧 Google archive token 防自动重新登记和低清 Apple URL 阻断继续保留。
-- 容量限制 40000 个订阅 URL（32000 时预警），Apple/Google 历史状态各 10000，Google 候选 50000、每轮候选队列 1200，单个 JSON 12 MiB。接近容量时报告并审查，不任意删图。
+- 容量限制 40000 个订阅 URL，Apple 地区登记 3000，Apple/Google 历史状态各 10000，Google 候选 50000、每轮候选队列 1200，单个 JSON 12 MiB。各数量及输出字节容量 70%关注、80%预警、90%临界；接近临界时限制新发现/自动登记以保留历史更新空间，生成 Capacity-Report.json；提前审查扩容，不任意删图。
 
 ## 5. 自动维护与验收
 - Build Icon Library 每小时 UTC :17、工作流文件变更 push、手动 dispatch；串行、不取消运行任务；Build 120 分钟、Publish 10 分钟。不要为节约时间跳过保护。
