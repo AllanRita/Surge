@@ -790,8 +790,11 @@ jobs:
               official=artwork_token(row.get('official_artwork_url',''))
               return original in tokens or (row.get('identity_status') in {'store_listing_matched','official_artwork_verified'} and bool(official) and official in tokens)
 
-          # TEMPORARY USER-REQUESTED SUSPENSION: history-based no-restore protection disabled.
-          # Archived entries do not block candidate rediscovery.
+          # Do not automatically rediscover archived artwork removed from registration.
+          archived_tokens={artwork_token(r['url']) for r in clean('Google Play',read('Workflow-Data/Google-Play-History-State.json',{'icons':[]})['icons'])}
+          archived_tokens.discard('')
+          registered_tokens.update(archived_tokens)
+          print('Google history-based no-restore guard: enforced')
           def check_candidate_artwork(row):
               url=row.get('url','')
               if not valid_url('Google Play',url): return 'invalid'
@@ -903,12 +906,13 @@ jobs:
           print('Google official identity checks:',len(identity_queue),'listing matched:',sum(x[0]=='store_listing_matched' for x in identity_results),'verified official replacements:',sum(x[0]=='official_artwork_verified' for x in identity_results))
           # Promote only actual decoded images confirmed by the same-run official listing.
           existing_google_tokens={artwork_token(r['url']) for r in google_input}
-          # TEMPORARY USER-REQUESTED SUSPENSION: history-based no-restore protection disabled.
+          # Archived official artwork must never be automatically re-registered.
+          existing_google_tokens.update(archived_tokens)
           promoted_google=[]
           for row in verified_google:
               official=row['official_artwork_url']
               token=artwork_token(official)
-              if not token or token in existing_google_tokens:
+              if not token or token in existing_google_tokens or artwork_token(row.get('url','')) in archived_tokens:
                   continue
               title=row['official_title'].strip()
               for suffix in (' - Apps on Google Play',' – Apps on Google Play',' | Apps on Google Play',' Apps on Google Play'):
@@ -1584,7 +1588,7 @@ jobs:
               else:
                   source.parent.mkdir(parents=True,exist_ok=True)
                   shutil.copyfile(target,source)
-          migration_window=True  # TEMPORARY USER-REQUESTED SUSPENSION: keep volume-change checks warning-only until the user explicitly asks to restore protections.
+          migration_window=False  # User explicitly restored mandatory abnormal-change protection.
           print('V3.7.0 volume guard:', 'migration audit-only' if migration_window else 'enforced')
           snapshot_dir=Path('Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets')
           snapshot_dir.mkdir(parents=True,exist_ok=True)
@@ -2859,8 +2863,11 @@ jobs:
             pushed=false
             for attempt in 1 2 3 4 5; do
               git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" fetch origin main
-              # TEMPORARY USER-REQUESTED SUSPENSION: anti-overwrite/stale-artifact guard disabled.
-              # The normal fetch/rebase/push sequence remains to handle concurrent commits.
+              # Never publish stale artifacts over newer icon inputs or outputs.
+              if ! git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon .github/workflows/BuildIcons.yml; then
+                echo "Icon inputs or outputs changed during build; rebuild from latest main." >&2
+                exit 1
+              fi
               if ! git rebase FETCH_HEAD; then
                 git rebase --abort
                 echo "Concurrent changes conflict; rebuild from latest main." >&2

@@ -1,12 +1,16 @@
 # Surge Icon Library — Project Handoff
 
-Last verified: 2026-12-10 07:51 UTC  
+Last verified baseline: 2026-12-12 — run #194  
 Repository: AllanRita/Surge · branch: main  
 Declared project version: 3.7.0 (accepted)
 
 > This is the authoritative handoff for future Surge icon-library chats. Read this file first, then inspect the latest GitHub Actions run and linked reports. Do not rely on chat history or repeat completed work without checking current repository state.
 
 ## 1. Current verified status
+
+> **Latest authoritative update (2026-12-12):** #194 / `48927695367` completed Build and Publish successfully; published commit `ff7eec3831b5d5231d52495051cf0b7040038f70`. The user explicitly instructed restoration of the three temporary safety bypasses after successful optimization. This coordinated change restores the mandatory volume threshold, stale-artifact anti-overwrite guard, and Google archive-based no-restore guard; URL/path/PNG and history mapping validation remain enabled. A new workflow run must verify the restored guards. All previous temporary suspension instructions below are historical and superseded. See the latest entry at the end of this document.
+
+### Historical #181 baseline (superseded by latest update)
 
 - **Accepted version: V3.7.0.** Final acceptance run: **#181 / ID `48496309947`**. Build and Publish both succeeded.
 - Build commit: `75dd5070a2dcceb116ae61dfcd1f6240f031c117`; published output commit: `c6ac2e02c8af9aac47de508f25860d8ed1402da4` (2026-12-10 07:50 UTC).
@@ -434,3 +438,12 @@ Complete project-side data, indexes, documentation and duplicate-reference work 
 - Emoji: explicitly retry previously deferred source rows once under backfill revision 2026-12-12-v1, then respect persistent cooldown. Verify real PNG decode and at least 160px dimensions; no lower-resolution substitute or invented Unicode aliases. The 240px source URL chain remains unchanged; actual artwork dimensions are checked. Cache verified downloaded PNG bytes for local publication. Failed sources remain in the retry and coverage report.
 - Google: exact official canonical package page, title and developer reference must be verified. If chart artwork token is outdated, fetch the unambiguous official og:image icon directly, normalize the trusted CDN URL, validate square >=160px image decode, and register only the verified current artwork. Keep original unmatched chart candidate metadata; it is not accepted as a historical icon without evidence. Previously resolved official tokens are not repeatedly queued. Reuse verified PNG bytes during localization. Check entire pending candidate corpus within the bounded 1,200-item queue.
 - Single coordinated workflow commit; tests for exact match, unambiguous official replacement, rejection of ambiguous/untrusted sources and resolved-token behavior pass. Build/Publish output, actual local/history counts and remaining gaps require verification. All three temporarily suspended security mechanisms are unchanged.
+
+---
+
+## 2026-12-12 — #194 backfill acceptance and user-authorized safety restoration
+
+- #194 (`48927695367`), Build and Publish success; source commit `344e07129b49cf4237d9bc5662fbf773c9539bae`; publication `ff7eec3831b5d5231d52495051cf0b7040038f70`. Published README and build logs agree: All.json 25,361 unique selectable URLs; Apple App Store 1,370, Apple Emoji 3,282 owned PNGs (3,542 selectable references), Apple Flags 260, Google Play 7,609. Total owned local PNGs and history records both 12,521, zero unmapped observations. One-to-one coverage, registration membership, local-only coverage and full subscription coverage all passed.
+- Compared with #193: +53 App Store, +19 Emoji, +0 Flags, +0 Google Play; total +72. 29 held Emoji source rows retried; 10 remain in retry state. Google local backlog zero; 516 unregistered candidate records remain because no official identity/artwork match satisfied the promotion check. Continue verified-only discovery in normal maintenance; do not force-publish candidates. Preserve one subscription, directory layout, artwork variants and history metadata-only policy.
+- The user explicitly authorized restoration upon completion. Before restoration, the current workflow still had three bypasses (volume audit-only, late-publish stale-artifact check absent, history-based Google suppression absent); base-commit verification and integrity checks were still active. Restored all three in one workflow change, retaining existing integrity checks, schedule and concurrency. Google suppression checks both archived candidate and verified official artwork tokens. No icon or subscription data is modified by this restoration commit. Do not reintroduce bypasses without explicit user direction.
+- Restoration code is prepared for a single push-triggered validation run; confirm its Build and Publish results before claiming runtime acceptance. Do not modify Icon/ or workflow during the run.
