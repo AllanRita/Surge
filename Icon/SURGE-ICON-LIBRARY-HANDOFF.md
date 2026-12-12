@@ -39,6 +39,18 @@
 - 用户要求总规则、图标存入、去重、历史、安全及验收规则同步明确实体复用不能丢弃身份。现有 #200 确认修复；本轮另加上一次历史已验收来源对照、所有 260 个（含独立旗帜）名称逐一检查、全部旗帜历史来源到当前实体映射校验。上游漏报不自动恢复，不静默发布。用户确认删除才允许协调更新登记/历史，原永久删除安全门继续强制生效。
 - 本批只修改工作流、现行规则和交班文档；不更改原始图片、目录或订阅。#201 / 48968606552：Build 与 Publish success，发布提交 e9e5a15d15d0144307e2de50dbe0e3593b698548；Flags 260 实体/270 逻辑来源，历史、所有名称及映射加固已验收。全库实体与逻辑身份区分的总原则适用所有图库。
 
-## 全 Apple 系列身份保留（2026-12-12，待本轮验收）
+## 全 Apple 系列身份保留（2026-12-12，#202 已验收）
 - #201 发布后核验：1527 个 Apple App Store 实体，248 个对应多个源名称（221 个至少有一原始名称不在可选显示名）；Emoji 3282 个自有实体，其中 4 个家庭表情实体对应多个源名称且显示名漏别名；Flags 260 实体/270 身份，已修复。全量核查无未映射来源。此次扩展相同的去重身份原则至 App Store 与 Emoji，保持主名称，追加实际缺失源名称；2048 字符组合名上限不改变 240 字符源名限制；同一实体无需新 PNG。总订阅、当前图库、内部索引与源账本逐一校验；当前和历史原始身份均须映射。第三方及 Google 不改名。安全机制继续开启，唯一订阅不变。
-- 一次协调提交触发工作流，待 Build + Publish 验收；不得虚称 Surge 客户端实测。
+- #202 / 48971804441：Build 与 Publish success，发布提交 e71a600daae8ac0696ad53116ce10a790c384ec0278；All.json 25,537，App Store 1,546（250 名称更新），Emoji 3,282（4 更新），Flags 260。Apple 当前/历史来源及搜索名称验证 PASS，实体/历史各 12,698，异常阈值和永久删除 PASS；未实测 Surge 客户端。
+
+## 原创区域策略图标（2026-12-12，待发布验收）
+- 用户截图对应七个策略组：EUROPE、Latin America、North Asia & SEA、ME、AFRICA、OCE & AQ、Overseas Territories。采用原创飘扬旗帜标识 EUR、LATAM、N ASIA/SEA、ME、AFR、OCE/AQ、OVS；512×512 PNG，四角透明，配色区分，不冒充官方国旗。EG 继续使用既有国家旗帜。
+- 7 枚通过实际 PNG 解码、透明角、独立 SHA-256 测试；本次提交注册及实体，工作流允许严格限定的仓库内 hash 名原创来源，不下载自身 URL；历史记录首次下载 null / local_original；同期检查所有安全机制。仅个人补充新增，唯一订阅保持不变。
+- 图标文件 SHA-256：
+  - EUROPE · 欧洲: c1e543cbdd311983ea3f4bea3d67b660c4a8d0eadefc0ed84a5cc9f56f3f7c8e
+  - Latin America · LATAM · 拉丁美洲: b45439420229f58efe9e14e580ae91ac4b69883e33dd49a1c973c61d8d58ddea
+  - North Asia & SEA · 北亚及东南亚: 6ad0c37de031a104f0dfb450307c52179dc3c313243774682dfbb982b712bca8
+  - ME · Middle East · 中东: fdea7b5afd697a7cba6279db2fe07b1a281872dc852a3dfe29817dc9be2edaf5
+  - AFRICA · 非洲: 38d08c1800590716d819b15a2b3a3d385a8b9c6c405a4f3605628625ff08a42d
+  - OCE & AQ · Oceania & Antarctica · 大洋洲及南极洲: cdca168fd08e2c2fe4676280055754fdfaa4aad0e5d000070837749fd5f11c0d
+  - Overseas Territories · OVS · 海外领地: f8fcd5b45a305ba82dad67ee24a88fdcf9ab74e8c6cf284239bd3607d524c7ce

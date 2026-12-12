@@ -123,6 +123,9 @@ jobs:
                   return False
               if re.search(r'[\x00-\x1f\x7f\\?#]',path) or any(x in {'.','..'} for x in path.split('/')):
                   return False
+              # Explicitly registered, content-addressed repository-local original artwork.
+              if source=='Personal' and re.fullmatch(re.escape(BASE+'Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/')+r'[0-9a-f]{64}[.]png',url):
+                  return True
               if re.fullmatch(r'is[1-5](?:-ssl)?\.mzstatic\.com',p.netloc):
                   return source in {'iOS','Custom'} and path.startswith('/image/thumb/') and bool(re.search(r'\.(png|jpe?g|webp)$',path,re.I))
               if p.netloc=='play-lh.googleusercontent.com':
@@ -620,7 +623,13 @@ jobs:
           for row in custom_icons:
               url=row['url']
               filename=personal_state.get(url)
-              if filename is None:
+              if url.startswith(BASE+personal_asset_rel):
+                  original_filename=url[len(BASE+personal_asset_rel):]
+                  if not re.fullmatch(r'[0-9a-f]{64}[.]png',original_filename) or filename not in (None,original_filename):
+                      raise ValueError('Invalid local original registration or mapping')
+                  filename=original_filename
+                  personal_state[url]=filename
+              elif filename is None:
                   raw,_=fetch_artwork(url,'Personal')
                   filename=hashlib.sha256(raw).hexdigest()+'.png'
                   target=personal_asset_dir/filename
@@ -635,6 +644,10 @@ jobs:
               decode_local_png(target)
               if hashlib.sha256(target.read_bytes()).hexdigest()!=filename[:-4]:
                   raise ValueError('Personal asset hash mismatch')
+              if url.startswith(BASE+personal_asset_rel) and row.get('category')=='Regional Strategy':
+                  with Image.open(target) as im:
+                      if im.size!=(512,512) or any(im.convert('RGBA').getpixel(p)[3]!=0 for p in ((0,0),(0,511),(511,0),(511,511))):
+                          raise ValueError('Invalid original region icon dimensions or transparent corners')
               personal_source_map[url]=BASE+personal_asset_rel+filename
           personal_rows=list(custom_icons)
           personal_previous=read('Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json',{'icons':[]})
@@ -2583,8 +2596,8 @@ jobs:
                   rows=prepared[file]['icons']
                   if any(not r['url'].startswith(BASE) or not safe_path(r['url'][len(BASE):]).is_file() for r in rows):
                       raise ValueError('Local-only acceptance blocked: '+file)
-          if any(u in all_coverage for u in local_source_map):
-              raise ValueError('Remote Apple/Google source still present in subscription')
+          if any(u in all_coverage and not (u.startswith(BASE+personal_asset_rel) and personal_source_map.get(u)==u) for u in local_source_map):
+              raise ValueError('Remote Apple/Google/personal source still present in subscription')
           if not {local_source_map[u] for u in required_local}.issubset(all_coverage):
               raise ValueError('Missing mapped local source in subscription')
           print('Apple/Google local-only selectable coverage: PASS')
@@ -2752,8 +2765,9 @@ jobs:
                   sources=[r.get('original_remote_url') for r in record['source_records']]
                   known_new=[fetched_at[u] for u in sources if u in fetched_at]
                   first=previous.get('first_fetched_at') if previous else (min(known_new) if known_new else None)
+                  local_original=label=='Personal-Additions' and url in sources and url in personal_source_map and personal_source_map[url]==url
                   record.update(sha256=digest,first_fetched_at=first,first_recorded_at=(previous or {}).get('first_recorded_at') or verified_stamp,
-                                last_verified_at=verified_stamp,width=width,height=height,first_fetch_evidence='recorded_download' if first else 'legacy_unknown')
+                                last_verified_at=verified_stamp,width=width,height=height,first_fetch_evidence='local_original' if local_original else ('recorded_download' if first else 'legacy_unknown'))
               aligned_ledgers[path]['schema_version']=3
           print('All five owned local history ledgers: SHA-256, dimensions and timestamp validation PASS')
           prepared.update(aligned_ledgers)
@@ -2934,7 +2948,7 @@ jobs:
               total_refs+=refs
               total_unmapped+=unmapped
           lines.append(f'| **Total** | **{total_physical}** | **{total_records}** | **{total_refs}** | **{total_unmapped}** |')
-          lines+=['','## Directory Structure','','- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.','- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.','- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.','- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.','- Current-Icon-Libraries contains selectable packs; Index-Management contains current library indexes; History-Archive contains metadata records only; Registration-Index contains updater input data.','- All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.','','## Storage Rules','','- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.','- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json.','- Apple App Store, Emoji, Flags, Google Play and personal additions each have a metadata-only history record per owned local physical icon; all source observations and historical versions are retained within its record. Shared assets are recorded only by their physical owning library.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork is retained in history metadata and verified local Current assets.','- Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.',
+          lines+=['','## Directory Structure','','- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.','- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.','- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.','- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.','- Current-Icon-Libraries contains selectable packs; Index-Management contains current library indexes; History-Archive contains metadata records only; Registration-Index contains updater input data.','- All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.','','## Storage Rules','','- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.','- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json. Original personal icons may use an explicitly registered repository-local content-addressed PNG; the local bytes and hash are validated, not fetched from an external source.','- Apple App Store, Emoji, Flags, Google Play and personal additions each have a metadata-only history record per owned local physical icon; all source observations and historical versions are retained within its record. Shared assets are recorded only by their physical owning library.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork is retained in history metadata and verified local Current assets.','- Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.',
               '- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.','- Deduplicate identical image URLs and byte-identical Apple PNGs; retain source identities. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Apple App Store artwork uses an Apple-like rounded-square PNG mask with transparent corners; existing and new images are validated before publication.','- Identical flag PNGs may share one URL; all corresponding country/territory names and codes must remain searchable in the combined display label. Current source inventory, prior history source identities, every flag display label and ledger mapping are mandatory publication checks.','- Apple App Store and Emoji selectable labels retain all distinct original source names (including regional versions); alias labels are validated against the current and previous source observations in their history ledgers.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Apple, Google and personal additions source URLs remain in maintenance metadata; only verified canonical local PNGs appear in their selectable libraries. Other author packs retain their original source URLs except licensed Icons8 SVG-to-PNG compatibility assets.','','## Sources','']+[
               f'- [{s}]({u})'
               for s,u in SOURCES+EXTRA
