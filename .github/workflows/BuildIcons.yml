@@ -52,7 +52,7 @@ jobs:
 
           MAX_BYTES = 12*1024*1024
           MAX_ICONS = 40000  # Keep the independent output byte limit and coverage checks.
-          MAX_APPS = 2000
+          MAX_APPS = 3000  # Additional bounded official-chart discovery capacity.
           MAX_HISTORY = 10000
           CHECK_LIMIT = 60
           CHECK_WORKERS = 4
@@ -298,9 +298,9 @@ jobs:
 
           # Discover bounded candidates from Apple's public regional charts.
           discovered=[]
-          regions=['au','sg','kr','tw','my','th','ph','in','mx','ar','cl','co','ae','sa','ke','ng','za','nz','se','no','fi','dk','nl','ch']
+          regions=['au','sg','kr','tw','my','th','ph','in','mx','ar','cl','co','ae','sa','ke','ng','za','nz','se','no','fi','dk','nl','ch','us','ca','gb','jp','de','fr','es','it','hk','id','br','vn','pt','pl','tr','il','qa','kw','eg','ma','pk']
           offset=(int(time.time()//86400)*8)%len(regions)
-          for country in (regions[offset:]+regions[:offset])[:24]:
+          for country in (regions[offset:]+regions[:offset])[:40]:
               chart=f'https://rss.marketingtools.apple.com/api/v2/{country}/apps/top-free/100/apps.json'
               allowed.add(chart)
               try:
@@ -783,6 +783,13 @@ jobs:
           # Validate candidate image availability without promoting unverified identities.
           from concurrent.futures import ThreadPoolExecutor
           registered_tokens={urlsplit(r['url']).path.split('=')[0] for r in google_input}
+          def artwork_token(url):
+              return urlsplit(url).path.split('=')[0] if valid_url('Google Play',url) else ''
+          def candidate_is_resolved(row,tokens):
+              original=artwork_token(row.get('url',''))
+              official=artwork_token(row.get('official_artwork_url',''))
+              return original in tokens or (row.get('identity_status') in {'store_listing_matched','official_artwork_verified'} and bool(official) and official in tokens)
+
           # TEMPORARY USER-REQUESTED SUSPENSION: history-based no-restore protection disabled.
           # Archived entries do not block candidate rediscovery.
           def check_candidate_artwork(row):
@@ -797,7 +804,7 @@ jobs:
               except Exception:
                   pass
               return 'unverified'
-          artwork_queue=sorted([r for r in google_candidates if r.get('url') and urlsplit(r['url']).path.split('=')[0] not in registered_tokens],key=lambda r:(r.get('artwork_checked_at',''),r.get('package','')))[:1200]
+          artwork_queue=sorted([r for r in google_candidates if r.get('url') and not candidate_is_resolved(r,registered_tokens)],key=lambda r:(r.get('artwork_checked_at',''),r.get('package','')))[:1200]
           with ThreadPoolExecutor(max_workers=8) as pool:
               artwork_results=list(pool.map(check_candidate_artwork,artwork_queue))
           for row,result in zip(artwork_queue,artwork_results):
@@ -805,13 +812,15 @@ jobs:
               row['artwork_checked_at']=datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
           print('Google candidate artwork checks:',len(artwork_queue),'available:',artwork_results.count('available'),'already registered:',artwork_results.count('already_registered'),'unverified:',artwork_results.count('unverified'))
 
-          # Cross-check chart artwork against official store metadata, not arbitrary page images.
+          # Match the chart token to official store metadata. If it is stale, discover the
+          # current official icon directly; never mislabel the mismatched chart image as verified.
           class OfficialPlayIdentity(HTMLParser):
               def __init__(self):
                   super().__init__()
                   self.canonical=''
                   self.title=''
                   self.images=[]
+                  self.og_images=[]
                   self.developer=''
               def handle_starttag(self,tag,attrs):
                   a=dict(attrs)
@@ -821,56 +830,91 @@ jobs:
                       v=a.get('content') or ''
                       if k=='og:title': self.title=v
                       if k in {'og:image','image'}: self.images.append(v)
+                      if k=='og:image': self.og_images.append(v)
                   if tag=='a' and (a.get('href') or '').startswith(('/store/apps/dev?','/store/apps/developer?')):
                       self.developer=a['href']
+          def official_icon_url(value):
+              if not isinstance(value,str): return ''
+              m=re.fullmatch(r'https://play-lh[.]googleusercontent[.]com/([A-Za-z0-9_-]+)(?:=(?:s[0-9]{1,4}|w[0-9]{1,4}-h[0-9]{1,4})(?:-rw)?)?',value)
+              if not m: return ''
+              candidate='https://play-lh.googleusercontent.com/'+m.group(1)+'=w512-h512'
+              return candidate if valid_url('Google Play',candidate) else ''
+          def download_verified_play_icon(url):
+              if not valid_url('Google Play',url): return None
+              try:
+                  with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'image/*'}),timeout=10) as res:
+                      if res.geturl()!=url or res.headers.get_content_type() not in {'image/png','image/jpeg','image/webp'}: return None
+                      raw=res.read(4*1024*1024+1)
+                  if len(raw)>4*1024*1024: return None
+                  with Image.open(BytesIO(raw)) as im:
+                      if im.format not in {'PNG','JPEG','WEBP'} or min(im.size)<160 or max(im.size)>4096 or im.width!=im.height: return None
+                      im.load()
+                      buf=BytesIO()
+                      im.convert('RGBA').save(buf,format='PNG')
+                  return buf.getvalue()
+              except Exception:
+                  return None
+          def choose_official_play_icon(parser,row):
+              original=row.get('url','')
+              candidates={official_icon_url(v) for v in parser.images}-{''}
+              if any(artwork_token(v)==artwork_token(original) for v in candidates):
+                  return 'store_listing_matched',next(v for v in sorted(candidates) if artwork_token(v)==artwork_token(original))
+              # Only accept an unambiguous og:image from the exact canonical official app page.
+              official={official_icon_url(v) for v in parser.og_images}-{''}
+              if len(official)==1:
+                  return 'official_artwork_verified',next(iter(official))
+              return 'artwork_match_pending',''
           def verify_store_identity(row):
               package=row.get('package','')
-              if not re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',package): return ('invalid_package','','')
+              if not re.fullmatch(r'[A-Za-z0-9_]+(?:[.][A-Za-z0-9_]+)+',package): return ('invalid_package','','','',None)
               url='https://play.google.com/store/apps/details?id='+package+'&hl=en'
               try:
                   with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'text/html'}),timeout=15) as res:
-                      if res.status!=200 or res.geturl()!=url: return ('unverified','','')
+                      if res.status!=200 or res.geturl()!=url: return ('unverified','','','',None)
                       raw=res.read(5*1024*1024+1)
-                  if len(raw)>5*1024*1024: return ('unverified','','')
+                  if len(raw)>5*1024*1024: return ('unverified','','','',None)
                   parser=OfficialPlayIdentity()
                   parser.feed(raw.decode('utf-8','replace'))
                   canonical=urlsplit(parser.canonical)
-                  if canonical.netloc!='play.google.com' or canonical.path!='/store/apps/details' or parse_qs(canonical.query).get('id')!=[package]: return ('canonical_unverified','','')
-                  token=urlsplit(row['url']).path.split('=')[0]
-                  matched=any(urlsplit(v).scheme=='https' and urlsplit(v).netloc=='play-lh.googleusercontent.com' and urlsplit(v).path.split('=')[0]==token for v in parser.images)
-                  if not matched: return ('artwork_match_pending',parser.title,parser.developer)
-                  if not parser.title or not parser.developer: return ('developer_pending',parser.title,parser.developer)
-                  return ('store_listing_matched',parser.title,parser.developer)
+                  if canonical.scheme!='https' or canonical.netloc!='play.google.com' or canonical.path!='/store/apps/details' or parse_qs(canonical.query).get('id')!=[package]:
+                      return ('canonical_unverified','','','',None)
+                  if not parser.title or not parser.developer: return ('developer_pending',parser.title,parser.developer,'',None)
+                  status,official=choose_official_play_icon(parser,row)
+                  if not official: return (status,parser.title,parser.developer,'',None)
+                  artwork=download_verified_play_icon(official)
+                  if artwork is None: return ('official_artwork_download_pending',parser.title,parser.developer,'',None)
+                  return (status,parser.title,parser.developer,official,artwork)
               except Exception:
-                  return ('unverified','','')
-          identity_queue=sorted([r for r in google_candidates if r.get('artwork_status')=='available' and urlsplit(r['url']).path.split('=')[0] not in registered_tokens],key=lambda r:(r.get('identity_checked_at',''),r.get('package','')))[:600]
+                  return ('unverified','','','',None)
+          identity_queue=sorted([r for r in google_candidates if r.get('artwork_status')=='available' and not candidate_is_resolved(r,registered_tokens)],key=lambda r:(r.get('identity_checked_at',''),r.get('package','')))[:1200]
           with ThreadPoolExecutor(max_workers=4) as pool:
               identity_results=list(pool.map(verify_store_identity,identity_queue))
-          for row,(status,title,developer) in zip(identity_queue,identity_results):
+          official_prevalidated={}
+          verified_google=[]
+          for row,(status,title,developer,official,artwork) in zip(identity_queue,identity_results):
               row['identity_status']=status
               row['identity_checked_at']=datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
               if title: row['official_title']=title[:240]
               if developer: row['developer_reference']='https://play.google.com'+developer
-          print('Google official identity checks:',len(identity_queue),'listing matched:',sum(1 for x in identity_results if x[0]=='store_listing_matched'))
-          # Listing match alone does not establish genuine brand ownership; retain pending review.
-
-          # Promote candidates only after official listing and exact artwork match.
-          verified_google=[r for r in google_candidates if r.get('artwork_status')=='available' and r.get('identity_status')=='store_listing_matched' and r.get('official_title') and r.get('developer_reference') and r.get('url')]
-          existing_google_tokens={urlsplit(r['url']).path.split('=')[0] for r in google_input}
+              if official and artwork and status in {'store_listing_matched','official_artwork_verified'}:
+                  row['official_artwork_url']=official
+                  official_prevalidated[official]=artwork
+                  verified_google.append(row)
+          print('Google official identity checks:',len(identity_queue),'listing matched:',sum(x[0]=='store_listing_matched' for x in identity_results),'verified official replacements:',sum(x[0]=='official_artwork_verified' for x in identity_results))
+          # Promote only actual decoded images confirmed by the same-run official listing.
+          existing_google_tokens={artwork_token(r['url']) for r in google_input}
           # TEMPORARY USER-REQUESTED SUSPENSION: history-based no-restore protection disabled.
-          # Previously archived Google artwork may be re-registered if rediscovered and verified.
           promoted_google=[]
           for row in verified_google:
-              token=urlsplit(row['url']).path.split('=')[0]
-              if token in existing_google_tokens:
+              official=row['official_artwork_url']
+              token=artwork_token(official)
+              if not token or token in existing_google_tokens:
                   continue
               title=row['official_title'].strip()
               for suffix in (' - Apps on Google Play',' – Apps on Google Play',' | Apps on Google Play',' Apps on Google Play'):
-                  if title.endswith(suffix):
-                      title=title[:-len(suffix)].strip()
-              if not name_ok(title):
-                  continue
-              promoted_google.append({'name':title+' · Google Play','url':row['url'],'category':row.get('category') or 'Lifestyle'})
+                  if title.endswith(suffix): title=title[:-len(suffix)].strip()
+              if not name_ok(title) or len(title+' · Google Play')>240: continue
+              promoted_google.append({'name':title+' · Google Play','url':official,'category':row.get('category') or 'Lifestyle'})
               existing_google_tokens.add(token)
           if promoted_google:
               google_registration['icons'].extend(promoted_google)
@@ -888,7 +932,9 @@ jobs:
               google_input=clean('Google Play',google_input)
           print('Google Play verified candidates promoted:',len(promoted_google))
           completed_tokens=existing_google_tokens
-          pending_google=sum(1 for r in google_candidates if valid_url('Google Play',r.get('url','')) and urlsplit(r['url']).path.split('=')[0] not in completed_tokens)
+          pending_google=sum(1 for r in google_candidates if valid_url('Google Play',r.get('url','')) and not candidate_is_resolved(r,completed_tokens))
+          stale_chart_resolved=sum(1 for r in google_candidates if r.get('identity_status')=='official_artwork_verified' and candidate_is_resolved(r,completed_tokens))
+          print('Google stale chart candidates resolved via verified official artwork:',stale_chart_resolved)
           print('Google Play remaining unregistered candidate records:',pending_google)
 
           # Google Play: registered URL input; append-only archive.
@@ -1443,24 +1489,35 @@ jobs:
                       hd_rows.append({'name':row['name']+f" · HD {f['width']}x{f['height']} · Third-party",'url':url,'category':row['category']})
                       hd_added+=1
                   continue
-              if url in retry_state or retry_wait(retry_state,url,retry_day):
+              # Explicitly requested one-time backfill; later retries respect cooldown.
+              if retry_wait(retry_state,url,retry_day) and retry_state[url].get('backfill_revision')=='2026-12-12-v1':
                   hd_deferred+=1
                   hd_unresolved.append({'name':row['name'],'url':url,'status':'on-hold','until':retry_state[url]['until']})
                   continue
-              hd_unresolved.append({'name':row['name'],'url':url,'status':'on-hold'})
+              hd_pending.append(row)
 
+          emoji_verified_bytes={}
           def probe_hd(row):
               image=row['url'].rsplit('/',1)[-1]
               url=hd_prefix+image
               if time.monotonic()>=hd_deadline:
                   return row,url,None,'budget'
               for attempt in range(2):
-                  result=audit_flag(row)
-                  if result['status']=='verified':
-                      return row,url,result,None
-                  error=result.get('error','dimensions')
-                  if result['status']=='unsuitable':
-                      return row,url,None,'dimensions'
+                  try:
+                      if not valid_url('Apple Emoji',url): raise ValueError('Untrusted Emoji URL')
+                      with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'image/png'}),timeout=12) as res:
+                          if res.geturl()!=url or res.headers.get_content_type()!='image/png': raise ValueError('Unexpected PNG response')
+                          raw=res.read(4*1024*1024+1)
+                      if len(raw)>4*1024*1024: raise ValueError('Emoji image too large')
+                      with Image.open(BytesIO(raw)) as im:
+                          if im.format!='PNG' or min(im.size)<160 or max(im.size)>1024: return row,url,None,'dimensions'
+                          im.load()
+                          w,h=im.size
+                          buf=BytesIO()
+                          im.convert('RGBA').save(buf,format='PNG')
+                      return row,url,{'width':w,'height':h,'png':buf.getvalue()},None
+                  except Exception as exc:
+                      error=type(exc).__name__+': '+str(exc)[:120]
                   if '404' in error or '410' in error:
                       return row,url,None,'404' if '404' in error else '410'
                   if attempt==0 and time.monotonic()+2<hd_deadline:
@@ -1475,11 +1532,13 @@ jobs:
                   if error!='budget':
                       hd_attempts+=1
                   if result:
+                      emoji_verified_bytes[url]=result['png']
                       hd_rows.append({'name':row['name']+f" · HD {result['width']}x{result['height']} · Third-party",'url':url,'category':row['category']})
                       hd_added+=1
                       retry_state.pop(url,None)
                   else:
                       retry_failure(retry_state,url,error,retry_day)
+                      if url in retry_state: retry_state[url]['backfill_revision']='2026-12-12-v1'
                       hd_unresolved.append({'name':row['name'],'url':url,'status':error})
           print('HD full sweep candidates:',len(hd_pending),'cooldown:',hd_deferred)
           for item in hd_unresolved:
@@ -1603,6 +1662,8 @@ jobs:
               try:
                   if target.is_symlink():
                       raise ValueError('Snapshot symlink')
+                  if not target.exists() and url in emoji_verified_bytes:
+                      target.write_bytes(emoji_verified_bytes[url])
                   if target.is_file():
                       with Image.open(target) as im:
                           if im.format!='PNG': raise ValueError('Invalid snapshot format')
@@ -1769,6 +1830,8 @@ jobs:
           google_local_state=read('Personal-Icon-Libraries/Google-Series/Google-Local-Asset-Record.json') or {}
           def google_snapshot(row):
               url=row['url']
+              if url in official_prevalidated:
+                  return url,official_prevalidated[url]
               try:
                   if not valid_url('Google Play',url): return None
                   with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'image/*'}),timeout=8) as response:
@@ -2431,7 +2494,7 @@ jobs:
               f'Hidden URLs: {len(google_hidden)}',
               f'Archived URLs: {len(google_archive)}',
               '',
-              'Google Play search discovery writes unverified candidates to Workflow-Data/Google-Play-Discovery-Candidates.json. Candidates are not published into the selectable icon library until app identity and artwork are verified. Verified artwork is then registered in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. Removing a registered URL makes it historical; the archive is retained.',
+              'Google Play search discovery writes unverified candidates to Workflow-Data/Google-Play-Discovery-Candidates.json. Candidates are not published until the exact official app listing and image decode are verified; mismatched chart artwork is retained as source-candidate metadata while the verified current official icon may be registered. Verified artwork is then registered in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. Removing a registered URL makes it historical; the archive is retained.',
               '',
               'Up to 60 eligible URLs per source are checked per run using four bounded workers; state updates are serial. Three consecutive 404/410 checks on distinct UTC days hide an eligible URL. Successful image HEAD restores it. Temporary errors do not cause hiding. Hidden URLs remain archived. Apple current icons are not hidden. Google current and historical URLs are checked.',
               '',
