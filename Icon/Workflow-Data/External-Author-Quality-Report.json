@@ -1200,9 +1200,347 @@
       "status": "unverified",
       "checked_at": "2026-12-12T11:31:37Z",
       "reason": "HTTP Error 429: Too Many Requests"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/UG.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/UM.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/US-CA.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/US.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/UY.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/UZ.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/VA.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/VC.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/VE.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/VG.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/VI.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/VN.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/VU.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/WF.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/WS.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/WW.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/XK.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/YE.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/YT.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/ZA.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/ZM.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/120px/ZW.png": {
+      "status": "below_160_or_invalid",
+      "checked_at": "2026-12-12T12:06:26Z",
+      "reason": "Image below 160px or invalid dimensions"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/Anthropic/Anthropic.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:26Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/DeepSeek/DeepSeek.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:26Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/GLM/GLM.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:26Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/Kimi/Kimi.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/Manus/Manus.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:26Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/MiniMax/MiniMax.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:26Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/Muse/Muse.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:26Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/NousResearch/NousResearch.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:26Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/OpenAI/OpenAI.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:26Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/Perplexity/Perplexity.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:26Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/AI/Poe/Poe.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:26Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Alibaba/AliPay/AliPay.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:26Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Alibaba/Alibaba/Alibaba.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Alibaba/AlibabaCloud/AlibabaCloud.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Alibaba/AliyunDrive/AliyunDrive.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Alibaba/DingTalk/DingTalk.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Alibaba/Quark/Quark.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Alibaba/Qwen/Qwen.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Alibaba/Taobao/Taobao.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Alibaba/Taobao/TaobaoShangou/TaobaoShangou.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Alibaba/Youku/Youku.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Amazon/AWS/AWS.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Amazon/Amazon/Amazon.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Amazon/AmazonAlexa/AmazonAlexa.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Amazon/AmazonMusic/AmazonMusic.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Amazon/PrimeVideo/PrimeVideo.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Amazon/Twitch/Twitch.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Apple/AppStore/AppStore.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Apple/Apple/Apple.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Apple/AppleArcade/AppleArcade.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Apple/AppleBooks/AppleBooks.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Apple/AppleFitnessPlus/AppleFitnessPlus.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Apple/AppleMusic/AppleMusic.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Apple/AppleNewsPlus/AppleNewsPlus.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Apple/ApplePodcasts/ApplePodcasts.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Apple/AppleTV/AppleTV.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Apple/SiriAI/SiriAI.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
+    },
+    "https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/icons/Apple/TestFlight/TestFlight.png": {
+      "status": "verified",
+      "width": 512,
+      "height": 512,
+      "checked_at": "2026-12-12T12:06:27Z"
     }
   },
   "total_links": 5680,
   "new_deferred": 0,
-  "legacy_unverified_or_low": 5680
+  "legacy_unverified_or_low": 5642
 }
