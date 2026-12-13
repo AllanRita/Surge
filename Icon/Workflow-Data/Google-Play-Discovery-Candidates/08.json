@@ -568,13 +568,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T12:22:51Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "BOOHOOMAN: Shop Men’s Clothing - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=boohoo.com",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.jumbointeractive.jumbolotto.au.premium",
@@ -703,11 +703,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:49:52Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "artwork_ambiguous",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Zarraffa’s Coffee - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/developer?id=Zarraffa%27s+Coffee"
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Zarraffa%27s+Coffee",
+      "identity_failure_count": 1,
+      "identity_retry_after": "2026-12-13T15:52:34Z"
     },
     {
       "package": "box.reward.android.app",
@@ -1029,13 +1031,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:48:32Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "F0rtuny Games - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=larieDeveloper19978",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.parafuzo",
@@ -1048,13 +1050,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T11:05:52Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Parafuzo - Diarista e Faxina - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=5892057276598894737",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.primeiramesa2",
@@ -1152,11 +1154,12 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T11:05:57Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Quibity: Travel Data eSIM - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/dev?id=6757419684412742917"
+      "developer_reference": "https://play.google.com/store/apps/dev?id=6757419684412742917",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/3XiA1Yv-GOy9qYxfiTCAMP9_u5E_rlXP3HYmW32Ogi0Hw0UZBqnJbypBhCSAzjTZqbnec2o_GM5R17of9uTHflQ=w512-h512"
     },
     {
       "package": "tellerina.com.br.vivara",
@@ -1203,13 +1206,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-08T12:23:48Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Maison Lavande - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=La+Maison+Lavande",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.ai.drama.movie.watchlist.romance",
@@ -1359,13 +1362,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-08T14:43:39Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Hubby eSIM - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=6558235661055800849",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.pizzahut.canada",
@@ -1619,11 +1622,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-09T16:59:31Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "artwork_ambiguous",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Einfach Kochen - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/developer?id=BurdaVerlag+GmbH"
+      "developer_reference": "https://play.google.com/store/apps/developer?id=BurdaVerlag+GmbH",
+      "identity_failure_count": 1,
+      "identity_retry_after": "2026-12-13T15:52:34Z"
     },
     {
       "package": "de.globus.meinglobus",
@@ -1704,11 +1709,12 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T08:44:57Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "SV Gastronomie Deutschland - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/developer?id=SV+Group+AG"
+      "developer_reference": "https://play.google.com/store/apps/developer?id=SV+Group+AG",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/3HI5z3jTILcptyKuSAB5TYKBQIJi8mv1Uw8TxMuZ8XqsiCtJJYmw6glq3qmwokujpQsf-WnuZablAGYPwapk=w512-h512"
     },
     {
       "package": "fr.vestiairecollective",
@@ -1738,11 +1744,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:46:51Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "artwork_ambiguous",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Vorteile.net - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/developer?id=Incent.de"
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Incent.de",
+      "identity_failure_count": 1,
+      "identity_retry_after": "2026-12-13T15:52:34Z"
     },
     {
       "package": "nl.vandenberg.madlio",
@@ -1755,11 +1763,12 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T08:44:47Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Madlio: gratis Radio streams - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/developer?id=Mountainview+Consulting"
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Mountainview+Consulting",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/U1QduCqnjDyxlqebVPlr8dmcVRwT7KUFEYXBn1N56TLs3e7DIFFHzzx8kqzCNIdKeKPM8POi0y6IXWzCi89M9Vg=w512-h512"
     },
     {
       "package": "se.parkster.client.android",
@@ -2028,11 +2037,12 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-11T15:21:26Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
-      "official_title": "Muslim Qibla: Quran & Athan - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/developer?id=VOLIO"
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
+      "official_title": "Prayer Times & Qibla Finder - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=VOLIO",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/KpwNkNhnyl8ZrH1faA9vwZILVuUcKkF8mSTjDh2YaQ0mtoupTfcN71wcCQlKhenFZFauHJsxGPDUJplyHM5v3xY=w512-h512"
     },
     {
       "package": "com.YWjXLXeRlyQz.SmarTrips",
@@ -2181,11 +2191,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:47:07Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "artwork_ambiguous",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Blancheporte - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/developer?id=Blancheporte"
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Blancheporte",
+      "identity_failure_count": 1,
+      "identity_retry_after": "2026-12-13T15:52:34Z"
     },
     {
       "package": "fr.bouyguestelecom.tv.android",
@@ -2307,6 +2319,24 @@
       "developer_reference": "https://play.google.com/store/apps/dev?id=6035012940247629135"
     },
     {
+      "package": "app.android.winnrz",
+      "name": "Winnrz # 168 BACK",
+      "url": "https://play-lh.googleusercontent.com/JK4M7eox6pJCn4lkt4_v5ZsHnZkioBEYzUdBnJX5NiOhGqyVnk6TdhPQ5v6dpYgudJAeU5G4q5Hef--8S1sh=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=app.android.winnrz",
+      "category": "Shopping",
+      "country": "gb",
+      "source_url": "https://appwinners.eu/charts/android/gb/free/shopping",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-13T13:51:08Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
+      "official_title": "Winnrz - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Winnrz+Ltd",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/JK4M7eox6pJCn4lkt4_v5ZsHnZkioBEYzUdBnJX5NiOhGqyVnk6TdhPQ5v6dpYgudJAeU5G4q5Hef--8S1sh=w512-h512"
+    },
+    {
       "package": "com.azzurri.zizziloyalty",
       "name": "32 = Zizzi Zillionaires’ Club Azzurri Group 1",
       "url": "https://play-lh.googleusercontent.com/DW7Xl42Ry0C63-mmsaeB_EUivi4IMV35ub7hLuvaMGSRQIx3ZEA7tch18yfMr3zOnoOPKbfAhbkQ3hGXIATcsrg=w512-h512",
@@ -2341,6 +2371,24 @@
       "developer_reference": "https://play.google.com/store/apps/developer?id=Sky+UK+Limited"
     },
     {
+      "package": "com.detector.device.scanner.signal.finder.security",
+      "name": "EMF Detector - Metal Sensor # 98 95",
+      "url": "https://play-lh.googleusercontent.com/lVWgXEvSgC5b-QmwJKLHdi2IKvRY9h4Gfys45k0eMqTBWaXV3y2AVZg_Cu9OocBBjuoNlrWAVqF7ZOD5hukEyw=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.detector.device.scanner.signal.finder.security",
+      "category": "Media",
+      "country": "gb",
+      "source_url": "https://appwinners.eu/charts/android/gb/free/entertainment",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-13T13:51:00Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
+      "official_title": "EMF Detector - Metal Sensor - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Artesia+LLC",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/lVWgXEvSgC5b-QmwJKLHdi2IKvRY9h4Gfys45k0eMqTBWaXV3y2AVZg_Cu9OocBBjuoNlrWAVqF7ZOD5hukEyw=w512-h512"
+    },
+    {
       "package": "com.dpd.yourdpd",
       "name": "7 4 DPD DPD UK 1",
       "url": "https://play-lh.googleusercontent.com/S9CWgcow8Z3ofj08O3zSv9PdafLAT-AnDtGRW5eJtqY65kL3ewfHjk3CZewYhksHzCv50LwwZDq8JizKi5XRWQ=w512-h512",
@@ -2356,6 +2404,24 @@
       "identity_checked_at": "2026-12-07T10:26:06Z",
       "official_title": "DPD - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=DPD+UK"
+    },
+    {
+      "package": "com.drawmusicmaker.doodle.sketch.melody.song",
+      "name": "Draw Music: Photo & Doodle # 67 NEW",
+      "url": "https://play-lh.googleusercontent.com/XxY7X0u4hfuYnwRAscsa9j5Zzd81UKJ8VMfYbsM6VVCfvGhiaoAG6lCVOF3Rs3BLlUE6MdHt08u7RXuX3QHcXA=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.drawmusicmaker.doodle.sketch.melody.song",
+      "category": "Music",
+      "country": "gb",
+      "source_url": "https://appwinners.eu/charts/android/gb/free/music-and-audio",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-13T13:51:03Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
+      "official_title": "Draw Music: Photo & Doodle - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=6021141220952527439",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/XxY7X0u4hfuYnwRAscsa9j5Zzd81UKJ8VMfYbsM6VVCfvGhiaoAG6lCVOF3Rs3BLlUE6MdHt08u7RXuX3QHcXA=w512-h512"
     },
     {
       "package": "com.ello.coffeeclub.android",
@@ -2646,6 +2712,24 @@
       "identity_checked_at": "2026-12-07T15:02:35Z",
       "official_title": "Bee Network - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Transport+for+Greater+Manchester"
+    },
+    {
+      "package": "com.tippingcanoe.hukd",
+      "name": "hotukdeals - Deals & Discounts # 164 18",
+      "url": "https://play-lh.googleusercontent.com/PTX2yKRZswr3eaF6FhzjdQybZxeFv-i8hvGH0SdDCBAjaYkZRraKmld8JTriVB-GJc0IxLxAwhFV9N24DusAqg=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.tippingcanoe.hukd",
+      "category": "Shopping",
+      "country": "gb",
+      "source_url": "https://appwinners.eu/charts/android/gb/free/shopping",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-13T13:51:08Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
+      "official_title": "hotukdeals - Deals & Discounts - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Atolls",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/PTX2yKRZswr3eaF6FhzjdQybZxeFv-i8hvGH0SdDCBAjaYkZRraKmld8JTriVB-GJc0IxLxAwhFV9N24DusAqg=w512-h512"
     },
     {
       "package": "com.umairali.ringtones",
@@ -3068,11 +3152,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:50:18Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "artwork_ambiguous",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Fortress - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/developer?id=Fortress"
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Fortress",
+      "identity_failure_count": 1,
+      "identity_retry_after": "2026-12-13T15:52:34Z"
     },
     {
       "package": "hk.com.drkong",
@@ -3085,13 +3171,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:50:16Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Dr. Kong - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Dr.+Kong+Footcare+Limited",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "hk.com.nineyi.shop.s000017",
@@ -3588,13 +3674,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:48:17Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "AlloFresh: Food Supermarket - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=AlloFresh",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "id.kitakuji.app",
@@ -3624,13 +3710,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:48:11Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Toco - Easy & Safe Marketplace - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=PT+Toco+Ramai+Digital",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "tv.monacotelecom.play",
@@ -3977,13 +4063,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T10:11:53Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "The Derma Co: Skincare App - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Honasa+Consumer+Limited",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.wheelocity.wow_bhumi_app",
@@ -4075,13 +4161,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:51:52Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "AstroNet - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=SA.MA.SA+TECH+LTD",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.appmobilecity.app.android619fb698cf2d7",
@@ -4196,13 +4282,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T03:34:47Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "MIA DAY: Places worth visiting - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=COMPLETE+FUN",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.xverse.aistory",
@@ -4471,13 +4557,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-09T17:25:40Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Koemori（コエモリ）カラオケ採点・ハモリ・歌ってみた - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Meetune",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.nttdocomo.android.dpoint",
@@ -4968,11 +5054,12 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T09:28:34Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "猫スタンプ（実写スタンプ） - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/dev?id=7276248274029317959"
+      "developer_reference": "https://play.google.com/store/apps/dev?id=7276248274029317959",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/wGN5M70t3JaQdWy4gNyUe-jlYYXuiRRWQz-8JsAWv7_q1g-Lb7JQuQvY4IQjza_s3tJVKUP2PNtItFFATMSi=w512-h512"
     },
     {
       "package": "audioplayer.free.music.player",
@@ -5356,13 +5443,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:47:31Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Dearbe: More Than AI Chat - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=DEARBE+Corp.",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.hanatour.dotcom",
@@ -5375,13 +5462,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:47:42Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "하나투어 – 패키지·항공·호텔 여행 할인 - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Hanatour+Service+Inc",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.jonathanpuckey.radiogarden",
@@ -5491,13 +5578,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-09T00:49:53Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Shopee 12.12 Ưu Đãi Sinh Nhật - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Shopee+VN",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.smartravel.trip",
@@ -5510,13 +5597,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:47:42Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "SmarTravel: Trip Planner & Map - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=%ED%98%84%EC%9D%B4",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.trendsthink.sushijaro",
@@ -5581,13 +5668,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:47:45Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "땅스오더, 배달에 할인을 더하다 - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=WMPO+Inc.",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.yeestudio.projecta",
@@ -5753,11 +5840,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:47:45Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "artwork_ambiguous",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "데일리샷 - 위스키·와인·맥주 주류 스마트오더 앱 - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/developer?id=Dailyshot"
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Dailyshot",
+      "identity_failure_count": 1,
+      "identity_retry_after": "2026-12-13T15:52:34Z"
     },
     {
       "package": "com.Drivana.natively",
@@ -6144,13 +6233,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T03:35:06Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Hock Kee - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=5348121991734853341",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.big10.loyalty",
@@ -6300,13 +6389,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:52:08Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Waktu Solat Malaysia & Azan - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Open+Digital+MY",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "io.domebuy.app",
@@ -6473,13 +6562,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:49:07Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "MyGOtv - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=MultiChoice+Support+Services+%28Pty%29+Ltd",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.elora.globalvideochat",
@@ -7147,13 +7236,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:51:01Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "اغاني منوعة ترند 2027 بدون نت - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=6582771391633832886",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.moslay",
@@ -7177,13 +7266,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-08T12:23:30Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Manar - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=NabeaCreative+NCK",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.newlang.weelife.ar",
@@ -7315,13 +7404,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-11T00:26:46Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "عبد الصمد القرشي - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=%D8%B9%D8%A8%D8%AF+%D8%A7%D9%84%D8%B5%D9%85%D8%AF+%D8%A7%D9%84%D9%82%D8%B1%D8%B4%D9%8A",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.tafzone.navi_star",
@@ -7616,13 +7705,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T13:04:15Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Genting Rewards - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Resorts+World+Sentosa",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.sambatechnologies.gyg",
@@ -7866,13 +7955,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:52:31Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "KFC THAILAND Delivery & Pickup - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Yum+Restaurant+International+%28Thailand%29+Co.,+Ltd.",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.ghostdetector.ghostradar.radar.prank",
@@ -7902,13 +7991,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:52:18Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Major Cineplex - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=MAJOR+CINEPLEX+GROUP+PUBLIC+COMPANY+LIMITED",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.horoscope.naksat",
@@ -7921,13 +8010,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T03:35:14Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Lottovip 2027 - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Destiny+Fortune",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.hubufdjhqu.project",
@@ -8669,6 +8758,24 @@
       "discovered_at": "2026-12-07T06:23:35Z",
       "artwork_status": "already_registered",
       "artwork_checked_at": "2026-12-07T06:23:38Z"
+    },
+    {
+      "package": "com.redrobin.appstore",
+      "name": "Red Robin # 110 15",
+      "url": "https://play-lh.googleusercontent.com/7t84vsCIqijCaSso3fA39DsXOEU3c1QKqhU_pGMq2O_mUqrgyghcRNwN1R-w-Ltf8rlfN2KOvrU2mZrK8kh60A=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.redrobin.appstore",
+      "category": "Lifestyle",
+      "country": "us",
+      "source_url": "https://appwinners.eu/charts/android/us/free/food-and-drink",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-13T13:50:58Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
+      "official_title": "Red Robin - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Red+Robin+International,+Inc.",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/7t84vsCIqijCaSso3fA39DsXOEU3c1QKqhU_pGMq2O_mUqrgyghcRNwN1R-w-Ltf8rlfN2KOvrU2mZrK8kh60A=w512-h512"
     },
     {
       "package": "com.schmidlkofer.tallow",
@@ -9552,13 +9659,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:48:56Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "CashDrill - Charge & Earn - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=7697626515155243469",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.hills.petmatchmaker",

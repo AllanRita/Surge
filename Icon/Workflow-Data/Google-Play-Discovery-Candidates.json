@@ -1,119 +1,119 @@
 {
   "schema_version": 2,
-  "candidate_count": 9299,
+  "candidate_count": 9344,
   "shards": [
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/00.json",
-      "count": 590,
-      "sha256": "ce7bd6843068e66791e283a0806fc55f14516aba8f245e4f1905ed9dbb96c1c8"
+      "count": 591,
+      "sha256": "e016f4180b68b568df35a0e76b00b0f102ac4f07d45c1708e283d9f3e905aa08"
     },
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/01.json",
-      "count": 557,
-      "sha256": "4c09dc77bb3ebd962933dd732e32f932ac3583cf67eeb4cb77118038889f971b"
+      "count": 560,
+      "sha256": "89311f903dd7ebe2d699c85bb941f3b2a1e70338c43c7ffa0087d83a19a10578"
     },
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/02.json",
-      "count": 592,
-      "sha256": "7e4cdd0928e6cb6473e7c559bab404776ff240a3aa91f0d8eb0582858b213438"
+      "count": 593,
+      "sha256": "f46a617004a6d9a2391e25a2c9f6902c0b372bc8626de42ab7f823b5d8e8df5f"
     },
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/03.json",
-      "count": 611,
-      "sha256": "dda67e3f60b134828bbccbd18ef9270a89b6338602b5a0790ffc6527293aaed4"
+      "count": 612,
+      "sha256": "4052001c6b779c10bdf03b96dd42058dc13837c4ce4a4dca40c1183d0cbc1607"
     },
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/04.json",
-      "count": 583,
-      "sha256": "b5b48f63ca686656d6c7a219ebcfb92ea05b1860a2baf47cd7b642e7bd7e6c20"
+      "count": 586,
+      "sha256": "495c016b58267c707318df43c8bad3ba4e0e802c4ae68b10b5b16b76420ca6c2"
     },
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/05.json",
-      "count": 601,
-      "sha256": "850728ca2622faffcdbed43287feceb2900a45daa3bba749dff340ad8a84b31e"
+      "count": 607,
+      "sha256": "4559b6781c7478fb4bec104188ef826e187c7d23c856b896a1766126a01d21ac"
     },
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/06.json",
-      "count": 616,
-      "sha256": "498489fcc0d8825b0f5312d2532fd7e618aa1d9225cdc5bf85bdc234d7c0a1a7"
+      "count": 618,
+      "sha256": "a71572313ba991655acc2faf3e6deeed08c0a9a3b16eb719ef8633b3f8501adb"
     },
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/07.json",
-      "count": 611,
-      "sha256": "971e9ab097522b6f72f47337fe1a119d78d8e70fbeec37fb69b13322cb8da477"
+      "count": 614,
+      "sha256": "278b8dedd5c2bc2d581e6f8092c5a9ace3ace8b054568889efc8d071a442dc68"
     },
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/08.json",
-      "count": 584,
-      "sha256": "fd4e9cb175dbd1e110de85a33cd97c6300a7b69cc3059e8a643c4c8769e78caa"
+      "count": 589,
+      "sha256": "65567a76fc46247f1200e1ae3b7f5e727b890ff961d31ae78b539d629cde99a3"
     },
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/09.json",
-      "count": 558,
-      "sha256": "a52b1c35b4bb951f9dbdf0ba3f228824e5b9d0e1dc91007a0061caf6c8ac9049"
+      "count": 563,
+      "sha256": "a1d242c4cb5b1796fcf515dc1942fc6f5137057b7d1b7e3ca2421fb186030289"
     },
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/10.json",
-      "count": 575,
-      "sha256": "87cfe2f42d7f60e0d2fdb7126345086e266934b45cf2328be3546cf75c5f7e22"
+      "count": 577,
+      "sha256": "1e45e0460a81c8e7070e535d876217705ebf7bf598c08cd0f60af79e06204bdd"
     },
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/11.json",
-      "count": 525,
-      "sha256": "4a0b969c1eddb148d916a731e25f7e7bcc5635468c9695e5ac42bab30fa05376"
+      "count": 529,
+      "sha256": "856d2c13bbc6195f5a86bc4c9954165c639be4a56d0e11d11e84060f122157dc"
     },
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/12.json",
-      "count": 586,
-      "sha256": "a207ed2a8ac038f4fb8d5debb80f41a884938ca28e72d275bdbdb9ac5f4e7b9b"
+      "count": 589,
+      "sha256": "fd027f2e12b1567617cb71b9faaaf683a29327e60c6e437b93a0581a38a7384b"
     },
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/13.json",
-      "count": 563,
-      "sha256": "926d1670e6fc5fae61e8810d22f7fc644106b608a8ba17503c97ea8dbe49b096"
+      "count": 565,
+      "sha256": "3012b57071d8c3fe72e12513fcbf67e626e4c1569e7c2143aec89bb48336d84b"
     },
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/14.json",
-      "count": 580,
-      "sha256": "661981df5aa654d533c21f4cdb9c4f0b3fe8862be5c4882a60f71152641b2c6a"
+      "count": 584,
+      "sha256": "3bbb2af6a271433589c51509168f008b8270d9b5b6c0ed42e3dd47d87db6ec51"
     },
     {
       "path": "Workflow-Data/Google-Play-Discovery-Candidates/15.json",
       "count": 567,
-      "sha256": "7bb1664d4194126bef22c800b16efc42d6aad00f785fde4cd1da6681fc67790c"
+      "sha256": "7ddb67d39629dee8ab952147b5642e2bf1ceb1c741ce742bb32699a3adc99f31"
     }
   ],
-  "chart_cursor": 4,
+  "chart_cursor": 16,
   "chart_results": {
     "ww/travel-and-local": {
-      "status": "success",
-      "new_candidates": 2,
-      "checked_at": "2026-12-12T05:16:50Z"
+      "status": "zero_new",
+      "new_candidates": 0,
+      "checked_at": "2026-12-13T13:50:40Z"
     },
     "ww/food-and-drink": {
       "status": "success",
-      "new_candidates": 2,
-      "checked_at": "2026-12-12T05:16:53Z"
+      "new_candidates": 3,
+      "checked_at": "2026-12-13T13:50:43Z"
     },
     "us/entertainment": {
       "status": "success",
-      "new_candidates": 4,
-      "checked_at": "2026-12-12T05:16:56Z"
+      "new_candidates": 3,
+      "checked_at": "2026-12-13T13:50:45Z"
     },
     "us/music-and-audio": {
-      "status": "success",
-      "new_candidates": 5,
-      "checked_at": "2026-12-12T05:16:59Z"
+      "status": "zero_new",
+      "new_candidates": 0,
+      "checked_at": "2026-12-13T13:50:47Z"
     },
     "us/lifestyle": {
       "status": "success",
-      "new_candidates": 7,
-      "checked_at": "2026-12-12T05:17:01Z"
+      "new_candidates": 4,
+      "checked_at": "2026-12-13T13:50:50Z"
     },
     "us/shopping": {
       "status": "success",
-      "new_candidates": 8,
-      "checked_at": "2026-12-12T05:17:04Z"
+      "new_candidates": 5,
+      "checked_at": "2026-12-13T13:50:53Z"
     },
     "ww/entertainment": {
       "status": "success",
@@ -138,32 +138,32 @@
     "us/travel-and-local": {
       "status": "success",
       "new_candidates": 3,
-      "checked_at": "2026-12-12T05:17:07Z"
+      "checked_at": "2026-12-13T13:50:55Z"
     },
     "us/food-and-drink": {
       "status": "success",
-      "new_candidates": 8,
-      "checked_at": "2026-12-12T05:17:10Z"
+      "new_candidates": 7,
+      "checked_at": "2026-12-13T13:50:58Z"
     },
     "gb/entertainment": {
       "status": "success",
-      "new_candidates": 4,
-      "checked_at": "2026-12-12T05:17:12Z"
+      "new_candidates": 1,
+      "checked_at": "2026-12-13T13:51:00Z"
     },
     "gb/music-and-audio": {
       "status": "success",
-      "new_candidates": 2,
-      "checked_at": "2026-12-12T05:17:15Z"
+      "new_candidates": 4,
+      "checked_at": "2026-12-13T13:51:03Z"
     },
     "gb/lifestyle": {
       "status": "success",
-      "new_candidates": 5,
-      "checked_at": "2026-12-12T05:17:18Z"
+      "new_candidates": 7,
+      "checked_at": "2026-12-13T13:51:06Z"
     },
     "gb/shopping": {
       "status": "success",
-      "new_candidates": 7,
-      "checked_at": "2026-12-12T05:17:21Z"
+      "new_candidates": 8,
+      "checked_at": "2026-12-13T13:51:08Z"
     },
     "gb/travel-and-local": {
       "status": "success",
@@ -867,12 +867,12 @@
     }
   },
   "identity_health": {
-    "checked_at": "2026-12-13T11:09:27Z",
-    "checked": 1200,
-    "verified": 765,
+    "checked_at": "2026-12-13T13:52:34Z",
+    "checked": 645,
+    "verified": 154,
     "status_counts": {
-      "store_listing_matched": 765,
-      "artwork_ambiguous": 434,
+      "store_listing_matched": 154,
+      "artwork_ambiguous": 490,
       "http_404": 1
     },
     "zero_success_rounds": 0,

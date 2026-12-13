@@ -261,11 +261,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-08T12:23:22Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "artwork_ambiguous",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Papa Johns — Pizza Delivery - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/developer?id=Papa+John%27s+Russia"
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Papa+John%27s+Russia",
+      "identity_failure_count": 1,
+      "identity_retry_after": "2026-12-13T15:52:34Z"
     },
     {
       "package": "au.com.falconehospitality.app",
@@ -346,13 +348,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:49:47Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "White Fox Boutique - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=White+Fox+Boutique+Pty+Ltd",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.appmind.radios.au",
@@ -668,13 +670,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T11:05:57Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Amarante Hotéis - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Amarante+Hoteis",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "br.com.delivery.mundoanimaldelivery",
@@ -722,13 +724,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:48:27Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Asun Online - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=6090510565106631224",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "br.com.padaria.doze.cliente",
@@ -844,13 +846,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-09T02:55:37Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Enotel Hotels & Resorts - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=6146250172352601037",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.kobe.mizuno",
@@ -988,13 +990,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:51:27Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Origa - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Origa+inc",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.bobbyapproved",
@@ -1366,13 +1368,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-08T17:38:50Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Voice Changer Sound Effects - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Kayle+AI+Solution",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.bubb.app.readshort.gp",
@@ -1522,13 +1524,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T08:44:47Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "MegaLOL: Funny Videos & Memes - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=6007362554479078514",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.nextappstm.nextmovie",
@@ -1627,11 +1629,12 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T08:44:55Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "billiger-mietwagen.de - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/dev?id=5422262964747423389"
+      "developer_reference": "https://play.google.com/store/apps/dev?id=5422262964747423389",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/oqswC8ukT2dOE0e1UBB4yoc3RwIFBl9CyVAO-Udwyp8nJRiMnslYfmTU0hhSa_FyKvXgaVWFLmGYye6hCW7BIw=w512-h512"
     },
     {
       "package": "de.davidbuehn.familykitchen",
@@ -1695,9 +1698,12 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:46:43Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "unverified",
-      "identity_checked_at": "2026-12-13T02:25:51Z"
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
+      "official_title": "LOTTO24 - Eurojackpot & Lotto - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/dev?id=6891698116884508479",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/2VXNLiPF8Oap_64J6SdKH0CXaqeftPNGwg6mX_BHSDvtL-xEWumJMTyVPpkFlD0KWjzaBTUYDCEcsDKLg3cD=w512-h512"
     },
     {
       "package": "de.mobilesoftwareag.clevertanken",
@@ -1744,11 +1750,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:46:57Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "artwork_ambiguous",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "REWE - Supermarkt - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/dev?id=4681548187824065561"
+      "developer_reference": "https://play.google.com/store/apps/dev?id=4681548187824065561",
+      "identity_failure_count": 1,
+      "identity_retry_after": "2026-12-13T15:52:34Z"
     },
     {
       "package": "de.sinnleffers.sinnapp",
@@ -2326,13 +2334,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-09T00:49:28Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Pani : Menus semaine & Courses - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Erwan+Le+Veuzit",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.motecso.secretsanta.prod",
@@ -2345,13 +2353,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:46:59Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Secret Santa: Kris Kringle - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=6101177884474521404",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.nestle.nespresso.nespresso",
@@ -2687,13 +2695,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:46:35Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Joybuy-Don't Just Buy! - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Joybuy",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.levi.levis247",
@@ -2728,6 +2736,24 @@
       "identity_checked_at": "2026-12-07T12:05:30Z",
       "official_title": "Greggs App - Food & Drink - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Greggs"
+    },
+    {
+      "package": "com.orm.wickes",
+      "name": "Wickes TradePro # 192 27",
+      "url": "https://play-lh.googleusercontent.com/ZlJsIv8hoF8Jb_fN5x5mwWp8ROfdvyPkPQNkJi5DCq7U3EUQVe9uqnQg7-XXs-OoMhnwzGBZIL5WrPx3TSib2w=w512-h512",
+      "store_url": "https://play.google.com/store/apps/details?id=com.orm.wickes",
+      "category": "Shopping",
+      "country": "gb",
+      "source_url": "https://appwinners.eu/charts/android/gb/free/shopping",
+      "status": "artwork_resolved_identity_pending",
+      "discovered_at": "2026-12-13T13:51:08Z",
+      "artwork_status": "available",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
+      "official_title": "Wickes TradePro - Apps on Google Play",
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Wickes+App+Development",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/ZlJsIv8hoF8Jb_fN5x5mwWp8ROfdvyPkPQNkJi5DCq7U3EUQVe9uqnQg7-XXs-OoMhnwzGBZIL5WrPx3TSib2w=w512-h512"
     },
     {
       "package": "com.phellax.drum",
@@ -3456,13 +3482,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:48:09Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "PlasticPay - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=PT+Plasticpay+Teknologi+Daurulang",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.jaknot",
@@ -3475,13 +3501,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T10:12:09Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "JakartaNotebook - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Jakartanotebook.com",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.joytifymusic.playlistsmussic",
@@ -3858,13 +3884,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-10T01:40:58Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "abcoffee: Grab & Go Coffee - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=BREWBAY+INNOVATIONS+PRIVATE+LIMITED",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.ai.astrology.horoscope.vedic.guide",
@@ -4616,11 +4642,12 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-13T02:23:04Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "PIM Spesa Online - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/developer?id=Retail+Platform+Engineering"
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Retail+Platform+Engineering",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/Tml5ZwwtGgd2PPQRJmy6mD8VxzYHzXPsB_TdX15Ggbe-Uz8D-Q1zDejclmgXcLVfmgIMCG1hZ130YsoHDzaAAg=w512-h512"
     },
     {
       "package": "it.ideasolutions.sgtv",
@@ -4837,13 +4864,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-09T00:49:41Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Fulcul - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=%E5%9B%BD%E9%9A%9B%E8%87%AA%E5%8B%95%E8%BB%8A%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.giftchick.app",
@@ -5943,13 +5970,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:47:42Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Payke: Save on Your Japan Trip - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Payke+Inc.",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "kr.bskco.godiva",
@@ -6126,13 +6153,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:48:43Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Beauty Creations MX - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Beauty+Creations",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "co.nelo.nelo",
@@ -6349,13 +6376,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:48:43Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Piki: Vende y compra seguro - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Piki+Labs",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.planetmedia.paymentsloyalty.chedraui",
@@ -6368,13 +6395,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:48:43Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Chedraui - Tienda en línea - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Chedraui",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.raytrueno94",
@@ -6422,13 +6449,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:48:35Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "ReelStory: Short Drama - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=NamNH",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.reskyt.oggijeans",
@@ -6526,11 +6553,12 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T11:06:06Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Audio Base : music player - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/developer?id=SmartHub+Games"
+      "developer_reference": "https://play.google.com/store/apps/developer?id=SmartHub+Games",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/vd9iKGyy8rFLc6aabN_HPyIgG8TFyA7IR0GeKCfaZAshFTefiqEsNeAZoF2njhMB8qxzTrO87vjFr0fl15x3WHs=w512-h512"
     },
     {
       "package": "app.remeal.user",
@@ -6761,13 +6789,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T03:34:52Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Viu: Asian Dramas & Movies - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Vuclip+Mobile+Video",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.webspertappstudio.haofficial",
@@ -8165,13 +8193,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:52:26Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Central App: 12.12 - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Central+Department+Store+Ltd.",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.comseven.bnn",
@@ -8476,11 +8504,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:52:26Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "artwork_ambiguous",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Supersports - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/developer?id=Central+Retail+Corporation+PCL."
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Central+Retail+Corporation+PCL.",
+      "identity_failure_count": 1,
+      "identity_retry_after": "2026-12-13T15:52:34Z"
     },
     {
       "package": "th.in.robinhood.merchant",
@@ -8945,13 +8975,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-09T16:04:31Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Layne’s Chicken Fingers - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Layne%27s+Chicken+Fingers",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "com.dollargeneral.android",
@@ -9168,13 +9198,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-06T18:25:44Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Quero Passagem: Ônibus e Hotel - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Quero+Passagem+Lta",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "br.com.turbi.turbi",
@@ -9691,11 +9721,12 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-12T04:18:34Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T02:23:55Z",
-      "identity_status": "artwork_match_pending",
-      "identity_checked_at": "2026-12-13T02:25:51Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
+      "identity_status": "store_listing_matched",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Zivame : Shop Lingerie & more - Apps on Google Play",
-      "developer_reference": "https://play.google.com/store/apps/developer?id=Zivame"
+      "developer_reference": "https://play.google.com/store/apps/developer?id=Zivame",
+      "official_artwork_url": "https://play-lh.googleusercontent.com/XLXrhFY26vBTAg3i-V21oioWCNG3FqP_RviPXzY8awxIrya2YGhVa6XlEfF9qd0uk-cLlu_1DtlMFf_bceiEUw=w512-h512"
     },
     {
       "package": "ctrip.english",
@@ -9766,13 +9797,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T03:57:01Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Unlimited MP3 Music Downloader - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/developer?id=Whim+Music",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "co.shopney.dinnerbox",
@@ -10062,13 +10093,13 @@
       "status": "artwork_resolved_identity_pending",
       "discovered_at": "2026-12-07T09:48:59Z",
       "artwork_status": "available",
-      "artwork_checked_at": "2026-12-13T11:07:27Z",
+      "artwork_checked_at": "2026-12-13T13:51:32Z",
       "identity_status": "artwork_ambiguous",
-      "identity_checked_at": "2026-12-13T11:09:27Z",
+      "identity_checked_at": "2026-12-13T13:52:34Z",
       "official_title": "Coupons, Promo Codes, Deals - Apps on Google Play",
       "developer_reference": "https://play.google.com/store/apps/dev?id=4737038016995379477",
-      "identity_failure_count": 1,
-      "identity_retry_after": "2026-12-13T13:09:27Z"
+      "identity_failure_count": 2,
+      "identity_retry_after": "2026-12-13T17:52:34Z"
     },
     {
       "package": "de.superapps.supercards",
