@@ -1,0 +1,178 @@
+"""Bounded candidate storage and strict Google Play metadata parsing."""
+import hashlib
+import json
+import re
+from html.parser import HTMLParser
+from urllib.parse import urlsplit, parse_qs
+
+SHARDS = 16
+CANDIDATE_LIMIT = 50000
+SHARD_DIR = 'Workflow-Data/Google-Play-Discovery-Candidates/'
+MAX_BYTES = 12 * 1024 * 1024
+
+def shard_index(row):
+    return int(hashlib.sha256((row['package']+'\0'+row.get('url','')).encode()).hexdigest()[:8],16) % SHARDS
+
+def shard_path(index):
+    return SHARD_DIR + f'{index:02d}.json'
+
+def json_blob(obj):
+    return (json.dumps(obj, ensure_ascii=False, indent=2)+'\n').encode('utf-8')
+
+def split_candidates(rows):
+    parts = [[] for _ in range(SHARDS)]
+    for row in rows:
+        parts[shard_index(row)].append(row)
+    return parts
+
+def pack_candidates(rows, cursor, charts, health):
+    if len(rows)>CANDIDATE_LIMIT:
+        raise ValueError('Google candidate hard count limit; no records truncated')
+    parts=split_candidates(rows)
+    files={}
+    index=[]
+    for i,part in enumerate(parts):
+        path=shard_path(i)
+        payload={'schema_version':2,'candidates':part}
+        blob=json_blob(payload)
+        if len(blob)>MAX_BYTES:
+            raise ValueError('Google candidate shard exceeds byte limit: '+path)
+        files[path]=payload
+        index.append({'path':path,'count':len(part),'sha256':hashlib.sha256(blob).hexdigest()})
+    manifest={'schema_version':2,'candidate_count':len(rows),'shards':index,'chart_cursor':cursor,'chart_results':charts,'identity_health':health}
+    return manifest,files
+
+def unpack_candidates(doc, read):
+    if not isinstance(doc,dict):
+        raise ValueError('Invalid Google candidate state')
+    if doc.get('schema_version')==2:
+        entries=doc.get('shards')
+        if not isinstance(entries,list) or len(entries)!=SHARDS:
+            raise ValueError('Invalid Google candidate shard manifest')
+        rows=[]
+        for i,entry in enumerate(entries):
+            path=shard_path(i)
+            if not isinstance(entry,dict) or entry.get('path')!=path:
+                raise ValueError('Unexpected Google candidate shard path')
+            payload=read(path)
+            if not isinstance(payload,dict) or payload.get('schema_version')!=2 or not isinstance(payload.get('candidates'),list):
+                raise ValueError('Missing or invalid candidate shard')
+            part=payload['candidates']
+            if len(part)!=entry.get('count') or hashlib.sha256(json_blob(payload)).hexdigest()!=entry.get('sha256') or any(shard_index(row)!=i for row in part):
+                raise ValueError('Candidate shard count, hash, or ownership mismatch')
+            rows.extend(part)
+        if len(rows)!=doc.get('candidate_count'):
+            raise ValueError('Candidate manifest count mismatch')
+    elif 'schema_version' not in doc or doc.get('schema_version')==1:
+        rows=doc.get('candidates')
+    else:
+        raise ValueError('Unknown Google candidate schema')
+    if not isinstance(rows,list) or len(rows)>CANDIDATE_LIMIT:
+        raise ValueError('Invalid Google candidate row count')
+    return dict(doc,candidates=rows)
+
+def candidate_size(row):
+    # Includes conservative extra indentation and separator overhead.
+    return len(json_blob(row))+2*(len(json_blob(row).splitlines())+2)+16
+
+def shard_sizes(rows):
+    sizes=[128]*SHARDS
+    for row in rows:
+        sizes[shard_index(row)]+=candidate_size(row)
+    return sizes
+
+class OfficialPlayIdentity(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.canonicals=[]
+        self.titles=[]
+        self.images=[]
+        self.og_images=[]
+        self.icon_images=[]
+        self.developers=[]
+        self.ld=[]
+        self._ld=None
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=='link' and 'canonical' in (a.get('rel') or '').lower().split():
+            self.canonicals.append(a.get('href') or '')
+        if tag=='meta':
+            k=(a.get('property') or a.get('name') or a.get('itemprop') or '').lower()
+            value=a.get('content') or ''
+            if k=='og:title' and value: self.titles.append(value)
+            if k in {'og:image','image','og:image:secure_url'} and value:
+                self.images.append(value)
+                if k.startswith('og:image'): self.og_images.append(value)
+        if tag in {'img','link'}:
+            marker=(a.get('alt') or '').strip().casefold()
+            item=(a.get('itemprop') or '').split()
+            if marker in {'icon image','app icon','application icon'} or 'image' in item:
+                for field in ('src','data-src','href'):
+                    if a.get(field): self.icon_images.append(a[field])
+        if tag=='a':
+            value=a.get('href') or ''
+            p=urlsplit(value)
+            if (not p.netloc or p.netloc=='play.google.com') and (not p.scheme or p.scheme=='https') and p.path in {'/store/apps/dev','/store/apps/developer'} and len(parse_qs(p.query).get('id',[]))==1:
+                self.developers.append(p.path+'?'+p.query)
+        if tag=='script' and (a.get('type') or '').lower()=='application/ld+json':
+            self._ld=[]
+    def handle_data(self,data):
+        if self._ld is not None: self._ld.append(data)
+    def handle_endtag(self,tag):
+        if tag=='script' and self._ld is not None:
+            try: self.ld.append(json.loads(''.join(self._ld)))
+            except (ValueError,TypeError): pass
+            self._ld=None
+    def exact_app(self,package):
+        def matches(value):
+            p=urlsplit(value)
+            return p.scheme=='https' and p.netloc=='play.google.com' and p.path=='/store/apps/details' and parse_qs(p.query).get('id')==[package]
+        return bool(self.canonicals) and all(matches(v) for v in self.canonicals)
+    def structured_images(self,package):
+        def walk(obj):
+            if isinstance(obj,list):
+                for item in obj: yield from walk(item)
+            elif isinstance(obj,dict):
+                typ=obj.get('@type',[])
+                typ=typ if isinstance(typ,list) else [typ]
+                if any(t in {'SoftwareApplication','MobileApplication','https://schema.org/SoftwareApplication','https://schema.org/MobileApplication'} for t in typ):
+                    u=obj.get('url')
+                    if isinstance(u,str):
+                        p=urlsplit(u)
+                        if p.scheme=='https' and p.netloc=='play.google.com' and p.path=='/store/apps/details' and parse_qs(p.query).get('id')==[package]:
+                            v=obj.get('image')
+                            for item in (v if isinstance(v,list) else [v]):
+                                if isinstance(item,str): yield item
+                                elif isinstance(item,dict) and isinstance(item.get('url'),str): yield item['url']
+                for item in obj.values():
+                    if isinstance(item,(list,dict)): yield from walk(item)
+        return list(walk(self.ld))
+    @property
+    def title(self):
+        unique=set(self.titles)
+        return self.titles[0] if len(unique)==1 else ''
+    @property
+    def developer(self):
+        # The first validated developer reference was the previous rule; retain it.
+        return self.developers[0] if self.developers else ''
+
+def official_icon_url(value):
+    if not isinstance(value,str): return ''
+    # Google CDN may use s/w/h, long combined transforms and -rw/-rj.
+    # Match only the exact CDN host and opaque artwork token, never arbitrary URL/redirect.
+    m=re.fullmatch(r'https://play-lh[.]googleusercontent[.]com/([A-Za-z0-9_-]+)(?:=(?:s[0-9]{1,4}|w[0-9]{1,4}-h[0-9]{1,4})(?:-[A-Za-z0-9]{1,12}){0,6})?',value)
+    return 'https://play-lh.googleusercontent.com/'+m.group(1)+'=w512-h512' if m else ''
+
+def choose_official_play_icon(parser,row,valid_url,artwork_token):
+    original=row.get('url','')
+    def accepted(values):
+        return {u for value in values if (u:=official_icon_url(value)) and valid_url('Google Play',u)}
+    explicit=accepted(parser.structured_images(row['package'])+parser.icon_images)
+    og=accepted(parser.og_images)
+    candidates=explicit|og|accepted(parser.images)
+    matching=sorted(v for v in candidates if artwork_token(v)==artwork_token(original))
+    if matching: return 'store_listing_matched',matching[0]
+    # A replacement must be unambiguous on the exact canonical app page.
+    if len(explicit)==1: return 'official_artwork_verified',next(iter(explicit))
+    if not explicit and len(og)==1: return 'official_artwork_verified',next(iter(og))
+    return ('artwork_ambiguous' if explicit or og else 'artwork_metadata_missing'),''

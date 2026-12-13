@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/BuildIcons.yml'
+      - '.github/scripts/surge_icon_maintenance.py'
+      - '.github/scripts/test_surge_icon_maintenance.py'
       # Trigger once for manual personal additions/removals; generated output and Rule/ are excluded.
       - 'Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Registration-Index.json'
 permissions:
@@ -41,6 +43,9 @@ jobs:
       - name: Install SVG rasterizer
         run: sudo apt-get update && sudo apt-get install -y librsvg2-bin python3-pil
 
+      - name: Run icon maintenance regression tests
+        run: python3 -m unittest discover -s .github/scripts -p test_surge_icon_maintenance.py -v
+
       - name: Build secure icon indexes
         run: |
           python3 - <<'PY'
@@ -52,7 +57,12 @@ jobs:
           from urllib.error import HTTPError
           from urllib.parse import urlsplit, unquote
 
-          VERSION = '3.7.0'
+          import sys
+          from collections import Counter
+          sys.path.insert(0,'.github/scripts')
+          from surge_icon_maintenance import (OfficialPlayIdentity, choose_official_play_icon, unpack_candidates, pack_candidates, shard_sizes, shard_index, candidate_size, CANDIDATE_LIMIT, SHARDS, shard_path)
+
+          VERSION = '3.7.1'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -62,7 +72,7 @@ jobs:
           MAX_ICONS = 40000  # Keep the independent output byte limit and coverage checks.
           MAX_APPS = 6000  # Bounded Apple regional registrations.
           MAX_APPLE_HISTORY = 12000  # Separate Apple version budget; Google stays at its existing limit.
-          MAX_HISTORY = 10000  # Google history capacity.
+          MAX_HISTORY = 12000  # Google history capacity, with independent byte guard.
           CHECK_LIMIT = 60
           CHECK_WORKERS = 4
           FAIL_LIMIT = 3
@@ -384,6 +394,14 @@ jobs:
               level=capacity_level(count,limit)
               if level!='normal': print('::warning::Capacity '+label+': '+str(count)+'/'+str(limit)+' ('+level+')')
               return {'used':count,'limit':limit,'remaining':max(0,limit-count),'level':level}
+          prior_capacity_report=read('Workflow-Data/Capacity-Report.json',{})
+          prior_report_time=prior_capacity_report.get('checked_at')
+          hours_since_previous_publication=None
+          if isinstance(prior_report_time,str):
+              try: hours_since_previous_publication=round((datetime.now(timezone.utc)-datetime.fromisoformat(prior_report_time.replace('Z','+00:00'))).total_seconds()/3600,2)
+              except ValueError: pass
+          if hours_since_previous_publication is not None and hours_since_previous_publication>=3:
+              print('::warning::Icon publication gap >=3 hours; check schedule and queued/failed runs')
           prior_all_count=len((read('All.json') or {'icons':[]})['icons'])
           prior_apple_versions=sum(len(v) for v in read('Workflow-Data/Apple-App-Store-History-State.json',{'apps':{}})['apps'].values())
           prior_google_count=len(read('Workflow-Data/Google-Play-History-State.json',{'icons':[]})['icons'])
@@ -628,8 +646,10 @@ jobs:
                   raw=response.read(4*1024*1024+1)
               if len(raw)>4*1024*1024: raise ValueError('Image too large')
               with Image.open(BytesIO(raw)) as im:
-                  if im.format not in {'PNG','JPEG','WEBP'} or min(im.size)<160 or max(im.size)>4096:
-                      raise ValueError('Image below 160px or invalid dimensions')
+                  if im.format not in {'PNG','JPEG','WEBP'} or max(im.size)>4096:
+                      raise ValueError('Invalid image format or dimensions')
+                  if min(im.size)<160:
+                      raise ValueError('Image below 160px')
                   im.load()
                   buf=BytesIO()
                   im.convert('RGBA').save(buf,format='PNG')
@@ -691,17 +711,26 @@ jobs:
               try:
                   _,size=fetch_artwork(url,remote_candidates[url])
                   return url,{'status':'verified','width':size[0],'height':size[1],'checked_at':utc_stamp()}
+              except HTTPError as exc:
+                  status='not_found' if exc.code in (404,410) else 'network_unverified'
+                  return url,{'status':status,'checked_at':utc_stamp(),'reason':'HTTP '+str(exc.code)}
               except Exception as exc:
-                  return url,{'status':'below_160_or_invalid' if 'below 160px' in str(exc) else 'unverified','checked_at':utc_stamp(),'reason':str(exc)[:180]}
+                  msg=str(exc)
+                  status='below_160' if 'below 160px' in msg else 'invalid_image' if isinstance(exc,(ValueError,OSError)) and not isinstance(exc,(TimeoutError,ConnectionError)) and ('image' in msg.lower() or 'artwork' in msg.lower()) else 'network_unverified'
+                  return url,{'status':status,'checked_at':utc_stamp(),'reason':msg[:180]}
+          checked_remote={}
           with ThreadPoolExecutor(max_workers=8) as pool:
-              for url,record in pool.map(check_remote,new_remote[:200]+old_remote[:60]): remote_quality_records[url]=record
+              for url,record in pool.map(check_remote,new_remote[:200]+old_remote[:240]): checked_remote[url]=record
+          remote_quality_records.update(checked_remote)
           remote_quality_records={u:r for u,r in remote_quality_records.items() if u in remote_candidates}
-          accepted_new={u for u in new_remote if remote_quality_records.get(u,{}).get('status')=='verified'}
+          accepted_new={u for u in new_remote if checked_remote.get(u,{}).get('status')=='verified'}
           for source,_ in SOURCES+EXTRA:
               if source!='Icons8-Flat-Color':
                   data[source]=[r for r in data[source] if unquote(r['url']) in prev_urls or r['url'] in accepted_new]
-          remote_quality={'schema_version':1,'records':remote_quality_records,'total_links':len(remote_candidates),
+          remote_quality_counts=dict(Counter(remote_quality_records.get(u,{}).get('status','not_checked') for u in remote_candidates))
+          remote_quality={'schema_version':2,'records':remote_quality_records,'total_links':len(remote_candidates),'status_counts':remote_quality_counts,'checked_this_run':len(checked_remote),
                           'new_deferred':len(new_remote)-len(accepted_new),'legacy_unverified_or_low':sum(1 for u in old_remote if remote_quality_records.get(u,{}).get('status')!='verified')}
+          print('External author artwork diagnostics:',json.dumps(remote_quality_counts,ensure_ascii=False))
           print('Personal additions localization:',len(personal_source_map),'source URLs; remote author quality:',remote_quality['new_deferred'],'new deferred;',remote_quality['legacy_unverified_or_low'],'legacy pending or low')
           core=personal_rows+[
               r for s,_ in SOURCES+EXTRA
@@ -893,17 +922,19 @@ jobs:
           region_offset=(day_number*4)%len(discovery_regions)
           selected_regions=(discovery_regions[region_offset:]+discovery_regions[:region_offset])[:8]
           candidate_file='Workflow-Data/Google-Play-Discovery-Candidates.json'
-          candidate_saved=read(candidate_file,{'candidates':[]})
-          if not isinstance(candidate_saved,dict) or not isinstance(candidate_saved.get('candidates'),list) or len(candidate_saved['candidates'])>50000:
-              raise ValueError('Invalid Google discovery candidate state')
+          candidate_saved=unpack_candidates(read(candidate_file,{'candidates':[]}),read)
           candidate_map={}
           for old in candidate_saved['candidates']:
               if not isinstance(old,dict) or not re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',str(old.get('package',''))):
-                  continue
+                  raise ValueError('Invalid retained Google candidate package')
               image=old.get('url','')
               if image and not valid_url('Google Play',image):
-                  continue
-              candidate_map[(old['package'],image)]=old
+                  raise ValueError('Invalid retained Google candidate URL')
+              key=(old['package'],image)
+              if key in candidate_map: raise ValueError('Duplicate retained Google candidate identity')
+              candidate_map[key]=old
+          candidate_sizes=shard_sizes(candidate_map.values())
+          prior_candidate_keys=set(candidate_map)
           # Restore the historically successful AppWinners chart discovery route.
           # Public charts are estimates; artwork and identity remain pending verification.
           class ChartParser(HTMLParser):
@@ -939,12 +970,18 @@ jobs:
           if not isinstance(chart_results,dict): raise ValueError('Invalid chart results')
           chart_results={k:v for k,v in chart_results.items() if k in chart_keys and isinstance(v,dict)}
           pending=[k for k,v in chart_results.items() if v.get('status')=='failed']
-          fresh=[task for task in chart_tasks if chart_results.get(task[0]+'/'+task[1],{}).get('status') not in {'success','zero_new'}][:156]
+          fresh=[task for task in chart_tasks if chart_results.get(task[0]+'/'+task[1],{}).get('status') not in {'success','zero_new'}][:12]
           if not fresh: fresh=(chart_tasks[offset:]+chart_tasks[:offset])[:12]
           retry=[chart_keys[k] for k in sorted(pending,key=lambda k:chart_results[k].get('checked_at',''))[:1]]
-          google_discovery_paused=subscription_discovery_paused or capacity_level(prior_google_count,MAX_HISTORY)=='critical' or capacity_level(len(candidate_map),50000)=='critical' or capacity_level(len(json.dumps(candidate_saved,ensure_ascii=False).encode()),MAX_BYTES)=='critical'
+          google_capacity_paths=('Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Record.json','Workflow-Data/Google-Play-History-State.json','Personal-Icon-Libraries/Google-Series/Google-Local-Asset-Record.json')
+          google_history_byte_pause=any(safe_path(p).is_file() and capacity_level(safe_path(p).stat().st_size,MAX_BYTES)=='critical' for p in google_capacity_paths)
+          google_promotion_paused=subscription_discovery_paused or capacity_level(prior_google_count,MAX_HISTORY)=='critical' or google_history_byte_pause
+          google_discovery_paused=google_promotion_paused or capacity_level(len(candidate_map),CANDIDATE_LIMIT)=='critical' or max(candidate_sizes)>=MAX_BYTES*80//100
+          google_capacity_deferred=0
+          google_chart_attempts=0
           for region,slug,category in ([] if google_discovery_paused else dict.fromkeys(retry+fresh)):
               chart_key=region+'/'+slug
+              google_chart_attempts+=1
               before=google_discovery_found
               chart_status='failed'
               chart_url='https://appwinners.eu/charts/android/'+region+'/free/'+slug
@@ -971,7 +1008,14 @@ jobs:
                           if not valid_url('Google Play',image): continue
                           key=(package,image)
                           if key not in candidate_map:
-                              candidate_map[key]={'package':package,'name':name,'url':image,'store_url':'https://play.google.com/store/apps/details?id='+package,'category':category,'country':region,'source_url':chart_url,'status':'artwork_resolved_identity_pending','discovered_at':datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
+                              candidate={'package':package,'name':name,'url':image,'store_url':'https://play.google.com/store/apps/details?id='+package,'category':category,'country':region,'source_url':chart_url,'status':'artwork_resolved_identity_pending','discovered_at':datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
+                              bucket=shard_index(candidate)
+                              size=candidate_size(candidate)
+                              if len(candidate_map)>=CANDIDATE_LIMIT*90//100 or candidate_sizes[bucket]+size>=MAX_BYTES*80//100:
+                                  google_capacity_deferred+=1
+                                  continue
+                              candidate_map[key]=candidate
+                              candidate_sizes[bucket]+=size
                               google_discovery_found+=1
                               artwork_resolved+=1
                   chart_status='success' if google_discovery_found>before else 'zero_new'
@@ -980,7 +1024,11 @@ jobs:
               chart_results[chart_key]={'status':chart_status,'new_candidates':google_discovery_found-before,'checked_at':datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
               print('Regional chart outcome:',chart_key,chart_results[chart_key])
               time.sleep(2)
-          google_candidates=sorted(candidate_map.values(),key=lambda r:(r.get('country',''),r.get('package',''),r.get('url','')))[:50000]
+          google_candidates=sorted(candidate_map.values(),key=lambda r:(r.get('country',''),r.get('package',''),r.get('url','')))
+          if not prior_candidate_keys.issubset(candidate_map) or len(google_candidates)>CANDIDATE_LIMIT:
+              raise ValueError('Google candidate preservation/capacity failed')
+          google_next_cursor=(offset+google_chart_attempts)%len(chart_tasks)
+          print('Google candidate preservation: PASS',len(prior_candidate_keys),'prior;',google_capacity_deferred,'capacity deferred')
           print('Google Play discovery pages:',google_discovery_pages,'new candidates:',google_discovery_found,'retained candidate records:',len(google_candidates))
           print('AppWinners artwork candidates:',artwork_resolved)
 
@@ -1012,8 +1060,13 @@ jobs:
                   pass
               return 'unverified'
           artwork_queue=sorted([r for r in google_candidates if r.get('url') and not candidate_is_resolved(r,registered_tokens)],key=lambda r:(r.get('artwork_checked_at',''),r.get('package','')))[:1200]
+          artwork_results=[]
+          artwork_deadline=time.monotonic()+10*60
           with ThreadPoolExecutor(max_workers=8) as pool:
-              artwork_results=list(pool.map(check_candidate_artwork,artwork_queue))
+              for i in range(0,len(artwork_queue),64):
+                  if time.monotonic()>=artwork_deadline: break
+                  artwork_results.extend(pool.map(check_candidate_artwork,artwork_queue[i:i+64]))
+          artwork_queue=artwork_queue[:len(artwork_results)]
           for row,result in zip(artwork_queue,artwork_results):
               row['artwork_status']=result
               row['artwork_checked_at']=datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
@@ -1021,31 +1074,6 @@ jobs:
 
           # Match the chart token to official store metadata. If it is stale, discover the
           # current official icon directly; never mislabel the mismatched chart image as verified.
-          class OfficialPlayIdentity(HTMLParser):
-              def __init__(self):
-                  super().__init__()
-                  self.canonical=''
-                  self.title=''
-                  self.images=[]
-                  self.og_images=[]
-                  self.developer=''
-              def handle_starttag(self,tag,attrs):
-                  a=dict(attrs)
-                  if tag=='link' and a.get('rel')=='canonical': self.canonical=a.get('href','')
-                  if tag=='meta':
-                      k=a.get('property') or a.get('name') or a.get('itemprop') or ''
-                      v=a.get('content') or ''
-                      if k=='og:title': self.title=v
-                      if k in {'og:image','image'}: self.images.append(v)
-                      if k=='og:image': self.og_images.append(v)
-                  if tag=='a' and (a.get('href') or '').startswith(('/store/apps/dev?','/store/apps/developer?')):
-                      self.developer=a['href']
-          def official_icon_url(value):
-              if not isinstance(value,str): return ''
-              m=re.fullmatch(r'https://play-lh[.]googleusercontent[.]com/([A-Za-z0-9_-]+)(?:=(?:s[0-9]{1,4}|w[0-9]{1,4}-h[0-9]{1,4})(?:-rw)?)?',value)
-              if not m: return ''
-              candidate='https://play-lh.googleusercontent.com/'+m.group(1)+'=w512-h512'
-              return candidate if valid_url('Google Play',candidate) else ''
           def download_verified_play_icon(url):
               if not valid_url('Google Play',url): return None
               try:
@@ -1061,46 +1089,73 @@ jobs:
                   return buf.getvalue()
               except Exception:
                   return None
-          def choose_official_play_icon(parser,row):
-              original=row.get('url','')
-              candidates={official_icon_url(v) for v in parser.images}-{''}
-              if any(artwork_token(v)==artwork_token(original) for v in candidates):
-                  return 'store_listing_matched',next(v for v in sorted(candidates) if artwork_token(v)==artwork_token(original))
-              # Only accept an unambiguous og:image from the exact canonical official app page.
-              official={official_icon_url(v) for v in parser.og_images}-{''}
-              if len(official)==1:
-                  return 'official_artwork_verified',next(iter(official))
-              return 'artwork_match_pending',''
           def verify_store_identity(row):
               package=row.get('package','')
-              if not re.fullmatch(r'[A-Za-z0-9_]+(?:[.][A-Za-z0-9_]+)+',package): return ('invalid_package','','','',None)
-              url='https://play.google.com/store/apps/details?id='+package+'&hl=en'
-              try:
-                  with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'text/html'}),timeout=15) as res:
-                      if res.status!=200 or res.geturl()!=url: return ('unverified','','','',None)
-                      raw=res.read(5*1024*1024+1)
-                  if len(raw)>5*1024*1024: return ('unverified','','','',None)
-                  parser=OfficialPlayIdentity()
-                  parser.feed(raw.decode('utf-8','replace'))
-                  canonical=urlsplit(parser.canonical)
-                  if canonical.scheme!='https' or canonical.netloc!='play.google.com' or canonical.path!='/store/apps/details' or parse_qs(canonical.query).get('id')!=[package]:
-                      return ('canonical_unverified','','','',None)
-                  if not parser.title or not parser.developer: return ('developer_pending',parser.title,parser.developer,'',None)
-                  status,official=choose_official_play_icon(parser,row)
-                  if not official: return (status,parser.title,parser.developer,'',None)
-                  artwork=download_verified_play_icon(official)
-                  if artwork is None: return ('official_artwork_download_pending',parser.title,parser.developer,'',None)
-                  return (status,parser.title,parser.developer,official,artwork)
-              except Exception:
-                  return ('unverified','','','',None)
-          identity_queue=sorted([r for r in google_candidates if r.get('artwork_status')=='available' and not candidate_is_resolved(r,registered_tokens)],key=lambda r:(r.get('identity_checked_at',''),r.get('package','')))[:1200]
+              if not re.fullmatch(r'[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+',package): return ('invalid_package','','','',None)
+              base='https://play.google.com/store/apps/details?id='+package+'&hl=en'
+              country=row.get('country','')
+              urls=[base]
+              if re.fullmatch(r'[a-z]{2}',country) and country!='ww': urls.append(base+'&gl='+country.upper())
+              last=('unverified','','','',None)
+              for url in urls:
+                  try:
+                      with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'text/html','Accept-Language':'en-US,en;q=0.9'}),timeout=15) as res:
+                          if res.status!=200 or res.geturl()!=url:
+                              last=('response_mismatch','','','',None); continue
+                          raw=res.read(5*1024*1024+1)
+                      if len(raw)>5*1024*1024:
+                          last=('page_too_large','','','',None); continue
+                      parser=OfficialPlayIdentity()
+                      parser.feed(raw.decode('utf-8','replace'))
+                      if not parser.exact_app(package):
+                          last=('canonical_unverified','','','',None); continue
+                      if not parser.title or not parser.developer:
+                          last=('developer_or_title_pending',parser.title,parser.developer,'',None); continue
+                      status,official=choose_official_play_icon(parser,row,valid_url,artwork_token)
+                      if not official:
+                          last=(status,parser.title,parser.developer,'',None); continue
+                      artwork=download_verified_play_icon(official)
+                      if artwork is None:
+                          last=('official_artwork_download_pending',parser.title,parser.developer,'',None); continue
+                      return (status,parser.title,parser.developer,official,artwork)
+                  except HTTPError as exc:
+                      last=('http_'+str(exc.code),'','','',None)
+                      if exc.code in (429,403): break
+                  except TimeoutError:
+                      last=('timeout','','','',None)
+                  except Exception as exc:
+                      last=('network_or_parser_'+type(exc).__name__,'','','',None)
+              return last
+          # Retry failed official identities after cooldown; fair ordering avoids hammering the same failures.
+          def identity_due(row):
+              if not row.get('identity_retry_after'): return True
+              return row['identity_retry_after']<=utc_stamp()
+          identity_queue=sorted([r for r in google_candidates if r.get('artwork_status')=='available' and not candidate_is_resolved(r,registered_tokens) and identity_due(r)],key=lambda r:(r.get('identity_checked_at',''),r.get('package','')))[:1200]
+          identity_results=[]
+          identity_deadline=time.monotonic()+15*60
+          identity_stop_reason=''
           with ThreadPoolExecutor(max_workers=4) as pool:
-              identity_results=list(pool.map(verify_store_identity,identity_queue))
+              for i in range(0,len(identity_queue),32):
+                  if time.monotonic()>=identity_deadline:
+                      identity_stop_reason='time_budget'; break
+                  batch=list(pool.map(verify_store_identity,identity_queue[i:i+32]))
+                  identity_results.extend(batch)
+                  blocked=sum(x[0] in {'http_403','http_429','timeout'} or x[0].startswith('network_or_parser_') for x in batch)
+                  if len(batch)>=16 and blocked*100>=len(batch)*80:
+                      identity_stop_reason='upstream_circuit_breaker'; break
+          identity_queue=identity_queue[:len(identity_results)]
           official_prevalidated={}
           verified_google=[]
           for row,(status,title,developer,official,artwork) in zip(identity_queue,identity_results):
               row['identity_status']=status
-              row['identity_checked_at']=datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+              row['identity_checked_at']=utc_stamp()
+              if official and artwork:
+                  row.pop('identity_retry_after',None)
+                  row.pop('identity_failure_count',None)
+              else:
+                  failures=min(10,int(row.get('identity_failure_count',0))+1)
+                  row['identity_failure_count']=failures
+                  row['identity_retry_after']=(datetime.now(timezone.utc)+timedelta(hours=min(168,2**failures))).strftime('%Y-%m-%dT%H:%M:%SZ')
               if title: row['official_title']=title[:240]
               if developer: row['developer_reference']='https://play.google.com'+developer
               if official and artwork and status in {'store_listing_matched','official_artwork_verified'}:
@@ -1108,13 +1163,20 @@ jobs:
                   official_prevalidated[official]=artwork
                   verified_google.append(row)
           print('Google official identity checks:',len(identity_queue),'listing matched:',sum(x[0]=='store_listing_matched' for x in identity_results),'verified official replacements:',sum(x[0]=='official_artwork_verified' for x in identity_results))
+          google_identity_status_counts=dict(Counter(x[0] for x in identity_results))
+          prior_health=candidate_saved.get('identity_health',{})
+          zero_streak=(int(prior_health.get('zero_success_rounds',0))+1 if identity_queue and not verified_google else 0 if verified_google else int(prior_health.get('zero_success_rounds',0)))
+          google_identity_health={'checked_at':utc_stamp(),'checked':len(identity_queue),'verified':len(verified_google),'status_counts':google_identity_status_counts,'zero_success_rounds':zero_streak,'stop_reason':identity_stop_reason}
+          print('Google identity diagnostics:',json.dumps(google_identity_health,ensure_ascii=False))
+          if identity_queue and not verified_google:
+              print('::warning::Google identity checks produced zero verified results; inspect classified failure reasons; no unverified images promoted')
           # Promote only actual decoded images confirmed by the same-run official listing.
           existing_google_tokens={artwork_token(r['url']) for r in google_input}
           # Archived official artwork must never be automatically re-registered.
           existing_google_tokens.update(archived_tokens)
           promoted_google=[]
           for row in verified_google:
-              if subscription_discovery_paused or max(prior_google_count,len(google_input))+len(promoted_google)>=math.floor(MAX_HISTORY*.9): break
+              if google_promotion_paused or max(prior_google_count,len(google_input))+len(promoted_google)>=math.floor(MAX_HISTORY*.9) or prior_all_count+len(discovered)+len(promoted_google)>=MAX_ICONS*90//100: break
               official=row['official_artwork_url']
               token=artwork_token(official)
               if not token or token in existing_google_tokens or artwork_token(row.get('url','')) in archived_tokens or permanent_deletion_keys & (deletion_keys(official)|deletion_keys(row.get('url',''))|{'sha256:'+hashlib.sha256(official_prevalidated[official]).hexdigest()}):
@@ -2525,7 +2587,9 @@ jobs:
               'cursor':cursor
           }
 
-          prepared['Workflow-Data/Google-Play-Discovery-Candidates.json']={'candidates':google_candidates,'chart_cursor':(offset+len(fresh))%len(chart_tasks),'chart_results':chart_results}
+          candidate_manifest,candidate_parts=pack_candidates(google_candidates,google_next_cursor,chart_results,google_identity_health)
+          prepared[candidate_file]=candidate_manifest
+          prepared.update(candidate_parts)
           prepared['Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json']=google_registration
 
           prepared['Workflow-Data/Google-Play-History-State.json']={
@@ -2914,7 +2978,7 @@ jobs:
               'by_classification':apple_duplicate_summary['by_classification']
           },ensure_ascii=False))
 
-          capacity_report={'schema_version':1,'checked_at':utc_stamp(),'thresholds_percent':[70,80,90],'auto_discovery_paused':{'apple':apple_discovery_paused,'google':google_discovery_paused},'apple_discovery_pause_reasons':apple_pause_reasons,'apple_discovery_slots_at_start':apple_discovery_slots,'counts':{label:capacity_item(label,count,limit) for label,count,limit in [('subscription',subscription_count,MAX_ICONS),('apple_registrations',len(apple_registration['ios_apps']),MAX_APPS),('apple_history_versions',sum(len(v) for v in history.values()),MAX_APPLE_HISTORY),('google_history_urls',len(google_archive),MAX_HISTORY),('google_candidates',len(google_candidates),50000)]}}
+          capacity_report={'schema_version':1,'checked_at':utc_stamp(),'thresholds_percent':[70,80,90],'auto_discovery_paused':{'apple':apple_discovery_paused,'google':google_discovery_paused},'apple_discovery_pause_reasons':apple_pause_reasons,'apple_discovery_slots_at_start':apple_discovery_slots,'google_promotion_paused':google_promotion_paused,'google_candidate_capacity_deferred':google_capacity_deferred,'google_candidate_shards':SHARDS,'google_identity_health':google_identity_health,'hours_since_previous_publication':hours_since_previous_publication,'run_id':os.environ.get('GITHUB_RUN_ID'),'counts':{label:capacity_item(label,count,limit) for label,count,limit in [('subscription',subscription_count,MAX_ICONS),('apple_registrations',len(apple_registration['ios_apps']),MAX_APPS),('apple_history_versions',sum(len(v) for v in history.values()),MAX_APPLE_HISTORY),('google_history_urls',len(google_archive),MAX_HISTORY),('google_candidates',len(google_candidates),CANDIDATE_LIMIT)]}}
           apple_localization_counts={}
           for file,payload in prepared.items():
               if file.startswith('Personal-Icon-Libraries/Apple-Series/') and file.endswith('-Icon-Library.json'):
@@ -3009,7 +3073,7 @@ jobs:
               f'Hidden URLs: {len(google_hidden)}',
               f'Archived URLs: {len(google_archive)}',
               '',
-              'Google Play search discovery writes unverified candidates to Workflow-Data/Google-Play-Discovery-Candidates.json. Candidates are not published until the exact official app listing and image decode are verified; mismatched chart artwork is retained as source-candidate metadata while the verified current official icon may be registered. Verified artwork is then registered in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. Removing a registered URL makes it historical; the archive is retained.',
+              'Google Play search discovery retains unverified candidates in 16 hash-validated shards listed in Workflow-Data/Google-Play-Discovery-Candidates.json; this manifest is not a selectable library. Failures remain in the queue with bounded retries and status diagnostics. Candidates are not published until the exact official app listing and image decode are verified; mismatched chart artwork is retained as source-candidate metadata while the verified current official icon may be registered. Verified artwork is then registered in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. Removing a registered URL makes it historical; the archive is retained.',
               '',
               'Up to 60 eligible URLs per source are checked per run using four bounded workers; state updates are serial. Three consecutive 404/410 checks on distinct UTC days hide an eligible URL. Successful image HEAD restores it. Temporary errors do not cause hiding. Hidden URLs remain archived. Apple current icons are not hidden. Google current and historical URLs are checked.',
               '',
@@ -3084,6 +3148,9 @@ jobs:
               f'Google Play discovery pages: {google_discovery_pages}',
               f'Google Play new discovery candidates: {google_discovery_found}',
               f'Google Play retained candidate records: {len(google_candidates)}',
+              f'Google Play candidate shards: {SHARDS}; capacity deferred: {google_capacity_deferred}',
+              f'Google identity health: {json.dumps(google_identity_health,ensure_ascii=False)}',
+              f'External author quality: {json.dumps(remote_quality_counts,ensure_ascii=False)}',
               f'Google Play remaining unregistered candidate records: {pending_google}',
               f'Google registered URLs: {len(google_active)}',
               f'Visible Google current: {len(google_current)}',
@@ -3122,6 +3189,7 @@ jobs:
             Icon/Workflow-Data/Apple-App-Store-History-State.json
             Icon/Workflow-Data/Google-Play-History-State.json
             Icon/Workflow-Data/Google-Play-Discovery-Candidates.json
+            Icon/Workflow-Data/Google-Play-Discovery-Candidates/*.json
             Icon/Workflow-Data/Source-Cache.json
             Icon/Workflow-Data/Emoji-Retry-State.json
             Icon/Workflow-Data/Apple-Emoji-Source-Record.json
@@ -3289,6 +3357,28 @@ jobs:
               )
           ]
 
+          candidate_dir=Path('Icon/Workflow-Data/Google-Play-Discovery-Candidates')
+          if candidate_dir.is_symlink() or set(p.name for p in candidate_dir.glob('*.json'))!={f'{i:02d}.json' for i in range(16)}:
+              raise SystemExit('Candidate shard publication set mismatch')
+          if any(p.is_symlink() or not p.is_file() for p in candidate_dir.glob('*.json')):
+              raise SystemExit('Unsafe candidate shard path')
+          candidate_manifest=json.loads(Path('Icon/Workflow-Data/Google-Play-Discovery-Candidates.json').read_text(encoding='utf-8'))
+          entries=candidate_manifest.get('shards',[])
+          if candidate_manifest.get('schema_version')!=2 or len(entries)!=16:
+              raise SystemExit('Invalid candidate publication manifest')
+          candidate_count=0
+          for i,entry in enumerate(entries):
+              path=candidate_dir/f'{i:02d}.json'
+              if entry.get('path')!=str(path.relative_to('Icon')) or hashlib.sha256(path.read_bytes()).hexdigest()!=entry.get('sha256'):
+                  raise SystemExit('Candidate shard publication hash mismatch')
+              part=json.loads(path.read_text(encoding='utf-8'))
+              if part.get('schema_version')!=2 or not isinstance(part.get('candidates'),list) or len(part['candidates'])!=entry.get('count'):
+                  raise SystemExit('Candidate shard publication count mismatch')
+              candidate_count+=len(part['candidates'])
+          if candidate_count!=candidate_manifest.get('candidate_count') or candidate_count>50000:
+              raise SystemExit('Candidate publication total mismatch')
+          files += [str(candidate_dir/f'{i:02d}.json') for i in range(16)]
+
           personal_packs=[
               'Apple-Series/Index-Management/Apple-App-Store-Icon-Library-Index.json',
               'Apple-Series/Index-Management/Apple-Emoji-Icon-Library-Index.json',
@@ -3390,7 +3480,7 @@ jobs:
             for attempt in 1 2 3 4 5; do
               git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" fetch --depth=1 origin main
               # Never publish stale artifacts over newer icon inputs or outputs.
-              if ! git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon .github/workflows/BuildIcons.yml; then
+              if ! git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon .github/workflows/BuildIcons.yml .github/scripts/surge_icon_maintenance.py .github/scripts/test_surge_icon_maintenance.py; then
                 echo "Icon inputs or outputs changed during build; rebuild from latest main." >&2
                 exit 1
               fi

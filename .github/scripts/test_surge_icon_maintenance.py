@@ -1,0 +1,88 @@
+import ast
+import copy
+import re
+import unittest
+from pathlib import Path
+from surge_icon_maintenance import (
+    OfficialPlayIdentity, choose_official_play_icon, official_icon_url,
+    pack_candidates, unpack_candidates, split_candidates, shard_sizes, SHARDS,
+    json_blob, MAX_BYTES
+)
+
+def valid(source,u):
+    return bool(re.fullmatch(r'https://play-lh[.]googleusercontent[.]com/[A-Za-z0-9_-]+=w512-h512',u))
+def token(u):
+    return u.split('=')[0]
+def parse(body,package='com.example.app'):
+    p=OfficialPlayIdentity()
+    p.feed('<link rel="canonical" href="https://play.google.com/store/apps/details?id='+package+'">'
+        '<meta property="og:title" content="Example - Apps on Google Play">'
+        '<a href="/store/apps/developer?id=Example">Example</a>'+body)
+    return p
+
+class IdentityTests(unittest.TestCase):
+    row={'package':'com.example.app','url':'https://play-lh.googleusercontent.com/old=w512-h512'}
+    def test_exact_app_and_transform(self):
+        p=parse('<img alt="Icon image" src="https://play-lh.googleusercontent.com/old=s180-rw-no">')
+        self.assertTrue(p.exact_app(self.row['package']))
+        self.assertFalse(p.exact_app('com.other.app'))
+        self.assertTrue(p.developer)
+        self.assertEqual(choose_official_play_icon(p,self.row,valid,token),('store_listing_matched',self.row['url']))
+    def test_stale_chart_and_ambiguous(self):
+        p=parse('<meta property="og:image" content="https://play-lh.googleusercontent.com/poster=s180">'
+                '<img alt="Icon image" src="https://play-lh.googleusercontent.com/new=w240-h240-rw">')
+        self.assertEqual(choose_official_play_icon(p,self.row,valid,token),('official_artwork_verified','https://play-lh.googleusercontent.com/new=w512-h512'))
+        p.feed('<img alt="Icon image" src="https://play-lh.googleusercontent.com/second=s240">')
+        self.assertEqual(choose_official_play_icon(p,self.row,valid,token),('artwork_ambiguous',''))
+    def test_jsonld_requires_exact_package(self):
+        p=parse('<script type="application/ld+json">{"@type":"SoftwareApplication","url":"https://play.google.com/store/apps/details?id=com.example.app","image":"https://play-lh.googleusercontent.com/new=s250"}</script>')
+        self.assertEqual(choose_official_play_icon(p,self.row,valid,token)[0],'official_artwork_verified')
+        self.assertEqual(choose_official_play_icon(p,dict(self.row,package='com.other.app'),valid,token)[0],'artwork_metadata_missing')
+    def test_untrusted_urls_and_canonical_conflict(self):
+        for url in ('https://play-lh.googleusercontent.com.evil.test/x=s160','http://play-lh.googleusercontent.com/x=s160','https://play-lh.googleusercontent.com/x?foo=bar','https://play-lh.googleusercontent.com/x/y=s160'):
+            self.assertEqual(official_icon_url(url),'')
+        p=parse('<link rel="canonical" href="https://play.google.com/store/apps/details?id=com.other.app">')
+        self.assertFalse(p.exact_app(self.row['package']))
+
+class CandidateTests(unittest.TestCase):
+    def test_legacy_migration_and_roundtrip(self):
+        rows=[{'package':f'com.example.app{i}','url':f'https://play-lh.googleusercontent.com/i{i}=w512-h512','identity_status':'unverified','unicode':'中文'} for i in range(9259)]
+        legacy={'candidates':rows,'chart_cursor':3}
+        restored=unpack_candidates(legacy,lambda _:None)
+        self.assertEqual(restored['candidates'],rows)
+        manifest,parts=pack_candidates(rows,3,{}, {'zero_success_rounds':1})
+        self.assertEqual(len(parts),SHARDS)
+        self.assertEqual(manifest['candidate_count'],9259)
+        loaded=unpack_candidates(manifest,parts.get)['candidates']
+        self.assertEqual({(r['package'],r['url']):r for r in loaded},{(r['package'],r['url']):r for r in rows})
+        self.assertLess(max(shard_sizes(rows)),MAX_BYTES)
+        self.assertTrue(all(len(json_blob(part))<MAX_BYTES for part in parts.values()))
+        bad=copy.deepcopy(parts)
+        key=next(k for k,v in bad.items() if v['candidates'])
+        bad[key]['candidates'][0]['identity_status']='tampered'
+        with self.assertRaises(ValueError): unpack_candidates(manifest,bad.get)
+        with self.assertRaises(ValueError): unpack_candidates(manifest,lambda _:None)
+    def test_manifest_rejects_path_and_count_changes(self):
+        m,parts=pack_candidates([],0,{}, {})
+        m['shards'][0]['path']='../../unsafe.json'
+        with self.assertRaises(ValueError): unpack_candidates(m,parts.get)
+    def test_count_limit_no_truncation(self):
+        with self.assertRaises(ValueError): pack_candidates([{}]*50001,0,{}, {})
+
+class WorkflowTests(unittest.TestCase):
+    def test_safety_and_rule_consistency(self):
+        root=Path(__file__).resolve().parents[2]
+        w=(root/'.github/workflows/BuildIcons.yml').read_text()
+        rules=(root/'Icon/ICON-LIBRARY-MANAGEMENT-RULES.md').read_text()
+        for marker in ('migration_window=False','Global permanent deletion validation: PASS','Local physical asset/history one-to-one coverage: PASS','App Store selectable rounded square coverage: PASS','Regional strategy exact selectable names: PASS','Full subscription coverage: PASS','Apple flag search identity coverage: PASS','sha256','git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon','.github/scripts/surge_icon_maintenance.py'):
+            self.assertIn(marker,w)
+        for key,text in [('MAX_APPS','登记上限 6000'),('MAX_APPLE_HISTORY','Apple 历史版本 12000'),('MAX_HISTORY','Google 历史状态 12000')]:
+            m=re.search(r'^\s*'+key+r'\s*=\s*(\d+)',w,re.M)
+            self.assertIsNotNone(m)
+            self.assertIn(m.group(1),text)
+            self.assertIn(text,rules)
+        self.assertNotIn('登记上限 3000',rules)
+        for code in re.findall(r"(?ms)^          python3 - <<'PY'\n(.*?)^          PY$",w):
+            import textwrap
+            ast.parse(textwrap.dedent(code))
+if __name__=='__main__': unittest.main()
