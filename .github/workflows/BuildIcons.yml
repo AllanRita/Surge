@@ -650,6 +650,7 @@ jobs:
                   with Image.open(target) as im:
                       if im.size!=(512,512) or any(im.convert('RGBA').getpixel(p)[3]!=0 for p in ((0,0),(0,511),(511,0),(511,511))):
                           raise ValueError('Invalid original region icon dimensions or transparent corners')
+                  row['published_name']=row['name']
               personal_source_map[url]=BASE+personal_asset_rel+filename
           personal_rows=list(custom_icons)
           personal_previous=read('Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json',{'icons':[]})
@@ -2555,6 +2556,12 @@ jobs:
               raise ValueError('Acceptance blocked: unregistered Google current URL')
           print('Google history preservation and registration membership: PASS')
 
+          regional_names={personal_source_map[r['url']]:r['name'] for r in custom_icons if r.get('category')=='Regional Strategy' and r['url'].startswith(BASE+personal_asset_rel)}
+          for file in ('All.json','Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json'):
+              labels={r['url']:r['name'] for r in prepared[file]['icons']}
+              if any(labels.get(u)!=name for u,name in regional_names.items()):
+                  raise ValueError('Regional strategy name mismatch: '+file)
+          print('Regional strategy exact selectable names: PASS',len(regional_names))
           all_coverage={r['url'] for r in prepared['All.json']['icons']}
           flag_identity_packs=['All.json',
               'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json',

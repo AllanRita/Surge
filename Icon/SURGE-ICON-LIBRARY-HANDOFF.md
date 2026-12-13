@@ -2,7 +2,10 @@
 
 仓库 AllanRita/Surge · main。此文档仅记录当前状态和待办。**现行永久规则见 [ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)**；[README](README.md) 为实际发布统计；[历史交班归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md) 仅供追溯，不含可执行现行指令。
 
-## 最新确认结果（2026-12-12）
+## 最新确认结果（2026-12-13）
+- #205 / 49043874172：Build、Publish 均 success；发布提交 9b3ea05805228e9510502575cf4df0c6e4a3112d。All.json 25,616，个人补充 8，本地实体和历史各 12,777，可选引用 13,037，未映射 0。
+- 用户要求七枚地图按最新策略组名称调整：Asia、West Asia & ME、Oceania、AFRICA、Overseas & Polar Regions；Americas 合并组保留两张独立设计，分别命名 Americas · North America、Americas · Latin America & Caribbean。Europe 仍沿用 Apple Flags。仅调整个人原创区域登记及其发布命名逻辑，同一 URL/PNG/SHA-256 保留，旧名称由历史 source_records 保留。同步新增区域名称发布校验；本次提交触发一次图标工作流，待 Build/Publish 验收；Rule/、唯一订阅及全部安全保护不变。
+
 - #198 / 48955798581：Build、Publish 均 success；发布提交 1bfd35573bd5922fb76d63ceaf98ddc60256bd75。All.json 25,451；个人补充 1、Apple App Store 1,460、Emoji 3,282、Flags 260、Google 7,609；本地实体和历史记录各 12,612，未映射 0。个人 ADN 已本地化 512×512；五套 schema-v3 历史账本 SHA-256、日期、尺寸验证通过；最低 160px 本地验证、总订阅覆盖、全局永久删除及异常阈值均 PASS。旧外链质量已抽检 60/5,680（59 低于 160 或无效、1 未验证），继续滚动检查，不无授权删除。容量 Apple 登记 2327/3000、Google 历史来源 7679/10000 已进入 70%关注区。
 - 双向并发复核：图标工作流固定 Build SHA、仅比较 Icon/ 与自身 workflow；Rule 同步每次推送失败后从最新 main 重建，仅 stage Rule/Upstream，非强制 push。模拟浅克隆/全历史 clone 四场景均通过：Rule 先发布、Icon 先发布、并发改 Icon、并发改图标 workflow；前两者相互保留，后两者拒绝旧数据。#197/#198 实际运行成功，但尚无修复后的真实跨项目同时发布样本；不声称无限重试或所有 GitHub 并发故障均已消除。没有调整 Rule/ 或工作流，仅更新交班记录。
 - #197 / 48951799300：Build、Publish 均成功；异常阈值、Google no-restore、全局永久删除、历史一对一与总订阅覆盖日志均 PASS。主分支已发布提交 d73493b5b7c97e2d6b208a3e1b89fcd47051532a，All.json 25,424；App Store 1,433、Emoji 3,282、Flags 260、Google 7,609，实体/历史共 12,584，未映射 0；可选引用 12,844。
