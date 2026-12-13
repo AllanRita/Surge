@@ -867,15 +867,11 @@
     }
   },
   "identity_health": {
-    "checked_at": "2026-12-13T13:52:34Z",
-    "checked": 645,
-    "verified": 154,
-    "status_counts": {
-      "store_listing_matched": 154,
-      "artwork_ambiguous": 490,
-      "http_404": 1
-    },
+    "checked_at": "2026-12-13T14:45:59Z",
+    "checked": 0,
+    "verified": 0,
+    "status_counts": {},
     "zero_success_rounds": 0,
-    "stop_reason": ""
+    "stop_reason": "owner_paused"
   }
 }
