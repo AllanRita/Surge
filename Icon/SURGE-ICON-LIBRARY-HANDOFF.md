@@ -3,6 +3,9 @@
 仓库 AllanRita/Surge · main。此文档仅记录当前状态和待办。**现行永久规则见 [ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)**；[README](README.md) 为实际发布统计；[历史交班归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md) 仅供追溯，不含可执行现行指令。
 
 ## 最新确认结果（2026-12-13）
+- #206 / 49050914698：Build、Publish 成功；发布提交 3bbe61960a43d4c1df5543f7f2e56b1a115878fc。七枚地域精确名称 PASS；All.json 25,617，个人补充 8，本地/历史各 12,778，未映射 0。Apple 地区登记 2700/3000 已临界、自动发现暂停；Apple 历史版本 4012/10000，Google 历史 7679/10000。
+- 用户批准容量优化：Apple 地区登记上限 6000，Apple 历史版本独立上限 12000；Google 历史仍 10000，总订阅仍 40000，单 JSON 仍 12 MiB。保留 70/80/90% 容量预警及全部安全门；Apple 新发现受登记、历史、订阅剩余 90% 名额三重限流及相关 JSON 临界暂停，已登记图标的维护逻辑不变。修改工作流及总规则，一次提交、一次构建；实际发布与容量报告等待验收。
+
 - #205 / 49043874172：Build、Publish 均 success；发布提交 9b3ea05805228e9510502575cf4df0c6e4a3112d。All.json 25,616，个人补充 8，本地实体和历史各 12,777，可选引用 13,037，未映射 0。
 - 用户要求七枚地图按最新策略组名称调整：Asia、West Asia & ME、Oceania、AFRICA、Overseas & Polar Regions；Americas 合并组保留两张独立设计，分别命名 Americas · North America、Americas · Latin America & Caribbean。Europe 仍沿用 Apple Flags。仅调整个人原创区域登记及其发布命名逻辑，同一 URL/PNG/SHA-256 保留，旧名称由历史 source_records 保留。同步新增区域名称发布校验；本次提交触发一次图标工作流，待 Build/Publish 验收；Rule/、唯一订阅及全部安全保护不变。
 

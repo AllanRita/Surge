@@ -60,8 +60,9 @@ jobs:
 
           MAX_BYTES = 12*1024*1024
           MAX_ICONS = 40000  # Keep the independent output byte limit and coverage checks.
-          MAX_APPS = 3000  # Additional bounded official-chart discovery capacity.
-          MAX_HISTORY = 10000
+          MAX_APPS = 6000  # Bounded Apple regional registrations.
+          MAX_APPLE_HISTORY = 12000  # Separate Apple version budget; Google stays at its existing limit.
+          MAX_HISTORY = 10000  # Google history capacity.
           CHECK_LIMIT = 60
           CHECK_WORKERS = 4
           FAIL_LIMIT = 3
@@ -158,7 +159,7 @@ jobs:
                   item={'name':re.sub(r'\.(png|jpe?g|webp|svg|gif)$','',r['name'].strip(),flags=re.I),'url':r['url'],'source':source,'category':str(r.get('category') or '')}
                   if source=='iOS' and 'history_version' in r:
                       v=r['history_version']
-                      if type(v) is not int or not 1<=v<=MAX_HISTORY:
+                      if type(v) is not int or not 1<=v<=MAX_APPLE_HISTORY:
                           raise ValueError('Invalid history version')
                       item['history_version']=v
                   out.append(item)
@@ -387,7 +388,19 @@ jobs:
           prior_apple_versions=sum(len(v) for v in read('Workflow-Data/Apple-App-Store-History-State.json',{'apps':{}})['apps'].values())
           prior_google_count=len(read('Workflow-Data/Google-Play-History-State.json',{'icons':[]})['icons'])
           subscription_discovery_paused=capacity_level(prior_all_count,MAX_ICONS)=='critical'
-          apple_discovery_paused=subscription_discovery_paused or capacity_level(len(apps),MAX_APPS)=='critical' or capacity_level(prior_apple_versions,MAX_HISTORY)=='critical'
+          apple_capacity_paths=('All.json','Workflow-Data/Apple-App-Store-History-State.json','Workflow-Data/Apple-App-Store-Cache.json','Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json','Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.json','Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-Version-History-Record.json')
+          apple_pause_reasons=[]
+          if subscription_discovery_paused: apple_pause_reasons.append('subscription')
+          if capacity_level(len(apps),MAX_APPS)=='critical': apple_pause_reasons.append('apple_registrations')
+          if capacity_level(prior_apple_versions,MAX_APPLE_HISTORY)=='critical': apple_pause_reasons.append('apple_history_versions')
+          for rel in apple_capacity_paths:
+              path=safe_path(rel)
+              if path.is_file() and capacity_level(path.stat().st_size,MAX_BYTES)=='critical':
+                  apple_pause_reasons.append('json_bytes:'+rel)
+          # Reserve headroom across the registration, history and total subscription limits.
+          apple_discovery_slots=max(0,min(MAX_APPS*90//100-len(apps),MAX_APPLE_HISTORY*90//100-prior_apple_versions,MAX_ICONS*90//100-prior_all_count))
+          apple_discovery_paused=bool(apple_pause_reasons) or apple_discovery_slots==0
+          print('Apple discovery capacity:',apple_discovery_slots,'available slots before warning stop; paused:',apple_discovery_paused,'reasons:',apple_pause_reasons)
           discovered=[]
           regions=['au','sg','kr','tw','my','th','ph','in','mx','ar','cl','co','ae','sa','ke','ng','za','nz','se','no','fi','dk','nl','ch','us','ca','gb','jp','de','fr','es','it','hk','id','br','vn','pt','pl','tr','il','qa','kw','eg','ma','pk']
           offset=(int(time.time()//86400)*8)%len(regions)
@@ -397,7 +410,7 @@ jobs:
               try:
                   entries=fetch(chart,attempts=1,timeout=15)['feed']['results']
                   for item in entries:
-                      if len([a for a in discovered if a['country']==country])>=5 or len(apps)>=math.floor(MAX_APPS*.9):
+                      if len([a for a in discovered if a['country']==country])>=5 or len(discovered)>=apple_discovery_slots or len(apps)>=MAX_APPS*90//100:
                           break
                       genres={g.get('name','').casefold() for g in item.get('genres',[]) if isinstance(g,dict)}
                       if not genres.intersection({'lifestyle','entertainment','music','travel','shopping','food & drink','utilities','social networking'}):
@@ -418,7 +431,7 @@ jobs:
           print('Regional chart candidates:',len(discovered))
 
           def validate_checks(source,checks,cursor,archive):
-              if not isinstance(checks,dict) or len(checks)>MAX_HISTORY or type(cursor) is not int or cursor<0:
+              if not isinstance(checks,dict) or len(checks)>(MAX_APPLE_HISTORY if source=='iOS' else MAX_HISTORY) or type(cursor) is not int or cursor<0:
                   raise ValueError('Invalid history check structure: '+source)
 
               for u,r in checks.items():
@@ -718,10 +731,10 @@ jobs:
               raise ValueError('Invalid Apple history structure')
 
           for k,versions in history.items():
-              if not re.fullmatch(r'[a-z]{2}:[0-9]{1,20}',k) or not isinstance(versions,list) or not versions or len(versions)>MAX_HISTORY or not all(valid_url('iOS',v) for v in versions) or len({unquote(v) for v in versions})!=len(versions):
+              if not re.fullmatch(r'[a-z]{2}:[0-9]{1,20}',k) or not isinstance(versions,list) or not versions or len(versions)>MAX_APPLE_HISTORY or not all(valid_url('iOS',v) for v in versions) or len({unquote(v) for v in versions})!=len(versions):
                   raise ValueError('Invalid history entry')
 
-          if sum(len(v) for v in history.values())>MAX_HISTORY:
+          if sum(len(v) for v in history.values())>MAX_APPLE_HISTORY:
               raise ValueError('History capacity exceeded')
 
           validate_checks(
@@ -837,7 +850,7 @@ jobs:
               if key in apple_refresh_keys and time.monotonic()<apple_deadline:
                   time.sleep(3.2)
 
-          if sum(len(v) for v in history.values())>MAX_HISTORY:
+          if sum(len(v) for v in history.values())>MAX_APPLE_HISTORY:
               raise ValueError('History capacity exceeded')
 
           # Google Play public-store discovery. Results enter a review queue only;
@@ -2901,7 +2914,7 @@ jobs:
               'by_classification':apple_duplicate_summary['by_classification']
           },ensure_ascii=False))
 
-          capacity_report={'schema_version':1,'checked_at':utc_stamp(),'thresholds_percent':[70,80,90],'auto_discovery_paused':{'apple':apple_discovery_paused,'google':google_discovery_paused},'counts':{label:capacity_item(label,count,limit) for label,count,limit in [('subscription',subscription_count,MAX_ICONS),('apple_registrations',len(apple_registration['ios_apps']),MAX_APPS),('apple_history_versions',sum(len(v) for v in history.values()),MAX_HISTORY),('google_history_urls',len(google_archive),MAX_HISTORY),('google_candidates',len(google_candidates),50000)]}}
+          capacity_report={'schema_version':1,'checked_at':utc_stamp(),'thresholds_percent':[70,80,90],'auto_discovery_paused':{'apple':apple_discovery_paused,'google':google_discovery_paused},'apple_discovery_pause_reasons':apple_pause_reasons,'apple_discovery_slots_at_start':apple_discovery_slots,'counts':{label:capacity_item(label,count,limit) for label,count,limit in [('subscription',subscription_count,MAX_ICONS),('apple_registrations',len(apple_registration['ios_apps']),MAX_APPS),('apple_history_versions',sum(len(v) for v in history.values()),MAX_APPLE_HISTORY),('google_history_urls',len(google_archive),MAX_HISTORY),('google_candidates',len(google_candidates),50000)]}}
           apple_localization_counts={}
           for file,payload in prepared.items():
               if file.startswith('Personal-Icon-Libraries/Apple-Series/') and file.endswith('-Icon-Library.json'):
