@@ -73,6 +73,7 @@ jobs:
           MAX_APPS = 6000  # Bounded Apple regional registrations.
           MAX_APPLE_HISTORY = 12000  # Separate Apple version budget; Google stays at its existing limit.
           MAX_HISTORY = 12000  # Google history capacity, with independent byte guard.
+          GOOGLE_NEW_ICONS_PAUSED = True  # User-authorized pause; retain existing library and safety maintenance.
           CHECK_LIMIT = 60
           CHECK_WORKERS = 4
           FAIL_LIMIT = 3
@@ -975,8 +976,10 @@ jobs:
           retry=[chart_keys[k] for k in sorted(pending,key=lambda k:chart_results[k].get('checked_at',''))[:1]]
           google_capacity_paths=('Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Record.json','Workflow-Data/Google-Play-History-State.json','Personal-Icon-Libraries/Google-Series/Google-Local-Asset-Record.json')
           google_history_byte_pause=any(safe_path(p).is_file() and capacity_level(safe_path(p).stat().st_size,MAX_BYTES)=='critical' for p in google_capacity_paths)
-          google_promotion_paused=subscription_discovery_paused or capacity_level(prior_google_count,MAX_HISTORY)=='critical' or google_history_byte_pause
+          google_promotion_paused=GOOGLE_NEW_ICONS_PAUSED or subscription_discovery_paused or capacity_level(prior_google_count,MAX_HISTORY)=='critical' or google_history_byte_pause
           google_discovery_paused=google_promotion_paused or capacity_level(len(candidate_map),CANDIDATE_LIMIT)=='critical' or max(candidate_sizes)>=MAX_BYTES*80//100
+          if GOOGLE_NEW_ICONS_PAUSED:
+              print('Google new icon acquisition: PAUSED by owner; discovery, candidate checks and promotion disabled; existing maintenance retained')
           google_capacity_deferred=0
           google_chart_attempts=0
           for region,slug,category in ([] if google_discovery_paused else dict.fromkeys(retry+fresh)):
@@ -1059,7 +1062,7 @@ jobs:
               except Exception:
                   pass
               return 'unverified'
-          artwork_queue=sorted([r for r in google_candidates if r.get('url') and not candidate_is_resolved(r,registered_tokens)],key=lambda r:(r.get('artwork_checked_at',''),r.get('package','')))[:1200]
+          artwork_queue=[] if GOOGLE_NEW_ICONS_PAUSED else sorted([r for r in google_candidates if r.get('url') and not candidate_is_resolved(r,registered_tokens)],key=lambda r:(r.get('artwork_checked_at',''),r.get('package','')))[:1200]
           artwork_results=[]
           artwork_deadline=time.monotonic()+10*60
           with ThreadPoolExecutor(max_workers=8) as pool:
@@ -1130,10 +1133,10 @@ jobs:
           def identity_due(row):
               if not row.get('identity_retry_after'): return True
               return row['identity_retry_after']<=utc_stamp()
-          identity_queue=sorted([r for r in google_candidates if r.get('artwork_status')=='available' and not candidate_is_resolved(r,registered_tokens) and identity_due(r)],key=lambda r:(r.get('identity_checked_at',''),r.get('package','')))[:1200]
+          identity_queue=[] if GOOGLE_NEW_ICONS_PAUSED else sorted([r for r in google_candidates if r.get('artwork_status')=='available' and not candidate_is_resolved(r,registered_tokens) and identity_due(r)],key=lambda r:(r.get('identity_checked_at',''),r.get('package','')))[:1200]
           identity_results=[]
           identity_deadline=time.monotonic()+15*60
-          identity_stop_reason=''
+          identity_stop_reason='owner_paused' if GOOGLE_NEW_ICONS_PAUSED else ''
           with ThreadPoolExecutor(max_workers=4) as pool:
               for i in range(0,len(identity_queue),32):
                   if time.monotonic()>=identity_deadline:
@@ -1254,6 +1257,8 @@ jobs:
                   google_by_url[key]=r
                   google_new+=1
 
+          if GOOGLE_NEW_ICONS_PAUSED and (google_discovery_found or promoted_google or google_new or set(candidate_map)!=prior_candidate_keys):
+              raise ValueError('Google new icon acquisition paused: unexpected new candidates or registrations; refusing publication')
           if len(google_archive)>MAX_HISTORY:
               raise ValueError('Google history capacity exceeded')
 
@@ -2978,7 +2983,7 @@ jobs:
               'by_classification':apple_duplicate_summary['by_classification']
           },ensure_ascii=False))
 
-          capacity_report={'schema_version':1,'checked_at':utc_stamp(),'thresholds_percent':[70,80,90],'auto_discovery_paused':{'apple':apple_discovery_paused,'google':google_discovery_paused},'apple_discovery_pause_reasons':apple_pause_reasons,'apple_discovery_slots_at_start':apple_discovery_slots,'google_promotion_paused':google_promotion_paused,'google_candidate_capacity_deferred':google_capacity_deferred,'google_candidate_shards':SHARDS,'google_identity_health':google_identity_health,'hours_since_previous_publication':hours_since_previous_publication,'run_id':os.environ.get('GITHUB_RUN_ID'),'counts':{label:capacity_item(label,count,limit) for label,count,limit in [('subscription',subscription_count,MAX_ICONS),('apple_registrations',len(apple_registration['ios_apps']),MAX_APPS),('apple_history_versions',sum(len(v) for v in history.values()),MAX_APPLE_HISTORY),('google_history_urls',len(google_archive),MAX_HISTORY),('google_candidates',len(google_candidates),CANDIDATE_LIMIT)]}}
+          capacity_report={'schema_version':1,'checked_at':utc_stamp(),'thresholds_percent':[70,80,90],'auto_discovery_paused':{'apple':apple_discovery_paused,'google':google_discovery_paused},'apple_discovery_pause_reasons':apple_pause_reasons,'apple_discovery_slots_at_start':apple_discovery_slots,'google_promotion_paused':google_promotion_paused,'google_new_icons_owner_paused':GOOGLE_NEW_ICONS_PAUSED,'google_candidate_capacity_deferred':google_capacity_deferred,'google_candidate_shards':SHARDS,'google_identity_health':google_identity_health,'hours_since_previous_publication':hours_since_previous_publication,'run_id':os.environ.get('GITHUB_RUN_ID'),'counts':{label:capacity_item(label,count,limit) for label,count,limit in [('subscription',subscription_count,MAX_ICONS),('apple_registrations',len(apple_registration['ios_apps']),MAX_APPS),('apple_history_versions',sum(len(v) for v in history.values()),MAX_APPLE_HISTORY),('google_history_urls',len(google_archive),MAX_HISTORY),('google_candidates',len(google_candidates),CANDIDATE_LIMIT)]}}
           apple_localization_counts={}
           for file,payload in prepared.items():
               if file.startswith('Personal-Icon-Libraries/Apple-Series/') and file.endswith('-Icon-Library.json'):
@@ -3072,6 +3077,8 @@ jobs:
               f'Visible historical URLs: {len(google_history)}',
               f'Hidden URLs: {len(google_hidden)}',
               f'Archived URLs: {len(google_archive)}',
+              '',
+              f'Google Play new icon acquisition: {"PAUSED by owner (no new discovery, candidate checks or registration; existing maintenance continues)" if GOOGLE_NEW_ICONS_PAUSED else "enabled subject to capacity and validation"}.',
               '',
               'Google Play search discovery retains unverified candidates in 16 hash-validated shards listed in Workflow-Data/Google-Play-Discovery-Candidates.json; this manifest is not a selectable library. Failures remain in the queue with bounded retries and status diagnostics. Candidates are not published until the exact official app listing and image decode are verified; mismatched chart artwork is retained as source-candidate metadata while the verified current official icon may be registered. Verified artwork is then registered in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. Removing a registered URL makes it historical; the archive is retained.',
               '',

@@ -70,6 +70,13 @@ class CandidateTests(unittest.TestCase):
         with self.assertRaises(ValueError): pack_candidates([{}]*50001,0,{}, {})
 
 class WorkflowTests(unittest.TestCase):
+    def test_google_owner_pause_guards(self):
+        root=Path(__file__).resolve().parents[2]
+        w=(root/'.github/workflows/BuildIcons.yml').read_text()
+        rules=(root/'Icon/ICON-LIBRARY-MANAGEMENT-RULES.md').read_text()
+        for marker in ('GOOGLE_NEW_ICONS_PAUSED = True', 'google_promotion_paused=GOOGLE_NEW_ICONS_PAUSED or', 'google_discovery_paused=google_promotion_paused or', 'artwork_queue=[] if GOOGLE_NEW_ICONS_PAUSED else', 'identity_queue=[] if GOOGLE_NEW_ICONS_PAUSED else', "identity_stop_reason='owner_paused' if GOOGLE_NEW_ICONS_PAUSED else", 'if GOOGLE_NEW_ICONS_PAUSED and (google_discovery_found or promoted_google or google_new or set(candidate_map)!=prior_candidate_keys)', "'google_new_icons_owner_paused':GOOGLE_NEW_ICONS_PAUSED"):
+            self.assertIn(marker,w)
+        self.assertIn('Google 新增暂停',rules)
     def test_safety_and_rule_consistency(self):
         root=Path(__file__).resolve().parents[2]
         w=(root/'.github/workflows/BuildIcons.yml').read_text()
