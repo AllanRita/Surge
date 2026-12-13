@@ -16740,6 +16740,402 @@
       "app_id": 6514312894,
       "country": "ca",
       "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Discord – Talk, Play, Hang Out (VN)",
+      "app_id": 985746746,
+      "country": "vn",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "X (VN)",
+      "app_id": 333903271,
+      "country": "vn",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Pinterest: Lifestyle Ideas (VN)",
+      "app_id": 429047995,
+      "country": "vn",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "SOS An ninh trật tự CATP HCM (VN)",
+      "app_id": 6742221934,
+      "country": "vn",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "SoundCloud: The Music You Love (VN)",
+      "app_id": 336353151,
+      "country": "vn",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Discord – Talk, Play, Hang Out (PL)",
+      "app_id": 985746746,
+      "country": "pl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Gmail - Email by Google (PL)",
+      "app_id": 422689480,
+      "country": "pl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "HBO Max: Watch Movies & TV (PL)",
+      "app_id": 1666653815,
+      "country": "pl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Mój Carrefour Polska (PL)",
+      "app_id": 820980454,
+      "country": "pl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google - More ways to search (PL)",
+      "app_id": 284815942,
+      "country": "pl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ZARA (TR)",
+      "app_id": 547951480,
+      "country": "tr",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "LCW - Giyim & Online Alışveriş (TR)",
+      "app_id": 806222359,
+      "country": "tr",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Trendyolmilla (TR)",
+      "app_id": 6467634418,
+      "country": "tr",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Dolap - İkinci El Alışveriş (TR)",
+      "app_id": 1127881507,
+      "country": "tr",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "letgo: Buy & Sell Used Stuff (TR)",
+      "app_id": 986339882,
+      "country": "tr",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "TikTok - Videos, Music & LIVE (IL)",
+      "app_id": 835599320,
+      "country": "il",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "YouTube (IL)",
+      "app_id": 544007664,
+      "country": "il",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "WhatsApp (IL)",
+      "app_id": 310633997,
+      "country": "il",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "דור אלון (IL)",
+      "app_id": 6502257385,
+      "country": "il",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Snapchat: Chat with friends (IL)",
+      "app_id": 447188370,
+      "country": "il",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Knowunity: AI Revision App (QA)",
+      "app_id": 1484296272,
+      "country": "qa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "KFC Qatar (QA)",
+      "app_id": 1531831343,
+      "country": "qa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Meet (QA)",
+      "app_id": 1096918571,
+      "country": "qa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "AIVI - Online Fashion Store (QA)",
+      "app_id": 1370217070,
+      "country": "qa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Pinterest: Lifestyle Ideas (QA)",
+      "app_id": 429047995,
+      "country": "qa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "City Hypermarket (KW)",
+      "app_id": 1560740633,
+      "country": "kw",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "X (KW)",
+      "app_id": 333903271,
+      "country": "kw",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "BEANZ - بينز (KW)",
+      "app_id": 1532652635,
+      "country": "kw",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "webook.com – fun things to do (KW)",
+      "app_id": 6468667896,
+      "country": "kw",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Threads (KW)",
+      "app_id": 6446901002,
+      "country": "kw",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "X (PK)",
+      "app_id": 333903271,
+      "country": "pk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Telegram Messenger (PK)",
+      "app_id": 686449807,
+      "country": "pk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Messenger (PK)",
+      "app_id": 454638411,
+      "country": "pk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ESwap Share (PK)",
+      "app_id": 6751679570,
+      "country": "pk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ARY DIGITAL (PK)",
+      "app_id": 895703637,
+      "country": "pk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "OrbiScope (AU)",
+      "app_id": 6810490991,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "DramaBox - Stream Drama Shorts (AU)",
+      "app_id": 6445905219,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "BlinkDrama - HD Short Dramas (AU)",
+      "app_id": 6768593043,
+      "country": "au",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "SUGO: Online Chat Party (IN)",
+      "app_id": 1574436604,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "BlinkDrama - HD Short Dramas (IN)",
+      "app_id": 6768593043,
+      "country": "in",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "VidMate ! (KE)",
+      "app_id": 1640960419,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Untraced: Find the Suspect (NZ)",
+      "app_id": 6817187484,
+      "country": "nz",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "DramaBox - Stream Drama Shorts (NO)",
+      "app_id": 6445905219,
+      "country": "no",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Spotify: Music and Podcasts (NO)",
+      "app_id": 324684580,
+      "country": "no",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "REMA 1000 (NO)",
+      "app_id": 1184277401,
+      "country": "no",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Amazon Prime Video (FI)",
+      "app_id": 545519333,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Viaplay: Film, TV & Live Sport (FI)",
+      "app_id": 409702778,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "HBO Max: Watch Movies & TV (FI)",
+      "app_id": 1666653815,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Discord – Talk, Play, Hang Out (FI)",
+      "app_id": 985746746,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "WhatsApp (FI)",
+      "app_id": 310633997,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Maps (US)",
+      "app_id": 585027354,
+      "country": "us",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Gmail - Email by Google (US)",
+      "app_id": 422689480,
+      "country": "us",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Netflix Game Controller (US)",
+      "app_id": 6447582581,
+      "country": "us",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Threads (US)",
+      "app_id": 6446901002,
+      "country": "us",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Instagram (US)",
+      "app_id": 389801252,
+      "country": "us",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "DoorDash - Food Delivery (CA)",
+      "app_id": 719972451,
+      "country": "ca",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "PC Optimum (CA)",
+      "app_id": 634040057,
+      "country": "ca",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Lyft (CA)",
+      "app_id": 529379082,
+      "country": "ca",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Reddit (CA)",
+      "app_id": 1064216828,
+      "country": "ca",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Cineplex Entertainment (CA)",
+      "app_id": 404011384,
+      "country": "ca",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Splash - Party Spiele (DE)",
+      "app_id": 6744290388,
+      "country": "de",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Burger King Deutschland (DE)",
+      "app_id": 471268068,
+      "country": "de",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ONLY STORES (DE)",
+      "app_id": 1566524584,
+      "country": "de",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "SNIPES - sneaker & streetwear (DE)",
+      "app_id": 1476236310,
+      "country": "de",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Picnic: Supermarkt & Rezepte (DE)",
+      "app_id": 1018175041,
+      "country": "de",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Deliveroo : Faites-vous livrer (FR)",
+      "app_id": 1001501844,
+      "country": "fr",
+      "category": "Lifestyle / Entertainment"
     }
   ]
 }
