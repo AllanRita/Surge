@@ -1,23 +1,18 @@
-# Google Series
+# Google Play 图标库
 
-## Current-Icon-Libraries
+<!-- 由 Build Icon Library 自动生成，请勿手动维护数量。 -->
 
-**Google Play Current** is the selectable library. The current repository snapshot contains 7,996 rows: 7,156 registered upstream URLs plus 840 verified local selectable assets.
+| 项目 | 数量 |
+|---|---:|
+| 当前可选图标 | 8523 |
+| 本地 PNG 文件 | 8523 |
+| 登记来源链接 | 8598 |
+| 来源映射记录 | 8598 |
+| 历史来源链接 | 8598 |
 
-The 840 local PNG files are stored in Local-Icon-Assets/ and mapped by Google-Local-Asset-Record.json. All 840 mappings are active in the Google Play registration index, Current library, Google index and All.json.
+多个来源可以共用一个本地 PNG。历史来源只作记录，不因归档而加入订阅。
 
-## History-Archive
-
-History-Archive is **metadata-only by policy**. The Google Play History JSON currently has zero rows and is a legacy empty output pending removal in the final workflow refactor. Original source URLs and archive state remain in Google-Icon-History-Record.json. Historical URLs must not be reintroduced into the selectable subscription merely because they remain in metadata.
-
-## Registration-Index
-
-Registration-Index/Google-Play-Registration-Index.json is the registration data read by the automatic update workflow.
-
-## Index-Management
-
-The Google per-library index is maintained at Google-Series/Index-Management/Google-Play-Icon-Library-Index.json. Google-Series-Icon-Library-Index.json is the series-level index manager. Neither index is a subscription endpoint.
-
-## Subscription
-
-Icon/All.json remains the **only combined subscription endpoint**. Individual library files and indexes are not additional subscription links.
+- [当前图库](Current-Icon-Libraries/Google-Play-Current-Icon-Library.json)使用[本地 PNG](Local-Icon-Assets/)，[映射表](Google-Local-Asset-Record.json)记录来源与文件名的对应关系。
+- [登记索引](Registration-Index/Google-Play-Registration-Index.json)用于维护来源；[历史记录](History-Archive/Google-Play-History-Record.json)只保存元数据。
+- [索引管理](Index-Management/)维护 Google Play 和 Google 系列索引，不是订阅入口。
+- 唯一合并订阅：[Icon/All.json](../../All.json)。新增状态与容量见[容量报告](../../Workflow-Data/Capacity-Report.json)。

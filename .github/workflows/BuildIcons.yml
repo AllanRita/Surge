@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '17 * * * *'
+    - cron: '47 * * * *'
   push:
     branches: [main]
     paths:
@@ -18,10 +19,41 @@ concurrency:
   group: surge-icon-library-main
   cancel-in-progress: false
 jobs:
+  freshness:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      due: ${{ steps.check.outputs.due }}
+    steps:
+      - name: Check latest published icon report on main
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SLOT: ${{ github.event.schedule }}
+        run: |
+          set -euo pipefail
+          if [[ "$GITHUB_EVENT_NAME" != schedule ]]; then
+            echo "due=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # Query main after acquiring workflow concurrency, not the queued event SHA.
+          published="$(gh api "repos/$GITHUB_REPOSITORY/commits?sha=main&path=Icon%2FWorkflow-Data%2FCapacity-Report.json&per_page=1" --jq '.[0].commit.committer.date // empty')"
+          test -n "$published"
+          age=$(( $(date -u +%s) - $(date -ud "$published" +%s) ))
+          test "$age" -ge 0
+          # A ~30 minute build leaves ~30 minutes until the next hourly primary.
+          minimum=1200
+          if [[ "$SLOT" == '47 * * * *' ]]; then minimum=3000; fi
+          due=false
+          if (( age >= minimum )); then due=true; fi
+          echo "due=$due" >> "$GITHUB_OUTPUT"
+          echo "Last icon report commit: $published; age: ${age}s; threshold: ${minimum}s; build due: $due" >> "$GITHUB_STEP_SUMMARY"
   build:
+    needs: freshness
     outputs:
       base_sha: ${{ steps.build_base.outputs.sha }}
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && needs.freshness.outputs.due == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -3108,6 +3140,32 @@ jobs:
               '\n'.join(lines)+'\n'
           ).encode('utf-8')
 
+          google_root='Personal-Icon-Libraries/Google-Series/'
+          selectable=len(prepared[google_root+'Current-Icon-Libraries/Google-Play-Current-Icon-Library.json']['icons'])
+          physical=sum(p.is_file() and not p.is_symlink() for p in google_asset_dir.glob('*.png'))
+          registered=len(google_registration['icons'])
+          mapped=len(google_local_state)
+          archived=len(google_archive_urls)
+          encoded[google_root+'README.md']=f"""# Google Play 图标库
+
+          <!-- 由 Build Icon Library 自动生成，请勿手动维护数量。 -->
+
+          | 项目 | 数量 |
+          |---|---:|
+          | 当前可选图标 | {selectable} |
+          | 本地 PNG 文件 | {physical} |
+          | 登记来源链接 | {registered} |
+          | 来源映射记录 | {mapped} |
+          | 历史来源链接 | {archived} |
+
+          多个来源可以共用一个本地 PNG。历史来源只作记录，不因归档而加入订阅。
+
+          - [当前图库](Current-Icon-Libraries/Google-Play-Current-Icon-Library.json)使用[本地 PNG](Local-Icon-Assets/)，[映射表](Google-Local-Asset-Record.json)记录来源与文件名的对应关系。
+          - [登记索引](Registration-Index/Google-Play-Registration-Index.json)用于维护来源；[历史记录](History-Archive/Google-Play-History-Record.json)只保存元数据。
+          - [索引管理](Index-Management/)维护 Google Play 和 Google 系列索引，不是订阅入口。
+          - 唯一合并订阅：[Icon/All.json](../../All.json)。新增状态与容量见[容量报告](../../Workflow-Data/Capacity-Report.json)。
+          """.encode('utf-8')
+
           capacity_report['json_bytes']={file:capacity_item(file,len(blob),MAX_BYTES) for file,blob in encoded.items() if file.endswith('.json')}
           encoded['Workflow-Data/Capacity-Report.json']=(json.dumps(capacity_report,ensure_ascii=False,indent=2)+'\n').encode('utf-8')
           if any(len(b)>MAX_BYTES for b in encoded.values()):
@@ -3192,6 +3250,7 @@ jobs:
           path: |
             Icon/All.json
             Icon/README.md
+            Icon/Personal-Icon-Libraries/Google-Series/README.md
             Icon/Workflow-Data/Apple-App-Store-Cache.json
             Icon/Workflow-Data/Apple-App-Store-History-State.json
             Icon/Workflow-Data/Google-Play-History-State.json
@@ -3349,6 +3408,7 @@ jobs:
               for x in (
                   'All.json',
                   'README.md',
+                  'Personal-Icon-Libraries/Google-Series/README.md',
                   'Workflow-Data/Apple-App-Store-Cache.json',
                   'Workflow-Data/Apple-App-Store-History-State.json',
                   'Workflow-Data/Google-Play-History-State.json',
