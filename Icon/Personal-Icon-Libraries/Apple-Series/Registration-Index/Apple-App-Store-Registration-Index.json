@@ -18678,6 +18678,288 @@
       "app_id": 932493382,
       "country": "pl",
       "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "WeChat (KE)",
+      "app_id": 414478124,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Meet (KE)",
+      "app_id": 1096918571,
+      "country": "ke",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "UBA Secure Pass (NG)",
+      "app_id": 1093212688,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "UBA Mobile App (NG)",
+      "app_id": 1529761664,
+      "country": "ng",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Poop Map - Pin and Track (FI)",
+      "app_id": 1303269455,
+      "country": "fi",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Grab: Food Delivery, Taxi Ride (DK)",
+      "app_id": 647268330,
+      "country": "dk",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Trip.com: Flug, Hotel & Zug (CH)",
+      "app_id": 681752345,
+      "country": "ch",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "CEWE Fotowelt: Fotobuch & mehr (CH)",
+      "app_id": 583713833,
+      "country": "ch",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "FlickReels - AI Story & Drama (GB)",
+      "app_id": 6514312894,
+      "country": "gb",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Nectar: Shop & Collect Points (GB)",
+      "app_id": 385266473,
+      "country": "gb",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Maps (GB)",
+      "app_id": 585027354,
+      "country": "gb",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Boots: Beauty & Pharmacy (GB)",
+      "app_id": 880993267,
+      "country": "gb",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Klarna: Smarter everyday money (GB)",
+      "app_id": 1115120118,
+      "country": "gb",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Trip.com: Flug, Hotel & Zug (DE)",
+      "app_id": 681752345,
+      "country": "de",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "corporate benefits (DE)",
+      "app_id": 1238117425,
+      "country": "de",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "dm Foto (DE)",
+      "app_id": 1173960435,
+      "country": "de",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "My WebID (DE)",
+      "app_id": 1456365043,
+      "country": "de",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "iQIYI - Dramas, Anime, Shows (ID)",
+      "app_id": 1461999674,
+      "country": "id",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Microsoft Authenticator (ID)",
+      "app_id": 983156458,
+      "country": "id",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Akulaku: Loan & PayLater (ID)",
+      "app_id": 1125683586,
+      "country": "id",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "BeReal: Photos & Friends Daily (ID)",
+      "app_id": 1459645446,
+      "country": "id",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "2FA and MFA Authenticator (ID)",
+      "app_id": 6736990012,
+      "country": "id",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Gemini (PL)",
+      "app_id": 6477489729,
+      "country": "pl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Authenticator (PL)",
+      "app_id": 388497605,
+      "country": "pl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "KFC Polska (PL)",
+      "app_id": 906638551,
+      "country": "pl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Edenred® (PL)",
+      "app_id": 1443589821,
+      "country": "pl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Rituals Home & Body Cosmetics (PL)",
+      "app_id": 1424241203,
+      "country": "pl",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "DramaWave - Dramas & Reels (TR)",
+      "app_id": 6670430706,
+      "country": "tr",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "OwnVPN (TR)",
+      "app_id": 6803554471,
+      "country": "tr",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Starbucks Türkiye (TR)",
+      "app_id": 1100698915,
+      "country": "tr",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ENUYGUN: Uçak Otel Otobüs Araç (TR)",
+      "app_id": 669210250,
+      "country": "tr",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Kariyer.net job search (TR)",
+      "app_id": 574794931,
+      "country": "tr",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "FlickReels - AI Story & Drama (IL)",
+      "app_id": 6514312894,
+      "country": "il",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "הארנק הדיגיטלי של פז yellow (IL)",
+      "app_id": 1335568724,
+      "country": "il",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "מיאמור - שאלות ומשחקים לזוגות (IL)",
+      "app_id": 6834525985,
+      "country": "il",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "ZARA (IL)",
+      "app_id": 547951480,
+      "country": "il",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Moovit: Public Transport Live (IL)",
+      "app_id": 498477945,
+      "country": "il",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Google Gemini (QA)",
+      "app_id": 6477489729,
+      "country": "qa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Temu: Shop Like a Billionaire (QA)",
+      "app_id": 1641486558,
+      "country": "qa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Qatar Living (QA)",
+      "app_id": 961568535,
+      "country": "qa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Manafith | منافذ (QA)",
+      "app_id": 1630305902,
+      "country": "qa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Ooredoo Money (QA)",
+      "app_id": 924427109,
+      "country": "qa",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Health House | هيلث هاوس (KW)",
+      "app_id": 6801808082,
+      "country": "kw",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Kuwait University (KW)",
+      "app_id": 1521632634,
+      "country": "kw",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Alibaba.com B2B Trade App (KW)",
+      "app_id": 503451073,
+      "country": "kw",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Caribou Coffee Kuwait (KW)",
+      "app_id": 6474421059,
+      "country": "kw",
+      "category": "Lifestyle / Entertainment"
+    },
+    {
+      "name": "Drops: Food & Grocery Shopping (KW)",
+      "app_id": 1425917093,
+      "country": "kw",
+      "category": "Lifestyle / Entertainment"
     }
   ]
 }
