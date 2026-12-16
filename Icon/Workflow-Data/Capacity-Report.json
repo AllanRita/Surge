@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T10:21:22Z",
+  "checked_at": "2026-12-16T19:19:20Z",
   "thresholds_percent": [
     70,
     80,
@@ -11,38 +11,38 @@
     "google": true
   },
   "apple_discovery_pause_reasons": [],
-  "apple_discovery_slots_at_start": 2222,
+  "apple_discovery_slots_at_start": 2204,
   "google_promotion_paused": true,
   "google_new_icons_owner_paused": true,
   "google_candidate_capacity_deferred": 0,
   "google_candidate_shards": 16,
   "google_identity_health": {
-    "checked_at": "2026-12-16T10:19:19Z",
+    "checked_at": "2026-12-16T19:17:24Z",
     "checked": 0,
     "verified": 0,
     "status_counts": {},
     "zero_success_rounds": 0,
     "stop_reason": "owner_paused"
   },
-  "hours_since_previous_publication": 1.51,
-  "run_id": "49769617979",
+  "hours_since_previous_publication": 8.6,
+  "run_id": "49878002251",
   "counts": {
     "subscription": {
-      "used": 26782,
+      "used": 26806,
       "limit": 40000,
-      "remaining": 13218,
+      "remaining": 13194,
       "level": "normal"
     },
     "apple_registrations": {
-      "used": 3196,
+      "used": 3243,
       "limit": 6000,
-      "remaining": 2804,
+      "remaining": 2757,
       "level": "normal"
     },
     "apple_history_versions": {
-      "used": 5024,
+      "used": 5129,
       "limit": 12000,
-      "remaining": 6976,
+      "remaining": 6871,
       "level": "normal"
     },
     "google_history_urls": {
@@ -66,9 +66,9 @@
       "level": "normal"
     },
     "Workflow-Data/External-Author-Quality-Report.json": {
-      "used": 583703,
+      "used": 633880,
       "limit": 12582912,
-      "remaining": 11999209,
+      "remaining": 11949032,
       "level": "normal"
     },
     "Workflow-Data/Apple-Emoji-Source-Record.json": {
@@ -90,15 +90,15 @@
       "level": "normal"
     },
     "Workflow-Data/Apple-PNG-Canonical-Map.json": {
-      "used": 471837,
+      "used": 480597,
       "limit": 12582912,
-      "remaining": 12111075,
+      "remaining": 12102315,
       "level": "normal"
     },
     "Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-App-Store-Icon-Library-Index.json": {
-      "used": 600761,
+      "used": 607852,
       "limit": 12582912,
-      "remaining": 11982151,
+      "remaining": 11975060,
       "level": "normal"
     },
     "Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-Emoji-Icon-Library-Index.json": {
@@ -126,9 +126,9 @@
       "level": "normal"
     },
     "All.json": {
-      "used": 6477547,
+      "used": 6484638,
       "limit": 12582912,
-      "remaining": 6105365,
+      "remaining": 6098274,
       "level": "normal"
     },
     "Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json": {
@@ -150,9 +150,9 @@
       "level": "normal"
     },
     "Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json": {
-      "used": 600885,
+      "used": 607976,
       "limit": 12582912,
-      "remaining": 11982027,
+      "remaining": 11974936,
       "level": "normal"
     },
     "Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json": {
@@ -264,9 +264,9 @@
       "level": "normal"
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-Version-History-Record.json": {
-      "used": 2168476,
+      "used": 2203322,
       "limit": 12582912,
-      "remaining": 10414436,
+      "remaining": 10379590,
       "level": "normal"
     },
     "Personal-Icon-Libraries/Google-Series/Google-Local-Asset-Record.json": {
@@ -276,21 +276,21 @@
       "level": "normal"
     },
     "Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json": {
-      "used": 576442,
+      "used": 583589,
       "limit": 12582912,
-      "remaining": 12006470,
+      "remaining": 11999323,
       "level": "normal"
     },
     "Workflow-Data/Apple-App-Store-Cache.json": {
-      "used": 583778,
+      "used": 592310,
       "limit": 12582912,
-      "remaining": 11999134,
+      "remaining": 11990602,
       "level": "normal"
     },
     "Workflow-Data/Apple-App-Store-History-State.json": {
-      "used": 1192099,
+      "used": 1215659,
       "limit": 12582912,
-      "remaining": 11390813,
+      "remaining": 11367253,
       "level": "normal"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates.json": {
@@ -402,9 +402,9 @@
       "level": "normal"
     },
     "Workflow-Data/Google-Play-History-State.json": {
-      "used": 2983577,
+      "used": 2984108,
       "limit": 12582912,
-      "remaining": 9599335,
+      "remaining": 9598804,
       "level": "normal"
     },
     "Personal-Icon-Libraries/Personal-Additions-Icon-Library/History-Archive/Personal-Additions-History-Record.json": {
@@ -414,9 +414,9 @@
       "level": "normal"
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.json": {
-      "used": 4011141,
+      "used": 4075027,
       "limit": 12582912,
-      "remaining": 8571771,
+      "remaining": 8507885,
       "level": "normal"
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-Emoji-History-Record.json": {
