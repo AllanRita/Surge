@@ -64,7 +64,16 @@
       "until": "2026-12-26"
     }
   ],
-  "flags_below_160_or_unverified": [],
+  "flags_below_160_or_unverified": [
+    {
+      "image": "1f1f1-1f1f7.png",
+      "name": "LR · Liberia Flag",
+      "url": "https://www.emojiall.com/images/240/apple/1f1f1-1f1f7.png",
+      "registered": true,
+      "status": "unverified",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+  ],
   "emoji_source_chain_px": 240,
   "flags_local_min_px": 160,
   "note": "Third-party PNG header verification does not establish native Apple resolution."

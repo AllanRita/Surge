@@ -18898,16 +18898,1216 @@
       "status": "below_160",
       "checked_at": "2026-12-17T15:08:32Z",
       "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/meituan.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/meituxiuxiu.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/meta.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/mtv.jpeg": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/mxbc.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/nex.jpeg": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/nfpro.jpeg": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/nftwon.jpeg": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/nfxiaopu.jpeg": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ofoBicycle.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/oil.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/omofun.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/paipai.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/paypal(1).png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/paypal_副本.png": {
+      "status": "network_unverified",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "'ascii' codec can't encode characters in position 48-49: ordinal not in range(128)"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/pinduoduo.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/pinduoduo_01.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/play(1).png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/play(2).png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/play.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/quanqiu(1).png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/quanqiu(2).png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/quanqiu(3).png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/quanqiu.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/relay.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/rocket(1).png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/rocket(2).png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/rocket(3).png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/rocket.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/scrssr.jpeg": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/select.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/shadowrocket-02.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:21Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/shadowrocket.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/sheep.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/shutiao.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/skylines.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/smbc.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/smzdm.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/social-paypal.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/steam(1).png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/steam.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/sultanahmedmosque.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/switch.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/taipei101.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/tajmahal.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/tencent.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/tencentcloud.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/tinder.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/top-widget.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/torii.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/twitch.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/udnNews.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/v2tun.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/vgTime.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/wangzherongyao.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/warp.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/warpcomet.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/wechat.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/whatsinstash.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/wireguard.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/wk.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/wmbwc.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xbox.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xianyu.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xianyu_02.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xiaohongshu.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xiaohongshu_01.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xiaomi.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xiaomiCar.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ximalaya.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xqcloud.jpeg": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xxyx.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xxyx_01.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xxyx_02.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/yukimo.jpeg": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/zhihu.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/3K.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/Baby.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/CaoXiaoMan.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/KeLi.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/LiWenQing.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/NaiSi_01.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/Walalala.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/YiNanan77.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/ZenMoFeiShi.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/fmz200-01.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/fmz200-02.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/fmz200-03.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/fmz200-04.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/keywos.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/nanhe.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/zhangjun.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/ABC.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:22Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/BC.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/CCB.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/CEB.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/CGDB.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/CGDB_1.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/CIB.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/CMB.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/CMBC.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/CNCB.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/HXB.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/ICBC.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/PAB.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/PBC.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/PSBC.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/SPDB.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/bank/maidanba.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1001.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1002.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1003.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1004.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1005.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1006.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1007.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1008.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1009.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1010.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1011.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1012.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1013.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1014.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1015.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1016.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1017.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1018.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1019.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1020.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:23Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1021.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1022.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1023.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1024.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1025.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1026.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1027.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1028.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1029.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1030.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1031.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1032.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1033.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1034.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1035.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1036.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1037.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1038.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1039.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1040.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1041.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1042.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1043.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1044.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1045.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1046.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1047.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1048.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1049.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1050.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1051.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1052.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1053.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1054.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1055.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1056.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1057.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1058.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1059.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1060.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1061.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1062.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1063.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1064.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1065.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1066.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1067.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1068.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1069.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1070.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1071.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:24Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1072.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1073.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1074.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1075.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1076.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1077.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1078.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1079.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1080.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1081.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1082.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1083.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1084.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1085.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1086.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1087.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1088.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1089.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1090.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1091.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1092.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1093.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1094.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1095.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1096.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1097.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1098.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1099.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/doraemon/Doraemon-1100.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/emby/yuchu.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/AR.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/AU.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/CA.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/CN.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/CN_01.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/CN_02.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/DE.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/FR.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/HK_01.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/HK_02.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/HK_03.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/HK_04.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/IN.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/IT.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/JP_01.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/JP_02.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/Japan.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/KR_01.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/KR_02.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/LU.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/MN.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/NG_01.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/RU.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/SG_01.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/SG_02.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/SG_03.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/TR.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:25Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/TW_01.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:26Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/TW_02.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:26Z",
+      "reason": "Image below 160px"
+    },
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/flag/UK.png": {
+      "status": "below_160",
+      "checked_at": "2026-12-17T19:47:26Z",
+      "reason": "Image below 160px"
     }
   },
   "total_links": 5680,
   "status_counts": {
-    "below_160": 3114,
+    "below_160": 3353,
     "below_160_or_invalid": 298,
-    "not_checked": 1960,
+    "not_checked": 1720,
     "not_found": 1,
     "verified": 298,
-    "network_unverified": 5,
+    "network_unverified": 6,
     "unverified": 4
   },
   "checked_this_run": 240,
