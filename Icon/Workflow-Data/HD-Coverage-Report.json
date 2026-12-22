@@ -1,71 +1,65 @@
 {
-  "version": "3.7.1",
+  "version": "3.8.0",
   "original_emoji_count": 3587,
   "hd_count": 3577,
   "unresolved": [
     {
       "name": "SNOWBOARDER · 1F3FB",
       "url": "https://www.emojiall.com/images/240/apple/1f3c2-1f3fb.png",
-      "status": "on-hold",
-      "until": "2026-12-26"
+      "status": "404"
     },
     {
       "name": "SNOWBOARDER · 1F3FC",
       "url": "https://www.emojiall.com/images/240/apple/1f3c2-1f3fc.png",
-      "status": "on-hold",
-      "until": "2026-12-26"
+      "status": "404"
     },
     {
       "name": "SNOWBOARDER · 1F3FD",
       "url": "https://www.emojiall.com/images/240/apple/1f3c2-1f3fd.png",
-      "status": "on-hold",
-      "until": "2026-12-26"
+      "status": "404"
     },
     {
       "name": "SNOWBOARDER · 1F3FE",
       "url": "https://www.emojiall.com/images/240/apple/1f3c2-1f3fe.png",
-      "status": "on-hold",
-      "until": "2026-12-26"
+      "status": "404"
     },
     {
       "name": "SNOWBOARDER · 1F3FF",
       "url": "https://www.emojiall.com/images/240/apple/1f3c2-1f3ff.png",
-      "status": "on-hold",
-      "until": "2026-12-26"
+      "status": "404"
     },
     {
       "name": "SLEEPING ACCOMMODATION · 1F3FB",
       "url": "https://www.emojiall.com/images/240/apple/1f6cc-1f3fb.png",
-      "status": "on-hold",
-      "until": "2026-12-26"
+      "status": "404"
     },
     {
       "name": "SLEEPING ACCOMMODATION · 1F3FC",
       "url": "https://www.emojiall.com/images/240/apple/1f6cc-1f3fc.png",
-      "status": "on-hold",
-      "until": "2026-12-26"
+      "status": "404"
     },
     {
       "name": "SLEEPING ACCOMMODATION · 1F3FD",
       "url": "https://www.emojiall.com/images/240/apple/1f6cc-1f3fd.png",
-      "status": "on-hold",
-      "until": "2026-12-26"
+      "status": "404"
     },
     {
       "name": "SLEEPING ACCOMMODATION · 1F3FE",
       "url": "https://www.emojiall.com/images/240/apple/1f6cc-1f3fe.png",
-      "status": "on-hold",
-      "until": "2026-12-26"
+      "status": "404"
     },
     {
       "name": "SLEEPING ACCOMMODATION · 1F3FF",
       "url": "https://www.emojiall.com/images/240/apple/1f6cc-1f3ff.png",
-      "status": "on-hold",
-      "until": "2026-12-26"
+      "status": "404"
     }
   ],
   "flags_below_160_or_unverified": [],
   "emoji_source_chain_px": 240,
+  "tone_fallback_px": [
+    320,
+    480
+  ],
   "flags_local_min_px": 160,
   "note": "Third-party PNG header verification does not establish native Apple resolution."
 }
