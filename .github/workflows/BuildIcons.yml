@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/BuildIcons.yml'
+      - '.github/icon-watchdog.json'
       - '.github/scripts/surge_icon_maintenance.py'
       - '.github/scripts/test_surge_icon_maintenance.py'
       # Trigger once for manual personal additions/removals; generated output and Rule/ are excluded.
@@ -30,10 +31,11 @@ jobs:
         id: check
         env:
           GH_TOKEN: ${{ github.token }}
+          WATCHDOG: ${{ github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Icon watchdog - ') }}
           SLOT: ${{ github.event.schedule }}
         run: |
           set -euo pipefail
-          if [[ "$GITHUB_EVENT_NAME" != schedule ]]; then
+          if [[ "$GITHUB_EVENT_NAME" != schedule && "$WATCHDOG" != true ]]; then
             echo "due=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
@@ -45,8 +47,10 @@ jobs:
           # A ~30 minute build leaves ~30 minutes until the next hourly primary.
           minimum=1200
           if [[ "$SLOT" == '47 * * * *' ]]; then minimum=3000; fi
+          if [[ "$WATCHDOG" == true ]]; then minimum=10800; fi
           due=false
           if (( age >= minimum )); then due=true; fi
+          if [[ "$due" == false ]]; then echo 'CHECK ONLY — Build and Publish skipped; no new release.' >> "$GITHUB_STEP_SUMMARY"; fi
           echo "due=$due" >> "$GITHUB_OUTPUT"
           echo "Last icon report commit: $published; age: ${age}s; threshold: ${minimum}s; build due: $due" >> "$GITHUB_STEP_SUMMARY"
   build:
@@ -94,7 +98,7 @@ jobs:
           sys.path.insert(0,'.github/scripts')
           from surge_icon_maintenance import (OfficialPlayIdentity, choose_official_play_icon, unpack_candidates, pack_candidates, shard_sizes, shard_index, candidate_size, CANDIDATE_LIMIT, SHARDS, shard_path)
 
-          VERSION = '3.7.1'
+          VERSION = '3.8.0'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -150,6 +154,9 @@ jobs:
               'Personal': ['https://cdn.jsdelivr.net/gh/selfhst/icons/png/','https://www.emojiall.com/images/240/apple/'],
           }
 
+          tone_files={f'{base}-1f3f{tone}.png' for base in ('1f3c2','1f6cc') for tone in 'bcdef'}
+          tone_alternates={image:[f'https://www.emojiall.com/images/{px}/apple/{image}' for px in (320,480)] for image in tone_files}
+          tone_urls={u for variants in tone_alternates.values() for u in variants}
           def valid_url(source,url):
               if not isinstance(url,str) or len(url)>2048 or any(ord(c)<=32 or ord(c)==127 for c in url):
                   return False
@@ -185,6 +192,7 @@ jobs:
                   return True
               if not re.search(r'\.(png|jpe?g)$',path,re.I):
                   return False
+              if source in ('Apple Emoji','Custom') and url in tone_urls: return True
               family='Qure' if source.startswith('Qure-') else 'Orz3' if source.startswith('Orz3-') else source
               prefixes=[x for group in TRUSTED.values() for x in group] if source=='Custom' else TRUSTED.get(family,[])
               return any(('https://'+p.netloc+path).startswith(x) for x in prefixes)
@@ -751,9 +759,22 @@ jobs:
                   msg=str(exc)
                   status='below_160' if 'below 160px' in msg else 'invalid_image' if isinstance(exc,(ValueError,OSError)) and not isinstance(exc,(TimeoutError,ConnectionError)) and ('image' in msg.lower() or 'artwork' in msg.lower()) else 'network_unverified'
                   return url,{'status':status,'checked_at':utc_stamp(),'reason':msg[:180]}
+          # Recheck only the eight known broken links; keep the normal rotation.
+          lige_old=RAW+'lige47/QuanX-icon-rule/main/icon/'
+          lige_new=RAW+'lige47/lige_icon/main/icon/'
+          social=RAW+'Semporia/Hand-Painted-icon/master/Social_Media/'
+          repair_targets={
+              social+'Whatsapp.png':social+'WhatsApp.png',
+              lige_old+'04ProxySoft/ChatGPT-green.png':lige_new+'04ProxySoft/chatGPT-green.png',
+              lige_old+'01Country/Japan.png':None,
+              **{lige_old+'06jichang/'+n+'.png':lige_new+'emby/'+n+'.png' for n in ('SaturDay','SaturDay(1)','SaturDay(2)')},
+              **{lige_old+'06jichang/'+n+'.png':None for n in ('naiu','naiu(1)')}
+          }
+          recheck=[u for u in repair_targets if u in remote_candidates and remote_quality_records.get(u,{}).get('status')=='not_found']
+
           checked_remote={}
           with ThreadPoolExecutor(max_workers=8) as pool:
-              for url,record in pool.map(check_remote,new_remote[:200]+old_remote[:240]): checked_remote[url]=record
+              for url,record in pool.map(check_remote,dict.fromkeys(new_remote[:200]+old_remote[:240]+recheck)): checked_remote[url]=record
           remote_quality_records.update(checked_remote)
           remote_quality_records={u:r for u,r in remote_quality_records.items() if u in remote_candidates}
           accepted_new={u for u in new_remote if checked_remote.get(u,{}).get('status')=='verified'}
@@ -763,6 +784,25 @@ jobs:
           remote_quality_counts=dict(Counter(remote_quality_records.get(u,{}).get('status','not_checked') for u in remote_candidates))
           remote_quality={'schema_version':2,'records':remote_quality_records,'total_links':len(remote_candidates),'status_counts':remote_quality_counts,'checked_this_run':len(checked_remote),
                           'new_deferred':len(new_remote)-len(accepted_new),'legacy_unverified_or_low':sum(1 for u in old_remote if remote_quality_records.get(u,{}).get('status')!='verified')}
+          # Candidates are diagnostic only; never mutate source links or loosen the image gate.
+          def review_link(old):
+              candidate=repair_targets[old]
+              item={'old':old,'status':remote_quality_records[old]['status'],'candidate':candidate}
+              if not candidate or item['status']!='not_found': return item
+              try:
+                  with opener.open(Request(candidate,headers={'User-Agent':UA}),timeout=8) as response:
+                      if response.geturl()!=candidate or response.headers.get_content_type()!='image/png': raise ValueError()
+                      raw=response.read(4194305)
+                  if len(raw)>4194304: raise ValueError()
+                  with Image.open(BytesIO(raw)) as im:
+                      if im.format!='PNG' or max(im.size)>4096: raise ValueError()
+                      im.load()
+                      item.update(size=list(im.size),candidate_status='manual_review' if min(im.size)>=160 else 'below_160')
+              except Exception:
+                  item['candidate_status']='unverified'
+              return item
+          with ThreadPoolExecutor(max_workers=5) as pool:
+              remote_quality['repair_review']=list(pool.map(review_link,[u for u in repair_targets if u in remote_quality_records]))
           print('External author artwork diagnostics:',json.dumps(remote_quality_counts,ensure_ascii=False))
           print('Personal additions localization:',len(personal_source_map),'source URLs; remote author quality:',remote_quality['new_deferred'],'new deferred;',remote_quality['legacy_unverified_or_low'],'legacy pending or low')
           core=personal_rows+[
@@ -1598,7 +1638,7 @@ jobs:
           if not isinstance(hd_source_saved,dict) or len(hd_source_saved)>10000:
               raise ValueError('Invalid Emoji source record')
           for url,label in hd_source_saved.items():
-              if not isinstance(url,str) or not url.startswith(hd_prefix) or not valid_url('Apple Emoji',url) or not name_ok(label):
+              if not isinstance(url,str) or not (url.startswith(hd_prefix) or url in tone_urls) or not valid_url('Apple Emoji',url) or not name_ok(label):
                   raise ValueError('Invalid saved Emoji source')
               hd_saved[url]=label
           hd_rows=[]
@@ -1735,7 +1775,7 @@ jobs:
           def diagnose_alias(row):
               image=row['url'].rsplit('/',1)[-1]
               original=hd_prefix+image
-              if original in retry_state:
+              if original not in retry_state:
                   return []
               if retry_state.get(original,{}).get('kind')!='404':
                   return []
@@ -1771,6 +1811,7 @@ jobs:
           for row in emoji:
               image=row['url'].rsplit('/',1)[-1]
               url=hd_prefix+image
+              url=next((alt for alt in tone_alternates.get(image,[]) if alt in hd_saved),url)
               if url in hd_saved:
                   suffix=' · Apple Emoji'
                   label=hd_saved[url]
@@ -1798,16 +1839,16 @@ jobs:
                       hd_added+=1
                   continue
               # Explicitly requested one-time backfill; later retries respect cooldown.
-              if retry_wait(retry_state,url,retry_day) and retry_state[url].get('backfill_revision')=='2026-12-12-v1':
+              if retry_wait(retry_state,url,retry_day) and retry_state[url].get('backfill_revision')==('tone-v2' if image in tone_files else '2026-12-12-v1'):
                   hd_deferred+=1
                   hd_unresolved.append({'name':row['name'],'url':url,'status':'on-hold','until':retry_state[url]['until']})
                   continue
               hd_pending.append(row)
 
           emoji_verified_bytes={}
-          def probe_hd(row):
+          def probe_hd(row,alternate=None):
               image=row['url'].rsplit('/',1)[-1]
-              url=hd_prefix+image
+              url=alternate or hd_prefix+image
               if time.monotonic()>=hd_deadline:
                   return row,url,None,'budget'
               for attempt in range(2):
@@ -1837,6 +1878,13 @@ jobs:
           hd_deadline=time.monotonic()+55*60
           with ThreadPoolExecutor(max_workers=4) as pool:
               for row,url,result,error in pool.map(probe_hd,hd_pending):
+                  if not result and error!='budget':
+                      for alt in tone_alternates.get(url.rsplit('/',1)[-1],[]):
+                          _,_,candidate,_err=probe_hd(row,alt)
+                          if candidate:
+                              retry_state.pop(url,None)
+                              url,result,error=alt,candidate,None
+                              break
                   if error!='budget':
                       hd_attempts+=1
                   if result:
@@ -1846,7 +1894,7 @@ jobs:
                       retry_state.pop(url,None)
                   else:
                       retry_failure(retry_state,url,error,retry_day)
-                      if url in retry_state: retry_state[url]['backfill_revision']='2026-12-12-v1'
+                      if url in retry_state: retry_state[url]['backfill_revision']='tone-v2' if url.rsplit('/',1)[-1] in tone_files else '2026-12-12-v1'
                       hd_unresolved.append({'name':row['name'],'url':url,'status':error})
           print('HD full sweep candidates:',len(hd_pending),'cooldown:',hd_deferred)
           for item in hd_unresolved:
@@ -2572,7 +2620,7 @@ jobs:
               'hd_count':len(hd_rows),
               'unresolved':hd_unresolved,
               'flags_below_160_or_unverified':[r for r in flag_audit if r.get('status')!='verified' or min(r.get('width',0),r.get('height',0))<160],
-              'emoji_source_chain_px':240,
+              'emoji_source_chain_px':240,'tone_fallback_px':[320,480],
               'flags_local_min_px':160,
               'note':'Third-party PNG header verification does not establish native Apple resolution.'
           }
@@ -3167,6 +3215,56 @@ jobs:
           """.encode('utf-8')
 
           capacity_report['json_bytes']={file:capacity_item(file,len(blob),MAX_BYTES) for file,blob in encoded.items() if file.endswith('.json')}
+          # Snapshot measured usage, never recursively embed previous reports.
+          def trend_metrics(report):
+              return {k:v['used'] for section in ('counts','json_bytes') for k,v in report.get(section,{}).items()}
+          def forecast(current,previous):
+              now=datetime.fromisoformat(current['checked_at'].replace('Z','+00:00'))
+              samples=[]
+              for sample in previous.get('samples',[])[-95:]+[{'at':previous.get('checked_at'),'values':trend_metrics(previous)}]:
+                  if not sample.get('at'): continue
+                  stamp=datetime.fromisoformat(sample['at'].replace('Z','+00:00'))
+                  if now-timedelta(days=14)<=stamp<now and (not samples or samples[-1]['at']!=sample['at']): samples.append(sample)
+              current['samples']=samples
+              estimates={}
+              for key,used in trend_metrics(current).items():
+                  limit=(current['counts'].get(key) or current['json_bytes'][key])['limit']
+                  prior=next((s for s in samples if key in s['values']),None)
+                  days=(now-datetime.fromisoformat(prior['at'].replace('Z','+00:00'))).total_seconds()/86400 if prior else 0
+                  rate=(used-prior['values'][key])/days if days>=1 else None
+                  entry={'days':round(days,2),'daily_growth':round(rate,3) if rate is not None else None}
+                  for pct in (80,90):
+                      gap=limit*pct/100-used
+                      eta=gap/rate if rate and rate>0 else None
+                      entry[str(pct)]='reached' if gap<=0 else 'insufficient_data' if rate is None else 'no_growth' if eta is None else '>3650d' if eta>3650 else (now+timedelta(days=eta)).date().isoformat()
+                  estimates[key]=entry
+              current['forecast_utc']=estimates
+          # Seed counts once from published Capacity-Report.json at 34d64985d0b8d56e52d525a4ddc2a93d5f2b668d.
+          if 'samples' not in prior_capacity_report and prior_capacity_report.get('checked_at','')>'2026-12-20T00:13:54Z':
+              prior_capacity_report['samples']=[{"at":"2026-12-20T00:13:54Z","values":{"subscription":27127,"apple_registrations":3826,"apple_history_versions":6715,"google_history_urls":8598,"google_candidates":9344}}]
+          forecast(capacity_report,prior_capacity_report)
+          # Reconcile each published pack against the aggregate and physical ownership ledger.
+          def inventory():
+              aggregate={r['url'] for r in prepared['All.json']['icons']}
+              specs={pack_path:(path,folder) for label,pack_path,path,folder in history_specs}
+              result={}
+              for file,payload in prepared.items():
+                  if not file.endswith('-Icon-Library.json') or not isinstance(payload,dict) or 'icons' not in payload: continue
+                  urls={r['url'] for r in payload['icons']}
+                  local={u for u in urls if u.startswith(BASE)}
+                  item={'rows':len(payload['icons']),'unique':len(urls),'in_subscription':len(urls&aggregate),'missing_from_subscription':len(urls-aggregate),'local_refs':len(local),'external_refs':len(urls-local),'history_records':None,'physical_png':None}
+                  if file in specs:
+                      path,folder=specs[file]
+                      ledger=prepared[path]
+                      actual={BASE+folder.rstrip('/')+'/'+p.name for p in safe_path(folder).glob('*.png') if p.is_file() and not p.is_symlink()}
+                      recorded={r['selectable_url'] for r in ledger['records']}
+                      item.update(history_records=len(ledger['records']),physical_png=len(actual),missing_files=len(recorded-actual),unrecorded=len(actual-recorded),unmapped=len(ledger['unmapped_source_records']))
+                  elif local:
+                      item['physical_png']=sum(safe_path(unquote(u[len(BASE):])).is_file() for u in local)
+                  result[file]=item
+              return result
+          capacity_report['inventory']=inventory()
+          capacity_report['build_event']=os.environ.get('GITHUB_EVENT_NAME')
           encoded['Workflow-Data/Capacity-Report.json']=(json.dumps(capacity_report,ensure_ascii=False,indent=2)+'\n').encode('utf-8')
           if any(len(b)>MAX_BYTES for b in encoded.values()):
               raise ValueError('Output exceeds size limit')
@@ -3191,6 +3289,7 @@ jobs:
 
           report=[
               '## V'+VERSION,
+              'Build output only — publication requires a successful push.',
               '',
               *[f'- Source fallback: {x}' for x in source_warnings],
               f'All icons: {len(prepared["All.json"]["icons"])}',
@@ -3529,6 +3628,7 @@ jobs:
           PY
 
           if git diff --cached --quiet; then
+            echo 'NO CHANGES — no publication' >> "$GITHUB_STEP_SUMMARY"
 
             echo 'No changes'
 
@@ -3571,6 +3671,7 @@ jobs:
               echo "Unable to publish after 5 attempts; inspect concurrent changes." >&2
               exit 1
             fi
+            echo "PUBLISHED — run $GITHUB_RUN_ID, commit $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
 
           fi
 
