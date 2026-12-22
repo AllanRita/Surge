@@ -1,0 +1,12 @@
+# NAME: Duolingo
+# AUTHOR: AllanRita
+# UPDATED: 2026-12-21
+# TYPE: Surge RULE-SET
+
+DOMAIN-SUFFIX,duolingo.cn
+DOMAIN-SUFFIX,duolingo.com
+DOMAIN,duolingo.ghost.io
+DOMAIN,duolingoschools.zendesk.com
+DOMAIN,testcenter.zendesk.com
+DOMAIN,duolingo-com-fleet-diagram-694.firebaseio.com
+DOMAIN,d23cwzsbkjbm45.cloudfront.net
