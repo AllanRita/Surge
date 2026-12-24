@@ -64,4 +64,4 @@
 ## App Store 图标缓存与质量复核（V3.8.1）
 对 Apple App Store、Flags、Emoji 和 Google Play 本地可选 PNG 链接附加最终文件 SHA-256 版本参数。读入时还原规范路径，保留原始来源，旧文件路径与唯一总订阅不变。作者外链仅复核，低清同名候选需人工核对。保留 Emoji 冷却及 Google 暂停新增。
 
-Surge 系统图标归个人补充图库，登记在 Surge-System-Registration.json，图片按内容存入个人 Local-Icon-Assets。保留来源、原始名称、摘要和历史记录。迁移必须逐张验明新旧字节一致后再移出作者目录，禁止重复发布。
+Surge 系统图标归个人补充图库，登记在 Surge-System-Registration.json，图片按内容存入个人补充图库的独立 Surge-System-Assets/ 目录，其他个人图标保留在 Local-Icon-Assets/。保留来源、原始名称、摘要和历史记录。迁移必须逐张验明新旧字节一致后再移出旧目录，禁止重复发布。

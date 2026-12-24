@@ -146,4 +146,29 @@ class LibraryMigration(unittest.TestCase):
             with self.assertRaises(ValueError):
                 move_surge(old,new,'old/',[],registry,check,1)
 
+
+class SeparateSurgeTests(unittest.TestCase):
+    def test_isolated_and_idempotent(self):
+        from surge_icon_maintenance import separate_surge
+        import tempfile,hashlib
+        with tempfile.TemporaryDirectory() as d:
+            personal=Path(d)/'Local-Icon-Assets'
+            system=Path(d)/'Surge-System-Assets'
+            personal.mkdir()
+            sha=hashlib.sha256(b'system').hexdigest()
+            name=sha+'.png'
+            registry={'surge-Test-0123456789abcdef.png':{'sha256':sha}}
+            (personal/'keep.png').write_bytes(b'keep')
+            (personal/name).write_bytes(b'bad')
+            with self.assertRaises(ValueError):
+                separate_surge(registry,personal,system,1)
+            (personal/name).write_bytes(b'system')
+            for _ in range(2):
+                self.assertEqual(separate_surge(registry,personal,system,1),{name})
+            self.assertEqual((system/name).read_bytes(),b'system')
+            self.assertEqual((personal/'keep.png').read_bytes(),b'keep')
+            (personal/name).write_bytes(b'system')
+            with self.assertRaises(ValueError):
+                separate_surge(registry,personal,system,1)
+
 if __name__=='__main__': unittest.main()

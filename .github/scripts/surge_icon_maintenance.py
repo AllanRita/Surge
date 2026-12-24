@@ -274,3 +274,33 @@ def move_surge(old_dir, target_dir, prefix, prior_rows, registry, verify, expect
             raise ValueError('Surge target mismatch')
         result[name]={'name':item['name'],'sha256':sha,'label':title[1]+' · Surge'+(title[2] or '')}
     return result
+
+def separate_surge(registry,personal,system,expected=6746):
+    """Relocate only registered content from the shared personal PNG directory."""
+    if not isinstance(registry,dict) or len(registry)!=expected:
+        raise ValueError('Invalid Surge registry count')
+    if personal.is_symlink() or system.is_symlink() or personal==system:
+        raise ValueError('Unsafe Surge directory')
+    names=set()
+    for key,row in registry.items():
+        sha=row['sha256']
+        if not SURGE_NAME.fullmatch(key) or not re.fullmatch('[a-f0-9]{64}',sha):
+            raise ValueError('Bad Surge registration')
+        names.add(sha+'.png')
+    if len(names)!=expected:
+        raise ValueError('Duplicate Surge digest')
+    system.mkdir(exist_ok=True)
+    existing={p.name for p in system.iterdir()}
+    if existing and existing!=names:
+        raise ValueError('Partial or unexpected Surge directory')
+    for name in names:
+        old,new=personal/name,system/name
+        if old.is_symlink() or new.is_symlink() or old.exists()==new.exists():
+            raise ValueError('Missing or duplicated Surge asset: '+name)
+        source=new if existing else old
+        if not source.is_file() or hashlib.sha256(source.read_bytes()).hexdigest()!=name[:-4]:
+            raise ValueError('Surge content mismatch')
+    if not existing:
+        for name in names:
+            (personal/name).rename(system/name)
+    return names

@@ -1,6 +1,10 @@
-# Surge 图标库 — 当前交班（V3.8.2）
+# Surge 图标库 — 当前交班（V3.8.3）
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
+
+## V3.8.3 个人补充图库分目录（待发布）
+
+Surge-System-Assets/ 仅存放登记的 Surge 系统图标。Local-Icon-Assets/ 保留其他个人图标。两目录共用原有个人补充图库、历史记录和总订阅。
 
 ## V3.8.2 迁移（已发布并核对主分支）
 

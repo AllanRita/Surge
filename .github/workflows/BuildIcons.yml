@@ -98,8 +98,8 @@ jobs:
           sys.path.insert(0,'.github/scripts')
           from surge_icon_maintenance import (OfficialPlayIdentity, choose_official_play_icon, unpack_candidates, pack_candidates, shard_sizes, shard_index, candidate_size, CANDIDATE_LIMIT, SHARDS, shard_path)
 
-          from surge_icon_maintenance import app_urls, move_surge, author_queue, author_review
-          VERSION = '3.8.2'
+          from surge_icon_maintenance import app_urls, move_surge, separate_surge, author_queue, author_review
+          VERSION = '3.8.3'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -702,16 +702,22 @@ jobs:
           official_prefix=BASE+'Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'
           surge_registry_path='Personal-Icon-Libraries/Personal-Additions-Icon-Library/Surge-System-Registration.json'
           previous_surge=read(surge_registry_path)
-          surge_registry=move_surge(raster_dir,personal_asset_dir,official_prefix,previous_icons8['icons'],previous_surge,validate_local_png)
+          surge_rel='Personal-Icon-Libraries/Personal-Additions-Icon-Library/Surge-System-Assets/'
+          surge_dir=safe_path(surge_rel)
+          system_names=separate_surge(previous_surge,personal_asset_dir,surge_dir)
+          surge_moves={BASE+personal_asset_rel+n:BASE+surge_rel+n for n in system_names}
+          migration.update(surge_moves)
+          surge_registry=move_surge(raster_dir,surge_dir,official_prefix,previous_icons8['icons'],previous_surge,validate_local_png)
           surge_targets=set()
           surge_origins=set()
           for filename,entry in surge_registry.items():
               old=official_prefix+filename
               target_name=entry['sha256']+'.png'
-              url=BASE+personal_asset_rel+target_name
-              if not name_ok(entry['label']) or personal_state.get(old,target_name)!=target_name:
+              url=BASE+surge_rel+target_name
+              system_path='Surge-System-Assets/'+target_name
+              if not name_ok(entry['label']) or personal_state.get(old,target_name) not in (target_name,system_path):
                   raise ValueError('Surge metadata mismatch')
-              personal_state[old]=target_name
+              personal_state[old]=system_path
               personal_source_map[old]=url
               surge_targets.add(url)
               surge_origins.add(old)
@@ -720,7 +726,7 @@ jobs:
           personal_rows=list(custom_icons)
           personal_previous=read('Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json',{'icons':[]})
           for row in personal_previous['icons']:
-              url=row['url']
+              url=surge_moves.get(row['url'],row['url'])
               if url.startswith(BASE+personal_asset_rel) and url not in personal_source_map.values():
                   filename=url[len(BASE+personal_asset_rel):]
                   if not re.fullmatch(r'[0-9a-f]{64}[.]png',filename): raise ValueError('Invalid prior personal asset path')
@@ -2778,7 +2784,7 @@ jobs:
           # under that record rather than counted as additional images. Shared Apple assets have
           # one owner, determined by the actual canonical asset directory.
           history_specs=[
-              ('Personal-Additions','Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json','Personal-Icon-Libraries/Personal-Additions-Icon-Library/History-Archive/Personal-Additions-History-Record.json',personal_asset_rel),
+              ('Personal-Additions','Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json','Personal-Icon-Libraries/Personal-Additions-Icon-Library/History-Archive/Personal-Additions-History-Record.json',personal_asset_rel.rsplit('/',2)[0]+'/'),
               ('Apple-App-Store', 'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json', history_root+'Apple-App-Store-History-Record.json', 'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/'),
               ('Apple-Emoji', 'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json', history_root+'Apple-Emoji-History-Record.json', 'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Assets/'),
               ('Apple-Flags', 'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json', history_root+'Apple-Flags-History-Record.json', 'Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/'),
@@ -2919,7 +2925,7 @@ jobs:
           # A5: revalidate real PNG bytes; no fabricated timestamps for legacy artwork.
           verified_stamp=utc_stamp()
           for label,_,path,_ in history_specs:
-              old_by_url={r.get('selectable_url'):r for r in old_ledgers[label].get('records',[])}
+              old_by_url={surge_moves.get(r.get('selectable_url'),r.get('selectable_url')):r for r in old_ledgers[label].get('records',[])}
               for record in aligned_ledgers[path]['records']:
                   url=record['selectable_url']
                   local=safe_path(url[len(BASE):])
@@ -2947,9 +2953,12 @@ jobs:
           current_asset_urls={r['url'] for _,pack_path,_,_ in history_specs for r in prepared[pack_path]['icons']}
           if len(history_asset_urls)!=len(set(history_asset_urls)) or set(history_asset_urls)!=current_asset_urls:
               raise ValueError('History record count or local asset coverage mismatch')
+          def physical_urls(folder):
+              paths=(personal_asset_rel,surge_rel) if folder==personal_asset_rel.rsplit('/',2)[0]+'/' else (folder,)
+              return {BASE+p.relative_to('Icon').as_posix() for rel in paths for p in safe_path(rel).glob('*.png') if p.is_file() and not p.is_symlink()}
           for label,_,path,asset_path in history_specs:
               rows=prepared[path]['records']
-              physical={BASE+p.relative_to('Icon').as_posix() for p in safe_path(asset_path).glob('*.png') if p.is_file() and not p.is_symlink()}
+              physical=physical_urls(asset_path)
               recorded={r['selectable_url'] for r in rows}
               if recorded!=physical:
                   raise ValueError('Local physical PNG/history mismatch: '+label+' missing records '+str(len(physical-recorded))+' missing physical '+str(len(recorded-physical)))
@@ -3200,7 +3209,7 @@ jobs:
               if {r['selectable_url'] for r in public_obj(prepared[ledger_path])['records']}!={u+'?v='+h for u,h in version_groups[label].items()}:
                   raise ValueError('Versioned history mismatch: '+label)
               print('Versioned PNG coverage:',label,len(expected))
-          if not surge_targets.issubset(versioned_all) or (surge_origins & versioned_all):
+          if not surge_targets.issubset(versioned_all) or ((surge_origins | set(surge_moves)) & versioned_all):
               raise ValueError('Incomplete Surge transfer in subscription')
           encoded={
               file:(
@@ -3285,7 +3294,7 @@ jobs:
                   if file in specs:
                       path,folder=specs[file]
                       ledger=prepared[path]
-                      actual={BASE+folder.rstrip('/')+'/'+p.name for p in safe_path(folder).glob('*.png') if p.is_file() and not p.is_symlink()}
+                      actual=physical_urls(folder)
                       recorded={r['selectable_url'] for r in ledger['records']}
                       item.update(history_records=len(ledger['records']),physical_png=len(actual),missing_files=len(recorded-actual),unrecorded=len(actual-recorded),unmapped=len(ledger['unmapped_source_records']))
                   elif local:
@@ -3403,6 +3412,7 @@ jobs:
             Icon/Workflow-Data/External-Author-Quality-Report.json
             Icon/Workflow-Data/Capacity-Report.json
             Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/*.png
+            Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Surge-System-Assets/*.png
             Icon/Workflow-Data/Apple-PNG-Canonical-Map.json
             Icon/Workflow-Data/Build-Base-SHA.txt
             Icon/Workflow-Data/Apple-History-Asset-Deletion-Manifest.json
@@ -3462,23 +3472,27 @@ jobs:
           surge_deletions=[]
           personal_root=Path('Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library')
           registry=json.loads((personal_root/'Surge-System-Registration.json').read_text())
-          source_root=Path('Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Assets')
-          old_names={p.name for p in source_root.glob('surge-*.png')}
-          if len(registry)!=6746 or (old_names and old_names!=set(registry)):
-              raise SystemExit('Invalid Surge move inventory')
-          for name,entry in registry.items():
-              digest=entry['sha256']
-              if not re.fullmatch(r'surge-[A-Za-z0-9_-]+-[0-9a-f]{16}\.png',name) or not re.fullmatch('[a-f0-9]{64}',digest):
-                  raise SystemExit('Unsafe Surge move')
-              target=personal_root/'Local-Icon-Assets'/(digest+'.png')
-              if any(p.is_symlink() for p in [target,*target.parents,source_root]) or hashlib.sha256(target.read_bytes()).hexdigest()!=digest:
-                  raise SystemExit('Missing verified Surge destination')
-              if old_names:
-                  old=source_root/name
-                  if old.is_symlink() or old.read_bytes()!=target.read_bytes():
-                      raise SystemExit('Refusing nonidentical Surge move')
+          system_dir=personal_root/'Surge-System-Assets'
+          shared_dir=personal_root/'Local-Icon-Assets'
+          system_names={entry['sha256']+'.png' for entry in registry.values()}
+          if len(registry)!=6746 or len(system_names)!=6746 or system_names!={p.name for p in system_dir.iterdir()}:
+              raise SystemExit('Invalid Surge system assets')
+          if any(p.is_symlink() for p in [system_dir,shared_dir,*system_dir.parents]):
+              raise SystemExit('Unsafe Surge directory')
+          for name in system_names:
+              if not re.fullmatch('[0-9a-f]{64}[.]png',name):
+                  raise SystemExit('Unsafe Surge filename')
+              target=system_dir/name
+              old=shared_dir/name
+              if target.is_symlink() or old.is_symlink() or hashlib.sha256(target.read_bytes()).hexdigest()!=name[:-4]:
+                  raise SystemExit('Bad Surge destination')
+              if old.exists():
+                  if old.read_bytes()!=target.read_bytes():
+                      raise SystemExit('Nonidentical Surge move')
                   old.unlink()
                   surge_deletions.append(str(old))
+          if len(surge_deletions) not in (0,len(system_names)):
+              raise SystemExit('Incomplete Surge move')
           print('Verified Surge asset relocations:',len(surge_deletions))
           manifest_path=Path('Icon/Workflow-Data/Apple-History-Asset-Deletion-Manifest.json')
           if not manifest_path.is_file() or manifest_path.is_symlink():
@@ -3649,6 +3663,7 @@ jobs:
 
           files += [str(p) for p in Path('Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Assets').glob('*.png') if p.is_file() and not p.is_symlink()]
           files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}[.]png',p.name)]
+          files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Surge-System-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}[.]png',p.name)]
           import re
           # History-Archive is metadata-only; historical PNGs must never be republished.
           files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
