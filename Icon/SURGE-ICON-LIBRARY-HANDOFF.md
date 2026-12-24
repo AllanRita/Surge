@@ -2,7 +2,10 @@
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
 
-## V3.8.2 迁移（待发布验收）
+## V3.8.2 迁移（已发布并核对主分支）
+
+- 2026-12-23 20:31 PST [#284](https://github.com/AllanRita/Surge/actions/runs/51506453568) 构建及发布成功，发布提交 a3c58b81。13 项回归测试通过。All.json 27,330，个人补充图库及历史各 6,754，含 6,746 个 Surge 系统 PNG。新旧字节比对通过，逐项核对原始名称、历史来源、本地摘要、分库和总订阅，遗漏与旧图库残留均为 0。全库本地实体与历史对应 21,237。
+- 版本链接核对通过，Google Play 8,523、Flags 260、Emoji 3,542（含共享旗帜 260）、App Store 2,418，摘要不匹配 0。Google 暂停新增。未在用户设备验证刷新效果。
 
 Google Play、Apple Flags、Emoji 按最终 PNG SHA-256 版本化。Emoji 引用旗帜时共用同一链接。Surge 系统图标从 Icons8 转入个人补充图库，保留每个原始文件名、名称、摘要及历史映射。旧地址固定引用需重新选图。总订阅不变。
 
