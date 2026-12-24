@@ -98,7 +98,8 @@ jobs:
           sys.path.insert(0,'.github/scripts')
           from surge_icon_maintenance import (OfficialPlayIdentity, choose_official_play_icon, unpack_candidates, pack_candidates, shard_sizes, shard_index, candidate_size, CANDIDATE_LIMIT, SHARDS, shard_path)
 
-          VERSION = '3.8.0'
+          from surge_icon_maintenance import app_urls, author_queue, author_review
+          VERSION = '3.8.1'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -267,7 +268,7 @@ jobs:
                   return default
               if p.stat().st_size>MAX_BYTES:
                   raise ValueError('File too large: '+file)
-              return json.loads(p.read_text(encoding='utf-8'),object_pairs_hook=unique_object)
+              return app_urls(json.loads(p.read_text(encoding='utf-8'),object_pairs_hook=unique_object))
 
           # Permanent user-directed deletion registry: never generated or modified by automation.
           def deletion_keys(url):
@@ -774,7 +775,7 @@ jobs:
 
           checked_remote={}
           with ThreadPoolExecutor(max_workers=8) as pool:
-              for url,record in pool.map(check_remote,dict.fromkeys(new_remote[:200]+old_remote[:240]+recheck)): checked_remote[url]=record
+              for url,record in pool.map(check_remote,dict.fromkeys(new_remote[:200]+author_queue(old_remote,remote_quality_records)+recheck)): checked_remote[url]=record
           remote_quality_records.update(checked_remote)
           remote_quality_records={u:r for u,r in remote_quality_records.items() if u in remote_candidates}
           accepted_new={u for u in new_remote if checked_remote.get(u,{}).get('status')=='verified'}
@@ -803,6 +804,7 @@ jobs:
               return item
           with ThreadPoolExecutor(max_workers=5) as pool:
               remote_quality['repair_review']=list(pool.map(review_link,[u for u in repair_targets if u in remote_quality_records]))
+          remote_quality['hd_review']=author_review(remote_quality_records,remote_candidates)
           print('External author artwork diagnostics:',json.dumps(remote_quality_counts,ensure_ascii=False))
           print('Personal additions localization:',len(personal_source_map),'source URLs; remote author quality:',remote_quality['new_deferred'],'new deferred;',remote_quality['legacy_unverified_or_low'],'legacy pending or low')
           core=personal_rows+[
@@ -3173,10 +3175,21 @@ jobs:
               'Permanent user-directed deletion registry: [Deleted-Icon-Registry.json](Workflow-Data/Deleted-Icon-Registry.json). All selectable packs, known source mappings and local PNG hashes are checked before publication. Only explicit user authorization changes this registry. See [current management rules](ICON-LIBRARY-MANAGEMENT-RULES.md) and [current handoff](SURGE-ICON-LIBRARY-HANDOFF.md).'
           ]
 
+          app_digest={r['selectable_url']:r['sha256'] for r in prepared[history_root+'Apple-App-Store-History-Record.json']['records']}
+          def public_obj(obj):
+              public=app_urls(obj,app_digest)
+              if public!=obj and app_urls(public)!=obj:
+                  raise ValueError('Apple URL normalization mismatch')
+              return public
+          expected_versions={u+'?v='+sha for u,sha in app_digest.items()}
+          for file in ('All.json',appstore_pack,index_root+'Apple-App-Store-Icon-Library-Index.json'):
+              if not expected_versions.issubset({row['url'] for row in public_obj(prepared[file])['icons']}):
+                  raise ValueError('Missing versioned Apple URL in '+file)
+          print('Versioned Apple PNG coverage:',len(expected_versions))
           encoded={
               file:(
                   json.dumps(
-                      obj,
+                      public_obj(obj),
                       ensure_ascii=False,
                       indent=2
                   )+'\n'
@@ -3263,6 +3276,15 @@ jobs:
                       item['physical_png']=sum(safe_path(unquote(u[len(BASE):])).is_file() for u in local)
                   result[file]=item
               return result
+          capacity_report['app_store_versioned_urls']=len(expected_versions)
+          capacity_report['emoji_retry']={'pending':len(retry_state),'due':sum(not retry_wait(retry_state,u,retry_day) for u in retry_state),'next':min((r['until'] for r in retry_state.values()),default=None)}
+          if capacity_report['emoji_retry']['due']:
+              print('::warning::Emoji retries still due after backfill')
+          for key in ('apple_registrations','google_history_urls'):
+              item=capacity_report['counts'][key]
+              item['until_watch']=max(0,(7*item['limit']+9)//10-item['used'])
+              if item['level']=='normal' and item['until_watch']<=100:
+                  print('::warning::Approaching 70%: '+key+' remaining to watch '+str(item['until_watch']))
           capacity_report['inventory']=inventory()
           capacity_report['build_event']=os.environ.get('GITHUB_EVENT_NAME')
           encoded['Workflow-Data/Capacity-Report.json']=(json.dumps(capacity_report,ensure_ascii=False,indent=2)+'\n').encode('utf-8')

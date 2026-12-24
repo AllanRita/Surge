@@ -2,7 +2,14 @@
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
 
-## 当前状态与优化清单（2026-12-23 17:27 PST）
+## V3.8.1 优化实施记录（待发布及实机验收）
+
+- A1 以最终 PNG 摘要生成 ?v= 版本，写出时覆盖总订阅、分库、索引与历史可选 URL，读入还原路径。以实际发布报告 app_store_versioned_urls 及 Surge 缓存设备显示为准，未验证前不宣称缓存已解决。
+- A2–A4 优先复核最多 180 条异常外链，保留原有轮检。作者质量报告 hd_review 只列同作者同文件名且尺寸达标的候选，不能自动替换。
+- A5–A6 容量报告新增 until_watch，距 70% 不超过 100 条时提前提醒。Google 暂停新增，暂不扩大上限。
+- A7 报告 emoji_retry 记录待重试、到期数与最近日期，沿用原冷却与到期补抓。
+
+## 上轮状态与优化清单（2026-12-23 17:27 PST）
 
 - [#281](https://github.com/AllanRita/Surge/actions/runs/51477261799) 完成构建并发布 ac7009458。总订阅 27,321/40,000，本地实体与历史记录一一对应 14,482。Apple App Store 2,409 项通过透明边缘校验。[#282](https://github.com/AllanRita/Surge/actions/runs/51482542982) 通过新鲜度检查，距发布不足 20 分钟，跳过构建和发布。当前定时检查为每小时 :17 和 :47，分别要求距上次发布至少 20 和 50 分钟。
 - **优先待实施｜Apple App Store 图标 URL 版本化**。Surge 搜索 Duolingo 时橙色历史版和绿色当前版显示直角，仓库 PNG 四角透明。旧缓存是待验证的可能原因。范围为 App Store 当前可选图标及保留的历史版本，唯一订阅入口 Icon/All.json 保持不变，其他系列及作者链接保持原样。

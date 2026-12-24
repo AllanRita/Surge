@@ -176,3 +176,58 @@ def choose_official_play_icon(parser,row,valid_url,artwork_token):
     if len(explicit)==1: return 'official_artwork_verified',next(iter(explicit))
     if not explicit and len(og)==1: return 'official_artwork_verified',next(iter(og))
     return ('artwork_ambiguous' if explicit or og else 'artwork_metadata_missing'),''
+
+APP_PNG = 'https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/'
+APP_KEY = re.compile(re.escape(APP_PNG)+r'[a-f0-9]{64}\.png')
+
+def app_urls(obj, digests=None):
+    """Version public rows only. Internal paths and source metadata stay canonical."""
+    if not isinstance(obj,dict):
+        return obj
+    out = obj.copy()
+    for group,key in [('icons','url'),('records','selectable_url')]:
+        rows=obj.get(group)
+        if not isinstance(rows,list):
+            continue
+        changed=None
+        for i,row in enumerate(rows):
+            url=row.get(key) if isinstance(row,dict) else None
+            if not isinstance(url,str) or not url.startswith(APP_PNG):
+                continue
+            path,sep,query=url.partition('?')
+            if not APP_KEY.fullmatch(path) or (sep and not re.fullmatch('v=[0-9a-f]{64}',query)):
+                raise ValueError('Invalid Apple asset URL')
+            if digests is None:
+                target=path
+            else:
+                sha=digests[path]
+                if not re.fullmatch('[0-9a-f]{64}',sha):
+                    raise ValueError('Invalid Apple asset digest')
+                target=path+'?v='+sha
+            if url!=target:
+                if changed is None:
+                    changed=list(rows)
+                changed[i]={**row,key:target}
+        if changed is not None:
+            out[group]=changed
+    return out
+
+def author_queue(old,records):
+    # Keep the oldest-first sweep even when persistent failures fill the retry queue.
+    retry=[u for u in old if records.get(u,{}).get('status') in ('network_unverified','not_found','invalid_image')]
+    return list(dict.fromkeys(retry[:180]+old[:240]))
+
+def author_review(records,owners):
+    groups={}
+    for url,row in records.items():
+        key=(owners[url],urlsplit(url).path.rsplit('/',1)[-1].casefold())
+        if row.get('status')=='verified' and min(row.get('width',0),row.get('height',0))>=160:
+            groups.setdefault(key,[]).append(url)
+    result=[]
+    for url,row in sorted(records.items()):
+        if row.get('status')!='below_160':
+            continue
+        key=(owners[url],urlsplit(url).path.rsplit('/',1)[-1].casefold())
+        for candidate in sorted(groups.get(key,[]))[:2]:
+            result.append({'old':url,'candidate':candidate,'status':'manual_review'})
+    return result[:200]

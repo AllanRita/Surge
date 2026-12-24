@@ -92,4 +92,26 @@ class WorkflowTests(unittest.TestCase):
         for code in re.findall(r"(?ms)^          python3 - <<'PY'\n(.*?)^          PY$",w):
             import textwrap
             ast.parse(textwrap.dedent(code))
+
+class ApplePublication(unittest.TestCase):
+    def test_version_roundtrip(self):
+        from surge_icon_maintenance import APP_PNG,app_urls
+        p=APP_PNG+'a'*64+'.png'
+        src={'icons':[{'url':p},{'url':'https://other.example/a.png'}],'records':[{'selectable_url':p,'original_remote_url':'source'}]}
+        a=app_urls(src,{p:'b'*64})
+        self.assertEqual(a['icons'][0]['url'],p+'?v='+'b'*64)
+        self.assertEqual(a['records'][0]['selectable_url'],a['icons'][0]['url'])
+        self.assertEqual(app_urls(a),src)
+        self.assertEqual(app_urls(a,{p:'b'*64}),a)
+        self.assertNotEqual(app_urls(src,{p:'c'*64}),a)
+        self.assertEqual(src['icons'][1],a['icons'][1])
+        with self.assertRaises(ValueError): app_urls({'icons':[{'url':p+'?v=bad'}]})
+        with self.assertRaises(KeyError): app_urls(src,{})
+    def test_author_review(self):
+        from surge_icon_maintenance import author_queue,author_review
+        rows={'a/foo.png':{'status':'below_160'},'b/foo.png':{'status':'verified','width':160,'height':160},'late':{'status':'network_unverified'}}
+        self.assertEqual(author_queue(list(rows),rows)[0],'late')
+        self.assertEqual(author_review(rows,{u:u for u in rows}),[])
+        self.assertEqual(author_review(rows,dict.fromkeys(rows,'one'))[0]['candidate'],'b/foo.png')
+
 if __name__=='__main__': unittest.main()
