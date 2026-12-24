@@ -2,7 +2,9 @@
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
 
-## V3.8.3 个人补充图库分目录（待发布）
+## V3.8.3 个人补充图库分目录（验收通过）
+
+2026-12-23 21:00 PST [#285](https://github.com/AllanRita/Surge/actions/runs/51510806861) 发布 f3d446be。6,746 个系统 PNG 新旧字节一致，8 个其他个人图标原路径保留。个人图库及历史各 6,754 条，逐个核对摘要、名称、首次抓取与登记时间、订阅路径，异常 0。固定旧 PNG 地址的策略需改用新地址。
 
 Surge-System-Assets/ 仅存放登记的 Surge 系统图标。Local-Icon-Assets/ 保留其他个人图标。两目录共用原有个人补充图库、历史记录和总订阅。
 
