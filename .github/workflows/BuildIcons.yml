@@ -98,8 +98,8 @@ jobs:
           sys.path.insert(0,'.github/scripts')
           from surge_icon_maintenance import (OfficialPlayIdentity, choose_official_play_icon, unpack_candidates, pack_candidates, shard_sizes, shard_index, candidate_size, CANDIDATE_LIMIT, SHARDS, shard_path)
 
-          from surge_icon_maintenance import app_urls, author_queue, author_review
-          VERSION = '3.8.1'
+          from surge_icon_maintenance import app_urls, move_surge, author_queue, author_review
+          VERSION = '3.8.2'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -634,35 +634,7 @@ jobs:
           if zen_candidates<300 or zen_candidates-zen_duplicates>sum('/zen-' in r['url'] for r in raster_rows):
               raise ValueError('ZenLabs candidate accounting failed')
 
-          # Preserve the accepted local PNG snapshot without external checkout.
-          from PIL import Image
-          official_prefix=BASE+'Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'
-          official_rows=[r for r in previous_icons8['icons'] if r['url'].startswith(official_prefix+'surge-')]
-          official_files={p.name for p in raster_dir.glob('surge-*.png')}
-          official_urls=set()
-          for row in official_rows:
-              url=row['url']
-              filename=url[len(official_prefix):]
-              if not re.fullmatch(r'surge-[A-Za-z0-9_-]+-[0-9a-f]{16}\.png',filename):
-                  raise ValueError('Invalid local snapshot filename')
-              target=raster_dir/filename
-              if target.is_symlink() or not target.is_file() or url in official_urls:
-                  raise ValueError('Missing or duplicate local snapshot asset: '+filename)
-              with Image.open(target) as im:
-                  if im.format!='PNG' or im.size!=(512,512):
-                      raise ValueError('Invalid local snapshot PNG: '+filename)
-                  im.verify()
-              with Image.open(target) as im:
-                  im.load()
-              name=row['name']
-              match=re.fullmatch(r'(.+) · Icons8-Flat-Color(?: [0-9]+)?',name)
-              if not name_ok(name) or not match:
-                  raise ValueError('Invalid local snapshot name: '+filename)
-              raster_rows.append({'name':match.group(1),'url':url,'source':'Icons8-Flat-Color','category':''})
-              official_urls.add(url)
-          if len(official_urls)!=6746 or official_files!={u[len(official_prefix):] for u in official_urls}:
-              raise ValueError('Incomplete local snapshot; refusing to publish')
-          print('Local Surge snapshot validated:',len(official_urls))
+          # Surge snapshot ownership is validated below with the personal assets.
 
           # Local personal additions, preserving distinct artwork and source metadata.
           personal_asset_rel='Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/'
@@ -727,6 +699,24 @@ jobs:
                           raise ValueError('Invalid original region icon dimensions or transparent corners')
                   row['published_name']=row['name']
               personal_source_map[url]=BASE+personal_asset_rel+filename
+          official_prefix=BASE+'Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'
+          surge_registry_path='Personal-Icon-Libraries/Personal-Additions-Icon-Library/Surge-System-Registration.json'
+          previous_surge=read(surge_registry_path)
+          surge_registry=move_surge(raster_dir,personal_asset_dir,official_prefix,previous_icons8['icons'],previous_surge,validate_local_png)
+          surge_targets=set()
+          surge_origins=set()
+          for filename,entry in surge_registry.items():
+              old=official_prefix+filename
+              target_name=entry['sha256']+'.png'
+              url=BASE+personal_asset_rel+target_name
+              if not name_ok(entry['label']) or personal_state.get(old,target_name)!=target_name:
+                  raise ValueError('Surge metadata mismatch')
+              personal_state[old]=target_name
+              personal_source_map[old]=url
+              surge_targets.add(url)
+              surge_origins.add(old)
+              custom_icons.append({'name':entry['label'],'published_name':entry['label'],'url':old,'source':'Surge','category':'Surge System'})
+          print('Surge system assets in personal additions:',len(surge_targets))
           personal_rows=list(custom_icons)
           personal_previous=read('Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json',{'icons':[]})
           for row in personal_previous['icons']:
@@ -2582,7 +2572,15 @@ jobs:
               new_urls-=exempt
 
               additions=new_urls-old_urls
-              additions-=official_urls
+              if previous_surge is None:
+                  if file=='Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json':
+                      if not surge_targets.issubset(old_urls) or surge_targets & new_urls:
+                          raise ValueError('Surge ownership change mismatch')
+                      old_urls-=surge_targets
+                  if file=='Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json':
+                      if not surge_targets.issubset(new_urls):
+                          raise ValueError('Missing transferred personal rows')
+                      additions-=surge_targets
               # Only verified local historical alternatives may bypass the growth guard.
               if file in {'All.json','Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json'}:
                   additions-={unquote(r['url']) for r in local_flags}
@@ -2598,6 +2596,7 @@ jobs:
                   print('::warning::V3.7.0 approved migration volume: '+file)
 
           prepared={personal_state_path:personal_state,remote_quality_path:remote_quality,hd_source_file:{r['url']:r['name'] for r in hd_rows},'Workflow-Data/Source-Cache.json':dict(data,**{'Icons8-Flat-Color':upstream_icons8}),retry_file:retry_state,canonical_file:{'schema_version':1,'migration_accepted':True,'aliases':aliases}}
+          prepared[surge_registry_path]=surge_registry
 
           # Per-library indexes and history records are managed centrally by series.
           index_root='Personal-Icon-Libraries/Apple-Series/Index-Management/'
@@ -3175,17 +3174,34 @@ jobs:
               'Permanent user-directed deletion registry: [Deleted-Icon-Registry.json](Workflow-Data/Deleted-Icon-Registry.json). All selectable packs, known source mappings and local PNG hashes are checked before publication. Only explicit user authorization changes this registry. See [current management rules](ICON-LIBRARY-MANAGEMENT-RULES.md) and [current handoff](SURGE-ICON-LIBRARY-HANDOFF.md).'
           ]
 
-          app_digest={r['selectable_url']:r['sha256'] for r in prepared[history_root+'Apple-App-Store-History-Record.json']['records']}
+          version_groups={}
+          app_digest={}
+          for label,pack_path,ledger_path,folder in history_specs:
+              if label=='Personal-Additions':
+                  continue
+              version_groups[label]={r['selectable_url']:r['sha256'] for r in prepared[ledger_path]['records']}
+              app_digest.update(version_groups[label])
           def public_obj(obj):
               public=app_urls(obj,app_digest)
               if public!=obj and app_urls(public)!=obj:
-                  raise ValueError('Apple URL normalization mismatch')
+                  raise ValueError('Asset version normalization mismatch')
               return public
-          expected_versions={u+'?v='+sha for u,sha in app_digest.items()}
-          for file in ('All.json',appstore_pack,index_root+'Apple-App-Store-Icon-Library-Index.json'):
-              if not expected_versions.issubset({row['url'] for row in public_obj(prepared[file])['icons']}):
-                  raise ValueError('Missing versioned Apple URL in '+file)
-          print('Versioned Apple PNG coverage:',len(expected_versions))
+          versioned_all={r['url'] for r in public_obj(prepared['All.json'])['icons']}
+          for label,pack_path,ledger_path,folder in history_specs:
+              if label=='Personal-Additions':
+                  continue
+              idx=(google_index_root if label=='Google-Play' else index_root)+label+'-Icon-Library-Index.json'
+              expected={r['url']+'?v='+app_digest[r['url']] for r in prepared[pack_path]['icons']}
+              if not expected.issubset(versioned_all):
+                  raise ValueError('Missing versioned URL in subscription: '+label)
+              for file in (pack_path,idx):
+                  if expected!={r['url'] for r in public_obj(prepared[file])['icons']}:
+                      raise ValueError('Versioned pack mismatch: '+file)
+              if {r['selectable_url'] for r in public_obj(prepared[ledger_path])['records']}!={u+'?v='+h for u,h in version_groups[label].items()}:
+                  raise ValueError('Versioned history mismatch: '+label)
+              print('Versioned PNG coverage:',label,len(expected))
+          if not surge_targets.issubset(versioned_all) or (surge_origins & versioned_all):
+              raise ValueError('Incomplete Surge transfer in subscription')
           encoded={
               file:(
                   json.dumps(
@@ -3276,7 +3292,9 @@ jobs:
                       item['physical_png']=sum(safe_path(unquote(u[len(BASE):])).is_file() for u in local)
                   result[file]=item
               return result
-          capacity_report['app_store_versioned_urls']=len(expected_versions)
+          capacity_report['app_store_versioned_urls']=len(version_groups['Apple-App-Store'])
+          capacity_report['versioned_png_by_owner']={k:len(v) for k,v in version_groups.items()}
+          capacity_report['surge_personal_assets']=len(surge_targets)
           capacity_report['emoji_retry']={'pending':len(retry_state),'due':sum(not retry_wait(retry_state,u,retry_day) for u in retry_state),'next':min((r['until'] for r in retry_state.values()),default=None)}
           if capacity_report['emoji_retry']['due']:
               print('::warning::Emoji retries still due after backfill')
@@ -3441,6 +3459,27 @@ jobs:
           import re
           from pathlib import Path
 
+          surge_deletions=[]
+          personal_root=Path('Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library')
+          registry=json.loads((personal_root/'Surge-System-Registration.json').read_text())
+          source_root=Path('Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Assets')
+          old_names={p.name for p in source_root.glob('surge-*.png')}
+          if len(registry)!=6746 or (old_names and old_names!=set(registry)):
+              raise SystemExit('Invalid Surge move inventory')
+          for name,entry in registry.items():
+              digest=entry['sha256']
+              if not re.fullmatch(r'surge-[A-Za-z0-9_-]+-[0-9a-f]{16}\.png',name) or not re.fullmatch('[a-f0-9]{64}',digest):
+                  raise SystemExit('Unsafe Surge move')
+              target=personal_root/'Local-Icon-Assets'/(digest+'.png')
+              if any(p.is_symlink() for p in [target,*target.parents,source_root]) or hashlib.sha256(target.read_bytes()).hexdigest()!=digest:
+                  raise SystemExit('Missing verified Surge destination')
+              if old_names:
+                  old=source_root/name
+                  if old.is_symlink() or old.read_bytes()!=target.read_bytes():
+                      raise SystemExit('Refusing nonidentical Surge move')
+                  old.unlink()
+                  surge_deletions.append(str(old))
+          print('Verified Surge asset relocations:',len(surge_deletions))
           manifest_path=Path('Icon/Workflow-Data/Apple-History-Asset-Deletion-Manifest.json')
           if not manifest_path.is_file() or manifest_path.is_symlink():
               raise SystemExit('Missing or unsafe Apple history deletion manifest')
@@ -3583,6 +3622,7 @@ jobs:
               'Google-Series/History-Archive/Google-Play-History-Record.json',
               'Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json',
               'Personal-Additions-Icon-Library/Personal-Local-Asset-Record.json',
+              'Personal-Additions-Icon-Library/Surge-System-Registration.json',
               'Personal-Additions-Icon-Library/History-Archive/Personal-Additions-History-Record.json',
               'Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json',
               'Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json',
@@ -3621,7 +3661,7 @@ jobs:
           # The legacy PNG subdirectory may already be absent (metadata-only policy);
           # git add on that absent child path fails with pathspec did not match.
           history_archive='Icon/Personal-Icon-Libraries/Apple-Series/History-Archive'
-          deletions=canonical_deletions+legacy_deletions+[str(history_assets/name) for name in names]
+          deletions=surge_deletions+canonical_deletions+legacy_deletions+[str(history_assets/name) for name in names]
           tracked=set(subprocess.check_output(['git','ls-files','-z']).decode().split('\0'))
           deletions=[p for p in deletions if p in tracked]
           for start in range(0,len(deletions),500):

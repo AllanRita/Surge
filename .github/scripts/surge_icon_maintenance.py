@@ -178,7 +178,9 @@ def choose_official_play_icon(parser,row,valid_url,artwork_token):
     return ('artwork_ambiguous' if explicit or og else 'artwork_metadata_missing'),''
 
 APP_PNG = 'https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/'
-APP_KEY = re.compile(re.escape(APP_PNG)+r'[a-f0-9]{64}\.png')
+PERSONAL = 'https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/'
+CACHE_ROOTS=(APP_PNG,PERSONAL+'Google-Series/Local-Icon-Assets/',*(PERSONAL+'Apple-Series/Current-Icon-Libraries/Apple-'+kind+'-Assets/' for kind in ('Flags','Emoji')))
+APP_KEY = re.compile('(?:'+'|'.join(map(re.escape,CACHE_ROOTS))+r')[a-f0-9]{64}[.]png')
 
 def app_urls(obj, digests=None):
     """Version public rows only. Internal paths and source metadata stay canonical."""
@@ -192,17 +194,17 @@ def app_urls(obj, digests=None):
         changed=None
         for i,row in enumerate(rows):
             url=row.get(key) if isinstance(row,dict) else None
-            if not isinstance(url,str) or not url.startswith(APP_PNG):
+            if not isinstance(url,str) or not url.startswith(CACHE_ROOTS):
                 continue
             path,sep,query=url.partition('?')
             if not APP_KEY.fullmatch(path) or (sep and not re.fullmatch('v=[0-9a-f]{64}',query)):
-                raise ValueError('Invalid Apple asset URL')
+                raise ValueError('Invalid versioned asset URL')
             if digests is None:
                 target=path
             else:
                 sha=digests[path]
                 if not re.fullmatch('[0-9a-f]{64}',sha):
-                    raise ValueError('Invalid Apple asset digest')
+                    raise ValueError('Invalid versioned asset digest')
                 target=path+'?v='+sha
             if url!=target:
                 if changed is None:
@@ -231,3 +233,44 @@ def author_review(records,owners):
         for candidate in sorted(groups.get(key,[]))[:2]:
             result.append({'old':url,'candidate':candidate,'status':'manual_review'})
     return result[:200]
+
+SURGE_NAME = re.compile(r'surge-[A-Za-z0-9_-]+-[0-9a-f]{16}\.png')
+
+def move_surge(old_dir, target_dir, prefix, prior_rows, registry, verify, expected=6746):
+    """Migrate only the verified snapshot. Later builds read the personal registry."""
+    old={r['url'][len(prefix):]:r['name'] for r in prior_rows if r['url'].startswith(prefix+'surge-')}
+    files={p.name for p in old_dir.glob('surge-*.png')}
+    if files!=set(old) or (registry is not None and old):
+        raise ValueError('Inconsistent Surge source inventory')
+    entries=registry if registry is not None else {n:{'name':v} for n,v in old.items()}
+    if not isinstance(entries,dict) or len(entries)!=expected:
+        raise ValueError('Incomplete Surge registration')
+    result={}
+    seen=set()
+    for name,item in sorted(entries.items()):
+        if not SURGE_NAME.fullmatch(name):
+            raise ValueError('Unsafe Surge filename')
+        title=re.fullmatch(r'(.+) · Icons8-Flat-Color( [0-9]+)?',item['name'])
+        if not title:
+            raise ValueError('Invalid Surge snapshot label')
+        if old:
+            src=old_dir/name
+            verify(src)
+            sha=hashlib.sha256(src.read_bytes()).hexdigest()
+        else:
+            sha=item['sha256']
+        if not re.fullmatch('[a-f0-9]{64}',sha) or sha in seen:
+            raise ValueError('Duplicate or invalid Surge digest: '+name)
+        seen.add(sha)
+        dest=target_dir/(sha+'.png')
+        if dest.is_symlink():
+            raise ValueError('Unsafe Surge destination')
+        if old:
+            if dest.exists():
+                raise ValueError('Existing personal file would be overwritten')
+            src.rename(dest)
+        verify(dest)
+        if hashlib.sha256(dest.read_bytes()).hexdigest()!=sha:
+            raise ValueError('Surge target mismatch')
+        result[name]={'name':item['name'],'sha256':sha,'label':title[1]+' · Surge'+(title[2] or '')}
+    return result

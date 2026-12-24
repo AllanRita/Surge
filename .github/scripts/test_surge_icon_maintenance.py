@@ -114,4 +114,36 @@ class ApplePublication(unittest.TestCase):
         self.assertEqual(author_review(rows,{u:u for u in rows}),[])
         self.assertEqual(author_review(rows,dict.fromkeys(rows,'one'))[0]['candidate'],'b/foo.png')
 
+
+class LibraryMigration(unittest.TestCase):
+    def test_cache_scope(self):
+        from surge_icon_maintenance import CACHE_ROOTS,app_urls
+        paths=[root+'a'*64+'.png' for root in CACHE_ROOTS]
+        src={'icons':[{'url':u} for u in paths]+[{'url':'https://other.example/icon.png'}]}
+        out=app_urls(src,dict.fromkeys(paths,'b'*64))
+        self.assertEqual(len(paths),4)
+        self.assertEqual(app_urls(out),src)
+        for row in out['icons'][:-1]:
+            self.assertTrue(row['url'].endswith('?v='+'b'*64))
+        self.assertEqual(out['icons'][-1],src['icons'][-1])
+
+    def test_transfer_repeat_and_corruption(self):
+        import tempfile
+        from surge_icon_maintenance import move_surge
+        with tempfile.TemporaryDirectory() as d:
+            old=Path(d)/'old'
+            new=Path(d)/'new'
+            old.mkdir()
+            new.mkdir()
+            name='surge-Chair-'+'1'*16+'.png'
+            (old/name).write_bytes(b'snapshot')
+            rows=[{'url':'old/'+name,'name':'Chair · Icons8-Flat-Color 2'}]
+            check=lambda p:self.assertTrue(p.is_file())
+            registry=move_surge(old,new,'old/',rows,None,check,1)
+            self.assertEqual(registry[name]['label'],'Chair · Surge 2')
+            self.assertEqual(move_surge(old,new,'old/',[],registry,check,1),registry)
+            next(new.iterdir()).write_bytes(b'changed')
+            with self.assertRaises(ValueError):
+                move_surge(old,new,'old/',[],registry,check,1)
+
 if __name__=='__main__': unittest.main()

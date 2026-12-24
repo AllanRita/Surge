@@ -1,6 +1,10 @@
-# Surge 图标库 — 当前交班（V3.8.1）
+# Surge 图标库 — 当前交班（V3.8.2）
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
+
+## V3.8.2 迁移（待发布验收）
+
+Google Play、Apple Flags、Emoji 按最终 PNG SHA-256 版本化。Emoji 引用旗帜时共用同一链接。Surge 系统图标从 Icons8 转入个人补充图库，保留每个原始文件名、名称、摘要及历史映射。旧地址固定引用需重新选图。总订阅不变。
 
 ## V3.8.1 优化实施记录（已发布，待 Surge 实机验收）
 
