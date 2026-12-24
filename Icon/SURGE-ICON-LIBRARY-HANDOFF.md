@@ -1,8 +1,11 @@
-# Surge 图标库 — 当前交班（V3.8.0）
+# Surge 图标库 — 当前交班（V3.8.1）
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
 
-## V3.8.1 优化实施记录（待发布及实机验收）
+## V3.8.1 优化实施记录（已发布，待 Surge 实机验收）
+
+- 2026-12-23 19:24 PST [#283](https://github.com/AllanRita/Surge/actions/runs/51496707996) 构建、发布成功，提交 f8fa486ec4acc78fb92682c44925b18c28fb2c71。主分支 All.json 27,322，Apple App Store 2,410 个版本 URL 与分库、索引和历史摘要逐条一致，原 2,409 个摘要未变。多邻国两款已版本化。全库本地实体与历史 14,483 一一对应。下一轮正常发布再核对相同摘要的 URL 稳定性。
+- 作者外链检查 406 条，原网络未验证 150 条中 59 条确认低清，剩 91 条未验证。失效 8 条，低于 160px 共 5,290 条，同作者同文件名高清候选 0。未删除、替换或放大。Google 历史 8,598/12,000，暂停新增。Apple 登记 4,177/6,000，距 70% 还有 23 条。10 个 Emoji 均未到重试日（2027-01-05）。
 
 - A1 以最终 PNG 摘要生成 ?v= 版本，写出时覆盖总订阅、分库、索引与历史可选 URL，读入还原路径。以实际发布报告 app_store_versioned_urls 及 Surge 缓存设备显示为准，未验证前不宣称缓存已解决。
 - A2–A4 优先复核最多 180 条异常外链，保留原有轮检。作者质量报告 hd_review 只列同作者同文件名且尺寸达标的候选，不能自动替换。
