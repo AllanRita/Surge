@@ -12,7 +12,7 @@
 
 多个来源可以共用一个本地 PNG。历史来源只作记录，不因归档而加入订阅。
 
-- [当前图库](Current-Icon-Libraries/Google-Play-Current-Icon-Library.json)使用[本地 PNG](Local-Icon-Assets/)，[映射表](Google-Local-Asset-Record.json)记录来源与文件名的对应关系。
+- [当前图库](Current-Icon-Libraries/Google-Play-Current-Icon-Library.json)使用[本地 PNG](Local-Icon-Assets/Google-Play-Assets/)，[映射表](Google-Local-Asset-Record.json)记录来源与文件名的对应关系。
 - [登记索引](Registration-Index/Google-Play-Registration-Index.json)用于维护来源；[历史记录](History-Archive/Google-Play-History-Record.json)只保存元数据。
 - [索引管理](Index-Management/)维护 Google Play 和 Google 系列索引，不是订阅入口。
 - 唯一合并订阅：[Icon/All.json](../../All.json)。新增状态与容量见[容量报告](../../Workflow-Data/Capacity-Report.json)。
