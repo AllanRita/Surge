@@ -171,4 +171,34 @@ class SeparateSurgeTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 separate_surge(registry,personal,system,1)
 
+
+class SeriesFolderTests(unittest.TestCase):
+    def test_relocation(self):
+        from surge_icon_maintenance import SERIES_DIRS,normalize_series,relocate_series
+        from tempfile import TemporaryDirectory
+        import shutil
+        with TemporaryDirectory() as tmp:
+            stage=Path(tmp)/'stage'
+            root=stage/'Personal-Icon-Libraries'
+            png='a'*64+'.png'
+            for old,new in SERIES_DIRS.items():
+                (root/old).mkdir(parents=True)
+                (root/old/png).write_bytes(old.encode())
+                orig='Personal-Icon-Libraries/'+old+png+'?v='+'f'*64
+                expected=orig.replace(old,new)
+                self.assertEqual(normalize_series(orig),expected)
+                self.assertEqual(normalize_series(expected),expected)
+            publish=Path(tmp)/'publish'
+            shutil.copytree(stage,publish)
+            self.assertEqual(len(relocate_series(stage)),4)
+            self.assertEqual(relocate_series(stage),[])
+            shutil.copytree(stage,publish,dirs_exist_ok=True)
+            self.assertEqual(len(relocate_series(publish,True)),4)
+            self.assertEqual(relocate_series(publish,True),[])
+            for old,new in SERIES_DIRS.items():
+                self.assertEqual((root/new/png).read_bytes(),old.encode())
+                (root/old/png).write_bytes(b'corrupt')
+            with self.assertRaises(ValueError): relocate_series(stage,True)
+            with self.assertRaises(ValueError): relocate_series(stage)
+
 if __name__=='__main__': unittest.main()

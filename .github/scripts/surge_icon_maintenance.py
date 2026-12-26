@@ -177,9 +177,9 @@ def choose_official_play_icon(parser,row,valid_url,artwork_token):
     if not explicit and len(og)==1: return 'official_artwork_verified',next(iter(og))
     return ('artwork_ambiguous' if explicit or og else 'artwork_metadata_missing'),''
 
-APP_PNG = 'https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/'
+APP_PNG = 'https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Local-Icon-Assets/Apple-App-Store-Assets/'
 PERSONAL = 'https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/'
-CACHE_ROOTS=(APP_PNG,PERSONAL+'Google-Series/Local-Icon-Assets/',*(PERSONAL+'Apple-Series/Current-Icon-Libraries/Apple-'+kind+'-Assets/' for kind in ('Flags','Emoji')))
+CACHE_ROOTS=(APP_PNG,PERSONAL+'Google-Series/Local-Icon-Assets/Google-Play-Assets/',*(PERSONAL+'Apple-Series/Local-Icon-Assets/Apple-'+kind+'-Assets/' for kind in ('Flags','Emoji')))
 APP_KEY = re.compile('(?:'+'|'.join(map(re.escape,CACHE_ROOTS))+r')[a-f0-9]{64}[.]png')
 
 def app_urls(obj, digests=None):
@@ -304,3 +304,48 @@ def separate_surge(registry,personal,system,expected=6746):
         for name in names:
             (personal/name).rename(system/name)
     return names
+
+# Only PNGs move. Manifest and registration paths are stable.
+SERIES_DIRS = {
+    'Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Assets/':'Apple-Series/Local-Icon-Assets/Apple-App-Store-Assets/',
+    'Apple-Series/Current-Icon-Libraries/Apple-Emoji-Assets/':'Apple-Series/Local-Icon-Assets/Apple-Emoji-Assets/',
+    'Apple-Series/Current-Icon-Libraries/Apple-Flags-Assets/':'Apple-Series/Local-Icon-Assets/Apple-Flags-Assets/',
+    'Google-Series/Local-Icon-Assets/':'Google-Series/Local-Icon-Assets/Google-Play-Assets/',
+}
+SERIES_FILE=re.compile(r'[0-9a-f]{64}\.png')
+OLD_SERIES_PATH=re.compile(r'Personal-Icon-Libraries/('+'|'.join(map(re.escape,SERIES_DIRS))+r')(?=[0-9a-f]{64}\.png)')
+
+def normalize_series(text):
+    return OLD_SERIES_PATH.sub(lambda m:'Personal-Icon-Libraries/'+SERIES_DIRS[m[1]],text)
+
+def relocate_series(root, publish=False):
+    from pathlib import Path
+    root=Path(root)/'Personal-Icon-Libraries'
+    moved=[]
+    for old,new in SERIES_DIRS.items():
+        src=root/old
+        dst=root/new
+        if any(p.is_symlink() for p in (src,dst,*src.parents,*dst.parents)):
+            raise ValueError('Unsafe series directory')
+        sources=sorted(src.glob('*.png'))
+        if not publish:
+            dst.mkdir(parents=True,exist_ok=True)
+        if not dst.is_dir():
+            raise ValueError('Missing series destination')
+        for path in sources:
+            target=dst/path.name
+            if not SERIES_FILE.fullmatch(path.name) or path.is_symlink() or target.is_symlink() or not path.is_file():
+                raise ValueError('Unsafe series PNG')
+            if publish:
+                if not target.is_file() or path.read_bytes()!=target.read_bytes():
+                    raise ValueError('Series bytes differ: '+str(path))
+                path.unlink()
+            else:
+                if target.exists():
+                    raise ValueError('Refusing to overwrite series asset')
+                path.rename(target)
+            moved.append(str(path))
+        if not any(dst.glob('*.png')) or any(src.glob('*.png')):
+            raise ValueError('Incomplete series move: '+old)
+        print('Series PNG relocation:',new,len(sources))
+    return moved

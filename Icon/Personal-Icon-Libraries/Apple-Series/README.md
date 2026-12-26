@@ -1,18 +1,18 @@
 # Apple Series
 
+## Local-Icon-Assets
+
+- [Apple App Store](Local-Icon-Assets/Apple-App-Store-Assets/) includes selectable historical artwork.
+- [Emoji](Local-Icon-Assets/Apple-Emoji-Assets/) retains the 240px source specification. Shared flags use the Flags PNGs.
+- [Flags](Local-Icon-Assets/Apple-Flags-Assets/) uses 160px local artwork.
+
 ## Current-Icon-Libraries
 
-- **Apple App Store Current** — selectable App Store artwork, including verified local copies of historical artwork that remains useful. Current published manifest: 3,180 rows; 1,847 local PNG assets.
-- **Apple Emoji** — 7,116 selectable rows. The source-chain specification is **240px**. Existing local assets are retained; the 29 unresolved source URLs remain on hold and must not trigger a new retrieval campaign without an explicit request.
-- **Apple Flags** — 540 selectable rows. The local flag assets are **160px** and stored locally in GitHub.
-
-Different artwork variants for the same app remain separate. Exact-byte duplicates are tracked by the SHA-256 audit; 430 groups and 571 extra PNG copies have been mapped to deterministic canonical paths. No different artwork is merged.
+[Selectable JSON manifests](Current-Icon-Libraries/) point to versioned PNGs. See the [capacity report](../../Workflow-Data/Capacity-Report.json) for current counts.
 
 ## History-Archive
 
-History-Archive is **metadata-only by policy**. The legacy Apple App Store History JSON has 514 rows in the pre-refactor generated snapshot. All 514 historical URLs have verified local Current copies. The V3.7.0 workflow refactor removes the selectable History pack and its remote URLs from All.json, while retaining original URLs, app/icon identity, names, history context and Current asset mappings in metadata.
-
-Historical artwork still needed for selection belongs in Current-Icon-Libraries. If an identical Current asset already exists, reuse that asset rather than creating another PNG.
+Metadata only. Distinct historical artwork stays selectable from the current library.
 
 ## Index-Management
 

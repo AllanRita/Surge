@@ -1,6 +1,10 @@
-# Surge 图标库 — 当前交班（V3.8.3）
+# Surge 图标库 — 当前交班（V3.8.4）
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
+
+## V3.8.4 A1 目录统一（待发布验收）
+
+Apple 与 Google 的实体图标按子库存放在 Local-Icon-Assets/ 下。Current-Icon-Libraries/ 仅保留 JSON。保留缓存版本、原始文件名、来源及历史时间。旧 PNG 直链需更新，总订阅不变。
 
 ## V3.8.3 个人补充图库分目录（验收通过）
 

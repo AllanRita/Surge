@@ -65,3 +65,6 @@
 对 Apple App Store、Flags、Emoji 和 Google Play 本地可选 PNG 链接附加最终文件 SHA-256 版本参数。读入时还原规范路径，保留原始来源，旧文件路径与唯一总订阅不变。作者外链仅复核，低清同名候选需人工核对。保留 Emoji 冷却及 Google 暂停新增。
 
 Surge 系统图标归个人补充图库，登记在 Surge-System-Registration.json，图片按内容存入个人补充图库的独立 Surge-System-Assets/ 目录，其他个人图标保留在 Local-Icon-Assets/。保留来源、原始名称、摘要和历史记录。迁移必须逐张验明新旧字节一致后再移出旧目录，禁止重复发布。
+
+## A1 系列目录（V3.8.4）
+Apple-Series/Local-Icon-Assets/ 下按 Apple-App-Store-Assets、Apple-Emoji-Assets、Apple-Flags-Assets 存放 PNG。Google-Series/Local-Icon-Assets/ 下使用 Google-Play-Assets。两个系列的 Current-Icon-Libraries/ 只存可选图库 JSON。以同名文件的实际字节核对迁移，维护版本化 URL 与历史映射。
