@@ -2,7 +2,9 @@
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
 
-## V3.8.4 A1 目录统一（待发布验收）
+## V3.8.4 A1 目录统一（已发布并验收）
+
+2026-12-25 17:12 PST [#300](https://github.com/AllanRita/Surge/actions/runs/51872739424) 发布 776eb2cf。迁移 14,653 个 PNG，原文件字节、摘要、首次登记和抓取时间均一致。新收录 App Store 7 个。现有 App Store 2,595、Emoji 3,282、Flags 260、Google Play 8,523 个独立实体。所有分库、索引和历史版本 URL 对齐，总订阅 27,507，其他原有链接未丢失。
 
 Apple 与 Google 的实体图标按子库存放在 Local-Icon-Assets/ 下。Current-Icon-Libraries/ 仅保留 JSON。保留缓存版本、原始文件名、来源及历史时间。旧 PNG 直链需更新，总订阅不变。
 
