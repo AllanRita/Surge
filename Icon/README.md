@@ -1,6 +1,6 @@
 # AllanRita Icon Library
 
-Version: V3.8.4
+Version: V3.8.5
 
 Apple, Google and personal additions selectable icons use repository-local PNG assets. Other author packs retain their respective source links. The MIT notice below applies only to the stated Icons8 / ZenLabs sources.
 
@@ -52,11 +52,11 @@ SOFTWARE.
 
 | Index | Icons | Link |
 |---|---:|---|
-| All.json | 27569 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
+| All.json | 27587 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
 | Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json | 6754 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json | 3542 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json | 260 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 2657 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
+| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 2675 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
 | Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json | 8523 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) |
 | Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json | 413 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json) |
 | Authors-Icon-Libraries/Qure-Color-Icon-Library.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Qure-Color-Icon-Library.json) |
@@ -84,11 +84,11 @@ SOFTWARE.
 | Series | Local physical icons | History records | Selectable references | Unmapped source observations |
 |---|---:|---:|---:|---:|
 | Personal-Additions | 6754 | 6754 | 6754 | 0 |
-| Apple-App-Store | 2657 | 2657 | 2657 | 0 |
+| Apple-App-Store | 2675 | 2675 | 2675 | 0 |
 | Apple-Emoji | 3282 | 3282 | 3542 | 0 |
 | Apple-Flags | 260 | 260 | 260 | 0 |
 | Google-Play | 8523 | 8523 | 8523 | 0 |
-| **Total** | **21476** | **21476** | **21736** | **0** |
+| **Total** | **21494** | **21494** | **21754** | **0** |
 
 ## Directory Structure
 
@@ -4902,14 +4902,45 @@ SOFTWARE.
 - [1329458504](https://apps.apple.com/au/app/id1329458504)
 - [6504849169](https://apps.apple.com/au/app/id6504849169)
 - [1510944943](https://apps.apple.com/sg/app/id1510944943)
+- [6443779225](https://apps.apple.com/ae/app/id6443779225)
+- [6472489893](https://apps.apple.com/sa/app/id6472489893)
+- [6443659232](https://apps.apple.com/sa/app/id6443659232)
+- [6836153206](https://apps.apple.com/ke/app/id6836153206)
+- [6837541567](https://apps.apple.com/ke/app/id6837541567)
+- [6817697398](https://apps.apple.com/ke/app/id6817697398)
+- [6670430706](https://apps.apple.com/ng/app/id6670430706)
+- [6748021447](https://apps.apple.com/za/app/id6748021447)
+- [1264546236](https://apps.apple.com/no/app/id1264546236)
+- [547702041](https://apps.apple.com/fi/app/id547702041)
+- [1540805474](https://apps.apple.com/fi/app/id1540805474)
+- [943438893](https://apps.apple.com/fi/app/id943438893)
+- [6827821536](https://apps.apple.com/ch/app/id6827821536)
+- [6817697398](https://apps.apple.com/ca/app/id6817697398)
+- [6836651755](https://apps.apple.com/gb/app/id6836651755)
+- [547702041](https://apps.apple.com/de/app/id547702041)
+- [6755671397](https://apps.apple.com/id/app/id6755671397)
+- [6739803432](https://apps.apple.com/vn/app/id6739803432)
+- [1360309966](https://apps.apple.com/vn/app/id1360309966)
+- [6468033701](https://apps.apple.com/pl/app/id6468033701)
+- [6783836227](https://apps.apple.com/tr/app/id6783836227)
+- [6760462265](https://apps.apple.com/tr/app/id6760462265)
+- [828339291](https://apps.apple.com/tr/app/id828339291)
+- [1576886405](https://apps.apple.com/tr/app/id1576886405)
+- [6817697398](https://apps.apple.com/kw/app/id6817697398)
+- [1526408639](https://apps.apple.com/au/app/id1526408639)
+- [1606800134](https://apps.apple.com/sg/app/id1606800134)
+- [6848668759](https://apps.apple.com/sg/app/id6848668759)
+- [1487584854](https://apps.apple.com/sg/app/id1487584854)
+- [1606800134](https://apps.apple.com/my/app/id1606800134)
+- [6761408762](https://apps.apple.com/ph/app/id6761408762)
 
 ## Apple icon history
 
-Current app records before packing: 4762
-Visible current icons: 2657
-Visible historical URLs: 3608
+Current app records before packing: 4793
+Visible current icons: 2675
+Visible historical URLs: 3633
 Hidden historical URLs: 0
-Archived versions: 9166
+Archived versions: 9221
 
 ## Google Play
 
