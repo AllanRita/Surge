@@ -1,8 +1,14 @@
-# Surge 图标库 — 当前交班（V3.8.5）
+# Surge 图标库 — 当前交班（V3.8.6）
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
 
-## V3.8.5 待发布核验
+## Surge17 · V3.8.6 待发布核验
+
+修复同一 PNG 在 App Store 合并来源时被更小文件名替换的问题。增加跨发布摘要与路径比对、JSON 字节预警余量及迁移后增速预测。核查 app_path_audit、cache_audit、json_bytes 和 forecast_utc。Google 维持暂停，低清匹配不优化，总订阅不变。
+
+## Surge16 · V3.8.5 已发布并核验
+
+[#313](https://github.com/AllanRita/Surge/actions/runs/52096879588) 首次发布成功。[#316](https://github.com/AllanRita/Surge/actions/runs/52157742755) 发布 c25ed4cb，All.json 27,605 个唯一 URL，五库本地 PNG 与历史各 21,512，未映射 0。App Store 圆角 2,693，Flags 270 个身份对应 260 个实体。8 条失效链接仍保留，网络未验证 0。#317 新鲜度检查跳过。对比 #314 与 #316，PayLater (QA) 的同一 PNG（8c87c100…）由 74877c53… 切换为 30597df7…，已发布的旧链接没有自动恢复。
 
 Apple 登记及历史版本上限调整为 7500、14000。Google 历史 8598 条已占 8632439 字节，保留 12000 上限和暂停新增，扩容前先评估分片。保留单文件 12 MiB 和 90% 自动限流。检查各库距预警、临界的余量。
 6 个含中文文件名的地址仅在请求时编码。8 个失效原链按不同日期累计失败天数，保留原订阅，现有候选 5 个不足 160px、3 个缺失。用户排除低清高清匹配优化。Emoji 按原冷却到期补抓，报告列出到期前后净变化。版本 URL 与上一发布对比仅验证仓库，Surge 客户端刷新待实机验证。

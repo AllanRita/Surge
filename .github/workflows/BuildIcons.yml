@@ -99,7 +99,8 @@ jobs:
           from surge_icon_maintenance import (OfficialPlayIdentity, choose_official_play_icon, unpack_candidates, pack_candidates, shard_sizes, shard_index, candidate_size, CANDIDATE_LIMIT, SHARDS, shard_path)
 
           from surge_icon_maintenance import transport_url, capacity_margin, cache_audit, track_failures, normalize_series, relocate_series, app_urls, move_surge, separate_surge, author_queue, author_review
-          VERSION = '3.8.5'
+          from surge_icon_maintenance import apple_canonical_target, app_path_audit, trend_start
+          VERSION = '3.8.6'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -2386,9 +2387,11 @@ jobs:
                   canonical_groups[hashlib.sha256(asset.read_bytes()).hexdigest()].append(rel)
           aliases={}
           prior_targets={v['target'] for v in prior_aliases.values()}
+          transformed_existing=style_existing & style_changes.keys()
+          published_paths={url[len(BASE):] for url in style_old_sha if url.startswith(BASE)}
           for digest,paths in canonical_groups.items():
-              target=min(paths,key=lambda p:(p not in (style_existing & style_changes.keys()),p not in prior_targets,'Apple-Flags-Assets/' not in p,'Apple-App-Store-Assets/' not in p,p))
-              if (set(paths)-{target}) & style_existing & style_changes.keys():
+              target=apple_canonical_target(paths,transformed_existing,prior_targets,published_paths)
+              if (set(paths)-{target}) & transformed_existing:
                   raise ValueError('Refusing to remove a transformed existing App Store URL')
               for rel in paths:
                   if rel!=target:
@@ -3272,11 +3275,11 @@ jobs:
               estimates={}
               for key,used in trend_metrics(current).items():
                   limit=(current['counts'].get(key) or current['json_bytes'][key])['limit']
-                  prior=next((s for s in samples if key in s['values']),None)
+                  prior=trend_start(samples,key,key in current['json_bytes'])
                   days=(now-datetime.fromisoformat(prior['at'].replace('Z','+00:00'))).total_seconds()/86400 if prior else 0
                   rate=(used-prior['values'][key])/days if days>=1 else None
                   entry={'days':round(days,2),'daily_growth':round(rate,3) if rate is not None else None}
-                  for pct in (80,90):
+                  for pct in (70,80,90):
                       gap=limit*pct/100-used
                       eta=gap/rate if rate and rate>0 else None
                       entry[str(pct)]='reached' if gap<=0 else 'insufficient_data' if rate is None else 'no_growth' if eta is None else '>3650d' if eta>3650 else (now+timedelta(days=eta)).date().isoformat()
@@ -3286,6 +3289,10 @@ jobs:
           if 'samples' not in prior_capacity_report and prior_capacity_report.get('checked_at','')>'2026-12-20T00:13:54Z':
               prior_capacity_report['samples']=[{"at":"2026-12-20T00:13:54Z","values":{"subscription":27127,"apple_registrations":3826,"apple_history_versions":6715,"google_history_urls":8598,"google_candidates":9344}}]
           forecast(capacity_report,prior_capacity_report)
+          for file,item in capacity_report['json_bytes'].items():
+              item.update(capacity_margin(item))
+              if 0<item['until_watch']<=256*1024:
+                  print('::warning::Approaching 70%: '+file+' remaining bytes '+str(item['until_watch']))
           # Reconcile each published pack against the aggregate and physical ownership ledger.
           def inventory():
               aggregate={r['url'] for r in prepared['All.json']['icons']}
@@ -3314,6 +3321,8 @@ jobs:
           prior_all=safe_path('All.json')
           prior_rows=json.loads(prior_all.read_text(encoding='utf-8'))['icons'] if prior_all.exists() else []
           capacity_report['cache_audit']=cache_audit((r['url'] for r in prior_rows),versioned_all)
+          capacity_report['app_path_audit']=app_path_audit((r['url'] for r in prior_rows),versioned_all)
+          print('Unchanged App Store PNG path preservation: PASS',capacity_report['app_path_audit'])
           print('Version URL comparison:',capacity_report['cache_audit'])
           if capacity_report['emoji_retry']['due']:
               print('::warning::Emoji retries still due after backfill')

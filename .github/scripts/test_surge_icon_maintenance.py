@@ -223,4 +223,36 @@ class MaintenanceTests(unittest.TestCase):
             self.assertEqual(new['u']['missing_days'],n)
             prior=new
 
+
+class StabilityTests(unittest.TestCase):
+    def test_published_path_wins_over_smaller_new_name(self):
+        from surge_icon_maintenance import apple_canonical_target
+        old='Apple-App-Store-Assets/74877c.png'
+        new='Apple-App-Store-Assets/30597d.png'
+        for paths in ([old,new],[new,old]):
+            self.assertEqual(apple_canonical_target(paths,set(),set(),{old}),old)
+            self.assertEqual(apple_canonical_target(paths,set(),set(),set()),new)
+            self.assertEqual(apple_canonical_target(paths,set(),{old},set()),old)
+            self.assertEqual(apple_canonical_target(paths,{new},{old},{old}),new)
+        flag='Apple-Flags-Assets/ffff.png'
+        self.assertEqual(apple_canonical_target([old,flag],set(),set(),{old}),flag)
+
+    def test_app_path_guard(self):
+        from surge_icon_maintenance import APP_PNG,app_path_audit
+        old=APP_PNG+'7'*64+'.png?v='+'8'*64
+        new=APP_PNG+'3'*64+'.png?v='+'8'*64
+        other=new[:-1]+'9'
+        self.assertEqual(app_path_audit([old,'https://other/'],[old,other]),dict(stable=1,added=1,removed=0))
+        with self.assertRaises(ValueError): app_path_audit([old],[new])
+        with self.assertRaises(ValueError): app_path_audit([old],[old,new])
+        with self.assertRaises(ValueError): app_path_audit([old],[old[:-1]])
+
+    def test_byte_baseline_and_margins(self):
+        from surge_icon_maintenance import trend_start,capacity_margin
+        samples=[dict(at=t,values={'file':i}) for i,t in enumerate(['2026-12-25T00:00:00Z','2026-12-26T01:06:49Z'])]
+        self.assertIs(trend_start(samples,'file',True),samples[1])
+        self.assertIs(trend_start(samples,'file',False),samples[0])
+        self.assertIsNone(trend_start(samples[:1],'file',True))
+        self.assertEqual(capacity_margin(dict(used=8632439,limit=MAX_BYTES))['until_watch'],175600)
+
 if __name__=='__main__': unittest.main()

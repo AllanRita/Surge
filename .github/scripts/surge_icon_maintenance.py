@@ -380,3 +380,39 @@ def track_failures(old,checked):
             last=prev['checked_at'][:10]
             row.update(first_missing_day=prev.get('first_missing_day',last),
                        missing_days=prev.get('missing_days',1)+int(day>last))
+
+
+def apple_canonical_target(paths, transformed, prior_targets, published):
+    """Select among byte-identical files after grouping by actual PNG digest."""
+    return min(paths, key=lambda p: (
+        p not in transformed, p not in prior_targets,
+        'Apple-Flags-Assets/' not in p, 'Apple-App-Store-Assets/' not in p,
+        p not in published, p))
+
+
+def app_path_audit(previous, current):
+    """Detect an unchanged App Store image losing its published address."""
+    def by_digest(urls):
+        result = {}
+        for url in urls:
+            if not url.startswith(APP_PNG):
+                continue
+            path, sep, digest = url.partition('?v=')
+            if not sep or not APP_KEY.fullmatch(path) or not re.fullmatch('[0-9a-f]{64}', digest):
+                raise ValueError('Invalid App Store cache entry')
+            if digest in result and result[digest] != path:
+                raise ValueError('Multiple App Store paths for identical bytes')
+            result[digest] = path
+        return result
+    old, new = by_digest(previous), by_digest(current)
+    common = old.keys() & new.keys()
+    moved = [digest for digest in common if old[digest] != new[digest]]
+    if moved:
+        raise ValueError('Unchanged App Store PNG moved: '+old[min(moved)]+' -> '+new[min(moved)])
+    return dict(stable=len(common), added=len(new)-len(common), removed=len(old)-len(common))
+
+
+def trend_start(samples, key, byte_metric):
+    # Release #300 finished URL and folder migration. Keep earlier count samples.
+    floor = '2026-12-26T01:06:49Z' if byte_metric else ''
+    return next((s for s in samples if s['at'] >= floor and key in s['values']), None)
