@@ -52,11 +52,11 @@ SOFTWARE.
 
 | Index | Icons | Link |
 |---|---:|---|
-| All.json | 27587 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
+| All.json | 27597 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
 | Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json | 6754 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json | 3542 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json | 260 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 2675 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
+| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 2685 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
 | Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json | 8523 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) |
 | Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json | 413 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json) |
 | Authors-Icon-Libraries/Qure-Color-Icon-Library.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Qure-Color-Icon-Library.json) |
@@ -84,11 +84,11 @@ SOFTWARE.
 | Series | Local physical icons | History records | Selectable references | Unmapped source observations |
 |---|---:|---:|---:|---:|
 | Personal-Additions | 6754 | 6754 | 6754 | 0 |
-| Apple-App-Store | 2675 | 2675 | 2675 | 0 |
+| Apple-App-Store | 2685 | 2685 | 2685 | 0 |
 | Apple-Emoji | 3282 | 3282 | 3542 | 0 |
 | Apple-Flags | 260 | 260 | 260 | 0 |
 | Google-Play | 8523 | 8523 | 8523 | 0 |
-| **Total** | **21494** | **21494** | **21754** | **0** |
+| **Total** | **21504** | **21504** | **21764** | **0** |
 
 ## Directory Structure
 
@@ -4933,14 +4933,27 @@ SOFTWARE.
 - [1487584854](https://apps.apple.com/sg/app/id1487584854)
 - [1606800134](https://apps.apple.com/my/app/id1606800134)
 - [6761408762](https://apps.apple.com/ph/app/id6761408762)
+- [1502975624](https://apps.apple.com/sa/app/id1502975624)
+- [1658723268](https://apps.apple.com/sa/app/id1658723268)
+- [6784092638](https://apps.apple.com/ke/app/id6784092638)
+- [6761452136](https://apps.apple.com/ke/app/id6761452136)
+- [6466786430](https://apps.apple.com/nz/app/id6466786430)
+- [6761221765](https://apps.apple.com/nz/app/id6761221765)
+- [1053398061](https://apps.apple.com/se/app/id1053398061)
+- [1538420471](https://apps.apple.com/ch/app/id1538420471)
+- [6746846372](https://apps.apple.com/de/app/id6746846372)
+- [415458524](https://apps.apple.com/pl/app/id415458524)
+- [583348801](https://apps.apple.com/pl/app/id583348801)
+- [1666653815](https://apps.apple.com/il/app/id1666653815)
+- [1052879175](https://apps.apple.com/ma/app/id1052879175)
 
 ## Apple icon history
 
-Current app records before packing: 4793
-Visible current icons: 2675
-Visible historical URLs: 3633
+Current app records before packing: 4806
+Visible current icons: 2685
+Visible historical URLs: 3867
 Hidden historical URLs: 0
-Archived versions: 9221
+Archived versions: 9330
 
 ## Google Play
 
