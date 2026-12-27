@@ -2,9 +2,15 @@
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
 
-## Surge17 · V3.8.6 待发布核验
+## Surge17 · V3.8.6 已发布并核验
 
-修复同一 PNG 在 App Store 合并来源时被更小文件名替换的问题。增加跨发布摘要与路径比对、JSON 字节预警余量及迁移后增速预测。核查 app_path_audit、cache_audit、json_bytes 和 forecast_utc。Google 维持暂停，低清匹配不优化，总订阅不变。
+2026-12-27 15:15 PST [#318](https://github.com/AllanRita/Surge/actions/runs/52184002690) 构建和发布均成功。维护提交 [194d8f41](https://github.com/AllanRita/Surge/commit/194d8f41735dddc0a2aba73a5a8331519695edb6)，发布提交 [17dcdec7](https://github.com/AllanRita/Surge/commit/17dcdec70c95c7253a1dca33bb7f09f011784aab)。本地与线上各通过 22 项测试。
+
+- App Store 相同 PNG 去重优先保留已发布路径，若同一摘要换址则拦截。PayLater 旧换址样本回放通过。既往已退出的 74877c53… 未恢复，固定该地址时需重选现有 PayLater 图标。未在 Surge 设备验证缓存。
+- 对比 #316 与 #318 的完整 All.json 和 Icon 文件树。原 27,605 个地址全部保留，新增 8 个 App Store 图标，现有 27,613 个唯一 URL。原 14,758 条版本链接无变更，原 21,925 个 PNG 路径及 Git 对象未变。当前 21,933 个 PNG 均被引用，没有缺失、孤立或字节重复。另有作者外链 5,680 条。
+- 五个自有图库本地实体与历史各 21,520，未映射 0。个人补充 6,754，App Store 2,701 全部圆角通过，Emoji 独占 3,282，Flags 270 个身份对应 260 个实体、7 组共享，名称和映射通过，Google Play 8,523。另有 Icons8 本地 413。异常阈值、防覆盖、完整性和永久删除保护保持开启。
+- 字节增速以 #300 完成迁移后为基线，Google 和个人补充历史账本均为零增长。Google 历史来源 8,598/12,000，历史账本距 70% 还有 175,600 字节，维持暂停新增、保留 9,344 候选及 16 分片。Apple 登记 4,828/7,500，历史版本 9,382/14,000。下一轮关注 Apple 历史版本距 70% 余量 418，报告按当前增速估计 2027-01-02 达 80%，以实测为准。
+- 作者外链 8 条失效，5 个候选不足 160px、3 个缺失，继续保留和复核。网络未验证 0。按用户要求不做低清匹配优化。10 个 Emoji 仍在冷却，2027-01-05 按原计划重试。总订阅、Rule/ 和用户配置未改动路径。
 
 ## Surge16 · V3.8.5 已发布并核验
 
