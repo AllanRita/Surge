@@ -1,6 +1,23 @@
-# Surge 图标库 — 当前交班（V3.8.6）
+# Surge 图标库 — 当前交班（V3.8.7）
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
+
+## Surge17 · V3.8.7 作者外链复查待发布验收
+
+#313、#314、#316、#318 在同一 UTC 日重复请求 8 条已失效原链。本次按最近一次已发布结果跳过当日重复请求，复用相同候选的诊断，次日恢复，保留原订阅。复核 External-Author-Quality-Report.json 的 daily_checks、检查时间和失效天数。#319 新鲜度检查通过，未重新构建。
+
+### 追溯 Surge16 提出的 6 个 App Store 旧地址
+
+按相邻实际发布的完整 App Store 图库逐条比较。以下 6 个 PNG 在换址前后摘要一致，旧文件已不在 #318 主分支。固定旧链接时可按下表重选。V3.8.6 起检查同一内容的路径稳定性，未复制或恢复旧文件。
+
+| 换址批次 | 图标 | 旧文件名前缀 | 当前 PNG |
+|---|---|---|---|
+| #313 | SmartHome (MSmartHome) | c0750161ed6e | [0ef2d3288b44](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Local-Icon-Assets/Apple-App-Store-Assets/0ef2d3288b44498164fda2fe759f0f6b3330a1b391777c3a8d8f5fe94541dff7.png?v=4f4e4a370a411aaaebafd6c50a882a8fdabbc4cbcaff8ea40150345a6584b75d) |
+| #314 | Anywheel - Bike sharing (SG) | b9ebe9ab59f0 | [1e7c0df00484](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Local-Icon-Assets/Apple-App-Store-Assets/1e7c0df00484edb41832065518095176bc4bb946db7fde22139c2210713365b2.png?v=4f2387eee4916097b2fd9e872e2dd564a5e6b79b7f2d5405195dcda05ae56909) |
+| #314 | Faras (KE) | ec20fa721485 | [85ce39d59e10](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Local-Icon-Assets/Apple-App-Store-Assets/85ce39d59e10b983ea96df13e5c787466ab33589204ae267eee9d9772b160726.png?v=9d9793c30bad2f085cf0f17e4aab055e55b9dc8e14e408c8e74767e4b03efd66) |
+| #314 | MyUMobile (MY) | 68e77549a8a9 | [010a51464354](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Local-Icon-Assets/Apple-App-Store-Assets/010a514643544279d645ca8a346ee0a94db6e0cac8a5657df8e96952db9fde48.png?v=83152d46320e5955f3bb801ae7fc7151d91ffd865d5277b89fcc0bdc0295f6c4) |
+| #314 | النهدي - Nahdi (SA) | c2539174b1ae | [28f6eafe7273](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Local-Icon-Assets/Apple-App-Store-Assets/28f6eafe72739009473b0bfbe27f7c5c45a8f351ce5d0bf051b8faacc3161e8e.png?v=9c29703bcf6d27c8c3d94df14ef88fea0ac2826257a7239c821bb87bfea7a5c9) |
+| #316 | PayLater: Split Your Payments (QA) | 74877c53e501 | [30597df7e281](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Local-Icon-Assets/Apple-App-Store-Assets/30597df7e2814f5c2bba960e7c4e7f5c362cb30424d30103abe6d8d5d6eb9be8.png?v=8c87c100e8381d8f92030cf2a436e8dd68608b49ad52356301e3f488ccca483e) |
 
 ## Surge17 · V3.8.6 已发布并核验
 

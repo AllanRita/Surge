@@ -98,9 +98,10 @@ jobs:
           sys.path.insert(0,'.github/scripts')
           from surge_icon_maintenance import (OfficialPlayIdentity, choose_official_play_icon, unpack_candidates, pack_candidates, shard_sizes, shard_index, candidate_size, CANDIDATE_LIMIT, SHARDS, shard_path)
 
-          from surge_icon_maintenance import transport_url, capacity_margin, cache_audit, track_failures, normalize_series, relocate_series, app_urls, move_surge, separate_surge, author_queue, author_review
+          from surge_icon_maintenance import transport_url, capacity_margin, cache_audit, track_failures, normalize_series, relocate_series, app_urls, move_surge, separate_surge, author_review
           from surge_icon_maintenance import apple_canonical_target, app_path_audit, trend_start
-          VERSION = '3.8.6'
+          from surge_icon_maintenance import author_plan, saved_review, author_probe_batch
+          VERSION = '3.8.7'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -758,7 +759,7 @@ jobs:
                   msg=str(exc)
                   status='below_160' if 'below 160px' in msg else 'invalid_image' if isinstance(exc,(ValueError,OSError)) and not isinstance(exc,(TimeoutError,ConnectionError)) and ('image' in msg.lower() or 'artwork' in msg.lower()) else 'network_unverified'
                   return url,{'status':status,'checked_at':utc_stamp(),'reason':msg[:180]}
-          # Recheck only the eight known broken links; keep the normal rotation.
+          # Recheck known missing originals on a new UTC day and keep the normal rotation.
           lige_old=RAW+'lige47/QuanX-icon-rule/main/icon/'
           lige_new=RAW+'lige47/lige_icon/main/icon/'
           social=RAW+'Semporia/Hand-Painted-icon/master/Social_Media/'
@@ -769,11 +770,13 @@ jobs:
               **{lige_old+'06jichang/'+n+'.png':lige_new+'emby/'+n+'.png' for n in ('SaturDay','SaturDay(1)','SaturDay(2)')},
               **{lige_old+'06jichang/'+n+'.png':None for n in ('naiu','naiu(1)')}
           }
-          recheck=[u for u in repair_targets if u in remote_candidates and remote_quality_records.get(u,{}).get('status')=='not_found']
+          review_day=utc_stamp()[:10]
+          previous_reviews={r['old']:r for r in remote_quality.get('repair_review',[])}
+          remote_batch,held_missing=author_plan(old_remote,new_remote,remote_quality_records,repair_targets,review_day)
 
           checked_remote={}
           with ThreadPoolExecutor(max_workers=8) as pool:
-              for url,record in pool.map(check_remote,dict.fromkeys(new_remote[:200]+author_queue(old_remote,remote_quality_records)+recheck)): checked_remote[url]=record
+              for url,record in pool.map(check_remote,remote_batch): checked_remote[url]=record
           track_failures(remote_quality_records,checked_remote)
           remote_quality_records.update(checked_remote)
           remote_quality_records={u:r for u,r in remote_quality_records.items() if u in remote_candidates}
@@ -789,6 +792,10 @@ jobs:
               candidate=repair_targets[old]
               item={'old':old,'status':remote_quality_records[old]['status'],'candidate':candidate}
               if not candidate or item['status']!='not_found': return item
+              cached=saved_review(item,previous_reviews.get(old,{}),held_missing)
+              if cached is not None:
+                  return cached
+              item['checked_at']=utc_stamp()
               try:
                   with opener.open(Request(candidate,headers={'User-Agent':UA}),timeout=8) as response:
                       if response.geturl()!=candidate or response.headers.get_content_type()!='image/png': raise ValueError()
@@ -803,6 +810,11 @@ jobs:
               return item
           with ThreadPoolExecutor(max_workers=5) as pool:
               remote_quality['repair_review']=list(pool.map(review_link,[u for u in repair_targets if u in remote_quality_records]))
+          reused_reviews=sum(saved_review(row,previous_reviews.get(row['old'],{}),held_missing) is not None
+                             for row in remote_quality['repair_review'])
+          remote_quality['daily_checks']={'day_utc':review_day,'missing_skipped':len(held_missing),
+              'candidate_reviews_reused':reused_reviews,'known_originals_checked':len(set(repair_targets)&set(checked_remote))}
+          print('Author daily checks:',remote_quality['daily_checks'])
           remote_quality['hd_review']=author_review(remote_quality_records,remote_candidates)
           print('External author artwork diagnostics:',json.dumps(remote_quality_counts,ensure_ascii=False))
           print('Personal additions localization:',len(personal_source_map),'source URLs; remote author quality:',remote_quality['new_deferred'],'new deferred;',remote_quality['legacy_unverified_or_low'],'legacy pending or low')
@@ -1458,8 +1470,8 @@ jobs:
           external_batch=[]
           if external_pairs:
               start=(int(datetime.now(timezone.utc).timestamp()//3600)*EXTERNAL_CHECK_LIMIT)%len(external_pairs)
-              external_batch=[external_pairs[(start+i)%len(external_pairs)]
-                              for i in range(min(EXTERNAL_CHECK_LIMIT,len(external_pairs)))]
+              # Avoid a second request for the same image while filling all available slots.
+              external_batch=author_probe_batch(external_pairs,start,EXTERNAL_CHECK_LIMIT,held_missing | set(checked_remote))
           with ThreadPoolExecutor(max_workers=CHECK_WORKERS) as pool:
               external_status=list(pool.map(lambda pair: probe(*pair),external_batch))
           external_missing=sum(x=='not_found' for x in external_status)

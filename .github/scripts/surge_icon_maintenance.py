@@ -214,10 +214,47 @@ def app_urls(obj, digests=None):
             out[group]=changed
     return out
 
-def author_queue(old,records):
-    # Keep the oldest-first sweep even when persistent failures fill the retry queue.
-    retry=[u for u in old if records.get(u,{}).get('status') in ('network_unverified','not_found','invalid_image')]
-    return list(dict.fromkeys(retry[:180]+old[:240]))
+def author_queue(old, records, priority=()):
+    # Reserve at least 60 slots for the oldest entries, even with persistent errors.
+    retry = [u for u in old if records.get(u, {}).get('status') in
+             ('network_unverified', 'not_found', 'invalid_image')]
+    first = [u for u in priority if u in retry]
+    urgent = list(dict.fromkeys(first + retry))[:180]
+    return list(dict.fromkeys(urgent + old[:240]))[:240]
+
+
+def author_plan(old, new, records, targets, day):
+    """Use the last published UTC result only for confirmed missing originals."""
+    held = {u for u in old + new if records.get(u, {}).get('status') == 'not_found'
+            and records[u].get('checked_at', '')[:10] == day}
+    existing = author_queue([u for u in old if u not in held], records, targets)
+    incoming = [u for u in new if u not in held][:200]
+    return existing + incoming, held
+
+
+def saved_review(item, previous, held):
+    """Use diagnostics only for an unchanged original/candidate pair, never admission."""
+    if item['old'] not in held or item['status'] != 'not_found' or not item['candidate']:
+        return None
+    if any(previous.get(k) != item[k] for k in ('old', 'candidate', 'status')):
+        return None
+    if previous.get('candidate_status') not in ('manual_review','below_160','unverified'):
+        return None
+    return {**item, **{k: previous[k] for k in ('candidate_status', 'size', 'checked_at')
+                       if k in previous}}
+
+
+def author_probe_batch(pairs, start, limit, excluded):
+    batch = []
+    for i in range(len(pairs)):
+        pair = pairs[(start+i) % len(pairs)]
+        if pair[1] in excluded:
+            continue
+        batch.append(pair)
+        if len(batch) == limit:
+            break
+    return batch
+
 
 def author_review(records,owners):
     groups={}

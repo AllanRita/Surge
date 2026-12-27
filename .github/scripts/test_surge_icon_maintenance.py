@@ -255,4 +255,44 @@ class StabilityTests(unittest.TestCase):
         self.assertIsNone(trend_start(samples[:1],'file',True))
         self.assertEqual(capacity_margin(dict(used=8632439,limit=MAX_BYTES))['until_watch'],175600)
 
+class AuthorDailyTests(unittest.TestCase):
+    def test_repeat_and_rollover(self):
+        from surge_icon_maintenance import author_plan
+        missing=dict(status='not_found',checked_at='2026-12-27T23:59:59Z')
+        rows={'old':missing,'new':missing,'temp':dict(missing,status='network_unverified')}
+        args=(['old','temp','ok'],['new','fresh'],rows,{'old':None})
+        batch,held=author_plan(*args,'2026-12-27')
+        self.assertEqual(held,{'old','new'})
+        self.assertEqual(batch,['temp','ok','fresh'])
+        batch,held=author_plan(*args,'2026-12-28')
+        self.assertFalse(held)
+        self.assertEqual(batch,['old','temp','ok','new','fresh'])
+
+    def test_review_scope(self):
+        from surge_icon_maintenance import saved_review
+        item=dict(old='old',candidate='other',status='not_found')
+        prev=dict(item,candidate_status='below_160',size=[144,144])
+        self.assertEqual(saved_review(item,prev,{'old'}),prev)
+        self.assertIsNone(saved_review(item,prev,set()))
+        self.assertIsNone(saved_review(dict(item,candidate='changed'),prev,{'old'}))
+        self.assertIsNone(saved_review(dict(item,status='verified'),prev,{'old'}))
+        self.assertIsNone(saved_review(item,{}, {'old'}))
+
+    def test_rotation_with_many_retries(self):
+        from surge_icon_maintenance import author_plan
+        old=[str(i) for i in range(600)]
+        rows={u:dict(status='not_found',checked_at='2026-12-26T00:00:00Z') for u in old[100:]}
+        batch,held=author_plan(old,[],rows,{'599':None},'2026-12-27')
+        self.assertEqual(len(set(batch)),240)
+        self.assertEqual(batch[0],'599')
+        self.assertTrue(set(old[:60]).issubset(batch))
+
+    def test_head_rotation(self):
+        from surge_icon_maintenance import author_probe_batch
+        pairs=[('a',x) for x in 'abcdef']
+        self.assertEqual(author_probe_batch(pairs,5,3,{'f','a','c'}),[pairs[1],pairs[3],pairs[4]])
+        self.assertEqual(author_probe_batch([],0,3,set()),[])
+        self.assertEqual(author_probe_batch(pairs,1,180,set('abcdef')),[])
+
+
 if __name__=='__main__': unittest.main()
