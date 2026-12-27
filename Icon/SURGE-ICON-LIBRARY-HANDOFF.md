@@ -2,9 +2,28 @@
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
 
-## Surge17 · V3.8.7 作者外链复查待发布验收
+## Surge17 · V3.8.7 已发布并验收
 
-#313、#314、#316、#318 在同一 UTC 日重复请求 8 条已失效原链。本次按最近一次已发布结果跳过当日重复请求，复用相同候选的诊断，次日恢复，保留原订阅。复核 External-Author-Quality-Report.json 的 daily_checks、检查时间和失效天数。#319 新鲜度检查通过，未重新构建。
+2026-12-27 15:49 PST [#320](https://github.com/AllanRita/Surge/actions/runs/52188113149) 构建及发布成功。[维护提交 7309efa1](https://github.com/AllanRita/Surge/commit/7309efa1f1966698216d8131f104857ebf328556)，[发布提交 d2bb87b4](https://github.com/AllanRita/Surge/commit/d2bb87b47b431c1b5a63d7a7d3151433e06ec458)。26 项本地与线上测试通过。#319 仅检查新鲜度。
+
+- #313、#314、#316、#318 曾在同一 UTC 日重复请求 8 条失效原链。#320 跳过全部 8 条，5 个候选结果复用，原链检查时间与失败天数未变。常规 HEAD 轮检 180 条。次日重新入队已用实际记录模拟通过，后续按 UTC 日复核 [daily_checks](Workflow-Data/External-Author-Quality-Report.json)。
+- 主分支对比 #318，所有 27,613 个 URL 和 21,933 个 PNG 文件路径及 Git 对象保留。新增 Koupon (US)。当前唯一订阅 27,614 项，本地 PNG 21,934，外链 5,680。14,766 个已有版本链接未变。App Store 2,702 全部通过圆角检查。Flags 270 身份、260 实体、7 组共享，名称与映射通过。五库历史与实体各 21,521，另有 Icons8 413。未映射、重复图片、缺文件、未引用 PNG 均为 0。异常阈值、防覆盖、永久删除、图片与历史验证保持生效。
+- Apple 历史版本 9,400/14,000，距 70% 还有 400，距 80% 还有 1,800。Google 维持暂停新增。10 个 Emoji 仍按 2027-01-05 计划重试。低清匹配继续排除，客户端缓存仍待实机验证。
+
+### 失效外链核查
+
+8 条原链仍在总订阅。上游删除前一版 PNG 的原始尺寸均未达到 160px。下列提交仅供追溯，不恢复或放大。
+
+| 原文件 | 删除前尺寸 | 上游删除提交 |
+|---|---|---|
+| Whatsapp.png | 108×108 | [e2862925](https://github.com/Semporia/Hand-Painted-icon/commit/e2862925e4986a51387fe5d1adf916193c5b5460) |
+| ChatGPT-green.png | 108×108 | [17ed6cff](https://github.com/lige47/lige_icon/commit/17ed6cff724920cd038f9743b2d1a07dc8c667b2) |
+| Japan.png | 108×108 | [83261964](https://github.com/lige47/lige_icon/commit/832619643e5dc813c623726239ae9ca0e5b06ac7) |
+| SaturDay.png | 144×144 | [e0c0c89e](https://github.com/lige47/lige_icon/commit/e0c0c89e9dff8dd90c796045ebe3237c6b73d770) |
+| SaturDay(1).png | 144×144 | [27942947](https://github.com/lige47/lige_icon/commit/27942947383ef6f4159134b917baad5a4c6e853d) |
+| SaturDay(2).png | 144×144 | [7e5e9c1e](https://github.com/lige47/lige_icon/commit/7e5e9c1e8f26a6d3c9a9040618a3bdcdc7f8aea5) |
+| naiu.png | 144×144 | [310deaaa](https://github.com/lige47/lige_icon/commit/310deaaa8da884643a080cbb4d8ce5020afb139e) |
+| naiu(1).png | 144×144 | [47ab121e](https://github.com/lige47/lige_icon/commit/47ab121e42d6bbfd43815463f201972fba7ab1f4) |
 
 ### 追溯 Surge16 提出的 6 个 App Store 旧地址
 
