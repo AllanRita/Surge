@@ -98,8 +98,8 @@ jobs:
           sys.path.insert(0,'.github/scripts')
           from surge_icon_maintenance import (OfficialPlayIdentity, choose_official_play_icon, unpack_candidates, pack_candidates, shard_sizes, shard_index, candidate_size, CANDIDATE_LIMIT, SHARDS, shard_path)
 
-          from surge_icon_maintenance import normalize_series, relocate_series, app_urls, move_surge, separate_surge, author_queue, author_review
-          VERSION = '3.8.4'
+          from surge_icon_maintenance import transport_url, capacity_margin, cache_audit, track_failures, normalize_series, relocate_series, app_urls, move_surge, separate_surge, author_queue, author_review
+          VERSION = '3.8.5'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -107,8 +107,8 @@ jobs:
 
           MAX_BYTES = 12*1024*1024
           MAX_ICONS = 40000  # Keep the independent output byte limit and coverage checks.
-          MAX_APPS = 6000  # Bounded Apple regional registrations.
-          MAX_APPLE_HISTORY = 12000  # Separate Apple version budget; Google stays at its existing limit.
+          MAX_APPS = 7500  # Bounded Apple regional registrations.
+          MAX_APPLE_HISTORY = 14000  # Separate Apple version budget; Google stays at its existing limit.
           MAX_HISTORY = 12000  # Google history capacity, with independent byte guard.
           GOOGLE_NEW_ICONS_PAUSED = True  # User-authorized pause; retain existing library and safety maintenance.
           CHECK_LIMIT = 60
@@ -654,6 +654,7 @@ jobs:
                   return im.size
           def fetch_artwork(url,source):
               if not valid_url(source,url): raise ValueError('Untrusted artwork')
+              url=transport_url(url)
               with opener.open(Request(url,headers={'User-Agent':UA,'Accept':'image/*'}),timeout=10) as response:
                   if response.geturl()!=url or response.headers.get_content_type() not in {'image/png','image/jpeg','image/webp'}:
                       raise ValueError('Unexpected artwork response')
@@ -772,6 +773,7 @@ jobs:
           checked_remote={}
           with ThreadPoolExecutor(max_workers=8) as pool:
               for url,record in pool.map(check_remote,dict.fromkeys(new_remote[:200]+author_queue(old_remote,remote_quality_records)+recheck)): checked_remote[url]=record
+          track_failures(remote_quality_records,checked_remote)
           remote_quality_records.update(checked_remote)
           remote_quality_records={u:r for u,r in remote_quality_records.items() if u in remote_candidates}
           accepted_new={u for u in new_remote if checked_remote.get(u,{}).get('status')=='verified'}
@@ -1339,6 +1341,7 @@ jobs:
           def probe(source,url):
               if not valid_url(source,url):
                   raise ValueError('Unsafe history probe URL')
+              url=transport_url(url)
 
               try:
                   req=Request(
@@ -1646,6 +1649,7 @@ jobs:
           retry_file='Workflow-Data/Emoji-Retry-State.json'
           retry_day=datetime.now(timezone.utc).date()
           retry_state=read(retry_file,{})
+          retry_initial=set(retry_state)
           if not isinstance(retry_state,dict) or len(retry_state)>10000:
               raise ValueError('Invalid Emoji retry state')
           def retry_valid(url,record):
@@ -3306,11 +3310,18 @@ jobs:
           capacity_report['versioned_png_by_owner']={k:len(v) for k,v in version_groups.items()}
           capacity_report['surge_personal_assets']=len(surge_targets)
           capacity_report['emoji_retry']={'pending':len(retry_state),'due':sum(not retry_wait(retry_state,u,retry_day) for u in retry_state),'next':min((r['until'] for r in retry_state.values()),default=None)}
+          capacity_report['emoji_retry'].update(left_queue=len(retry_initial-set(retry_state)),entered_queue=len(set(retry_state)-retry_initial))
+          prior_all=safe_path('All.json')
+          prior_rows=json.loads(prior_all.read_text(encoding='utf-8'))['icons'] if prior_all.exists() else []
+          capacity_report['cache_audit']=cache_audit((r['url'] for r in prior_rows),versioned_all)
+          print('Version URL comparison:',capacity_report['cache_audit'])
           if capacity_report['emoji_retry']['due']:
               print('::warning::Emoji retries still due after backfill')
-          for key in ('apple_registrations','google_history_urls'):
+          for key in capacity_report['counts']:
               item=capacity_report['counts'][key]
-              item['until_watch']=max(0,(7*item['limit']+9)//10-item['used'])
+              item.update(capacity_margin(item))
+              if 0<item['until_warning']<=100:
+                  print('::warning::Approaching 80%: '+key+' remaining '+str(item['until_warning']))
               if item['level']=='normal' and item['until_watch']<=100:
                   print('::warning::Approaching 70%: '+key+' remaining to watch '+str(item['until_watch']))
           capacity_report['inventory']=inventory()

@@ -349,3 +349,34 @@ def relocate_series(root, publish=False):
             raise ValueError('Incomplete series move: '+old)
         print('Series PNG relocation:',new,len(sources))
     return moved
+
+def transport_url(url):
+    """Encode non-ASCII only after source validation. Keep existing escapes."""
+    from urllib.parse import quote
+    return ''.join(c if c.isascii() else quote(c) for c in url)
+
+def capacity_margin(item):
+    used,limit=item['used'],item['limit']
+    return {key:max(0,(limit*p+9)//10-used) for p,key in
+            [(7,'until_watch'),(8,'until_warning'),(9,'until_critical')]}
+
+def cache_audit(previous,current):
+    def versions(urls):
+        return {u[:-67]:u[-64:] for u in urls if re.search(r'[?]v=[0-9a-f]{64}$',u)}
+    old,new=versions(previous),versions(current)
+    shared=old.keys() & new.keys()
+    stable=sum(old[k]==new[k] for k in shared)
+    return dict(stable=stable,changed=len(shared)-stable,added=len(new.keys()-old.keys()),
+                removed=len(old.keys()-new.keys()))
+
+def track_failures(old,checked):
+    for url,row in checked.items():
+        if row['status']!='not_found': continue
+        prev=old.get(url,{})
+        day=row['checked_at'][:10]
+        if prev.get('status')!='not_found':
+            row.update(first_missing_day=day,missing_days=1)
+        else:
+            last=prev['checked_at'][:10]
+            row.update(first_missing_day=prev.get('first_missing_day',last),
+                       missing_days=prev.get('missing_days',1)+int(day>last))

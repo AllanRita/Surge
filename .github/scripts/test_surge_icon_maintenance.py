@@ -83,7 +83,7 @@ class WorkflowTests(unittest.TestCase):
         rules=(root/'Icon/ICON-LIBRARY-MANAGEMENT-RULES.md').read_text()
         for marker in ('migration_window=False','Global permanent deletion validation: PASS','Local physical asset/history one-to-one coverage: PASS','App Store selectable rounded square coverage: PASS','Regional strategy exact selectable names: PASS','Full subscription coverage: PASS','Apple flag search identity coverage: PASS','sha256','git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon','.github/scripts/surge_icon_maintenance.py'):
             self.assertIn(marker,w)
-        for key,text in [('MAX_APPS','登记上限 6000'),('MAX_APPLE_HISTORY','Apple 历史版本 12000'),('MAX_HISTORY','Google 历史状态 12000')]:
+        for key,text in [('MAX_APPS','登记上限 7500'),('MAX_APPLE_HISTORY','Apple 历史版本 14000'),('MAX_HISTORY','Google 历史状态 12000')]:
             m=re.search(r'^\s*'+key+r'\s*=\s*(\d+)',w,re.M)
             self.assertIsNotNone(m)
             self.assertIn(m.group(1),text)
@@ -200,5 +200,27 @@ class SeriesFolderTests(unittest.TestCase):
                 (root/old/png).write_bytes(b'corrupt')
             with self.assertRaises(ValueError): relocate_series(stage,True)
             with self.assertRaises(ValueError): relocate_series(stage)
+
+class MaintenanceTests(unittest.TestCase):
+    def test_transport(self):
+        from surge_icon_maintenance import transport_url
+        u='https://raw.githubusercontent.com/a/b/main/%20副本.png'
+        self.assertEqual(transport_url(u),u.replace('副本','%E5%89%AF%E6%9C%AC'))
+        self.assertEqual(transport_url(transport_url(u)),transport_url(u))
+    def test_capacity(self):
+        from surge_icon_maintenance import capacity_margin
+        self.assertEqual(capacity_margin(dict(used=79,limit=100)),dict(until_watch=0,until_warning=1,until_critical=11))
+    def test_cache(self):
+        from surge_icon_maintenance import cache_audit
+        a='a?v='+'0'*64
+        self.assertEqual(cache_audit([a,'b'+a],[a,'b'+a[:-1]+'1']),dict(stable=1,changed=1,added=0,removed=0))
+    def test_failures(self):
+        from surge_icon_maintenance import track_failures
+        prior={}
+        for day,n in [('01',1),('01',1),('02',2)]:
+            new={'u':dict(status='not_found',checked_at='2026-12-'+day)}
+            track_failures(prior,new)
+            self.assertEqual(new['u']['missing_days'],n)
+            prior=new
 
 if __name__=='__main__': unittest.main()
