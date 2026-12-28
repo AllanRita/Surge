@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '17 * * * *'
+    - cron: '32 * * * *'  # Delayed-release recovery only
     - cron: '47 * * * *'
   push:
     branches: [main]
@@ -11,6 +12,7 @@ on:
       - '.github/workflows/BuildIcons.yml'
       - '.github/icon-watchdog.json'
       - '.github/scripts/surge_icon_maintenance.py'
+      - '.github/scripts/surge_apple_lookup.py'
       - '.github/scripts/surge_icon_release.py'
       - '.github/scripts/test_surge_icon_maintenance.py'
       # Trigger once for manual personal additions/removals; generated output and Rule/ are excluded.
@@ -27,6 +29,8 @@ jobs:
     timeout-minutes: 5
     outputs:
       due: ${{ steps.check.outputs.due }}
+      trigger: ${{ steps.check.outputs.trigger }}
+      age: ${{ steps.check.outputs.age }}
     steps:
       - name: Check latest published icon report on main
         id: check
@@ -37,6 +41,7 @@ jobs:
         run: |
           set -euo pipefail
           if [[ "$GITHUB_EVENT_NAME" != schedule && "$WATCHDOG" != true ]]; then
+            echo "trigger=$GITHUB_EVENT_NAME" >> "$GITHUB_OUTPUT"
             echo "due=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
@@ -45,15 +50,25 @@ jobs:
           test -n "$published"
           age=$(( $(date -u +%s) - $(date -ud "$published" +%s) ))
           test "$age" -ge 0
-          # A ~30 minute build leaves ~30 minutes until the next hourly primary.
-          minimum=1200
-          if [[ "$SLOT" == '47 * * * *' ]]; then minimum=3000; fi
-          if [[ "$WATCHDOG" == true ]]; then minimum=10800; fi
+          # A delayed cron tick is not permission to rebuild a freshly published tree.
+          if [[ "$WATCHDOG" == true ]]; then
+            minimum=10800
+            trigger=watchdog
+          else
+            case "$SLOT" in
+              '17 * * * *') minimum=1200; trigger=primary ;;
+              '32 * * * *') minimum=5400; trigger=recovery ;;
+              '47 * * * *') minimum=3000; trigger=secondary ;;
+              *) echo 'Unrecognized icon schedule' >&2; exit 1 ;;
+            esac
+          fi
+          echo "age=$age" >> "$GITHUB_OUTPUT"
+          echo "trigger=$trigger" >> "$GITHUB_OUTPUT"
           due=false
           if (( age >= minimum )); then due=true; fi
           if [[ "$due" == false ]]; then echo 'CHECK ONLY — Build and Publish skipped; no new release.' >> "$GITHUB_STEP_SUMMARY"; fi
           echo "due=$due" >> "$GITHUB_OUTPUT"
-          echo "Last icon report commit: $published; age: ${age}s; threshold: ${minimum}s; build due: $due" >> "$GITHUB_STEP_SUMMARY"
+          echo "Trigger: $trigger; last icon report commit: $published; age: ${age}s; threshold: ${minimum}s; build due: $due" >> "$GITHUB_STEP_SUMMARY"
   build:
     needs: freshness
     permissions:
@@ -119,6 +134,10 @@ jobs:
         run: python3 -m unittest discover -s .github/scripts -p test_surge_icon_maintenance.py -v
 
       - name: Build secure icon indexes
+        env:
+          ICON_TRIGGER: ${{ needs.freshness.outputs.trigger }}
+          ICON_CHECK_AGE: ${{ needs.freshness.outputs.age }}
+          PYTHONUNBUFFERED: '1'
         run: |
           python3 - <<'PY'
           import json, re, time, os, math, unicodedata, shutil
@@ -135,10 +154,11 @@ jobs:
           from surge_icon_maintenance import (OfficialPlayIdentity, choose_official_play_icon, unpack_candidates, pack_candidates, shard_sizes, shard_index, candidate_size, CANDIDATE_LIMIT, SHARDS, shard_path)
 
           from surge_icon_maintenance import transport_url, capacity_margin, cache_audit, track_failures, normalize_series, relocate_series, app_urls, move_surge, separate_surge, author_review
-          from surge_icon_maintenance import apple_canonical_target, series_path_audit, trend_start, refresh_plan, source_counts
+          from surge_icon_maintenance import apple_canonical_target, series_path_audit, trend_start, refresh_plan, source_counts, capacity_watchlist
+          from surge_apple_lookup import query_apple, coverage as lookup_coverage
           from surge_icon_release import SECTIONS, part_names, pack_history, read_history
           from surge_icon_maintenance import author_plan, saved_review, author_probe_batch
-          VERSION = '3.8.8'
+          VERSION = '3.8.9'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -430,10 +450,7 @@ jobs:
               if 'fallback_url' in a and not valid_url('iOS',a['fallback_url']):
                   raise ValueError('Invalid Apple fallback URL')
 
-          def lookup(a):
-              return f"https://itunes.apple.com/lookup?id={a['app_id']}&country={a['country']}&entity=software"
-
-          allowed={u for _,u in SOURCES+EXTRA}|{APPLE+'emoji.json',ZEN_INDEX}|{lookup(a) for a in apps}
+          allowed={u for _,u in SOURCES+EXTRA}|{APPLE+'emoji.json',ZEN_INDEX}
 
           class NoRedirect(HTTPRedirectHandler):
               def redirect_request(self,*args,**kwargs):
@@ -476,7 +493,7 @@ jobs:
               return 'critical' if count*100>=limit*90 else 'warning' if count*100>=limit*80 else 'watch' if count*100>=limit*70 else 'normal'
           def capacity_item(label,count,limit):
               level=capacity_level(count,limit)
-              if level!='normal': print('::warning::Capacity '+label+': '+str(count)+'/'+str(limit)+' ('+level+')')
+              if level in ('warning','critical'): print('::warning::Capacity '+label+': '+str(count)+'/'+str(limit)+' ('+level+')')
               return {'used':count,'limit':limit,'remaining':max(0,limit-count),'level':level}
           prior_capacity_report=read('Workflow-Data/Capacity-Report.json',{})
           clock=json.loads((Path(os.environ['RUNNER_TEMP'])/'icon-clock.json').read_text())
@@ -525,7 +542,6 @@ jobs:
                       discovered.append(a)
                       keys.add(key)
                       labels.add(name.casefold())
-                      allowed.add(lookup(a))
               except Exception as exc:
                   print('Regional chart unavailable:',country,type(exc).__name__)
           print('Regional chart candidates:',len(discovered))
@@ -911,84 +927,51 @@ jobs:
           skipped=[]
           new_versions=0
 
-          # Only real lookup attempts advance the per-registration clock.
-          apple_deadline=time.monotonic()+75*60
+          # Lookup order must never become publication order.
           def app_key(a):
               return a['country']+':'+str(a['app_id'])
           apple_new=[a for a in apps if app_key(a) not in old_cache]
           apple_cached=[a for a in apps if app_key(a) in old_cache]
           refresh_state=saved.get('lookup_state',{})
           now=int(time.time())
-          elapsed=max(0,now-last_published) if last_published is not None else 3600
+          last_start=prior_capacity_report.get('apple_lookup',{}).get('started_epoch')
+          if type(last_start) is not int or not 0 < last_start <= now:
+              last_start=last_published
+          elapsed=max(0,now-last_start) if last_start is not None else 3600
           selected,lookup_metrics=refresh_plan([app_key(a) for a in apple_cached],refresh_state,now,elapsed)
-          apple_refresh_keys=set(selected) | {app_key(a) for a in apple_new}
-          lookup_metrics.update(new_requested=len(apple_new),cached_requested=len(selected))
+          lookup_keys=[app_key(a) for a in apple_new]+selected
+          request_budget=240+len(apple_new)
+          lookup_metrics.update(started_epoch=now,new_requested=len(apple_new),cached_requested=len(selected),
+                                request_budget=request_budget)
           print('Apple lookup plan:',len(apple_new),'new;',len(selected),'cached refresh;',len(apps),'registered')
-          lookup_attempts=0
+          def request_apple(url):
+              # query_apple builds URLs only from the selected, validated country and numeric IDs.
+              allowed.add(url)
+              try:
+                  return fetch(url,attempts=1,timeout=15)
+              finally:
+                  allowed.discard(url)
+          verified_art,attempted_keys,observed=query_apple(lookup_keys,refresh_state,request_apple,valid_url,
+              time.monotonic()+75*60,max_requests=request_budget)
+          lookup_metrics.update(observed)
+          if observed['stopped']:
+              print('::warning::Apple lookup stopped early:',observed['stopped'])
           for a in apple_new+apple_cached:
-              key=a['country']+':'+str(a['app_id'])
+              key=app_key(a)
               versions=history.setdefault(key,[])
-
               remember(versions,a.get('fallback_url'))
               remember(versions,old_cache.get(key))
-
-              attempted=False
-              try:
-                  if key not in apple_refresh_keys:
-                      raise TimeoutError('Deferred cached refresh')
-                  if time.monotonic()>=apple_deadline:
-                      raise TimeoutError('Apple lookup time budget exhausted')
-                  attempted=True
-                  lookup_attempts+=1
-                  refresh_state[key]={'at':int(time.time()),'ok':False}
-                  response=fetch(
-                      lookup(a),
-                      attempts=1,
-                      timeout=15
-                  )
-
-                  matches=[
-                      r for r in response['results']
-                      if isinstance(r,dict)
-                      and str(r.get('trackId'))==str(a['app_id'])
-                      and r.get('kind')=='software'
-                  ]
-
-                  if len(matches)!=1:
-                      raise ValueError('Apple app ID mismatch')
-
-                  artwork=next(
-                      (
-                          matches[0].get(f)
-                          for f in (
-                              'artworkUrl512',
-                              'artworkUrl100',
-                              'artworkUrl60'
-                          )
-                          if valid_url('iOS',matches[0].get(f))
-                      ),
-                      None
-                  )
-
-                  if not artwork:
-                      raise ValueError('Missing trusted Apple artwork')
-                  refresh_state[key]['ok']=True
-
-              except Exception:
+              artwork=verified_art.get(key)
+              if not artwork:
                   artwork=old_cache.get(key) or a.get('fallback_url')
-
                   if not valid_url('iOS',artwork):
                       if not versions:
                           history.pop(key,None)
                           skipped.append(str(a['app_id']))
                           continue
-                      raise ValueError('No trusted fallback for '+a['name']) from None
-
-                  if key in apple_refresh_keys:
+                      raise ValueError('No trusted fallback for '+a['name'])
+                  if key in attempted_keys:
                       warnings.append(a['name'])
-              finally:
-                  if attempted and time.monotonic()<apple_deadline:
-                      time.sleep(3.2)
 
               before=len(versions)
               remember(versions,artwork)
@@ -1013,9 +996,9 @@ jobs:
               )
 
           refresh_state={k:v for k,v in refresh_state.items() if k in cache}
-          lookup_metrics.update(attempted=lookup_attempts, fallback=len(warnings), deferred=len(skipped),
-                                tracked=len(refresh_state), budget_deferred=len(apple_refresh_keys)-lookup_attempts)
-          print('Apple persistent refresh:',lookup_metrics)
+          lookup_metrics.update(fallback=len(warnings), deferred=len(skipped))
+          if lookup_metrics['attempted']+lookup_metrics['budget_deferred'] != len(lookup_keys):
+              raise ValueError('Lookup accounting mismatch')
 
           if sum(len(v) for v in history.values())>MAX_APPLE_HISTORY:
               raise ValueError('History capacity exceeded')
@@ -2755,6 +2738,9 @@ jobs:
           verified_discovered=[a for a in discovered if a['country']+':'+str(a['app_id']) in cache]
           apple_registration['ios_apps']=[a for a in apps if a not in discovered or a in verified_discovered]
           prepared['Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json']=apple_registration
+          registered_keys={app_key(a) for a in apple_registration['ios_apps']}
+          lookup_metrics.update(lookup_coverage(refresh_state,registered_keys,int(time.time())))
+          print('Apple persistent refresh:',lookup_metrics)
           print('Regional chart verified registrations:',len(verified_discovered))
           prepared['Workflow-Data/Apple-App-Store-Cache.json']=cache
 
@@ -3328,6 +3314,8 @@ jobs:
           capacity_report['apple_title_audit']={'prior_titles':len(previous_titles),'restored_reference':repaired_titles,'stable_primary':stable_titles}
           print('Apple primary title stability:',capacity_report['apple_title_audit'])
           capacity_report['publication_clock']=clock
+          capacity_report['release_trigger']={'source':os.environ['ICON_TRIGGER'],
+                                             'report_age_seconds':int(os.environ['ICON_CHECK_AGE']) if os.environ.get('ICON_CHECK_AGE') else None}
           capacity_report['apple_lookup']=lookup_metrics
           capacity_report['apple_source_counts']=snapshot_counts
           capacity_report['apple_history_storage']={}
@@ -3398,8 +3386,6 @@ jobs:
           forecast(capacity_report,prior_capacity_report)
           for file,item in capacity_report['json_bytes'].items():
               item.update(capacity_margin(item))
-              if 0<item['until_watch']<=256*1024:
-                  print('::warning::Approaching 70%: '+file+' remaining bytes '+str(item['until_watch']))
           # Reconcile each published pack against the aggregate and physical ownership ledger.
           def inventory():
               aggregate={r['url'] for r in prepared['All.json']['icons']}
@@ -3440,10 +3426,16 @@ jobs:
           for key in capacity_report['counts']:
               item=capacity_report['counts'][key]
               item.update(capacity_margin(item))
-              if 0<item['until_warning']<=100:
-                  print('::warning::Approaching 80%: '+key+' remaining '+str(item['until_warning']))
-              if item['level']=='normal' and item['until_watch']<=100:
-                  print('::warning::Approaching 70%: '+key+' remaining to watch '+str(item['until_watch']))
+          notices=capacity_watchlist(capacity_report,prior_capacity_report)
+          capacity_report['capacity_watchlist']=notices
+          capacity_lines=[]
+          for name,notice in notices.items():
+              row=f"{name} {notice['level']}"
+              if notice['next_percent']:
+                  row+=f", {notice['remaining']} {notice['unit']} until {notice['next_percent']}% (estimate UTC {notice['expected_utc']})"
+              capacity_lines.append(row)
+              if notice['changed'] and (notice['level']=='watch' or notice['near_percent']):
+                  print('::warning::Capacity watch '+row)
           capacity_report['inventory']=inventory()
           capacity_report['build_event']=os.environ.get('GITHUB_EVENT_NAME')
           encoded['Workflow-Data/Capacity-Report.json']=(json.dumps(capacity_report,ensure_ascii=False,indent=2)+'\n').encode('utf-8')
@@ -3487,6 +3479,10 @@ jobs:
               f'Apple HEAD checks: {apple_checked}',
               f'Apple newly hidden: {hidden_now}',
               f'Apple restored: {restored_now}',
+              f"Trigger: {capacity_report['release_trigger']['source']}",
+              f"Apple lookup: {lookup_metrics['attempted']} IDs, {lookup_metrics['requests']} requests, {lookup_metrics['single_retries']} retries, {lookup_metrics['elapsed_seconds']}s",
+              f"Apple last 72 hours: {lookup_metrics['checked_72h']} checked, {lookup_metrics['successful_72h']} successful, {lookup_metrics['registered']} registered",
+              *['Capacity: '+line for line in capacity_lines],
               f'Apple fallback used: {len(warnings)}',
               f'Apple new apps deferred: {len(skipped)}',
               *[f'- Deferred Apple app ID: {x}' for x in skipped],
@@ -3867,7 +3863,7 @@ jobs:
             for attempt in 1 2 3 4 5; do
               git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" fetch --depth=1 origin main
               # Never publish stale artifacts over newer icon inputs or outputs.
-              if ! git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon .github/workflows/BuildIcons.yml .github/scripts/surge_icon_maintenance.py .github/scripts/surge_icon_release.py .github/scripts/test_surge_icon_maintenance.py; then
+              if ! git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon .github/workflows/BuildIcons.yml .github/scripts/surge_icon_maintenance.py .github/scripts/surge_apple_lookup.py .github/scripts/surge_icon_release.py .github/scripts/test_surge_icon_maintenance.py; then
                 echo "Icon inputs or outputs changed during build; rebuild from latest main." >&2
                 exit 1
               fi

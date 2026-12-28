@@ -472,29 +472,32 @@ def source_counts(rows, excluded=()):
 def refresh_plan(keys, state, now, elapsed):
     """Schedule previously cached IDs only. New IDs always take precedence in Build."""
     import math
+    from surge_apple_lookup import retry_delay
     if not isinstance(state,dict) or not set(state).issubset(keys):
         raise ValueError('Invalid Apple refresh key')
     for row in state.values():
         if (not isinstance(row,dict) or type(row.get('at')) is not int or
                 not 0 < row['at'] <= now or type(row.get('ok')) is not bool):
             raise ValueError('Invalid Apple refresh time or result')
-    # Aim for a three-day sweep. Keep the original upper bound and request spacing.
-    budget = min(240, max(60, math.ceil(len(keys) * min(elapsed, 72*3600) / (72*3600))))
+    # Use start-to-start time. Count registrations separately from paced HTTP calls.
+    target = max(60, math.ceil(len(keys) * min(elapsed, 72*3600) / (72*3600)))
     unknown, failed, due = [], [], []
     for key in keys:
         if key not in state:
             unknown.append(key)
         elif not state[key]['ok']:
-            if now-state[key]['at'] >= 6*3600:
+            if now-state[key]['at'] >= retry_delay(state[key]):
                 failed.append(key)
         elif now-state[key]['at'] >= 24*3600:
             due.append(key)
     failed.sort(key=lambda k:state[k]['at'])
     due.sort(key=lambda k:state[k]['at'])
-    urgent = min(budget//4,len(failed))
+    urgent = min(90,target//4,len(failed))
+    budget = min(360, target+urgent)
     queue = failed[:urgent] + unknown + due + failed[urgent:]
     return queue[:budget], dict(budget=budget, eligible=len(queue), not_yet_checked=len(unknown),
-                                retry_due=len(failed), cooling=len(keys)-len(queue))
+                                retry_due=len(failed), cooling=len(keys)-len(queue),
+                                interval_seconds=elapsed, target=target)
 
 
 def trend_start(samples, key, byte_metric):
@@ -513,3 +516,27 @@ def stable_app_primary(proposed, previous):
     if (' · History ' in old) != (' · History ' in new):
         return proposed
     return old
+
+
+def capacity_watchlist(report, previous):
+    """Separate measured levels from a seven-day planning signal, without changing limits."""
+    notices = {}
+    prior = previous.get('capacity_watchlist', {})
+    for section in ('counts', 'json_bytes'):
+        unit = 'bytes' if section == 'json_bytes' else 'items'
+        margin = 256*1024 if unit == 'bytes' else 100
+        for key, item in report[section].items():
+            level = item['level']
+            forecast = report['forecast_utc'][key]
+            daily = forecast['daily_growth']
+            target = next((p for p in (70, 80, 90) if item['used']*100 < item['limit']*p), None)
+            gap = (item['limit']*target+99)//100-item['used'] if target else None
+            approaching = bool(gap and (gap <= margin or (daily and daily > 0 and gap <= 7*daily)))
+            if level == 'normal' and not approaching:
+                continue
+            old = prior.get(key, {})
+            near = target if approaching else None
+            notices[key] = dict(level=level, unit=unit, next_percent=target, remaining=gap,
+                                expected_utc=forecast.get(str(target)), near_percent=near,
+                                changed=(level, near) != (old.get('level'), old.get('near_percent')))
+    return notices

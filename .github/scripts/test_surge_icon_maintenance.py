@@ -418,7 +418,7 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(len(first),68)
         second=refresh_plan(keys,{k:dict(at=now,ok=True) for k in first},now+3600,3600)[0]
         self.assertFalse(set(first)&set(second))
-        self.assertEqual(len(refresh_plan(keys,{},now,86400)[0]),240)
+        self.assertEqual(len(refresh_plan(keys,{},now,86400)[0]),360)
         with self.assertRaises(ValueError): refresh_plan(['x'],{'x':dict(at=now+1,ok=True)},now,0)
 
     def test_snapshot_counts(self):
@@ -446,6 +446,195 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual(stats['Apple-App-Store']['stable'],1)
         self.assertEqual(stats['Google-Play']['stable'],1)
         with self.assertRaises(ValueError): series_path_audit([link(flag,'0')],[link(emoji,'0')])
+
+
+
+class AppleLookupTests(unittest.TestCase):
+    class Clock:
+        def __init__(self):
+            self.now = 1_000_000
+
+        def time(self):
+            return self.now
+
+        monotonic = time
+
+        def sleep(self, delay):
+            self.now += delay
+
+    def setUp(self):
+        self.clock = self.Clock()
+        self.calls = []
+        self.state = {}
+
+    @staticmethod
+    def valid(source, url):
+        return source == 'iOS' and isinstance(url, str) and url.startswith('https://approved/')
+
+    def query(self, keys, respond, seconds=600, **kwargs):
+        from surge_apple_lookup import query_apple
+        from urllib.parse import parse_qs, urlsplit
+        def fetch(url):
+            parsed = urlsplit(url)
+            self.assertEqual((parsed.scheme, parsed.netloc, parsed.path), ('https','itunes.apple.com','/lookup'))
+            params = parse_qs(parsed.query)
+            self.assertEqual(params['entity'], ['software'])
+            ids = params['id'][0].split(',')
+            self.calls.append((params['country'][0], ids, self.clock.time()))
+            return respond(ids)
+        return query_apple(keys, self.state, fetch, self.valid, self.clock.time()+seconds,
+                           timer=self.clock, **kwargs)
+
+    @staticmethod
+    def payload(ids):
+        return {'results': [dict(kind='software',trackId=int(i),artworkUrl512='https://approved/'+i)
+                            for i in reversed(ids)]}
+
+    def test_storefront_batches_identity_and_spacing(self):
+        keys = ['us:1', 'ca:1'] + [f'us:{i}' for i in range(2, 16)]
+        images, attempted, stats = self.query(keys, self.payload)
+        self.assertEqual(attempted, set(keys))
+        self.assertEqual(images, {k:'https://approved/'+k[3:] for k in keys})
+        self.assertEqual([(c,len(g)) for c,g,_ in self.calls],[('us',10), ('ca',1), ('us',5)])
+        self.assertEqual(stats['requests'], 3)
+        self.assertEqual(stats['batch_requests'], 2)
+        for a,b in zip(self.calls, self.calls[1:]):
+            self.assertGreaterEqual(b[2]-a[2], 3.2-1e-8)
+
+    def test_reject_untrusted_query(self):
+        from surge_apple_lookup import lookup_url
+        for keys in ([], ['us:1','fr:2'], ['us:1','us:1'], ['us:01'], ['us:1&country=uk'],
+                     ['u.:2'], ['us:1,2'], ['us:0'], [f'us:{n}' for n in range(1,12)]):
+            with self.assertRaises(ValueError):
+                lookup_url(keys)
+
+    def test_partial_retry_and_cache_safety(self):
+        def reply(ids):
+            if len(ids)>1:
+                return self.payload(['1','3','3','99'])
+            if ids == ['2']:
+                return self.payload(ids)
+            return {'results':[dict(kind='software',trackId=3,artworkUrl512='https://untrusted/3')]}
+        images, _, stats = self.query(['us:1','us:2','us:3'],reply)
+        self.assertEqual([ids for _,ids,_ in self.calls],[['1','2','3'],['2'],['3']])
+        self.assertEqual(set(images),{'us:1','us:2'})
+        self.assertEqual((stats['attempted'],stats['single_retries'],stats['recovered']), (3,2,1))
+        self.assertEqual(stats['failures'],{'artwork':1})
+        self.assertFalse(self.state['us:3']['ok'])
+
+    def test_bad_shape_or_wrong_kind(self):
+        from surge_apple_lookup import parse_result
+        for data in (None, {}, {'results':'bad'}, self.payload(['2']), self.payload(['1','1']),
+                     {'results':[dict(trackId=1,kind='song',artworkUrl512='https://approved/1')]}):
+            images, errors = parse_result(data, ['us:1'], self.valid)
+            self.assertFalse(images)
+            self.assertIn('us:1',errors)
+
+    def test_no_implicit_success_when_out_of_time(self):
+        for args in (dict(seconds=2), dict(max_requests=1)):
+            self.state.clear()
+            _, attempted, stats = self.query(['uk:3','us:1'],self.payload,**args)
+            self.assertEqual(attempted,{'uk:3'})
+            self.assertNotIn('us:1', self.state)
+            self.assertEqual(stats['budget_deferred'],1)
+
+    def test_rate_limit_and_outage(self):
+        from urllib.error import HTTPError
+        def limited(ids):
+            raise HTTPError('https://itunes.apple.com/lookup',429,'',{},None)
+        keys = ['us:1','us:2','ca:3','fr:4','it:5']
+        images, attempted, stats = self.query(keys,limited)
+        self.assertFalse(images)
+        self.assertEqual(stats['stopped'],'rate_limited')
+        self.assertEqual((stats['requests'],len(attempted)),(1,2))
+        def offline(ids):
+            raise TimeoutError()
+        _, attempted, stats = self.query(keys,offline)
+        self.assertEqual((stats['stopped'],stats['requests']),('transport',3))
+        self.assertNotIn('it:5',attempted)
+
+    def test_cooldown_and_reset(self):
+        from surge_icon_maintenance import refresh_plan
+        from surge_apple_lookup import retry_delay
+        for hours in (6,12,24,24):
+            self.query(['ca:55'],lambda ids:self.payload([]))
+            self.assertEqual(retry_delay(self.state['ca:55']),hours*3600)
+            self.clock.sleep(hours*3600-1)
+            self.assertEqual(refresh_plan(['ca:55'],self.state,self.clock.now,3600)[0],[])
+            self.clock.sleep(1)
+            self.assertEqual(refresh_plan(['ca:55'],self.state,self.clock.now,3600)[0],['ca:55'])
+        self.query(['ca:55'],self.payload)
+        self.assertEqual(self.state['ca:55'],{'at':self.clock.now,'ok':True})
+        with self.assertRaises(ValueError):
+            retry_delay({'failures':1000})
+
+    def test_coverage_distinct_from_tracking(self):
+        from surge_apple_lookup import coverage
+        now = self.clock.now
+        state = {'a':dict(at=now-72*3600,ok=True),'b':dict(at=now-72*3600-1,ok=True),
+                 'c':dict(at=now-10,ok=False)}
+        result = coverage(state,set('abcd'),now)
+        self.assertEqual([result[k] for k in ['registered','tracked','unchecked','checked_72h',
+                                               'successful_72h','failed_latest']],[4,3,1,2,1,1])
+        with self.assertRaises(ValueError):
+            coverage(state,set('ab'),now)
+
+    def test_retries_supplement_sweep(self):
+        from surge_icon_maintenance import refresh_plan
+        keys = list(map(str,range(4858)))
+        state = {k:dict(at=100,ok=False) for k in keys[:5]}
+        selected, stats = refresh_plan(keys,state,50000,3600)
+        self.assertEqual(selected[:5],keys[:5])
+        self.assertEqual((len(selected),stats['target']),(73,68))
+        self.assertEqual(refresh_plan(keys,state,50000,4*3600)[1]['budget'],275)
+
+
+class CapacityAndTimingTests(unittest.TestCase):
+    def test_near_threshold_repeats_and_crossing(self):
+        from surge_icon_maintenance import capacity_watchlist
+        report = {'counts':{'subscription':dict(used=27635,limit=40000,level='normal')},
+                  'json_bytes':{'a.json':dict(used=8632439,limit=MAX_BYTES,level='normal')},
+                  'forecast_utc':{'subscription':dict(daily_growth=60),'a.json':dict(daily_growth=None)}}
+        first = capacity_watchlist(report,{})
+        self.assertEqual(first['subscription']['remaining'],365)
+        self.assertEqual(first['subscription']['near_percent'],70)
+        self.assertEqual(first['a.json']['remaining'],175600)
+        self.assertTrue(first['a.json']['changed'])
+        old = {'capacity_watchlist':first}
+        self.assertFalse(capacity_watchlist(report,old)['subscription']['changed'])
+        report['forecast_utc']['subscription']['daily_growth']=0
+        self.assertNotIn('subscription',capacity_watchlist(report,old))
+        for used, level, pct in ((28000,'watch',80),(32000,'warning',90),(36000,'critical',None)):
+            report['counts']['subscription'].update(used=used,level=level)
+            item=capacity_watchlist(report,old)['subscription']
+            self.assertTrue(item['changed'])
+            self.assertEqual(item['next_percent'],pct)
+
+    def test_actual_freshness_gate(self):
+        import subprocess, tempfile, textwrap
+        root=Path(__file__).resolve().parents[2]
+        wf=(root/'.github/workflows/BuildIcons.yml').read_text()
+        script=textwrap.dedent(wf.split('        run: |\n',1)[1].split('\n  build:',1)[0])
+        self.assertIn('cancel-in-progress: false',wf)
+        self.assertEqual(wf.count('.github/scripts/surge_apple_lookup.py'),2)
+        def check(age,slot,event='schedule',watchdog=False):
+            with tempfile.TemporaryDirectory() as tmp:
+                out=Path(tmp)/'out'
+                env=dict(GITHUB_EVENT_NAME=event, GITHUB_OUTPUT=str(out), GITHUB_REPOSITORY='a/b',
+                         GITHUB_STEP_SUMMARY=tmp+'/summary', WATCHDOG=str(watchdog).lower(),
+                         SLOT=slot, AGE=str(age))
+                stub='gh() { echo recent; }\ndate() { if [[ "$1" == -u ]]; then echo "$AGE"; else echo 0; fi; }\n'
+                subprocess.run(['/bin/bash','-c',stub+script],env=env,check=True)
+                return dict(line.split('=',1) for line in out.read_text().splitlines())
+        for slot,limit,source in [('17',1200,'primary'),('32',5400,'recovery'),('47',3000,'secondary')]:
+            cron=slot+' * * * *'
+            self.assertIn("- cron: '"+cron+"'",wf)
+            self.assertEqual(check(limit-1,cron)['due'],'false')
+            self.assertEqual(check(limit,cron),dict(trigger=source,due='true',age=str(limit)))
+        self.assertEqual(check(10799,'','push',True)['due'],'false')
+        self.assertEqual(check(10800,'','push',True)['trigger'],'watchdog')
+        self.assertEqual(check(0,'','push'),dict(trigger='push',due='true'))
+        self.assertEqual(check(0,'','workflow_dispatch')['due'],'true')
 
 
 if __name__=='__main__': unittest.main()
