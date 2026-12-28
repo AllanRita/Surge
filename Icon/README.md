@@ -1,6 +1,6 @@
 # AllanRita Icon Library
 
-Version: V3.8.8
+Version: V3.8.9
 
 Apple, Google and personal additions selectable icons use repository-local PNG assets. Other author packs retain their respective source links. The MIT notice below applies only to the stated Icons8 / ZenLabs sources.
 
@@ -5003,9 +5003,9 @@ SOFTWARE.
 
 Current app records before packing: 4858
 Visible current icons: 2723
-Visible historical URLs: 3988
+Visible historical URLs: 3991
 Hidden historical URLs: 0
-Archived versions: 9486
+Archived versions: 9493
 
 ## Google Play
 
