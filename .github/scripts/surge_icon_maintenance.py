@@ -501,3 +501,15 @@ def trend_start(samples, key, byte_metric):
     # Release #300 finished URL and folder migration. Keep earlier count samples.
     floor = '2026-12-26T01:06:49Z' if byte_metric else ''
     return next((s for s in samples if s['at'] >= floor and key in s['values']), None)
+
+
+def stable_app_primary(proposed, previous):
+    """Lookup order cannot select a different region for the same published artwork."""
+    if not previous:
+        return proposed
+    old = previous.split(' · Aliases: ',1)[0]
+    new = proposed.split(' · Aliases: ',1)[0]
+    # When artwork becomes historical or current, let the current role be displayed.
+    if (' · History ' in old) != (' · History ' in new):
+        return proposed
+    return old

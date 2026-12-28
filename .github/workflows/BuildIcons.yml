@@ -100,6 +100,15 @@ jobs:
               print('::warning::Could not verify previous publication time. Interval left unreported.')
               clock={}
           print('GitHub Publish completion times:',clock)
+          # One-time title repair for the first persistent refresh. Use only names of
+          # unchanged versioned URLs. This blob cannot add files or supply icon data.
+          if previous.get('run_id')=='52196815314':
+              import base64, hashlib
+              blob=api("repos/"+os.environ['GITHUB_REPOSITORY']+"/git/blobs/34646acc5870f97cc9101ae242984b01e72745f9")
+              raw=base64.b64decode(blob['content'])
+              if hashlib.sha256(raw).hexdigest()!='7333bb491dbb3cec928855cbe58c9c501a5172bf67d73c780135904c25227c7a':
+                  raise ValueError('Prior title reference mismatch')
+              (Path(os.environ['RUNNER_TEMP'])/'apple-320-titles.json').write_bytes(raw)
           (Path(os.environ['RUNNER_TEMP'])/'icon-clock.json').write_text(json.dumps(clock))
           PY
 
@@ -2961,12 +2970,28 @@ jobs:
                       if apple_observation_key(item) not in apple_observations.get(target,set()):
                           raise ValueError('Previously recorded Apple identity lost: '+label+' '+str(item.get('original_remote_url')))
 
+          from surge_icon_maintenance import stable_app_primary
+          previous_titles={r['selectable_url']:r['name'] for r in old_ledgers['Apple-App-Store']['records']}
+          repaired_titles=0
+          if prior_capacity_report.get('run_id')=='52196815314':
+              reference=Path(os.environ['RUNNER_TEMP'])/'apple-320-titles.json'
+              pinned={r['url']:r['name'] for r in json.loads(reference.read_bytes())['icons']}
+              for url in previous_titles:
+                  exact=url+'?v='+style_old_sha[url]
+                  if exact in pinned and pinned[exact]!=previous_titles[url]:
+                      previous_titles[url]=pinned[exact]
+                      repaired_titles+=1
+          stable_titles=0
           apple_search_names={}
           for label in ('Apple-App-Store','Apple-Emoji'):
               count=0
               for record in apple_ledgers[label]['records']:
                   url=record['selectable_url']
-                  label_name=apple_search_label(record['name'],record['source_records'])
+                  primary=record['name']
+                  if label=='Apple-App-Store' and url in previous_titles:
+                      primary=stable_app_primary(primary,previous_titles[url])
+                      stable_titles+=int(primary.split(APPLE_ALIAS_MARKER,1)[0]==previous_titles[url].split(APPLE_ALIAS_MARKER,1)[0])
+                  label_name=apple_search_label(primary,record['source_records'])
                   if label_name!=record['name']:
                       count+=1
                   apple_search_names[url]=label_name
@@ -3300,6 +3325,8 @@ jobs:
               for file,obj in prepared.items()
           }
 
+          capacity_report['apple_title_audit']={'prior_titles':len(previous_titles),'restored_reference':repaired_titles,'stable_primary':stable_titles}
+          print('Apple primary title stability:',capacity_report['apple_title_audit'])
           capacity_report['publication_clock']=clock
           capacity_report['apple_lookup']=lookup_metrics
           capacity_report['apple_source_counts']=snapshot_counts

@@ -426,6 +426,15 @@ class ReleaseTests(unittest.TestCase):
         rows=[{'url':s} for s in ('current','shared','history','history')]
         self.assertEqual(source_counts(rows,{'shared'}),dict(input_rows=4,shared_rows=1,unique_sources=2,duplicate_rows=1))
 
+    def test_primary_independent_of_lookup_order(self):
+        from surge_icon_maintenance import stable_app_primary
+        old='App (QA) · iOS · Aliases: App (MY)'
+        self.assertEqual(stable_app_primary('App (MY) · iOS',old),'App (QA) · iOS')
+        h='App (MY) · Local · iOS · History 01'
+        self.assertEqual(stable_app_primary(h,old),h)
+        self.assertEqual(stable_app_primary(h[:-1]+'2',h),h)
+        self.assertEqual(stable_app_primary('New',None),'New')
+
     def test_all_series_guards(self):
         from surge_icon_maintenance import CACHE_ROOTS,series_path_audit
         def link(root,c): return root+c*64+'.png?v='+'b'*64
