@@ -1,6 +1,10 @@
-# Surge 图标库 — 当前交班（V3.8.7）
+# Surge 图标库 — 当前交班（V3.8.8）
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
+
+## Surge17 · V3.8.8 待发布验收
+
+已恢复异常监测和独立备用调度，保留原计划、3 小时补调度条件及防重。Apple 登记与历史版本上限分别为 10,000 与 20,000，两个历史文件按需分片，增加缓存轮询状态、增量传输、发布间隔与来源统计、四库同图路径校验。核对真实 Build、Publish、发布后的容量和订阅报告、变更文件及历史映射。Google 新增保持暂停，低清匹配继续排除。
 
 ## Surge17 · V3.8.7 已发布并验收
 

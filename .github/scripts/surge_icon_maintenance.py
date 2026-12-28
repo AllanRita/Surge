@@ -427,26 +427,74 @@ def apple_canonical_target(paths, transformed, prior_targets, published):
         p not in published, p))
 
 
-def app_path_audit(previous, current):
-    """Detect an unchanged App Store image losing its published address."""
+CACHE_OWNERS = dict(zip(CACHE_ROOTS, ('Apple-App-Store', 'Google-Play', 'Apple-Flags', 'Apple-Emoji')))
+
+
+def series_path_audit(previous, current):
+    """Protect published paths within each platform. Emoji may share a Flags URL."""
     def by_digest(urls):
         result = {}
         for url in urls:
-            if not url.startswith(APP_PNG):
+            if not url.startswith(CACHE_ROOTS):
                 continue
-            path, sep, digest = url.partition('?v=')
-            if not sep or not APP_KEY.fullmatch(path) or not re.fullmatch('[0-9a-f]{64}', digest):
-                raise ValueError('Invalid App Store cache entry')
-            if digest in result and result[digest] != path:
-                raise ValueError('Multiple App Store paths for identical bytes')
-            result[digest] = path
+            path, sep, version = url.partition('?v=')
+            if not sep or not APP_KEY.fullmatch(path) or not re.fullmatch('[0-9a-f]{64}', version):
+                raise ValueError('Invalid versioned cache entry')
+            owner = CACHE_OWNERS[path.rsplit('/',1)[0]+'/']
+            key = ('Google' if owner == 'Google-Play' else 'Apple', version)
+            if key in result and result[key][1] != path:
+                raise ValueError('Multiple published paths for identical series bytes')
+            result[key] = (owner, path)
         return result
     old, new = by_digest(previous), by_digest(current)
-    common = old.keys() & new.keys()
-    moved = [digest for digest in common if old[digest] != new[digest]]
-    if moved:
-        raise ValueError('Unchanged App Store PNG moved: '+old[min(moved)]+' -> '+new[min(moved)])
-    return dict(stable=len(common), added=len(new)-len(common), removed=len(old)-len(common))
+    stats = {o:dict(stable=0, added=0, removed=0) for o in CACHE_OWNERS.values()}
+    for key, (owner,path) in old.items():
+        if key in new and new[key][1] != path:
+            raise ValueError('Unchanged '+owner+' PNG moved: '+path+' -> '+new[key][1])
+        stats[owner]['stable' if key in new else 'removed'] += 1
+    for key in new.keys() - old.keys():
+        stats[new[key][0]]['added'] += 1
+    return stats
+
+
+def app_path_audit(previous, current):
+    return series_path_audit(previous,current)['Apple-App-Store']
+
+
+def source_counts(rows, excluded=()):
+    """Distinguish shared flag references from duplicate source rows."""
+    urls = [r['url'] for r in rows if r['url'] not in excluded]
+    unique = len(set(urls))
+    return dict(input_rows=len(rows), shared_rows=len(rows)-len(urls),
+                unique_sources=unique, duplicate_rows=len(urls)-unique)
+
+
+def refresh_plan(keys, state, now, elapsed):
+    """Schedule previously cached IDs only. New IDs always take precedence in Build."""
+    import math
+    if not isinstance(state,dict) or not set(state).issubset(keys):
+        raise ValueError('Invalid Apple refresh key')
+    for row in state.values():
+        if (not isinstance(row,dict) or type(row.get('at')) is not int or
+                not 0 < row['at'] <= now or type(row.get('ok')) is not bool):
+            raise ValueError('Invalid Apple refresh time or result')
+    # Aim for a three-day sweep. Keep the original upper bound and request spacing.
+    budget = min(240, max(60, math.ceil(len(keys) * min(elapsed, 72*3600) / (72*3600))))
+    unknown, failed, due = [], [], []
+    for key in keys:
+        if key not in state:
+            unknown.append(key)
+        elif not state[key]['ok']:
+            if now-state[key]['at'] >= 6*3600:
+                failed.append(key)
+        elif now-state[key]['at'] >= 24*3600:
+            due.append(key)
+    failed.sort(key=lambda k:state[k]['at'])
+    due.sort(key=lambda k:state[k]['at'])
+    urgent = min(budget//4,len(failed))
+    queue = failed[:urgent] + unknown + due + failed[urgent:]
+    return queue[:budget], dict(budget=budget, eligible=len(queue), not_yet_checked=len(unknown),
+                                retry_due=len(failed), cooling=len(keys)-len(queue))
 
 
 def trend_start(samples, key, byte_metric):

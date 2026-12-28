@@ -83,7 +83,7 @@ class WorkflowTests(unittest.TestCase):
         rules=(root/'Icon/ICON-LIBRARY-MANAGEMENT-RULES.md').read_text()
         for marker in ('migration_window=False','Global permanent deletion validation: PASS','Local physical asset/history one-to-one coverage: PASS','App Store selectable rounded square coverage: PASS','Regional strategy exact selectable names: PASS','Full subscription coverage: PASS','Apple flag search identity coverage: PASS','sha256','git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon','.github/scripts/surge_icon_maintenance.py'):
             self.assertIn(marker,w)
-        for key,text in [('MAX_APPS','登记上限 7500'),('MAX_APPLE_HISTORY','Apple 历史版本 14000'),('MAX_HISTORY','Google 历史状态 12000')]:
+        for key,text in [('MAX_APPS','登记上限 10000'),('MAX_APPLE_HISTORY','Apple 历史版本 20000'),('MAX_HISTORY','Google 历史状态 12000')]:
             m=re.search(r'^\s*'+key+r'\s*=\s*(\d+)',w,re.M)
             self.assertIsNotNone(m)
             self.assertIn(m.group(1),text)
@@ -293,6 +293,150 @@ class AuthorDailyTests(unittest.TestCase):
         self.assertEqual(author_probe_batch(pairs,5,3,{'f','a','c'}),[pairs[1],pairs[3],pairs[4]])
         self.assertEqual(author_probe_batch([],0,3,set()),[])
         self.assertEqual(author_probe_batch(pairs,1,180,set('abcdef')),[])
+
+
+class ReleaseTests(unittest.TestCase):
+    def test_history_split_and_corrupt(self):
+        from surge_icon_release import LEDGER, VERSIONS, pack_history, unpack_history, part_names
+        from unittest.mock import patch
+        for path,doc in [(LEDGER,dict(schema_version=3,records=[{'source_records':[dict(name=str(i))]} for i in range(19)],unmapped_source_records=[{'name':'曾用名'}])),
+                         (VERSIONS,dict(name='记录',apps={str(i):[i] for i in range(11)},archived_icons=['a'],local_assets=[]))]:
+            raw=json_blob(doc)
+            self.assertEqual(pack_history(path,raw),{path:raw})
+            parts=pack_history(path,raw,True)
+            self.assertEqual(unpack_history(path,parts[path],parts.__getitem__),doc)
+            first=part_names(path)[0]
+            self.assertEqual(len(parts),5)
+            bad=dict(parts)
+            bad[first]+=b' '
+            with self.assertRaises(ValueError): unpack_history(path,parts[path],bad.__getitem__)
+            with self.assertRaises(KeyError): unpack_history(path,parts[path],{}.__getitem__)
+            for field,invalid in [('path','../outside.json'),('sha256','bad')]:
+                import json
+                manifest=json.loads(parts[path])
+                manifest['parts'][0][field]=invalid
+                with self.assertRaises(ValueError): unpack_history(path,json_blob(manifest),parts.__getitem__)
+            with patch('surge_icon_release.MAX_BYTES',1):
+                with self.assertRaises(ValueError): pack_history(path,raw)
+
+    def test_automatic_split(self):
+        from surge_icon_release import LEDGER, pack_history, read_history
+        from unittest.mock import patch
+        from tempfile import TemporaryDirectory
+        doc=dict(records=[dict(i=i,x='x'*80) for i in range(100)],unmapped_source_records=[])
+        raw=json_blob(doc)
+        with TemporaryDirectory() as tmp, patch('surge_icon_release.MAX_BYTES', len(raw)*10//7):
+            root=Path(tmp)
+            parts=pack_history(LEDGER,raw)
+            self.assertEqual(len(parts),5)
+            (root/LEDGER).parent.mkdir(parents=True)
+            for k,v in parts.items(): (root/k).write_bytes(v)
+            self.assertEqual(read_history(root,LEDGER),(doc,True))
+            (root/(LEDGER[:-5]+'.part-07.json')).write_text('{}')
+            with self.assertRaises(ValueError): read_history(root,LEDGER)
+
+    def test_delta_round_trip(self):
+        import subprocess
+        from tempfile import TemporaryDirectory
+        from surge_icon_release import make_bundle, restore_bundle, verify_release, BASE_FILE, CLEANUP
+        with TemporaryDirectory() as tmp:
+            repo=Path(tmp)/'build'
+            repo.mkdir()
+            icon=repo/'Icon'
+            (icon/'Workflow-Data').mkdir(parents=True)
+            (icon/'All.json').write_text('old')
+            (icon/'unchanged.png').write_bytes(b'stable')
+            def git(*args):
+                return subprocess.check_output(['git', *args],cwd=repo,text=True).strip()
+            git('init','-q')
+            git('add','Icon')
+            git('-c','user.name=Test','-c','user.email=test@example.org','commit','-qm','test')
+            base=git('rev-parse','HEAD')
+            folder=Path(tmp)/'delta'
+            published=Path(tmp)/'publish'
+            import shutil
+            shutil.copytree(icon,published)
+            (icon/'All.json').write_text('new')
+            (icon/BASE_FILE).write_text(base+'\n')
+            (icon/CLEANUP).write_text('{}')
+            asset='Personal-Icon-Libraries/Apple-Series/Local-Icon-Assets/Apple-App-Store-Assets/'+'a'*64+'.png'
+            (icon/asset).parent.mkdir(parents=True)
+            (icon/asset).write_bytes(b'new-image')
+            sha=make_bundle(repo,folder,base)
+            self.assertEqual(len(list(folder.glob('*.bin'))),4)
+            self.assertNotIn('unchanged.png',(folder/'manifest.json').read_text())
+            with self.assertRaises(ValueError): restore_bundle(published,folder,sha,'bad')
+            with self.assertRaises(ValueError): restore_bundle(published,folder,'bad',base)
+            restore_bundle(published,folder,sha,base)
+            allowed={str(published/'All.json'),str(published/asset)}
+            verify_release(published,folder,sha,base,allowed)
+            with self.assertRaises(ValueError): verify_release(published,folder,sha,base,set())
+            (published/'unchanged.png').write_bytes(b'changed')
+            with self.assertRaises(ValueError): verify_release(published,folder,sha,base,allowed)
+            first=folder/'000000.bin'
+            first.write_bytes(b'tamper')
+            with self.assertRaises(ValueError): restore_bundle(published,folder,sha,base)
+            first.unlink()
+            with self.assertRaises(ValueError): restore_bundle(published,folder,sha,base)
+
+    def test_restricted_paths(self):
+        from surge_icon_release import destination
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            (root/'Workflow-Data').symlink_to(root)
+            for name in ['../Rule/file.json','.github/scripts/test.py','/etc/a','All.json/../file','Workflow-Data/x.json','Personal-Icon-Libraries/.git/info.json']:
+                with self.assertRaises(ValueError): destination(root,name)
+
+    def test_real_publish_clock(self):
+        from surge_icon_release import release_clock
+        from base64 import b64encode
+        def api(path):
+            if '/commits?' in path: return [{'sha':'abc'},{'sha':'def'}]
+            if '/contents/' in path:
+                return {'content':b64encode(json_blob({'run_id':'320' if path.endswith('abc') else '318'}))}
+            end='2026-12-27T23:49:17Z' if '/320/' in path else '2026-12-27T23:15:20Z'
+            return {'jobs':[dict(name='build',conclusion='success'),dict(name='publish',conclusion='success',completed_at=end)]}
+        self.assertEqual(release_clock(api,'test','320')['last_interval_seconds'],2037)
+        with self.assertRaises(ValueError): release_clock(api,'test','321')
+        def skipped(path):
+            data=api(path)
+            if '/jobs?' in path: data['jobs'][1]['conclusion']='skipped'
+            return data
+        with self.assertRaises(ValueError): release_clock(skipped,'test','320')
+
+    def test_persistent_refresh(self):
+        from surge_icon_maintenance import refresh_plan
+        now=200000
+        state={'a':dict(at=now-100,ok=True),'b':dict(at=now-21600,ok=False),
+               'c':dict(at=now-90000,ok=True),'d':dict(at=now-21599,ok=False)}
+        batch,stats=refresh_plan(list('abcde'),state,now,3600)
+        self.assertEqual(batch,['b','e','c'])
+        self.assertEqual(stats['cooling'],2)
+        keys=[str(i) for i in range(4828)]
+        first=refresh_plan(keys,{},now,3600)[0]
+        self.assertEqual(len(first),68)
+        second=refresh_plan(keys,{k:dict(at=now,ok=True) for k in first},now+3600,3600)[0]
+        self.assertFalse(set(first)&set(second))
+        self.assertEqual(len(refresh_plan(keys,{},now,86400)[0]),240)
+        with self.assertRaises(ValueError): refresh_plan(['x'],{'x':dict(at=now+1,ok=True)},now,0)
+
+    def test_snapshot_counts(self):
+        from surge_icon_maintenance import source_counts
+        rows=[{'url':s} for s in ('current','shared','history','history')]
+        self.assertEqual(source_counts(rows,{'shared'}),dict(input_rows=4,shared_rows=1,unique_sources=2,duplicate_rows=1))
+
+    def test_all_series_guards(self):
+        from surge_icon_maintenance import CACHE_ROOTS,series_path_audit
+        def link(root,c): return root+c*64+'.png?v='+'b'*64
+        for root in CACHE_ROOTS:
+            with self.assertRaises(ValueError): series_path_audit([link(root,'1')],[link(root,'2')])
+        app,google,flag,emoji=CACHE_ROOTS
+        urls=[link(app,'0'),link(google,'1')]
+        stats=series_path_audit(urls,urls)
+        self.assertEqual(stats['Apple-App-Store']['stable'],1)
+        self.assertEqual(stats['Google-Play']['stable'],1)
+        with self.assertRaises(ValueError): series_path_audit([link(flag,'0')],[link(emoji,'0')])
 
 
 if __name__=='__main__': unittest.main()

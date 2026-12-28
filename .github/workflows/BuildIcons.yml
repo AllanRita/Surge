@@ -11,6 +11,7 @@ on:
       - '.github/workflows/BuildIcons.yml'
       - '.github/icon-watchdog.json'
       - '.github/scripts/surge_icon_maintenance.py'
+      - '.github/scripts/surge_icon_release.py'
       - '.github/scripts/test_surge_icon_maintenance.py'
       # Trigger once for manual personal additions/removals; generated output and Rule/ are excluded.
       - 'Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Registration-Index.json'
@@ -55,8 +56,12 @@ jobs:
           echo "Last icon report commit: $published; age: ${age}s; threshold: ${minimum}s; build due: $due" >> "$GITHUB_STEP_SUMMARY"
   build:
     needs: freshness
+    permissions:
+      contents: read
+      actions: read
     outputs:
       base_sha: ${{ steps.build_base.outputs.sha }}
+      manifest_sha: ${{ steps.delta.outputs.digest }}
     if: github.ref == 'refs/heads/main' && needs.freshness.outputs.due == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 120
@@ -75,6 +80,28 @@ jobs:
           sha="$(git rev-parse HEAD)"
           printf '%s\n' "$sha" > Icon/Workflow-Data/Build-Base-SHA.txt
           printf 'sha=%s\n' "$sha" >> "$GITHUB_OUTPUT"
+
+      - name: Resolve previous successful publish times
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os, subprocess, sys
+          from pathlib import Path
+          sys.path.insert(0,'.github/scripts')
+          from surge_icon_release import release_clock
+          def api(path):
+              return json.loads(subprocess.check_output(['gh','api',path],timeout=25))
+          previous=json.loads(Path('Icon/Workflow-Data/Capacity-Report.json').read_bytes())
+          try:
+              clock=release_clock(api,os.environ['GITHUB_REPOSITORY'],previous['run_id'])
+          except (ValueError, KeyError, TypeError, subprocess.SubprocessError):
+              print('::warning::Could not verify previous publication time. Interval left unreported.')
+              clock={}
+          print('GitHub Publish completion times:',clock)
+          (Path(os.environ['RUNNER_TEMP'])/'icon-clock.json').write_text(json.dumps(clock))
+          PY
 
       - name: Install SVG rasterizer
         run: sudo apt-get update && sudo apt-get install -y librsvg2-bin python3-pil
@@ -99,9 +126,10 @@ jobs:
           from surge_icon_maintenance import (OfficialPlayIdentity, choose_official_play_icon, unpack_candidates, pack_candidates, shard_sizes, shard_index, candidate_size, CANDIDATE_LIMIT, SHARDS, shard_path)
 
           from surge_icon_maintenance import transport_url, capacity_margin, cache_audit, track_failures, normalize_series, relocate_series, app_urls, move_surge, separate_surge, author_review
-          from surge_icon_maintenance import apple_canonical_target, app_path_audit, trend_start
+          from surge_icon_maintenance import apple_canonical_target, series_path_audit, trend_start, refresh_plan, source_counts
+          from surge_icon_release import SECTIONS, part_names, pack_history, read_history
           from surge_icon_maintenance import author_plan, saved_review, author_probe_batch
-          VERSION = '3.8.7'
+          VERSION = '3.8.8'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -109,8 +137,8 @@ jobs:
 
           MAX_BYTES = 12*1024*1024
           MAX_ICONS = 40000  # Keep the independent output byte limit and coverage checks.
-          MAX_APPS = 7500  # Bounded Apple regional registrations.
-          MAX_APPLE_HISTORY = 14000  # Separate Apple version budget; Google stays at its existing limit.
+          MAX_APPS = 10000  # Bounded Apple regional registrations.
+          MAX_APPLE_HISTORY = 20000  # Separate Apple version budget; Google stays at its existing limit.
           MAX_HISTORY = 12000  # Google history capacity, with independent byte guard.
           GOOGLE_NEW_ICONS_PAUSED = True  # User-authorized pause; retain existing library and safety maintenance.
           CHECK_LIMIT = 60
@@ -264,7 +292,10 @@ jobs:
                   raise ValueError('Unsafe file path: '+file)
               return p
 
+          apple_history_inputs={path:read_history(Path('Icon'),path) for path in SECTIONS}
           def read(file,default=None):
+              if file in apple_history_inputs:
+                  return app_urls(apple_history_inputs[file][0])
               p=safe_path(file)
               if not p.exists():
                   return default
@@ -439,12 +470,9 @@ jobs:
               if level!='normal': print('::warning::Capacity '+label+': '+str(count)+'/'+str(limit)+' ('+level+')')
               return {'used':count,'limit':limit,'remaining':max(0,limit-count),'level':level}
           prior_capacity_report=read('Workflow-Data/Capacity-Report.json',{})
-          prior_report_time=prior_capacity_report.get('checked_at')
-          hours_since_previous_publication=None
-          if isinstance(prior_report_time,str):
-              try: hours_since_previous_publication=round((datetime.now(timezone.utc)-datetime.fromisoformat(prior_report_time.replace('Z','+00:00'))).total_seconds()/3600,2)
-              except ValueError: pass
-          if hours_since_previous_publication is not None and hours_since_previous_publication>=3:
+          clock=json.loads((Path(os.environ['RUNNER_TEMP'])/'icon-clock.json').read_text())
+          last_published=clock.get('last_epoch')
+          if last_published is not None and int(time.time())-last_published>=10800:
               print('::warning::Icon publication gap >=3 hours; check schedule and queued/failed runs')
           prior_all_count=len((read('All.json') or {'icons':[]})['icons'])
           prior_apple_versions=sum(len(v) for v in read('Workflow-Data/Apple-App-Store-History-State.json',{'apps':{}})['apps'].values())
@@ -455,6 +483,7 @@ jobs:
           if subscription_discovery_paused: apple_pause_reasons.append('subscription')
           if capacity_level(len(apps),MAX_APPS)=='critical': apple_pause_reasons.append('apple_registrations')
           if capacity_level(prior_apple_versions,MAX_APPLE_HISTORY)=='critical': apple_pause_reasons.append('apple_history_versions')
+          apple_capacity_paths+=tuple(part for path,(_,split) in apple_history_inputs.items() if split for part in part_names(path))
           for rel in apple_capacity_paths:
               path=safe_path(rel)
               if path.is_file() and capacity_level(path.stat().st_size,MAX_BYTES)=='critical':
@@ -873,16 +902,20 @@ jobs:
           skipped=[]
           new_versions=0
 
-          # Prioritize uncached registrations, then rotate cached refreshes daily.
-          # Keep Apple's request pacing unchanged and retain cached artwork.
+          # Only real lookup attempts advance the per-registration clock.
           apple_deadline=time.monotonic()+75*60
-          apple_new=[a for a in apps if a['country']+':'+str(a['app_id']) not in old_cache]
-          apple_cached=[a for a in apps if a['country']+':'+str(a['app_id']) in old_cache]
-          if apple_cached:
-              offset=(int(time.time()//86400)*240)%len(apple_cached)
-              apple_cached=apple_cached[offset:]+apple_cached[:offset]
-          apple_refresh_keys={a['country']+':'+str(a['app_id']) for a in apple_new+apple_cached[:240]}
-          print('Apple lookup plan:',len(apple_new),'new;',min(240,len(apple_cached)),'cached refresh;',len(apps),'registered')
+          def app_key(a):
+              return a['country']+':'+str(a['app_id'])
+          apple_new=[a for a in apps if app_key(a) not in old_cache]
+          apple_cached=[a for a in apps if app_key(a) in old_cache]
+          refresh_state=saved.get('lookup_state',{})
+          now=int(time.time())
+          elapsed=max(0,now-last_published) if last_published is not None else 3600
+          selected,lookup_metrics=refresh_plan([app_key(a) for a in apple_cached],refresh_state,now,elapsed)
+          apple_refresh_keys=set(selected) | {app_key(a) for a in apple_new}
+          lookup_metrics.update(new_requested=len(apple_new),cached_requested=len(selected))
+          print('Apple lookup plan:',len(apple_new),'new;',len(selected),'cached refresh;',len(apps),'registered')
+          lookup_attempts=0
           for a in apple_new+apple_cached:
               key=a['country']+':'+str(a['app_id'])
               versions=history.setdefault(key,[])
@@ -890,11 +923,15 @@ jobs:
               remember(versions,a.get('fallback_url'))
               remember(versions,old_cache.get(key))
 
+              attempted=False
               try:
                   if key not in apple_refresh_keys:
                       raise TimeoutError('Deferred cached refresh')
                   if time.monotonic()>=apple_deadline:
                       raise TimeoutError('Apple lookup time budget exhausted')
+                  attempted=True
+                  lookup_attempts+=1
+                  refresh_state[key]={'at':int(time.time()),'ok':False}
                   response=fetch(
                       lookup(a),
                       attempts=1,
@@ -926,6 +963,7 @@ jobs:
 
                   if not artwork:
                       raise ValueError('Missing trusted Apple artwork')
+                  refresh_state[key]['ok']=True
 
               except Exception:
                   artwork=old_cache.get(key) or a.get('fallback_url')
@@ -939,6 +977,9 @@ jobs:
 
                   if key in apple_refresh_keys:
                       warnings.append(a['name'])
+              finally:
+                  if attempted and time.monotonic()<apple_deadline:
+                      time.sleep(3.2)
 
               before=len(versions)
               remember(versions,artwork)
@@ -962,8 +1003,10 @@ jobs:
                   if unquote(u)!=unquote(artwork)
               )
 
-              if key in apple_refresh_keys and time.monotonic()<apple_deadline:
-                  time.sleep(3.2)
+          refresh_state={k:v for k,v in refresh_state.items() if k in cache}
+          lookup_metrics.update(attempted=lookup_attempts, fallback=len(warnings), deferred=len(skipped),
+                                tracked=len(refresh_state), budget_deferred=len(apple_refresh_keys)-lookup_attempts)
+          print('Apple persistent refresh:',lookup_metrics)
 
           if sum(len(v) for v in history.values())>MAX_APPLE_HISTORY:
               raise ValueError('History capacity exceeded')
@@ -2005,7 +2048,12 @@ jobs:
           flag_snapshot_covered=len(flag_snapshot_expected & flag_snapshot_files)
           if flag_snapshot_covered<flag_snapshot_saved:
               raise ValueError('Apple snapshot count mismatch')
-          print('Apple flags snapshot:',flag_snapshot_saved,'unique validated;',flag_snapshot_failed,'deferred;',len(flag_snapshot_files),'total files;',len(apple_flags)-len(flag_snapshot_rows),'duplicate input rows')
+          snapshot_counts={}
+          stats=source_counts(apple_flags)
+          if stats['unique_sources']!=len(flag_snapshot_rows):
+              raise ValueError('Apple snapshot source count mismatch')
+          snapshot_counts['Apple-Flags']=stats
+          print('Apple flags snapshot:',flag_snapshot_saved,'unique validated;', flag_snapshot_failed,'deferred;',stats)
           # Expose verified local copies as alternate selectable icons, without removing original URLs.
           local_flags=[]
           for url,row in flag_snapshot_rows.items():
@@ -2069,7 +2117,11 @@ jobs:
           emoji_snapshot_covered=len(emoji_snapshot_expected & emoji_snapshot_files)
           if emoji_snapshot_covered<emoji_snapshot_saved:
               raise ValueError('Apple snapshot count mismatch')
-          print('Apple emoji snapshot:',emoji_snapshot_saved,'unique validated;',emoji_snapshot_failed,'deferred;',len(emoji_snapshot_files),'total files;',len(emoji)-len(emoji_snapshot_rows),'duplicate input rows')
+          stats=source_counts(emoji,flag_local_by_original)
+          if stats['unique_sources']!=len(emoji_snapshot_rows):
+              raise ValueError('Apple snapshot source count mismatch')
+          snapshot_counts['Apple-Emoji']=stats
+          print('Apple emoji snapshot:',emoji_snapshot_saved,'unique validated;', emoji_snapshot_failed,'deferred;',stats)
           # Expose verified local copies as alternate selectable icons, without removing original URLs.
           local_emoji=[]
           for url,row in emoji_snapshot_rows.items():
@@ -2148,7 +2200,11 @@ jobs:
           current_snapshot_covered=len(current_snapshot_expected & current_snapshot_files)
           if current_snapshot_covered<current_snapshot_saved:
               raise ValueError('Apple snapshot count mismatch')
-          print('Apple current snapshot:',current_snapshot_saved,'unique validated;',current_snapshot_failed,'deferred;',len(current_snapshot_files),'total files;',len(current)-len(current_snapshot_rows),'duplicate input rows')
+          stats=source_counts(current+historical)
+          if stats['unique_sources']!=len(current_snapshot_rows):
+              raise ValueError('Apple snapshot source count mismatch')
+          snapshot_counts['Apple-App-Store']=stats
+          print('Apple current snapshot:',current_snapshot_saved,'unique validated;', current_snapshot_failed,'deferred;',stats)
           # Only remove historical PNGs after every historical URL has a verified Current asset.
           historical_source_urls={r['url'] for r in historical}
           migrated_history_urls={u for u in historical_source_urls if hashlib.sha256(u.encode()).hexdigest()+'.png' in current_snapshot_files}
@@ -2696,7 +2752,8 @@ jobs:
           prepared['Workflow-Data/Apple-App-Store-History-State.json']={
               'apps':history,
               'checks':checks,
-              'cursor':cursor
+              'cursor':cursor,
+              'lookup_state':refresh_state
           }
 
           candidate_manifest,candidate_parts=pack_candidates(google_candidates,google_next_cursor,chart_results,google_identity_health)
@@ -3093,6 +3150,7 @@ jobs:
               'by_classification':apple_duplicate_summary['by_classification']
           },ensure_ascii=False))
 
+          hours_since_previous_publication=round((time.time()-last_published)/3600,2) if last_published is not None else None
           capacity_report={'schema_version':1,'checked_at':utc_stamp(),'thresholds_percent':[70,80,90],'auto_discovery_paused':{'apple':apple_discovery_paused,'google':google_discovery_paused},'apple_discovery_pause_reasons':apple_pause_reasons,'apple_discovery_slots_at_start':apple_discovery_slots,'google_promotion_paused':google_promotion_paused,'google_new_icons_owner_paused':GOOGLE_NEW_ICONS_PAUSED,'google_candidate_capacity_deferred':google_capacity_deferred,'google_candidate_shards':SHARDS,'google_identity_health':google_identity_health,'hours_since_previous_publication':hours_since_previous_publication,'run_id':os.environ.get('GITHUB_RUN_ID'),'counts':{label:capacity_item(label,count,limit) for label,count,limit in [('subscription',subscription_count,MAX_ICONS),('apple_registrations',len(apple_registration['ios_apps']),MAX_APPS),('apple_history_versions',sum(len(v) for v in history.values()),MAX_APPLE_HISTORY),('google_history_urls',len(google_archive),MAX_HISTORY),('google_candidates',len(google_candidates),CANDIDATE_LIMIT)]}}
           apple_localization_counts={}
           for file,payload in prepared.items():
@@ -3242,6 +3300,16 @@ jobs:
               for file,obj in prepared.items()
           }
 
+          capacity_report['publication_clock']=clock
+          capacity_report['apple_lookup']=lookup_metrics
+          capacity_report['apple_source_counts']=snapshot_counts
+          capacity_report['apple_history_storage']={}
+          for path,(_,split) in apple_history_inputs.items():
+              raw=encoded[path]
+              parts=pack_history(path,raw,split)
+              encoded.update(parts)
+              capacity_report['apple_history_storage'][path]={'logical_bytes':len(raw),'shards':len(parts)-1}
+          print('Apple history storage:',capacity_report['apple_history_storage'])
           encoded['README.md']=(
               '\n'.join(lines)+'\n'
           ).encode('utf-8')
@@ -3333,8 +3401,12 @@ jobs:
           prior_all=safe_path('All.json')
           prior_rows=json.loads(prior_all.read_text(encoding='utf-8'))['icons'] if prior_all.exists() else []
           capacity_report['cache_audit']=cache_audit((r['url'] for r in prior_rows),versioned_all)
-          capacity_report['app_path_audit']=app_path_audit((r['url'] for r in prior_rows),versioned_all)
-          print('Unchanged App Store PNG path preservation: PASS',capacity_report['app_path_audit'])
+          path_checks=series_path_audit((r['url'] for r in prior_rows),versioned_all)
+          if any(item['stable']+item['added']!=len(version_groups[label]) for label,item in path_checks.items()):
+              raise ValueError('Versioned series inventory mismatch')
+          capacity_report['series_path_audit']=path_checks
+          capacity_report['app_path_audit']=path_checks['Apple-App-Store']
+          print('Unchanged PNG path preservation: PASS',path_checks)
           print('Version URL comparison:',capacity_report['cache_audit'])
           if capacity_report['emoji_retry']['due']:
               print('::warning::Emoji retries still due after backfill')
@@ -3424,38 +3496,26 @@ jobs:
 
           PY
 
+      - name: Package verified changes
+        id: delta
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os, sys, subprocess
+          from pathlib import Path
+          sys.path.insert(0,'.github/scripts')
+          from surge_icon_release import make_bundle
+          base=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          sha=make_bundle(Path('.'),Path(os.environ['RUNNER_TEMP'])/'icon-delta',base)
+          with open(os.environ['GITHUB_OUTPUT'],'a') as out:
+              print('digest='+sha,file=out)
+          PY
+
       - name: Upload validated indexes
         uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
           name: validated-indexes
-          path: |
-            Icon/All.json
-            Icon/README.md
-            Icon/Personal-Icon-Libraries/Google-Series/README.md
-            Icon/Workflow-Data/Apple-App-Store-Cache.json
-            Icon/Workflow-Data/Apple-App-Store-History-State.json
-            Icon/Workflow-Data/Google-Play-History-State.json
-            Icon/Workflow-Data/Google-Play-Discovery-Candidates.json
-            Icon/Workflow-Data/Google-Play-Discovery-Candidates/*.json
-            Icon/Workflow-Data/Source-Cache.json
-            Icon/Workflow-Data/Emoji-Retry-State.json
-            Icon/Workflow-Data/Apple-Emoji-Source-Record.json
-            Icon/Workflow-Data/HD-Coverage-Report.json
-            Icon/Workflow-Data/Apple-PNG-Duplicate-Audit.json
-            Icon/Workflow-Data/External-Author-Quality-Report.json
-            Icon/Workflow-Data/Capacity-Report.json
-            Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Local-Icon-Assets/*.png
-            Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Surge-System-Assets/*.png
-            Icon/Workflow-Data/Apple-PNG-Canonical-Map.json
-            Icon/Workflow-Data/Build-Base-SHA.txt
-            Icon/Workflow-Data/Apple-History-Asset-Deletion-Manifest.json
-            Icon/Authors-Icon-Libraries/**/*.json
-            Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Assets/*.png
-            Icon/Personal-Icon-Libraries/**/*.json
-            Icon/Personal-Icon-Libraries/Google-Series/Local-Icon-Assets/Google-Play-Assets/*.png
-            Icon/Personal-Icon-Libraries/Apple-Series/Local-Icon-Assets/Apple-Flags-Assets/*.png
-            Icon/Personal-Icon-Libraries/Apple-Series/Local-Icon-Assets/Apple-Emoji-Assets/*.png
-            Icon/Personal-Icon-Libraries/Apple-Series/Local-Icon-Assets/Apple-App-Store-Assets/*.png
+          path: ${{ runner.temp }}/icon-delta/
           if-no-files-found: error
           retention-days: 1
 
@@ -3475,10 +3535,20 @@ jobs:
         uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
         with:
           name: validated-indexes
-          path: Icon
+          path: ${{ runner.temp }}/icon-delta
       - name: Verify build base commit
+        env:
+          MANIFEST_SHA: ${{ needs.build.outputs.manifest_sha }}
         run: |
           set -euo pipefail
+          python3 - <<'PY'
+          import os, sys, subprocess
+          from pathlib import Path
+          sys.path.insert(0,'.github/scripts')
+          from surge_icon_release import restore_bundle
+          base=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          restore_bundle(Path('Icon'),Path(os.environ['RUNNER_TEMP'])/'icon-delta',os.environ['MANIFEST_SHA'],base)
+          PY
           build_sha="$(cat Icon/Workflow-Data/Build-Base-SHA.txt)"
           checkout_sha="$(git rev-parse HEAD)"
           if [[ "$build_sha" != "$checkout_sha" ]]; then
@@ -3489,6 +3559,7 @@ jobs:
       - name: Commit validated indexes only
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MANIFEST_SHA: ${{ needs.build.outputs.manifest_sha }}
         run: |
           set -euo pipefail
 
@@ -3707,6 +3778,14 @@ jobs:
           files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Apple-Series/Local-Icon-Assets/Apple-Emoji-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
           files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Apple-Series/Local-Icon-Assets/Apple-App-Store-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
           files += [str(p) for p in Path('Icon/Personal-Icon-Libraries/Google-Series/Local-Icon-Assets/Google-Play-Assets').glob('*.png') if p.is_file() and not p.is_symlink() and re.fullmatch(r'[0-9a-f]{64}\.png',p.name)]
+          import os
+          from surge_icon_release import SECTIONS, part_names, read_history, verify_release
+          for path in SECTIONS:
+              doc,split=read_history(Path('Icon'),path)
+              if split:
+                  files.extend('Icon/'+p for p in part_names(path))
+          base=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+          verify_release(Path('Icon'),Path(os.environ['RUNNER_TEMP'])/'icon-delta',os.environ['MANIFEST_SHA'],base,set(files))
           for start in range(0,len(files),500):
               subprocess.check_call(['git','add','--',*files[start:start+500]])
           # Stage History-Archive changes from the existing parent directory.
@@ -3761,7 +3840,7 @@ jobs:
             for attempt in 1 2 3 4 5; do
               git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" fetch --depth=1 origin main
               # Never publish stale artifacts over newer icon inputs or outputs.
-              if ! git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon .github/workflows/BuildIcons.yml .github/scripts/surge_icon_maintenance.py .github/scripts/test_surge_icon_maintenance.py; then
+              if ! git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon .github/workflows/BuildIcons.yml .github/scripts/surge_icon_maintenance.py .github/scripts/surge_icon_release.py .github/scripts/test_surge_icon_maintenance.py; then
                 echo "Icon inputs or outputs changed during build; rebuild from latest main." >&2
                 exit 1
               fi
