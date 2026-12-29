@@ -5072,9 +5072,9 @@ SOFTWARE.
 
 Current app records before packing: 4927
 Visible current icons: 2785
-Visible historical URLs: 4483
+Visible historical URLs: 4563
 Hidden historical URLs: 0
-Archived versions: 9890
+Archived versions: 9903
 
 ## Google Play
 
