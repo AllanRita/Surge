@@ -5122,14 +5122,15 @@ SOFTWARE.
 - [972986352](https://apps.apple.com/gb/app/id972986352)
 - [647268330](https://apps.apple.com/gb/app/id647268330)
 - [6745274862](https://apps.apple.com/gb/app/id6745274862)
+- [414706506](https://apps.apple.com/au/app/id414706506)
 
 ## Apple icon history
 
-Current app records before packing: 4982
+Current app records before packing: 4983
 Visible current icons: 2824
-Visible historical URLs: 5101
+Visible historical URLs: 5117
 Hidden historical URLs: 0
-Archived versions: 10223
+Archived versions: 10254
 
 ## Google Play
 
