@@ -637,4 +637,175 @@ class CapacityAndTimingTests(unittest.TestCase):
         self.assertEqual(check(0,'','workflow_dispatch')['due'],'true')
 
 
+
+class IconDeliveryTests(unittest.TestCase):
+    @staticmethod
+    def png(value=31, extra=b'', size=160):
+        import struct, zlib
+        def chunk(tag, data):
+            return struct.pack('>I',len(data))+tag+data+struct.pack('>I',zlib.crc32(tag+data))
+        header=struct.pack('>IIBBBBB',size,size,8,6,0,0,0)
+        body=zlib.compress((b'\0'+bytes([value,32,50,128])*size)*size,0)
+        return (b'\x89PNG\r\n\x1a\n'+chunk(b'IHDR',header)+chunk(b'tEXt',b'surge_style\0test')
+                +extra+chunk(b'IDAT',body[:25])+chunk(b'IDAT',body[25:])+chunk(b'IEND',b''))
+
+    def test_preserve_stream_metadata_pixels_and_alpha(self):
+        from surge_icon_delivery import repack,png_stream
+        from PIL import Image
+        from io import BytesIO
+        raw=self.png()
+        new=repack(raw,set())
+        self.assertLess(len(new),len(raw))
+        self.assertEqual(png_stream(raw),png_stream(new))
+        with Image.open(BytesIO(raw)) as a, Image.open(BytesIO(new)) as b:
+            self.assertEqual((a.size,a.mode,a.info,a.tobytes()),(b.size,b.mode,b.info,b.tobytes()))
+        self.assertEqual(repack(new,set()),new)
+
+    def test_damaged_or_deleted_png(self):
+        import hashlib
+        from surge_icon_delivery import repack
+        raw=self.png()
+        for data in (raw[:-1],raw[:-16]+b'bad!'+raw[-12:]):
+            with self.assertRaises(ValueError): repack(data,set())
+        for blocked in (raw,repack(raw,set())):
+            with self.assertRaises(ValueError):
+                repack(raw,{'sha256:'+hashlib.sha256(blocked).hexdigest()})
+
+    def test_independent_publish_gate(self):
+        from surge_icon_delivery import ICONS8,repack,verify_repacked
+        original=self.png()
+        valid=repack(original,set())
+        verify_repacked(ICONS8+'test.png',original,valid)
+        for path, body in [('Personal-Icon-Libraries/unchanged.png',valid),
+                           (ICONS8+'test.png',repack(self.png(77),set())),
+                           (ICONS8+'test.png',original)]:
+            with self.assertRaises(ValueError): verify_repacked(path,original,body)
+
+    def test_workflow_wiring(self):
+        root=Path(__file__).resolve().parents[2]
+        wf=(root/'.github/workflows/BuildIcons.yml').read_text()
+        self.assertEqual(wf.count('.github/scripts/surge_icon_delivery.py'),2)
+        self.assertIn('delivery.apple(canonical_groups,prior_aliases,style_changes,verify_appstore_style)',wf)
+        self.assertIn("capacity_report['icon_delivery']=delivery_report",wf)
+        self.assertIn("encoded['All.json']=catalog_bytes(full_catalog)",wf)
+        self.assertIn("os.environ['MANIFEST_SHA'],base,verify_repacked)",wf)
+        self.assertIn("delivery.icons8(validate_local_png)",wf)
+
+    def test_unsupported_and_no_growth(self):
+        from surge_icon_delivery import repack
+        for png in (self.png(size=2),self.png(size=1025)):
+            self.assertEqual(repack(png,set()),png)
+
+    def test_compact_order_and_escaping(self):
+        import json
+        from surge_icon_delivery import catalog_bytes
+        doc={'name':'标志','description':'full','icons':[{'name':'Z / 测试','url':'https://test/1?v=a'},
+                                                {'name':'A "quoted" 🍏','url':'https://test/2'}]}
+        compact=catalog_bytes(doc)
+        self.assertEqual(json.loads(compact),doc)
+        self.assertEqual(compact,catalog_bytes(json.loads(compact)))
+        self.assertLess(len(compact),len(json_blob(doc)))
+        self.assertEqual(json.loads(catalog_bytes({'icons':[]})),{'icons':[]})
+
+    def test_local_cache_keys(self):
+        from surge_icon_delivery import CACHE_ROOTS,keyed_urls
+        base='https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/'
+        path=CACHE_ROOTS[0]+'1'*64+'.png'
+        row={'url':path+'?v='+'2'*64}
+        for group in ([{'url':path}], [row,{'url':path+'?v='+'3'*64}],
+                      [{'url':base+'../x.png'}],[{'url':base+'a.png?ts=1'}]):
+            with self.assertRaises(ValueError): keyed_urls(group,base)
+        self.assertEqual(keyed_urls([row,{'url':'https://outside/1?x=3'}],base),{path[len(base):]:row['url']})
+
+    def test_icons8_one_time_and_fixed_address_guard(self):
+        import tempfile
+        from surge_icon_delivery import Delivery,ICONS8,FORMAT,png_sizes
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            path=root/ICONS8/'test.png'
+            path.parent.mkdir(parents=True)
+            raw=self.png()
+            path.write_bytes(raw)
+            locked=root/'locked.png'
+            locked.write_bytes(raw)
+            sizes=png_sizes(root)
+            delivery=Delivery(root,set(),sizes,{})
+            touched=[]
+            delivery.icons8(touched.append)
+            self.assertEqual(touched,[path])
+            self.assertLess(path.stat().st_size,len(raw))
+            with self.assertRaises(ValueError):
+                delivery._save(locked,raw,path.read_bytes())
+            again=Delivery(root,set(),png_sizes(root),dict(format=FORMAT))
+            again.icons8(touched.append)
+            self.assertEqual(again.checked,0)
+            self.assertEqual(locked.read_bytes(),raw)
+            self.assertEqual(delivery.savings[ICONS8+'test.png'],len(raw)-path.stat().st_size)
+
+    def test_no_repack_of_existing_or_recreated_apple_alias(self):
+        import tempfile,hashlib
+        from surge_icon_delivery import Delivery,png_sizes
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            folder=root/'Apple-App-Store-Assets'
+            folder.mkdir()
+            names=['Apple-App-Store-Assets/'+x+'.png' for x in ['old','alias','other','fresh']]
+            raws=[self.png(i) for i in (11,11,12,13)]
+            paths=[root/p for p in names]
+            paths[0].write_bytes(raws[0])
+            delivery=Delivery(root,set(),png_sizes(root),{})
+            groups={}
+            for name,raw in zip(names,raws):
+                (root/name).write_bytes(raw)
+                groups.setdefault(hashlib.sha256(raw).hexdigest(),[]).append(name)
+            styles={names[-1]:{}}
+            verified=[]
+            delivery.apple(groups,{names[1]:{},names[2]:{}},styles,verified.append)
+            self.assertEqual(verified,[paths[-1]])
+            self.assertEqual([p.read_bytes() for p in paths[:3]],raws[:3])
+            digest=hashlib.sha256(paths[-1].read_bytes()).hexdigest()
+            self.assertEqual(styles[names[-1]]['sha256'],digest)
+            self.assertEqual(groups[digest],[names[-1]])
+
+    def test_new_content_addresses_only(self):
+        import hashlib,tempfile
+        from surge_icon_delivery import Delivery
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            delivery=Delivery(root,set(),{},{})
+            raw=self.png()
+            packed=delivery.incoming(raw,root)
+            self.assertLess(len(packed),len(raw))
+            self.assertIn(hashlib.sha256(packed).hexdigest()+'.png',delivery.savings)
+            (root/(hashlib.sha256(raw).hexdigest()+'.png')).write_bytes(raw)
+            self.assertEqual(delivery.incoming(raw,root),raw)
+
+    def test_measured_growth_shared_flags_and_link_change(self):
+        from surge_icon_delivery import Delivery,CACHE_ROOTS,audit_delivery
+        base='https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/'
+        path=CACHE_ROOTS[2]+'a'*64+'.png'
+        key=path[len(base):]
+        original=[dict(url=path+'?v='+'b'*64)]
+        delivery=Delivery(Path('.'),set(),{key:500},{})
+        added='Authors-Icon-Libraries/Icons8-Flat-Color-Assets/a.png'
+        sizes={key:500,added:7*1024*1024}
+        doc={'icons':original+[dict(url=base+added),dict(url='https://example.net/1')]}
+        packs={k:dict(icons=[dict(url=path)]) for k in ('Flags','Emoji')}
+        inventory={k:{} for k in packs}
+        def report(src,previous={}):
+            return audit_delivery(delivery,sizes,src,doc,base,100,120,previous,'2026-12-30',packs,inventory)
+        result=report(original)
+        self.assertEqual(result['storage']['total']['files'],2)
+        self.assertEqual(result['cache']['new_url_bytes'],sizes[added])
+        self.assertEqual(result['growth_alerts'],['total','Icons8'])
+        self.assertEqual(inventory['Emoji']['referenced_local_png_bytes'],500)
+        self.assertEqual(result['storage']['Apple-Emoji']['bytes'],0)
+        self.assertEqual(result['storage']['Apple-Flags']['bytes'],500)
+        self.assertEqual(result['cache']['external_urls'],1)
+        with self.assertRaises(ValueError): report([dict(url=path+'?v='+'d'*64)])
+        with self.assertRaises(ValueError): report([dict(url=base+'absent.png')])
+        sizes[key]+=1
+        with self.assertRaises(ValueError): report(original)
+
+
 if __name__=='__main__': unittest.main()

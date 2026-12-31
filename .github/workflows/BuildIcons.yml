@@ -12,6 +12,7 @@ on:
       - '.github/workflows/BuildIcons.yml'
       - '.github/icon-watchdog.json'
       - '.github/scripts/surge_icon_maintenance.py'
+      - '.github/scripts/surge_icon_delivery.py'
       - '.github/scripts/surge_apple_lookup.py'
       - '.github/scripts/surge_icon_release.py'
       - '.github/scripts/test_surge_icon_maintenance.py'
@@ -128,7 +129,7 @@ jobs:
           PY
 
       - name: Install SVG rasterizer
-        run: sudo apt-get update && sudo apt-get install -y librsvg2-bin python3-pil
+        run: sudo apt-get update && sudo apt-get install -y librsvg2-bin python3-pil libdeflate0
 
       - name: Run icon maintenance regression tests
         run: python3 -m unittest discover -s .github/scripts -p test_surge_icon_maintenance.py -v
@@ -158,7 +159,8 @@ jobs:
           from surge_apple_lookup import query_apple, coverage as lookup_coverage
           from surge_icon_release import SECTIONS, part_names, pack_history, read_history
           from surge_icon_maintenance import author_plan, saved_review, author_probe_batch
-          VERSION = '3.8.9'
+          from surge_icon_delivery import Delivery, png_sizes, catalog_bytes, audit_delivery, size_lines
+          VERSION = '3.9.0'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -496,6 +498,8 @@ jobs:
               if level in ('warning','critical'): print('::warning::Capacity '+label+': '+str(count)+'/'+str(limit)+' ('+level+')')
               return {'used':count,'limit':limit,'remaining':max(0,limit-count),'level':level}
           prior_capacity_report=read('Workflow-Data/Capacity-Report.json',{})
+          prior_delivery=prior_capacity_report.get('icon_delivery',{})
+          delivery=Delivery(Path('Icon'),permanent_deletion_keys,png_sizes(Path('Icon')),prior_delivery)
           clock=json.loads((Path(os.environ['RUNNER_TEMP'])/'icon-clock.json').read_text())
           last_published=clock.get('last_epoch')
           if last_published is not None and int(time.time())-last_published>=10800:
@@ -737,6 +741,7 @@ jobs:
                   personal_state[url]=filename
               elif filename is None:
                   raw,_=fetch_artwork(url,'Personal')
+                  raw=delivery.incoming(raw,personal_asset_dir)
                   filename=hashlib.sha256(raw).hexdigest()+'.png'
                   target=personal_asset_dir/filename
                   if target.is_symlink(): raise ValueError('Unsafe personal asset')
@@ -765,6 +770,7 @@ jobs:
           surge_moves={BASE+personal_asset_rel+n:BASE+surge_rel+n for n in system_names}
           migration.update(surge_moves)
           surge_registry=move_surge(raster_dir,surge_dir,official_prefix,previous_icons8['icons'],previous_surge,validate_local_png)
+          delivery.icons8(validate_local_png)
           surge_targets=set()
           surge_origins=set()
           for filename,entry in surge_registry.items():
@@ -2278,6 +2284,7 @@ jobs:
               for result in pool.map(google_snapshot,pending_google_assets):
                   if result is None: continue
                   url,raw=result
+                  raw=delivery.incoming(raw,google_asset_dir)
                   filename=hashlib.sha256(raw).hexdigest()+'.png'
                   target=google_asset_dir/filename
                   if target.is_symlink(): raise ValueError('Google asset symlink')
@@ -2445,6 +2452,7 @@ jobs:
                   if not asset.is_file() or asset.is_symlink():
                       raise ValueError('Unsafe Apple asset')
                   canonical_groups[hashlib.sha256(asset.read_bytes()).hexdigest()].append(rel)
+          delivery.apple(canonical_groups,prior_aliases,style_changes,verify_appstore_style)
           aliases={}
           prior_targets={v['target'] for v in prior_aliases.values()}
           transformed_existing=style_existing & style_changes.keys()
@@ -3311,6 +3319,10 @@ jobs:
               for file,obj in prepared.items()
           }
 
+          # Verify the entire decoded catalog, including order and all aliases.
+          full_catalog=public_obj(prepared['All.json'])
+          pretty_catalog_size=len(encoded['All.json'])
+          encoded['All.json']=catalog_bytes(full_catalog)
           capacity_report['apple_title_audit']={'prior_titles':len(previous_titles),'restored_reference':repaired_titles,'stable_primary':stable_titles}
           print('Apple primary title stability:',capacity_report['apple_title_audit'])
           capacity_report['publication_clock']=clock
@@ -3437,6 +3449,17 @@ jobs:
               if notice['changed'] and (notice['level']=='watch' or notice['near_percent']):
                   print('::warning::Capacity watch '+row)
           capacity_report['inventory']=inventory()
+          delivery_report=audit_delivery(delivery,png_sizes(Path('Icon')),prior_rows,full_catalog,
+              BASE,len(encoded['All.json']),pretty_catalog_size,prior_delivery,capacity_report['checked_at'],
+              prepared,capacity_report['inventory'])
+          capacity_report['icon_delivery']=delivery_report
+          delivery_lines=size_lines(delivery_report)
+          encoded['README.md']+=('\n'.join(delivery_lines)+'\n').encode('utf-8')
+          for label in delivery_report['growth_alerts']:
+              print('::warning::PNG storage growth',label,delivery_report['storage'][label]['delta_bytes'],'bytes')
+          print('Catalog round-trip and stable local PNG cache keys: PASS',delivery_report['cache'])
+          print('Lossless IDAT compression:',delivery_report['compression'])
+          print('Local PNG size:',delivery_report['storage']['total'])
           capacity_report['build_event']=os.environ.get('GITHUB_EVENT_NAME')
           encoded['Workflow-Data/Capacity-Report.json']=(json.dumps(capacity_report,ensure_ascii=False,indent=2)+'\n').encode('utf-8')
           if any(len(b)>MAX_BYTES for b in encoded.values()):
@@ -3466,6 +3489,8 @@ jobs:
               '',
               *[f'- Source fallback: {x}' for x in source_warnings],
               f'All icons: {len(prepared["All.json"]["icons"])}',
+              *delivery_lines,
+              '',
               f'App Store rounded square style: {len(prepared[appstore_pack]["icons"])} verified; {len(style_changes)} transformed (including reconstructed aliases)',
               f'Subscription capacity remaining: {capacity_remaining} / {MAX_ICONS}',
               'Capacity warnings at 70/80/90%; auto-discovery pauses near hard limits. See Workflow-Data/Capacity-Report.json.',
@@ -3569,8 +3594,10 @@ jobs:
           from pathlib import Path
           sys.path.insert(0,'.github/scripts')
           from surge_icon_release import restore_bundle
+          from surge_icon_delivery import verify_repacked
           base=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
-          restore_bundle(Path('Icon'),Path(os.environ['RUNNER_TEMP'])/'icon-delta',os.environ['MANIFEST_SHA'],base)
+          folder=Path(os.environ['RUNNER_TEMP'])/'icon-delta'
+          restore_bundle(Path('Icon'),folder,os.environ['MANIFEST_SHA'],base,verify_repacked)
           PY
           build_sha="$(cat Icon/Workflow-Data/Build-Base-SHA.txt)"
           checkout_sha="$(git rev-parse HEAD)"
@@ -3863,7 +3890,7 @@ jobs:
             for attempt in 1 2 3 4 5; do
               git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" fetch --depth=1 origin main
               # Never publish stale artifacts over newer icon inputs or outputs.
-              if ! git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon .github/workflows/BuildIcons.yml .github/scripts/surge_icon_maintenance.py .github/scripts/surge_apple_lookup.py .github/scripts/surge_icon_release.py .github/scripts/test_surge_icon_maintenance.py; then
+              if ! git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon .github/workflows/BuildIcons.yml .github/scripts/surge_icon_maintenance.py .github/scripts/surge_icon_delivery.py .github/scripts/surge_apple_lookup.py .github/scripts/surge_icon_release.py .github/scripts/test_surge_icon_maintenance.py; then
                 echo "Icon inputs or outputs changed during build; rebuild from latest main." >&2
                 exit 1
               fi

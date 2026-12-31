@@ -1,6 +1,12 @@
-# Surge 图标库 — 当前交班（V3.8.9）
+# Surge 图标库 — 当前交班（V3.9.0）
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
+
+## Surge17 · V3.9.0 待发布验收
+
+基线 [#359](https://github.com/AllanRita/Surge/actions/runs/52888066962) 的总订阅为 27,747 项，大小 8,218,056 字节。GitHub 目录实测 22,067 张 PNG，共 1,353,713,953 字节，另有 5,680 个外链。最近 72 小时 Apple 4,994 项登记均有查询记录，其中 4,964 项最近一次成功。手机客户端缓存行为无法从仓库推断。
+
+优化范围包括安全无损重压、缓存地址校验、紧凑目录、分库大小和增长监测。待核对线上工作流和真实发布数据。Google 继续暂停新增，低清匹配继续排除。
 
 ## Surge17 · V3.8.9 已发布，调度和轮询覆盖持续观察
 

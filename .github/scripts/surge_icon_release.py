@@ -208,7 +208,7 @@ def checked_manifest(folder, sha, base):
     return doc
 
 
-def restore_bundle(root, folder, sha, base):
+def restore_bundle(root, folder, sha, base, verify_repacked=None):
     doc = checked_manifest(folder, sha, base)
     files = doc['files']
     expected = {'manifest.json'} | {f'{i:06d}.bin' for i in range(len(files))}
@@ -222,6 +222,10 @@ def restore_bundle(root, folder, sha, base):
         if (name in seen or not source.is_file() or source.stat().st_size != size
                 or digest(source.read_bytes()) != checksum):
             raise ValueError('Invalid transfer entry: '+name)
+        if name.endswith('.png') and target.exists() and target.read_bytes()!=source.read_bytes():
+            if verify_repacked is None:
+                raise ValueError('No validation for a published PNG overwrite')
+            verify_repacked(name,target.read_bytes(),source.read_bytes())
         seen.add(name)
         copies.append((source,target))
     if not CONTROL <= seen:
