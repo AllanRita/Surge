@@ -13,6 +13,7 @@ on:
       - '.github/icon-watchdog.json'
       - '.github/scripts/surge_icon_maintenance.py'
       - '.github/scripts/surge_icon_delivery.py'
+      - 'Icon/Workflow-Data/Icons8-Compatibility.json'
       - '.github/scripts/surge_apple_lookup.py'
       - '.github/scripts/surge_icon_release.py'
       - '.github/scripts/test_surge_icon_maintenance.py'
@@ -160,7 +161,8 @@ jobs:
           from surge_icon_release import SECTIONS, part_names, pack_history, read_history
           from surge_icon_maintenance import author_plan, saved_review, author_probe_batch
           from surge_icon_delivery import Delivery, png_sizes, catalog_bytes, audit_delivery, size_lines
-          VERSION = '3.9.0'
+          from surge_icon_delivery import icons8_key, icons8_compatibility
+          VERSION = '3.9.1'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -630,6 +632,19 @@ jobs:
                   im.verify()
               with Image.open(target) as im:
                   im.load()
+          compat=icons8_compatibility(Path('Icon'))
+          delivery.compat=compat
+          compat_urls={BASE+src:BASE+dst for src,dst in compat.items()}
+          if not set(compat_urls.values())<=previous_icons8_urls:
+              raise ValueError('Missing original published Icons8 target')
+          migration.update(compat_urls)
+          # Prefer a known, published path even if an upstream listing is reordered.
+          for old in sorted(previous_icons8_urls-set(compat_urls)):
+              if old.startswith(local_prefix) and not old.startswith(local_prefix+'surge-'):
+                  prior_png=safe_path(old[len(BASE):])
+                  validate_local_png(prior_png)
+                  png_hashes.setdefault(icons8_key(prior_png.read_bytes()),old)
+          print('Icons8 compatibility URLs verified:',len(compat))
           local_reused=0
           for row in data['Icons8-Flat-Color']:
               url=row['url']
@@ -640,9 +655,13 @@ jobs:
                   filename='zen-'+hashlib.sha256(url.encode()).hexdigest()[:20]+'.png'
               target=safe_path('Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'+filename)
               png_url=local_prefix+filename
+              if png_url in compat_urls:
+                  migration[url]=compat_urls[png_url]
+                  zen_duplicates+=1
+                  continue
               if png_url in previous_icons8_urls and target.is_file():
                   validate_local_png(target)
-                  digest=hashlib.sha256(target.read_bytes()).hexdigest()
+                  digest=icons8_key(target.read_bytes())
                   png_hashes.setdefault(digest,png_url)
                   migration[url]=png_url
                   raster_rows.append(dict(row,url=png_url))
@@ -662,7 +681,7 @@ jobs:
               if header[:8]!=b'\x89PNG\r\n\x1a\n' or struct.unpack('>II',header[16:24])!=(512,512):
                   raise ValueError('Invalid raster output: '+filename)
               png_url=BASE+'Authors-Icon-Libraries/Icons8-Flat-Color-Assets/'+filename
-              digest=hashlib.sha256(target.read_bytes()).hexdigest()
+              digest=icons8_key(target.read_bytes())
               if is_zen and digest in png_hashes and png_url not in previous_icons8_urls:
                   zen_duplicates+=1
                   migration[url]=png_hashes[digest]
@@ -675,7 +694,7 @@ jobs:
           present={r['url'] for r in raster_rows}
           for row in previous_icons8['icons']:
               url=row['url']
-              if not url.startswith(local_prefix) or url.startswith(local_prefix+'surge-') or url in present:
+              if not url.startswith(local_prefix) or url.startswith(local_prefix+'surge-') or url in present or url in compat_urls:
                   continue
               filename=url[len(local_prefix):]
               if not re.fullmatch(r'[A-Za-z0-9_-]+\.png',filename):
@@ -771,6 +790,8 @@ jobs:
           migration.update(surge_moves)
           surge_registry=move_surge(raster_dir,surge_dir,official_prefix,previous_icons8['icons'],previous_surge,validate_local_png)
           delivery.icons8(validate_local_png)
+          if icons8_compatibility(Path('Icon'))!=compat:
+              raise ValueError('Compatibility changed after packing')
           surge_targets=set()
           surge_origins=set()
           for filename,entry in surge_registry.items():
@@ -3594,10 +3615,11 @@ jobs:
           from pathlib import Path
           sys.path.insert(0,'.github/scripts')
           from surge_icon_release import restore_bundle
-          from surge_icon_delivery import verify_repacked
+          from surge_icon_delivery import verify_repacked, icons8_compatibility
           base=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
           folder=Path(os.environ['RUNNER_TEMP'])/'icon-delta'
           restore_bundle(Path('Icon'),folder,os.environ['MANIFEST_SHA'],base,verify_repacked)
+          print('Publish verified compatibility links:',len(icons8_compatibility(Path('Icon'))))
           PY
           build_sha="$(cat Icon/Workflow-Data/Build-Base-SHA.txt)"
           checkout_sha="$(git rev-parse HEAD)"

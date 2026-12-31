@@ -142,6 +142,7 @@ class Delivery:
         self.cold = previous.get('format') != FORMAT
         self.savings = {}
         self.checked = 0
+        self.compat = {}
 
     def _save(self, path, old, new):
         if not path.is_file() or path.is_symlink() or path.read_bytes()!=old:
@@ -159,7 +160,7 @@ class Delivery:
         paths = sorted(folder.glob('*.png'))
         if folder.is_symlink() or any(p.is_symlink() or not p.is_file() for p in paths):
             raise ValueError('Unsafe Icons8 directory')
-        candidates = [p for p in paths if not p.name.startswith('surge-') and
+        candidates = [p for p in paths if not p.name.startswith('surge-') and ICONS8+p.name not in self.compat and
                       (self.cold or p.relative_to(self.root).as_posix() not in self.before)]
         existing = {hashlib.sha256(p.read_bytes()).digest() for p in paths}
         def pack(path):
@@ -245,7 +246,9 @@ def audit_delivery(delivery, sizes, before_rows, catalog, base, compact, pretty_
                    when, packs, inventory):
     previous_urls = keyed_urls(before_rows,base)
     current_urls = keyed_urls(catalog['icons'],base)
-    if current_urls.keys()!=sizes.keys():
+    compat = delivery.compat
+    if (not set(compat.values()) <= current_urls.keys() or set(compat) & current_urls.keys()
+            or not set(compat) <= delivery.before.keys() or current_urls.keys() | set(compat) != sizes.keys()):
         raise ValueError('Subscription and physical PNG inventory differ')
     if not previous_urls.keys() <= delivery.before.keys():
         raise ValueError('Previously published PNG is missing from the build base')
@@ -254,7 +257,7 @@ def audit_delivery(delivery, sizes, before_rows, catalog, base, compact, pretty_
     if changed:
         raise ValueError('Published PNG cache key changed at an existing path: '+min(changed))
     added = current_urls.keys()-previous_urls.keys()
-    removed = previous_urls.keys()-current_urls.keys()
+    removed = previous_urls.keys()-current_urls.keys()-set(compat)
     if removed:
         raise ValueError('Previously published local PNG is no longer selectable: '+min(removed))
     for file, item in inventory.items():
@@ -277,10 +280,13 @@ def audit_delivery(delivery, sizes, before_rows, catalog, base, compact, pretty_
             warnings.append(name)
     applied = {p:s for p,s in delivery.savings.items() if p in sizes and (p in added or p.startswith(ICONS8))}
     optimized = {p for p in applied if p in common}
-    if any(delivery.before[p]!=sizes[p]+applied.get(p,0) for p in common):
+    if any(delivery.before[p]!=sizes[p]+applied.get(p,0) for p in common | set(compat)):
         raise ValueError('Unaccounted size change to previously published PNG')
     savings = sum(applied.values())
     return dict(format=FORMAT,measured_at=when,storage=current,samples=history,
+                compatibility=dict(files=len(compat),bytes=sum(sizes[k] for k in compat),
+                                   excluded_from_catalog=len(previous_urls.keys() & set(compat))),
+                selectable_png=dict(files=len(current_urls),bytes=sum(sizes[k] for k in current_urls)),
                 growth_alerts=warnings,
                 catalog=dict(rows=len(catalog['icons']),bytes=compact,pretty_bytes=pretty_bytes,
                              bytes_saved=pretty_bytes-compact),
@@ -309,4 +315,42 @@ def size_lines(report):
     rows += ['', f"总订阅含 {info['rows']:,} 项，占 {info['bytes']:,} 字节。与缩进格式相比减少 {info['bytes_saved']:,} 字节。",
              f"本次无损压缩 {pack['files']:,} 张 PNG，减少 {pack['bytes_saved']:,} 字节。",
              f"保留 {cache['stable_paths']:,} 个原图链接，新增 {cache['added']:,} 个仓库链接，新增文件共 {cache['new_url_bytes']:,} 字节。"]
+    compat = report['compatibility']
+    active = report['selectable_png']
+    rows += [f"其中 {active['files']:,} 张图片可选，占 {active['bytes']:,} 字节。"
+             f"另有 {compat['files']:,} 个旧地址保留访问，占 {compat['bytes']:,} 字节，不重复进入订阅。"]
     return rows
+
+
+def icons8_key(raw):
+    """Compare the exact stream, including filters and all non-IDAT bytes."""
+    parts = png_stream(raw)
+    if parts is None:
+        return ('original',hashlib.sha256(raw).digest())
+    return ('idat',*(hashlib.sha256(part).digest() for part in parts))
+
+
+def verify_compatibility(folder, pairs):
+    """Only the known #363 copies may leave the picker. Keep both URLs readable."""
+    if folder.is_symlink() or set(pairs) & set(pairs.values()):
+        raise ValueError('Invalid Icons8 compatibility mapping')
+    for old,canonical in pairs.items():
+        if not re.fullmatch('zen-[0-9a-f]{20}[.]png',old) or not re.fullmatch('[a-zA-Z0-9_-]+[.]png',canonical):
+            raise ValueError('Invalid Icons8 compatibility path')
+        paths = (folder/old,folder/canonical)
+        if any(p.is_symlink() or not p.is_file() for p in paths):
+            raise ValueError('Missing Icons8 compatibility image')
+        a,b = (png_stream(p.read_bytes()) for p in paths)
+        if a is None or a!=b:
+            raise ValueError('Different Icons8 image or metadata: '+old)
+    return {ICONS8+a:ICONS8+b for a,b in pairs.items()}
+
+
+def icons8_compatibility(root):
+    source = root/'Workflow-Data/Icons8-Compatibility.json'
+    if source.is_symlink() or source.parent.is_symlink():
+        raise ValueError('Unsafe Icons8 mapping')
+    raw = source.read_bytes()
+    if hashlib.sha256(raw).hexdigest()!='0bdeea6c54e01b01438c14896e35ac1f50f5cfb692c640ac08f1aba404faae9a':
+        raise ValueError('Unrecognized Icons8 compatibility set')
+    return verify_compatibility(root/ICONS8, json.loads(raw))

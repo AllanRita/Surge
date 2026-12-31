@@ -1,12 +1,16 @@
-# Surge 图标库 — 当前交班（V3.9.0）
+# Surge 图标库 — 当前交班（V3.9.1）
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
 
-## Surge17 · V3.9.0 待发布验收
+## Surge17 · V3.9.1 待发布验收
 
-基线 [#359](https://github.com/AllanRita/Surge/actions/runs/52888066962) 的总订阅为 27,747 项，大小 8,218,056 字节。GitHub 目录实测 22,067 张 PNG，共 1,353,713,953 字节，另有 5,680 个外链。最近 72 小时 Apple 4,994 项登记均有查询记录，其中 4,964 项最近一次成功。手机客户端缓存行为无法从仓库推断。
+核对 126 对 Icons8 文件的扫描行、元数据和旧链接。兼容路径仅保留访问，核对总订阅、分库、实际文件和容量报告。Google 继续暂停新增，低清匹配继续排除。
 
-优化范围包括安全无损重压、缓存地址校验、紧凑目录、分库大小和增长监测。待核对线上工作流和真实发布数据。Google 继续暂停新增，低清匹配继续排除。
+## Surge17 · V3.9.0 已发布
+
+[#360](https://github.com/AllanRita/Surge/actions/runs/52917446461) 通过 57 项测试，发布 27,751 项，保留 #359 的 22,067 个本地图片地址。紧凑目录为 7,525,894 字节，新旧 PNG 合计无损节省 594,377 字节。#361、#362 通过时间检查后跳过构建和发布。
+
+[#363](https://github.com/AllanRita/Surge/actions/runs/52951359912) 发布 27,893 项，Apple 新增 16 项。Icons8 旧算法按压缩后的文件摘要比较，误收了 126 张重压前的相同图。已追溯至 #359 的原始文件，修复不删除图片、不改变总订阅地址。
 
 ## Surge17 · V3.8.9 已发布，调度和轮询覆盖持续观察
 

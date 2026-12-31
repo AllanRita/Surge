@@ -808,4 +808,47 @@ class IconDeliveryTests(unittest.TestCase):
         with self.assertRaises(ValueError): report(original)
 
 
+
+    def test_icons8_repacking_and_alias_integrity(self):
+        import tempfile
+        from surge_icon_delivery import ICONS8,icons8_key,repack,verify_compatibility
+        before=self.png()
+        after=repack(before,set())
+        self.assertNotEqual(before,after)
+        self.assertEqual(icons8_key(before),icons8_key(after))
+        self.assertNotEqual(icons8_key(before),icons8_key(self.png(32)))
+        with tempfile.TemporaryDirectory() as d:
+            folder=Path(d)
+            alias='zen-'+'a'*20+'.png'
+            (folder/alias).write_bytes(before)
+            target=folder/'ok.png'
+            target.write_bytes(after)
+            pairs={alias:'ok.png'}
+            self.assertEqual(verify_compatibility(folder,pairs),{ICONS8+alias:ICONS8+'ok.png'})
+            with self.assertRaises(ValueError): verify_compatibility(folder,{alias:'../ok.png'})
+            target.write_bytes(self.png(32))
+            with self.assertRaises(ValueError): verify_compatibility(folder,pairs)
+            target.unlink()
+            with self.assertRaises(ValueError): verify_compatibility(folder,pairs)
+
+    def test_compatibility_is_not_selectable_and_survives_rebuild(self):
+        from surge_icon_delivery import Delivery,ICONS8,audit_delivery
+        base='https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/'
+        main=ICONS8+'ok.png'
+        alias=ICONS8+'zen-'+'a'*20+'.png'
+        sizes={main:500,alias:800}
+        delivery=Delivery(Path('.'),set(),sizes,{})
+        delivery.compat={alias:main}
+        old=[{'url':base+p} for p in sizes]
+        def report(src,dst,files=sizes):
+            return audit_delivery(delivery,files,src,{'icons':dst},base,100,120,{},'2026-12-31',{}, {})
+        first=report(old,old[:1])
+        self.assertEqual(first['compatibility'],dict(files=1,bytes=800,excluded_from_catalog=1))
+        self.assertEqual(first['selectable_png'],dict(files=1,bytes=500))
+        self.assertEqual(report(old[:1],old[:1])['compatibility']['excluded_from_catalog'],0)
+        with self.assertRaises(ValueError): report(old,old)
+        with self.assertRaises(ValueError): report(old,old[:1],{main:500})
+        with self.assertRaises(ValueError): report(old,old[1:])
+        with self.assertRaises(ValueError): report(old,old[:1],{main:500,alias:799})
+
 if __name__=='__main__': unittest.main()
