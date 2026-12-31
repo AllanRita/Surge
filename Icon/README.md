@@ -1,6 +1,6 @@
 # AllanRita Icon Library
 
-Version: V3.8.9
+Version: V3.9.0
 
 Apple, Google and personal additions selectable icons use repository-local PNG assets. Other author packs retain their respective source links. The MIT notice below applies only to the stated Icons8 / ZenLabs sources.
 
@@ -52,11 +52,11 @@ SOFTWARE.
 
 | Index | Icons | Link |
 |---|---:|---|
-| All.json | 27747 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
+| All.json | 27751 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
 | Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json | 6754 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json | 3542 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) |
 | Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json | 260 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 2835 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
+| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 2839 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
 | Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json | 8523 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) |
 | Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json | 413 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json) |
 | Authors-Icon-Libraries/Qure-Color-Icon-Library.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Qure-Color-Icon-Library.json) |
@@ -84,11 +84,11 @@ SOFTWARE.
 | Series | Local physical icons | History records | Selectable references | Unmapped source observations |
 |---|---:|---:|---:|---:|
 | Personal-Additions | 6754 | 6754 | 6754 | 0 |
-| Apple-App-Store | 2835 | 2835 | 2835 | 0 |
+| Apple-App-Store | 2839 | 2839 | 2839 | 0 |
 | Apple-Emoji | 3282 | 3282 | 3542 | 0 |
 | Apple-Flags | 260 | 260 | 260 | 0 |
 | Google-Play | 8523 | 8523 | 8523 | 0 |
-| **Total** | **21654** | **21654** | **21914** | **0** |
+| **Total** | **21658** | **21658** | **21918** | **0** |
 
 ## Directory Structure
 
@@ -5134,14 +5134,22 @@ SOFTWARE.
 - [6444370199](https://apps.apple.com/vn/app/id6444370199)
 - [6778246890](https://apps.apple.com/vn/app/id6778246890)
 - [1448464007](https://apps.apple.com/vn/app/id1448464007)
+- [1575903244](https://apps.apple.com/th/app/id1575903244)
+- [1423538627](https://apps.apple.com/ng/app/id1423538627)
+- [1039736488](https://apps.apple.com/nz/app/id1039736488)
+- [1583884012](https://apps.apple.com/no/app/id1583884012)
+- [460494135](https://apps.apple.com/us/app/id460494135)
+- [1575903244](https://apps.apple.com/id/app/id1575903244)
+- [1217507712](https://apps.apple.com/id/app/id1217507712)
+- [1575903244](https://apps.apple.com/vn/app/id1575903244)
 
 ## Apple icon history
 
-Current app records before packing: 4994
-Visible current icons: 2835
-Visible historical URLs: 5270
+Current app records before packing: 5002
+Visible current icons: 2839
+Visible historical URLs: 5308
 Hidden historical URLs: 0
-Archived versions: 10376
+Archived versions: 10415
 
 ## Google Play
 
@@ -5164,3 +5172,22 @@ Source cache fallback is revalidated; first-time source failures stop publicatio
 HTTPS, trusted domains and paths, exact Apple app IDs, blocked redirects, size limits, abnormal non-archive change detection, fixed checkout and restricted staging. HD flag pilot reads only PNG headers to check dimensions and alpha-channel metadata; image bodies are not virus-scanned.
 
 Permanent user-directed deletion registry: [Deleted-Icon-Registry.json](Workflow-Data/Deleted-Icon-Registry.json). All selectable packs, known source mappings and local PNG hashes are checked before publication. Only explicit user authorization changes this registry. See [current management rules](ICON-LIBRARY-MANAGEMENT-RULES.md) and [current handoff](SURGE-ICON-LIBRARY-HANDOFF.md).
+
+## 图标文件与订阅体积
+
+每个 PNG 只按实际所在目录统计一次。共享旗帜不重复计入 Emoji。第三方外链不计入 PNG 字节数。手机实际缓存量由 Surge 决定。
+
+| 图库 | PNG 数 | 文件字节数 | 本次增减字节 |
+|---|---:|---:|---:|
+| 总计 | 22,071 | 1,353,690,313 | -23,640 |
+| Apple-App-Store | 2,839 | 332,330,325 | +522,994 |
+| Apple-Emoji | 3,282 | 80,956,825 | +0 |
+| Apple-Flags | 260 | 3,221,919 | +0 |
+| Google-Play | 8,523 | 793,149,586 | +0 |
+| Icons8 | 413 | 3,876,271 | -546,634 |
+| Personal-Additions | 8 | 1,139,561 | +0 |
+| Surge-System | 6,746 | 139,015,826 | +0 |
+
+总订阅含 27,751 项，占 7,525,894 字节。与缩进格式相比减少 693,790 字节。
+本次无损压缩 411 张 PNG，减少 594,377 字节。
+保留 22,067 个原图链接，新增 4 个仓库链接，新增文件共 522,994 字节。
