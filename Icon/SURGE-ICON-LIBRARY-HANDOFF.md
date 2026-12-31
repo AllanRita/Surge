@@ -2,9 +2,14 @@
 
 仓库 AllanRita/Surge · main。永久规则：[ICON-LIBRARY-MANAGEMENT-RULES.md](ICON-LIBRARY-MANAGEMENT-RULES.md)。统计：[README](README.md)。此前交班完整移入[历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)，不得执行过时指令或安全绕过。
 
-## Surge17 · V3.9.1 待发布验收
+## Surge17 · V3.9.1 已发布并回读验收
 
-核对 126 对 Icons8 文件的扫描行、元数据和旧链接。兼容路径仅保留访问，核对总订阅、分库、实际文件和容量报告。Google 继续暂停新增，低清匹配继续排除。
+2026-12-31 05:09 PST，[#364](https://github.com/AllanRita/Surge/actions/runs/52969281902) 的检查、构建、发布均成功，59 项回归测试通过。[修复提交](https://github.com/AllanRita/Surge/commit/63a441460b6261cdd4b42aecb0c8224a36a1c76c) · [发布提交](https://github.com/AllanRita/Surge/commit/d209bedeab16b01902c0576fa05fb41543ad7d37)。
+
+- 唯一订阅 [All.json](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) 回读得到 27,768 个不同地址，目录 7,531,866 字节。仓库托管的可选 PNG 共 22,088 张、1,356,152,468 字节，另有 5,680 条作者原链。#359 的 27,747 个地址全部保留，历史目录进入订阅的条目为零。客户端缓存大小与加载时机由客户端决定。
+- 对照 #363，22,087 个沿用的本地地址未改动，新收 1 张 App Store 图标。构建、发布均验证 126 对 Icons8 图片。分库恢复到 413 项。目录中 539 个文件的 Git 摘要均与 #363 一致，其中 126 个旧地址额外占用 1,249,929 字节，仅兼容旧引用。[旧名称快照](https://github.com/AllanRita/Surge/blob/3ac987d4fe7be591abec89227b5a136aed3ac2bc/Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json)与[映射](Workflow-Data/Icons8-Compatibility.json)可供追溯。
+- 个人系列实体与历史记录均为 21,675。Apple App Store 2,856、Emoji 独有 3,282、Flags 260、Google Play 8,523、个人补充 6,754（含 Surge 系统 6,746）。Emoji 的 3,542 个可选引用已含 Flags。270 个旗帜身份全部通过搜索名称校验。
+- 继续观察总订阅距 70% 提示线剩 232 项，Google 历史 8,598/12,000。Apple 最近 72 小时全量检查覆盖 5,024 项，最近成功 4,994 项，30 项继续按原机制重试。本轮 151 项全部成功。Google 继续暂停新增，低清匹配继续排除。工作流按实际发布记录核对，不将仅检查的绿色运行计为发布。
 
 ## Surge17 · V3.9.0 已发布
 
