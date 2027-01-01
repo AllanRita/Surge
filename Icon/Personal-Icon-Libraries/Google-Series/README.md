@@ -1,18 +1,20 @@
 # Google Play 图标库
 
-<!-- 由 Build Icon Library 自动生成，请勿手动维护数量。 -->
+[个人图库](../README.md) · [最新数量与容量](../../Workflow-Data/Capacity-Report.json) · [唯一订阅 All.json](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json)
+
+V3.9.2 · [#371](https://github.com/AllanRita/Surge/actions/runs/53061444165) · 数据核对时间 2026-12-31 16:28 PST。本轮暂停自动新增，继续维护既有图片。
 
 | 项目 | 数量 |
 |---|---:|
-| 当前可选图标 | 8523 |
-| 本地 PNG 文件 | 8523 |
-| 登记来源链接 | 8598 |
-| 来源映射记录 | 8598 |
-| 历史来源链接 | 8598 |
+| 当前可选图标 | 8,523 |
+| 本地 PNG | 8,523 |
+| 实体历史记录 | 8,523 |
+| 登记来源链接 | 8,598 |
+| 来源映射记录 | 8,598 |
+| 历史来源链接 | 8,598 |
 
-多个来源可以共用一个本地 PNG。历史来源只作记录，不因归档而加入订阅。
+## 统计与维护
 
-- [当前图库](Current-Icon-Libraries/Google-Play-Current-Icon-Library.json)使用[本地 PNG](Local-Icon-Assets/Google-Play-Assets/)，[映射表](Google-Local-Asset-Record.json)记录来源与文件名的对应关系。
-- [登记索引](Registration-Index/Google-Play-Registration-Index.json)用于维护来源；[历史记录](History-Archive/Google-Play-History-Record.json)只保存元数据。
-- [索引管理](Index-Management/)维护 Google Play 和 Google 系列索引，不是订阅入口。
-- 唯一合并订阅：[Icon/All.json](../../All.json)。新增状态与容量见[容量报告](../../Workflow-Data/Capacity-Report.json)。
+- [当前图库](Current-Icon-Libraries/Google-Play-Current-Icon-Library.json)使用[本地 PNG](Local-Icon-Assets/Google-Play-Assets/)。版本参数取自最终图片的 SHA-256。多个来源可以共用一张图片，见[映射表](Google-Local-Asset-Record.json)。
+- [登记索引](Registration-Index/Google-Play-Registration-Index.json)用于更新。[历史账本](History-Archive/Google-Play-History-Record.json)只存元数据。当前来源 8,598 条，历史来源中仅归档 0 条，隐藏 0 条。
+- [系列索引](Index-Management/Google-Series-Icon-Library-Index.json)指向 [Google Play 索引](Index-Management/Google-Play-Icon-Library-Index.json)。候选登记与分片见[工作流数据](../../Workflow-Data/README.md)，未验证的候选不会进入订阅。

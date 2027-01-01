@@ -1,8 +1,118 @@
-# AllanRita Icon Library
+# Surge 图标库
 
-Version: V3.9.1
+V3.9.2 · [#371](https://github.com/AllanRita/Surge/actions/runs/53061444165) · 数据核对时间 2026-12-31 16:28 PST
 
-Apple, Google and personal additions selectable icons use repository-local PNG assets. Other author packs retain their respective source links. The MIT notice below applies only to the stated Icons8 / ZenLabs sources.
+[唯一订阅 All.json](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) · [当前交班](SURGE-ICON-LIBRARY-HANDOFF.md) · [管理规则](ICON-LIBRARY-MANAGEMENT-RULES.md) · [历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)
+
+在 Surge 中只需添加上方总订阅。20 个分库合并后共 27,815 个不同地址，包括 22,135 张仓库图片和 5,680 条作者原链。
+
+## 目录与加载方式
+
+| 目录 | 内容与维护方式 |
+|---|---|
+| [个人图库](Personal-Icon-Libraries/README.md) | [Apple](Personal-Icon-Libraries/Apple-Series/README.md) 和 [Google](Personal-Icon-Libraries/Google-Series/README.md) 独立维护，图片在仓库托管 |
+| [个人补充](Personal-Icon-Libraries/Personal-Additions-Icon-Library/README.md) | 手工补充与 6,746 张 Surge 系统图标共用一个分库，分目录存放 |
+| [作者图库](Authors-Icon-Libraries/README.md) | Icons8 使用本地 PNG，其余分库使用作者原链。订阅中有 8 条原链最近检查时未找到 |
+| [工作流数据](Workflow-Data/README.md) | [容量报告](Workflow-Data/Capacity-Report.json)、缓存、来源审核、候选与兼容清单，仅用于维护 |
+
+- Apple 和 Google 的 14,968 个图片地址带有 `?v=` 参数，取值是最终 PNG 的 SHA-256。图像未变时沿用原地址。个人补充、Surge 系统图标和 Icons8 保持固定路径。客户端决定下载和清理缓存的时机。
+- 同一应用的不同图样可以并存。App Store 使用透明圆角，名称保留地区和历史别名。Emoji 与 Flags 共用旗帜图片，270 个来源身份对应 260 张图片。同图不同地区仍可按名称与代码搜索。
+- 上游链接和版本保留在登记、映射或历史记录中。历史目录只存元数据。已验证的不同历史图样仍可从当前图库选择。
+
+## 分库清单
+
+各分库的可选引用可重叠。下表用于检查内容，无需逐个订阅。
+
+| 分库 | 可选引用 | 本地引用 | 作者原链 |
+|---|---:|---:|---:|
+| [Personal-Additions](Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) | 6,754 | 6,754 | 0 |
+| [Apple-Emoji](Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) | 3,542 | 3,542 | 0 |
+| [Apple-Flags](Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) | 260 | 260 | 0 |
+| [Apple-App-Store](Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) | 2,903 | 2,903 | 0 |
+| [Google-Play](Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) | 8,523 | 8,523 | 0 |
+| [Icons8-Flat-Color](Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json) | 413 | 413 | 0 |
+| [Qure-Color](Authors-Icon-Libraries/Qure-Color-Icon-Library.json) | 347 | 0 | 347 |
+| [Qure-Mini](Authors-Icon-Libraries/Qure-Mini-Icon-Library.json) | 347 | 0 | 347 |
+| [Qure-Light](Authors-Icon-Libraries/Qure-Light-Icon-Library.json) | 319 | 0 | 319 |
+| [Orz3-Color](Authors-Icon-Libraries/Orz3-Color-Icon-Library.json) | 60 | 0 | 60 |
+| [Orz3-Alpha](Authors-Icon-Libraries/Orz3-Alpha-Icon-Library.json) | 53 | 0 | 53 |
+| [Orz3-Mini](Authors-Icon-Libraries/Orz3-Mini-Icon-Library.json) | 86 | 0 | 86 |
+| [Orz3-ColorPlus](Authors-Icon-Libraries/Orz3-ColorPlus-Icon-Library.json) | 86 | 0 | 86 |
+| [Orz3-MiniPlus](Authors-Icon-Libraries/Orz3-MiniPlus-Icon-Library.json) | 10 | 0 | 10 |
+| [Lige](Authors-Icon-Libraries/Lige-Icon-Library.json) | 755 | 0 | 755 |
+| [Semporia](Authors-Icon-Libraries/Semporia-Icon-Library.json) | 379 | 0 | 379 |
+| [Oasisic](Authors-Icon-Libraries/Oasisic-Icon-Library.json) | 298 | 0 | 298 |
+| [KeLee](Authors-Icon-Libraries/KeLee-Icon-Library.json) | 388 | 0 | 388 |
+| [fmz200](Authors-Icon-Libraries/fmz200-Icon-Library.json) | 2,290 | 0 | 2,290 |
+| [KeLee-Flags](Authors-Icon-Libraries/KeLee-Flags-Icon-Library.json) | 262 | 0 | 262 |
+
+## 个人图库与历史记录
+
+| 分库 | 自有 PNG | 历史记录 | 可选引用 | 未映射来源 |
+|---|---:|---:|---:|---:|
+| Personal-Additions | 6,754 | 6,754 | 6,754 | 0 |
+| Apple-Emoji | 3,282 | 3,282 | 3,542 | 0 |
+| Apple-Flags | 260 | 260 | 260 | 0 |
+| Apple-App-Store | 2,903 | 2,903 | 2,903 | 0 |
+| Google-Play | 8,523 | 8,523 | 8,523 | 0 |
+| 合计 | 21,722 | 21,722 | 21,982 | 0 |
+
+账本按图片归属记录 SHA-256、尺寸、首次抓取、首次登记和最近验证时间。旧数据的未知抓取时间留空。
+
+## 图标文件与订阅体积
+
+每个 PNG 只按实际所在目录统计一次。共享旗帜不重复计入 Emoji。第三方外链不计入 PNG 字节数。手机实际缓存量由 Surge 决定。
+
+| 图库 | PNG 数 | 文件字节数 | 本次增减字节 |
+|---|---:|---:|---:|
+| 总计 | 22,261 | 1,361,634,220 | +1,555,050 |
+| Apple-App-Store | 2,903 | 339,024,303 | +1,555,050 |
+| Apple-Emoji | 3,282 | 80,956,825 | +0 |
+| Apple-Flags | 260 | 3,221,919 | +0 |
+| Google-Play | 8,523 | 793,149,586 | +0 |
+| Icons8 | 539 | 5,126,200 | +0 |
+| Personal-Additions | 8 | 1,139,561 | +0 |
+| Surge-System | 6,746 | 139,015,826 | +0 |
+
+总订阅含 27,815 项，占 7,548,008 字节。与缩进格式相比减少 695,390 字节。
+本次无损压缩 17 张 PNG，减少 173,877 字节。
+保留 22,118 个原图链接，新增 17 个仓库链接，新增文件共 1,555,050 字节。
+其中 22,135 张图片可选，占 1,360,384,291 字节。另有 126 个旧地址保留访问，占 1,249,929 字节，不重复进入订阅。
+
+## 来源与发布检查
+
+- App Store 当前来源 5,094 条，历史可见来源 5,472 条，隐藏 0 条，累计版本 10,680 条。来源条数与图片数分别统计。
+- [Google 维护状态](Personal-Icon-Libraries/Google-Series/README.md)和[候选清单](Workflow-Data/Google-Play-Discovery-Candidates.json)独立于订阅。新增候选需核验官方应用身份和图片。移出登记的来源仍保留历史。
+- 对符合条件的 Apple 历史和 Google 来源分批检查。不同 UTC 日期连续三次返回 404 或 410 时隐藏对应来源，成功复核后恢复。临时错误不触发隐藏。外链的检查与保留规则见管理规则。
+- 构建和发布分开授权。检查 HTTPS、来源域名、路径、应用标识、重定向、大小、异常变动和[永久删除登记](Workflow-Data/Deleted-Icon-Registry.json)。缓存回退也需通过验证。发布前复核构建基准、文件清单、完整目录以及文档。图像格式检查不提供病毒扫描。
+
+### 图标来源
+
+- [个人补充登记](Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Registration-Index.json)
+- [Surge 系统图标](Personal-Icon-Libraries/Personal-Additions-Icon-Library/Surge-System-Registration.json)
+- [App Store 登记](Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json)
+- [Google Play 登记](Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json)
+- [Apple Emoji 16.0](https://github.com/iamcal/emoji-data)
+- [ZenLabs](https://github.com/xZenLabs/icons8-icon-pack)
+- [Icons8-Flat-Color](https://api.github.com/repos/icons8/flat-color-icons/contents/svg)
+- [Qure-Color](https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureColor.json)
+- [Qure-Mini](https://raw.githubusercontent.com/Koolson/Qure/master/Other/Quremini.json)
+- [Qure-Light](https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureLight-All.json)
+- [Orz3-Color](https://raw.githubusercontent.com/Orz-3/mini/master/miniColor.json)
+- [Orz3-Alpha](https://raw.githubusercontent.com/Orz-3/mini/master/miniAlpha.json)
+- [Orz3-Mini](https://raw.githubusercontent.com/Orz-3/mini/master/mini.json)
+- [Orz3-ColorPlus](https://raw.githubusercontent.com/Orz-3/mini/master/Color%2B.json)
+- [Orz3-MiniPlus](https://raw.githubusercontent.com/Orz-3/mini/master/mini%2B.json)
+- [Lige](https://raw.githubusercontent.com/lige47/lige_icon/main/ligeicon-surge.json)
+- [Semporia](https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Semporia.json)
+- [Oasisic](https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/config/surge-icon.json)
+- [KeLee](https://raw.githubusercontent.com/luestr/IconResource/main/KeLee_icon.json)
+- [fmz200](https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/icons-all.json)
+- [KeLee-Flags](https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/ColorfulStaticFlag.json)
+- [Qure-Area](https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureColor-Area.json)
+- [Qure-Media](https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureColor-Media.json)
+
+下方 MIT 许可仅适用于注明的 Icons8 和 ZenLabs 来源。
 
 ## 使用声明 / Disclaimer
 
@@ -49,96 +159,8 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-
-| Index | Icons | Link |
-|---|---:|---|
-| All.json | 27798 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) |
-| Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json | 6754 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json | 3542 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json | 260 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) |
-| Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json | 2886 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) |
-| Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json | 8523 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) |
-| Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json | 413 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json) |
-| Authors-Icon-Libraries/Qure-Color-Icon-Library.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Qure-Color-Icon-Library.json) |
-| Authors-Icon-Libraries/Qure-Mini-Icon-Library.json | 347 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Qure-Mini-Icon-Library.json) |
-| Authors-Icon-Libraries/Qure-Light-Icon-Library.json | 319 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Qure-Light-Icon-Library.json) |
-| Authors-Icon-Libraries/Orz3-Color-Icon-Library.json | 60 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Orz3-Color-Icon-Library.json) |
-| Authors-Icon-Libraries/Orz3-Alpha-Icon-Library.json | 53 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Orz3-Alpha-Icon-Library.json) |
-| Authors-Icon-Libraries/Orz3-Mini-Icon-Library.json | 86 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Orz3-Mini-Icon-Library.json) |
-| Authors-Icon-Libraries/Orz3-ColorPlus-Icon-Library.json | 86 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Orz3-ColorPlus-Icon-Library.json) |
-| Authors-Icon-Libraries/Orz3-MiniPlus-Icon-Library.json | 10 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Orz3-MiniPlus-Icon-Library.json) |
-| Authors-Icon-Libraries/Lige-Icon-Library.json | 755 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Lige-Icon-Library.json) |
-| Authors-Icon-Libraries/Semporia-Icon-Library.json | 379 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Semporia-Icon-Library.json) |
-| Authors-Icon-Libraries/Oasisic-Icon-Library.json | 298 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/Oasisic-Icon-Library.json) |
-| Authors-Icon-Libraries/KeLee-Icon-Library.json | 388 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/KeLee-Icon-Library.json) |
-| Authors-Icon-Libraries/fmz200-Icon-Library.json | 2290 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/fmz200-Icon-Library.json) |
-| Authors-Icon-Libraries/KeLee-Flags-Icon-Library.json | 262 | [JSON](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/Authors-Icon-Libraries/KeLee-Flags-Icon-Library.json) |
-
-## Local icon / History record alignment
-
-- A history record corresponds to exactly one physical local icon. Multiple source URLs and versions are grouped inside that record.
-- Shared Apple Flags assets are counted by the physical owning library; selectable references may be shared. History contains metadata only.
-- Schema v3 records carry SHA-256, real first-fetch timestamp when known, first-recorded timestamp, last verification time and actual dimensions. Unknown legacy download dates are explicitly null.
-- Unmatched legacy source observations are kept separately, not counted as local icon records. App Store version details are auxiliary metadata, not additional asset records.
-
-| Series | Local physical icons | History records | Selectable references | Unmapped source observations |
-|---|---:|---:|---:|---:|
-| Personal-Additions | 6754 | 6754 | 6754 | 0 |
-| Apple-App-Store | 2886 | 2886 | 2886 | 0 |
-| Apple-Emoji | 3282 | 3282 | 3542 | 0 |
-| Apple-Flags | 260 | 260 | 260 | 0 |
-| Google-Play | 8523 | 8523 | 8523 | 0 |
-| **Total** | **21705** | **21705** | **21965** | **0** |
-
-## Directory Structure
-
-- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.
-- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.
-- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.
-- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.
-- Local-Icon-Assets contains per-library PNG directories in Apple-Series and Google-Series; Current-Icon-Libraries contains selectable JSON packs; Index-Management contains current library indexes; History-Archive contains metadata records only; Registration-Index contains updater input data.
-- All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.
-
-## Storage Rules
-
-- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.
-- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json. Original personal icons may use an explicitly registered repository-local content-addressed PNG; the local bytes and hash are validated, not fetched from an external source.
-- Apple App Store, Emoji, Flags, Google Play and personal additions each have a metadata-only history record per owned local physical icon; all source observations and historical versions are retained within its record. Shared assets are recorded only by their physical owning library.
-- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork is retained in history metadata and verified local Current assets.
-- Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.
-- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.
-- Deduplicate identical image URLs and byte-identical Apple PNGs; retain source identities. Keep different artwork for the same app, including regional, alternate and seasonal icons.
-- Apple App Store artwork uses an Apple-like rounded-square PNG mask with transparent corners; existing and new images are validated before publication.
-- Identical flag PNGs may share one URL; all corresponding country/territory names and codes must remain searchable in the combined display label. Current source inventory, prior history source identities, every flag display label and ledger mapping are mandatory publication checks.
-- Apple App Store and Emoji selectable labels retain all distinct original source names (including regional versions); alias labels are validated against the current and previous source observations in their history ledgers.
-- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.
-- Apple, Google and personal additions source URLs remain in maintenance metadata; only verified canonical local PNGs appear in their selectable libraries. Other author packs retain their original source URLs except licensed Icons8 SVG-to-PNG compatibility assets.
-
-## Sources
-
-- [Icons8-Flat-Color](https://api.github.com/repos/icons8/flat-color-icons/contents/svg)
-- [Qure-Color](https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureColor.json)
-- [Qure-Mini](https://raw.githubusercontent.com/Koolson/Qure/master/Other/Quremini.json)
-- [Qure-Light](https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureLight-All.json)
-- [Orz3-Color](https://raw.githubusercontent.com/Orz-3/mini/master/miniColor.json)
-- [Orz3-Alpha](https://raw.githubusercontent.com/Orz-3/mini/master/miniAlpha.json)
-- [Orz3-Mini](https://raw.githubusercontent.com/Orz-3/mini/master/mini.json)
-- [Orz3-ColorPlus](https://raw.githubusercontent.com/Orz-3/mini/master/Color%2B.json)
-- [Orz3-MiniPlus](https://raw.githubusercontent.com/Orz-3/mini/master/mini%2B.json)
-- [Lige](https://raw.githubusercontent.com/lige47/lige_icon/main/ligeicon-surge.json)
-- [Semporia](https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Semporia.json)
-- [Oasisic](https://raw.githubusercontent.com/Hawaiine/Oasisic-Icons/main/config/surge-icon.json)
-- [KeLee](https://raw.githubusercontent.com/luestr/IconResource/main/KeLee_icon.json)
-- [fmz200](https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/icons-all.json)
-- [KeLee-Flags](https://gitlab.com/lodepuly/iconlibrary/-/raw/main/Flag_icon/ColorfulStaticFlag.json)
-- [Qure-Area](https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureColor-Area.json)
-- [Qure-Media](https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureColor-Media.json)
-- [Personal additions registration](Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Registration-Index.json)
-- [Apple App Store registration](Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json)
-- [Google Play registration](Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json)
-- [Apple Emoji](https://github.com/iamcal/emoji-data) — Emoji 16.0
-
-## Apple App Store
+<details>
+<summary>App Store 登记来源（5,094 条）</summary>
 
 - [667935767](https://apps.apple.com/fr/app/id667935767)
 - [667861049](https://apps.apple.com/jp/app/id667861049)
@@ -5205,53 +5227,34 @@ SOFTWARE.
 - [943905271](https://apps.apple.com/pl/app/id943905271)
 - [1283414961](https://apps.apple.com/tr/app/id1283414961)
 - [388614277](https://apps.apple.com/tr/app/id388614277)
+- [1208246566](https://apps.apple.com/sa/app/id1208246566)
+- [1039835280](https://apps.apple.com/za/app/id1039835280)
+- [997362197](https://apps.apple.com/za/app/id997362197)
+- [1636032890](https://apps.apple.com/no/app/id1636032890)
+- [6758720236](https://apps.apple.com/no/app/id6758720236)
+- [1487915470](https://apps.apple.com/dk/app/id1487915470)
+- [600698759](https://apps.apple.com/dk/app/id600698759)
+- [6746498110](https://apps.apple.com/ch/app/id6746498110)
+- [943905271](https://apps.apple.com/ch/app/id943905271)
+- [943905271](https://apps.apple.com/it/app/id943905271)
+- [1315653715](https://apps.apple.com/pl/app/id1315653715)
+- [919545883](https://apps.apple.com/pl/app/id919545883)
+- [6446901002](https://apps.apple.com/tr/app/id6446901002)
+- [421874087](https://apps.apple.com/tr/app/id421874087)
+- [6736987341](https://apps.apple.com/il/app/id6736987341)
+- [1517973450](https://apps.apple.com/il/app/id1517973450)
+- [1542010719](https://apps.apple.com/il/app/id1542010719)
+- [6826893566](https://apps.apple.com/il/app/id6826893566)
+- [1532905101](https://apps.apple.com/il/app/id1532905101)
+- [6462701733](https://apps.apple.com/qa/app/id6462701733)
+- [6779431772](https://apps.apple.com/qa/app/id6779431772)
+- [813597992](https://apps.apple.com/qa/app/id813597992)
+- [6504849965](https://apps.apple.com/qa/app/id6504849965)
+- [596011949](https://apps.apple.com/kw/app/id596011949)
+- [6829209575](https://apps.apple.com/kw/app/id6829209575)
+- [997362197](https://apps.apple.com/kw/app/id997362197)
+- [1482105365](https://apps.apple.com/kw/app/id1482105365)
+- [462638897](https://apps.apple.com/kw/app/id462638897)
+- [944875099](https://apps.apple.com/sg/app/id944875099)
 
-## Apple icon history
-
-Current app records before packing: 5065
-Visible current icons: 2886
-Visible historical URLs: 5413
-Hidden historical URLs: 0
-Archived versions: 10622
-
-## Google Play
-
-Registered URLs (automatic and existing): 8598
-Visible current URLs: 8598
-Visible historical URLs: 0
-Hidden URLs: 0
-Archived URLs: 8598
-
-Google Play new icon acquisition: PAUSED by owner (no new discovery, candidate checks or registration; existing maintenance continues).
-
-Google Play search discovery retains unverified candidates in 16 hash-validated shards listed in Workflow-Data/Google-Play-Discovery-Candidates.json; this manifest is not a selectable library. Failures remain in the queue with bounded retries and status diagnostics. Candidates are not published until the exact official app listing and image decode are verified; mismatched chart artwork is retained as source-candidate metadata while the verified current official icon may be registered. Verified artwork is then registered in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. Removing a registered URL makes it historical; the archive is retained.
-
-Up to 60 eligible URLs per source are checked per run using four bounded workers; state updates are serial. Three consecutive 404/410 checks on distinct UTC days hide an eligible URL. Successful image HEAD restores it. Temporary errors do not cause hiding. Hidden URLs remain archived. Apple current icons are not hidden. Google current and historical URLs are checked.
-
-## Security
-
-Source cache fallback is revalidated; first-time source failures stop publication. Build and publish permissions are separated.
-
-HTTPS, trusted domains and paths, exact Apple app IDs, blocked redirects, size limits, abnormal non-archive change detection, fixed checkout and restricted staging. HD flag pilot reads only PNG headers to check dimensions and alpha-channel metadata; image bodies are not virus-scanned.
-
-Permanent user-directed deletion registry: [Deleted-Icon-Registry.json](Workflow-Data/Deleted-Icon-Registry.json). All selectable packs, known source mappings and local PNG hashes are checked before publication. Only explicit user authorization changes this registry. See [current management rules](ICON-LIBRARY-MANAGEMENT-RULES.md) and [current handoff](SURGE-ICON-LIBRARY-HANDOFF.md).
-
-## 图标文件与订阅体积
-
-每个 PNG 只按实际所在目录统计一次。共享旗帜不重复计入 Emoji。第三方外链不计入 PNG 字节数。手机实际缓存量由 Surge 决定。
-
-| 图库 | PNG 数 | 文件字节数 | 本次增减字节 |
-|---|---:|---:|---:|
-| 总计 | 22,244 | 1,360,079,170 | +882,759 |
-| Apple-App-Store | 2,886 | 337,469,253 | +882,759 |
-| Apple-Emoji | 3,282 | 80,956,825 | +0 |
-| Apple-Flags | 260 | 3,221,919 | +0 |
-| Google-Play | 8,523 | 793,149,586 | +0 |
-| Icons8 | 539 | 5,126,200 | +0 |
-| Personal-Additions | 8 | 1,139,561 | +0 |
-| Surge-System | 6,746 | 139,015,826 | +0 |
-
-总订阅含 27,798 项，占 7,542,083 字节。与缩进格式相比减少 694,965 字节。
-本次无损压缩 12 张 PNG，减少 96,985 字节。
-保留 22,106 个原图链接，新增 12 个仓库链接，新增文件共 882,759 字节。
-其中 22,118 张图片可选，占 1,358,829,241 字节。另有 126 个旧地址保留访问，占 1,249,929 字节，不重复进入订阅。
+</details>
