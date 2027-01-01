@@ -16,6 +16,7 @@ on:
       - 'Icon/Workflow-Data/Icons8-Compatibility.json'
       - '.github/scripts/surge_apple_lookup.py'
       - '.github/scripts/surge_icon_release.py'
+      - '.github/scripts/surge_icon_docs.py'
       - '.github/scripts/test_surge_icon_maintenance.py'
       # Trigger once for manual personal additions/removals; generated output and Rule/ are excluded.
       - 'Icon/Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Registration-Index.json'
@@ -162,7 +163,7 @@ jobs:
           from surge_icon_maintenance import author_plan, saved_review, author_probe_batch
           from surge_icon_delivery import Delivery, png_sizes, catalog_bytes, audit_delivery, size_lines
           from surge_icon_delivery import icons8_key, icons8_compatibility
-          VERSION = '3.9.1'
+          VERSION = '3.9.2'
           UA = 'AllanRita-IconIndex/3.4.0'
           RAW = 'https://raw.githubusercontent.com/'
           APPLE = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/'
@@ -3211,95 +3212,12 @@ jobs:
               raise ValueError('Acceptance blocked: selectable pack URL missing from All.json')
           print('Full subscription coverage: PASS')
 
-          # Generate README.
-
-          lines=[
-              '# AllanRita Icon Library',
-              '',
-              'Version: V'+VERSION,
-              '',
-              'Apple, Google and personal additions selectable icons use repository-local PNG assets. Other author packs retain their respective source links. The MIT notice below applies only to the stated Icons8 / ZenLabs sources.\n\n## 使用声明 / Disclaimer\n\n本项目仅供个人学习、技术研究及非商业使用。相关图标的版权及知识产权归原作者和相应权利人所有。本项目不主张对第三方图标拥有任何版权。\n\n如相关权利人认为本项目涉及侵权，请联系仓库维护者，核实后将及时处理相关内容。\n\n注明学习用途并不自动取得公开分发授权。',
-              '','## Icons8 / ZenLabs artwork licence','',"Icons8 icon artwork and adaptations: MIT\n\nSource sets:\n- Flat Color Icons: https://github.com/icons8/flat-color-icons/tree/1bf90d5ff118bc6690120ff9fdfe234565b7e414\n- Windows 10 Icons: https://github.com/icons8/windows-10-icons/tree/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0\n\nBoth source repositories offer use under MIT. This pack uses that licence.\nOriginal colours and native outline paths are retained where suitable.\nAdaptations and supplementary designs are recorded in icon-sources.csv.\nZenPM UI symbols use pinned Icons8 artwork or matching supplementary designs.\nShared lookup names are stored as explicit source SVGs.\nSupplementary artwork copyright (c) 2026 xZenLabs, also under MIT.\nNo Solar SVG artwork is included.\nRepository Python code remains under the root AGPL-3.0 licence.\n\nCopyright (c) 2025 Icons8\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
-              '',
-              '| Index | Icons | Link |',
-              '|---|---:|---|'
-          ]
-
-          for file,title,rows in plans:
-              lines.append(
-                  f'| {file} | {len(prepared[file]["icons"])} | [JSON]({BASE+file}) |'
-              )
-
-          # Report physical Current assets and aligned history records, separately from selectable references.
-          lines+=['','## Local icon / History record alignment','','- A history record corresponds to exactly one physical local icon. Multiple source URLs and versions are grouped inside that record.','- Shared Apple Flags assets are counted by the physical owning library; selectable references may be shared. History contains metadata only.','- Schema v3 records carry SHA-256, real first-fetch timestamp when known, first-recorded timestamp, last verification time and actual dimensions. Unknown legacy download dates are explicitly null.','- Unmatched legacy source observations are kept separately, not counted as local icon records. App Store version details are auxiliary metadata, not additional asset records.','',
-              '| Series | Local physical icons | History records | Selectable references | Unmapped source observations |',
-              '|---|---:|---:|---:|---:|']
-          total_physical=total_records=total_refs=total_unmapped=0
-          for label,pack_path,path,_ in history_specs:
-              ledger=prepared[path]
-              refs=len(prepared[pack_path]['icons'])
-              records=len(ledger['records'])
-              unmapped=len(ledger['unmapped_source_records'])
-              physical=sum(r['selectable_url'].startswith(BASE) for r in ledger['records'])
-              lines.append(f'| {label} | {physical} | {records} | {refs} | {unmapped} |')
-              total_physical+=physical
-              total_records+=records
-              total_refs+=refs
-              total_unmapped+=unmapped
-          lines.append(f'| **Total** | **{total_physical}** | **{total_records}** | **{total_refs}** | **{total_unmapped}** |')
-          lines+=['','## Directory Structure','','- Authors-Icon-Libraries/: selectable icon packs collected from external authors; each file ends in -Icon-Library.json.','- Personal-Icon-Libraries/Personal-Additions-Icon-Library/: manually collected personal additions and their registration index.','- Personal-Icon-Libraries/Apple-Series/: Apple current icon libraries, history archive and App Store registration index.','- Personal-Icon-Libraries/Google-Series/: Google Play current icon library, history archive and registration index.','- Local-Icon-Assets contains per-library PNG directories in Apple-Series and Google-Series; Current-Icon-Libraries contains selectable JSON packs; Index-Management contains current library indexes; History-Archive contains metadata records only; Registration-Index contains updater input data.','- All.json is the only Surge subscription entry point. Country/region, AI, streaming and music icons remain in their source libraries and All.json; no separate category file is maintained.','','## Storage Rules','','- Keep external authors packs only in Authors-Icon-Libraries; keep project-maintained packs only in Personal-Icon-Libraries.','- Add supplementary URLs only to Personal-Additions-Registration-Index.json; Apple app IDs only to Apple-App-Store-Registration-Index.json; Google Play URLs only to Google-Play-Registration-Index.json. Original personal icons may use an explicitly registered repository-local content-addressed PNG; the local bytes and hash are validated, not fetched from an external source.','- Apple App Store, Emoji, Flags, Google Play and personal additions each have a metadata-only history record per owned local physical icon; all source observations and historical versions are retained within its record. Shared assets are recorded only by their physical owning library.','- Current Google Play artwork belongs in the Google current library. Removed or superseded Google artwork is retained in history metadata and verified local Current assets.','- Apple uses an App Store artwork URL cache plus a separate history-state file; Google Play uses its registration index and history-state file and intentionally has no separate current-artwork cache. Do not create a Google cache solely for directory symmetry.',
-              '- Workflow state files are stored separately in Workflow-Data/ and are not selectable icon packs.','- Deduplicate identical image URLs and byte-identical Apple PNGs; retain source identities. Keep different artwork for the same app, including regional, alternate and seasonal icons.','- Apple App Store artwork uses an Apple-like rounded-square PNG mask with transparent corners; existing and new images are validated before publication.','- Identical flag PNGs may share one URL; all corresponding country/territory names and codes must remain searchable in the combined display label. Current source inventory, prior history source identities, every flag display label and ledger mapping are mandatory publication checks.','- Apple App Store and Emoji selectable labels retain all distinct original source names (including regional versions); alias labels are validated against the current and previous source observations in their history ledgers.','- Preserve the only Surge subscription path, All.json; do not add category indexes as separate subscriptions.','- Apple, Google and personal additions source URLs remain in maintenance metadata; only verified canonical local PNGs appear in their selectable libraries. Other author packs retain their original source URLs except licensed Icons8 SVG-to-PNG compatibility assets.','','## Sources','']+[
-              f'- [{s}]({u})'
-              for s,u in SOURCES+EXTRA
-          ]
-
-          lines+=[
-              '- [Personal additions registration](Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Registration-Index.json)',
-              '- [Apple App Store registration](Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json)',
-              '- [Google Play registration](Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json)',
-              '- [Apple Emoji](https://github.com/iamcal/emoji-data) — Emoji 16.0',
-              '',
-              '## Apple App Store',
-              ''
-          ]
-
-          for a in apps:
-              lines.append(
-                  f"- [{a['app_id']}](https://apps.apple.com/{a['country']}/app/id{a['app_id']})"
-              )
-
-          lines+=[
-              '',
-              '## Apple icon history',
-              '',
-              f'Current app records before packing: {len(current)}',
-              f'Visible current icons: {len(prepared["Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json"]["icons"])}',
-              f'Visible historical URLs: {len(visible_history)}',
-              f'Hidden historical URLs: {len(hidden_urls)}',
-              f'Archived versions: {sum(len(v) for v in history.values())}',
-              '',
-              '## Google Play',
-              '',
-              f'Registered URLs (automatic and existing): {len(google_active)}',
-              f'Visible current URLs: {len(google_current)}',
-              f'Visible historical URLs: {len(google_history)}',
-              f'Hidden URLs: {len(google_hidden)}',
-              f'Archived URLs: {len(google_archive)}',
-              '',
-              f'Google Play new icon acquisition: {"PAUSED by owner (no new discovery, candidate checks or registration; existing maintenance continues)" if GOOGLE_NEW_ICONS_PAUSED else "enabled subject to capacity and validation"}.',
-              '',
-              'Google Play search discovery retains unverified candidates in 16 hash-validated shards listed in Workflow-Data/Google-Play-Discovery-Candidates.json; this manifest is not a selectable library. Failures remain in the queue with bounded retries and status diagnostics. Candidates are not published until the exact official app listing and image decode are verified; mismatched chart artwork is retained as source-candidate metadata while the verified current official icon may be registered. Verified artwork is then registered in Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json. Removing a registered URL makes it historical; the archive is retained.',
-              '',
-              'Up to 60 eligible URLs per source are checked per run using four bounded workers; state updates are serial. Three consecutive 404/410 checks on distinct UTC days hide an eligible URL. Successful image HEAD restores it. Temporary errors do not cause hiding. Hidden URLs remain archived. Apple current icons are not hidden. Google current and historical URLs are checked.',
-              '',
-              '## Security',
-              '',
-              'Source cache fallback is revalidated; first-time source failures stop publication. Build and publish permissions are separated.',
-              '',
-              'HTTPS, trusted domains and paths, exact Apple app IDs, blocked redirects, size limits, abnormal non-archive change detection, fixed checkout and restricted staging. HD flag pilot reads only PNG headers to check dimensions and alpha-channel metadata; image bodies are not virus-scanned.',
-              '',
-              'Permanent user-directed deletion registry: [Deleted-Icon-Registry.json](Workflow-Data/Deleted-Icon-Registry.json). All selectable packs, known source mappings and local PNG hashes are checked before publication. Only explicit user authorization changes this registry. See [current management rules](ICON-LIBRARY-MANAGEMENT-RULES.md) and [current handoff](SURGE-ICON-LIBRARY-HANDOFF.md).'
-          ]
+          # Persist live input counts for reproducible Build/Publish documentation.
+          capacity_report.update(version=VERSION, run_number=int(os.environ['GITHUB_RUN_NUMBER']),
+              documentation=dict(sources=SOURCES+EXTRA, apple_current=len(current),
+                  apple_history=len(visible_history), apple_hidden=len(hidden_urls),
+                  google_current=len(google_current), google_history=len(google_history),
+                  google_hidden=len(google_hidden)))
 
           version_groups={}
           app_digest={}
@@ -3358,35 +3276,6 @@ jobs:
               encoded.update(parts)
               capacity_report['apple_history_storage'][path]={'logical_bytes':len(raw),'shards':len(parts)-1}
           print('Apple history storage:',capacity_report['apple_history_storage'])
-          encoded['README.md']=(
-              '\n'.join(lines)+'\n'
-          ).encode('utf-8')
-
-          google_root='Personal-Icon-Libraries/Google-Series/'
-          selectable=len(prepared[google_root+'Current-Icon-Libraries/Google-Play-Current-Icon-Library.json']['icons'])
-          physical=sum(p.is_file() and not p.is_symlink() for p in google_asset_dir.glob('*.png'))
-          registered=len(google_registration['icons'])
-          mapped=len(google_local_state)
-          archived=len(google_archive_urls)
-          encoded[google_root+'README.md']=f"""# Google Play 图标库
-
-          <!-- 由 Build Icon Library 自动生成，请勿手动维护数量。 -->
-
-          | 项目 | 数量 |
-          |---|---:|
-          | 当前可选图标 | {selectable} |
-          | 本地 PNG 文件 | {physical} |
-          | 登记来源链接 | {registered} |
-          | 来源映射记录 | {mapped} |
-          | 历史来源链接 | {archived} |
-
-          多个来源可以共用一个本地 PNG。历史来源只作记录，不因归档而加入订阅。
-
-          - [当前图库](Current-Icon-Libraries/Google-Play-Current-Icon-Library.json)使用[本地 PNG](Local-Icon-Assets/Google-Play-Assets/)，[映射表](Google-Local-Asset-Record.json)记录来源与文件名的对应关系。
-          - [登记索引](Registration-Index/Google-Play-Registration-Index.json)用于维护来源；[历史记录](History-Archive/Google-Play-History-Record.json)只保存元数据。
-          - [索引管理](Index-Management/)维护 Google Play 和 Google 系列索引，不是订阅入口。
-          - 唯一合并订阅：[Icon/All.json](../../All.json)。新增状态与容量见[容量报告](../../Workflow-Data/Capacity-Report.json)。
-          """.encode('utf-8')
 
           capacity_report['json_bytes']={file:capacity_item(file,len(blob),MAX_BYTES) for file,blob in encoded.items() if file.endswith('.json')}
           # Snapshot measured usage, never recursively embed previous reports.
@@ -3475,7 +3364,6 @@ jobs:
               prepared,capacity_report['inventory'])
           capacity_report['icon_delivery']=delivery_report
           delivery_lines=size_lines(delivery_report)
-          encoded['README.md']+=('\n'.join(delivery_lines)+'\n').encode('utf-8')
           for label in delivery_report['growth_alerts']:
               print('::warning::PNG storage growth',label,delivery_report['storage'][label]['delta_bytes'],'bytes')
           print('Catalog round-trip and stable local PNG cache keys: PASS',delivery_report['cache'])
@@ -3564,6 +3452,9 @@ jobs:
                   f.write('\n'.join(report)+'\n')
 
           PY
+
+      - name: Generate and validate icon guides and handoff
+        run: python3 .github/scripts/surge_icon_docs.py --write
 
       - name: Package verified changes
         id: delta
@@ -3763,6 +3654,7 @@ jobs:
                   'All.json',
                   'README.md',
                   'Personal-Icon-Libraries/Google-Series/README.md',
+                  'SURGE-ICON-LIBRARY-HANDOFF.md',
                   'Workflow-Data/Apple-App-Store-Cache.json',
                   'Workflow-Data/Apple-App-Store-History-State.json',
                   'Workflow-Data/Google-Play-History-State.json',
@@ -3858,6 +3750,8 @@ jobs:
                   files.extend('Icon/'+p for p in part_names(path))
           base=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
           verify_release(Path('Icon'),Path(os.environ['RUNNER_TEMP'])/'icon-delta',os.environ['MANIFEST_SHA'],base,set(files))
+          from surge_icon_docs import check_release
+          check_release()
           for start in range(0,len(files),500):
               subprocess.check_call(['git','add','--',*files[start:start+500]])
           # Stage History-Archive changes from the existing parent directory.
@@ -3912,7 +3806,7 @@ jobs:
             for attempt in 1 2 3 4 5; do
               git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" fetch --depth=1 origin main
               # Never publish stale artifacts over newer icon inputs or outputs.
-              if ! git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon .github/workflows/BuildIcons.yml .github/scripts/surge_icon_maintenance.py .github/scripts/surge_icon_delivery.py .github/scripts/surge_apple_lookup.py .github/scripts/surge_icon_release.py .github/scripts/test_surge_icon_maintenance.py; then
+              if ! git diff --quiet "$build_base_sha" FETCH_HEAD -- Icon .github/workflows/BuildIcons.yml .github/scripts/surge_icon_maintenance.py .github/scripts/surge_icon_delivery.py .github/scripts/surge_apple_lookup.py .github/scripts/surge_icon_release.py .github/scripts/surge_icon_docs.py .github/scripts/test_surge_icon_maintenance.py; then
                 echo "Icon inputs or outputs changed during build; rebuild from latest main." >&2
                 exit 1
               fi

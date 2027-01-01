@@ -144,7 +144,8 @@ CONTROL = {BASE_FILE, CLEANUP}
 
 def destination(root, name):
     p = guarded(root, name)
-    if (name in CONTROL or name in ('All.json','README.md','Personal-Icon-Libraries/Google-Series/README.md')
+    if (name in CONTROL or name in ('All.json','README.md','Personal-Icon-Libraries/Google-Series/README.md',
+                                    'SURGE-ICON-LIBRARY-HANDOFF.md')
             or (name.startswith(('Personal-Icon-Libraries/','Authors-Icon-Libraries/','Workflow-Data/'))
                 and name.endswith(('.json','.png')) and name != 'Workflow-Data/Deleted-Icon-Registry.json')):
         return p

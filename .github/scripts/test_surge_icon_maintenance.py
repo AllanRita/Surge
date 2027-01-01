@@ -851,4 +851,113 @@ class IconDeliveryTests(unittest.TestCase):
         with self.assertRaises(ValueError): report(old,old[1:])
         with self.assertRaises(ValueError): report(old,old[:1],{main:500,alias:799})
 
+class IconDocumentationTests(unittest.TestCase):
+    def test_handoff_exact_boundary_and_repeat(self):
+        from surge_icon_docs import update_block, START, END
+        source='中文  \n'+START+'\nold\n'+END+'\nmanual notes\n'
+        new=update_block(source,'published')
+        self.assertEqual(new,source.replace('old','published'))
+        self.assertEqual(update_block(new,'published'),new)
+        for bad in ('',source+START,END+source,source.replace(END,''),END+'\n'+START):
+            with self.assertRaises(ValueError):
+                update_block(bad,'injected')
+        with self.assertRaises(ValueError): update_block(source,END)
+
+    def test_markdown_targets_are_local_and_safe(self):
+        import tempfile
+        from surge_icon_docs import internal_links, BASE
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder)
+            (root/'a').mkdir()
+            (root/'file.json').write_text('{}')
+            (root/'alias').symlink_to(root/'a')
+            def targets(body):
+                return internal_links(root,'a/README.md',body)
+            self.assertEqual(targets('[up](../file.json) [live]('+BASE+'file.json?v=1) [outside](https://example.org/)'),{'file.json'})
+            for dest in ('../file.json/','../no.json','../alias/','../../x','%2e%2e/%2e%2e/secret',
+                         'http://example.com/','https://github.com/AllanRita/Surge/blob/main/Icon/missing'):
+                with self.assertRaises(ValueError): targets('[broken]('+dest+')')
+
+    def test_release_documents_have_narrow_allowlist(self):
+        import tempfile
+        from surge_icon_docs import ACTIVE, GENERATED, ARCHIVE, HANDOFF
+        from surge_icon_release import destination
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder)
+            self.assertIn(HANDOFF,GENERATED)
+            self.assertEqual(len(GENERATED),3)
+            for p in GENERATED:
+                self.assertEqual(destination(root,p),root/p)
+            for p in (ACTIVE-GENERATED)|{ARCHIVE,'Workflow-Data/anything.md'}:
+                with self.assertRaises(ValueError): destination(root,p)
+
+    def test_run_and_version_drift(self):
+        import tempfile
+        from surge_icon_docs import validate_current, DATA, release_label
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder)
+            (root/DATA).mkdir()
+            (root/DATA/'HD-Coverage-Report.json').write_text('{"version":"3.9.2"}')
+            report=dict(version='3.9.2',run_id='501',run_number=9,json_bytes={},checked_at='2026-12-31T21:43:05Z')
+            validate_current(report,root,'3.9.2','501','9')
+            self.assertIn('13:43 PST',release_label(report))
+            self.assertIn('[#9]',release_label(report))
+            for args in [('3.9.1','501','9'),('3.9.2','502','9'),('3.9.2','501','10')]:
+                with self.assertRaises(ValueError): validate_current(report,root,*args)
+            report['checked_at']='2026-07-01T14:00:00Z'
+            self.assertIn('07:00 PDT',release_label(report))
+
+    def test_undocumented_files_and_obsolete_paths(self):
+        import tempfile
+        from unittest.mock import patch
+        import surge_icon_docs as d
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder)
+            for name in [d.RULES,d.ARCHIVE,'All.json',d.README]:
+                (root/name).write_text('test')
+            guide=d.SUB+' [rules]('+d.RULES+') [archive]('+d.ARCHIVE+')'
+            docs={d.RULES:'# 规则（V3.9.2）',d.README:guide}
+            with patch.object(d,'ACTIVE',set(docs)),patch.object(d,'GUIDES',{d.README}):
+                self.assertEqual(d.check_guides(root,docs,'3.9.2'),3)
+                for stale in ['V3.8.0','Reference-Index/','[moved](old.json)']:
+                    with self.assertRaises(ValueError):
+                        d.check_guides(root,{**docs,d.README:guide+' '+stale},'3.9.2')
+                (root/'new-report.json').write_text('{}')
+                with self.assertRaises(ValueError): d.check_guides(root,docs,'3.9.2')
+
+    def test_publish_rejects_changed_manual_notes(self):
+        from unittest.mock import patch
+        import tempfile
+        import surge_icon_docs as d
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder)
+            (root/d.GOOGLE).mkdir(parents=True)
+            source='manual\n'+d.START+'\nold\n'+d.END+'\n'
+            with patch.object(d,'check_catalog',return_value=(0,(0,0,0),{})), \
+                 patch.object(d,'document',return_value='content'), \
+                 patch.object(d,'google_guide',return_value='google'), \
+                 patch.object(d,'main_guide',return_value='main'), \
+                 patch.object(d,'render_handoff',return_value='updated'), \
+                 patch.object(d,'check_guides',return_value=3):
+                report={'version':'test','inventory':{}}
+                d.generate(root,report,source,write=True)
+                d.generate(root,report,source)
+                self.assertIn('updated',(root/d.HANDOFF).read_text())
+                with self.assertRaises(ValueError): d.generate(root,report,'extra '+source)
+                (root/d.README).write_text('stale')
+                with self.assertRaises(ValueError): d.generate(root,report,source)
+
+    def test_documentation_in_release_and_stale_head_check(self):
+        wf=(Path(__file__).resolve().parents[2]/'.github/workflows/BuildIcons.yml').read_text()
+        script='.github/scripts/surge_icon_docs.py'
+        self.assertIn("      - '"+script+"'",wf)
+        self.assertIn(script,next(s for s in wf.splitlines() if 'git diff --quiet "$build_base_sha"' in s))
+        self.assertLess(wf.index(script+' --write'),wf.index('Package verified changes'))
+        publish=wf.split('  publish:\n',1)[1]
+        self.assertIn("'SURGE-ICON-LIBRARY-HANDOFF.md',",publish)
+        self.assertLess(publish.index('check_release()'),publish.index("['git','add','--'"))
+        self.assertNotIn('README.md',wf.split('permissions:',1)[0])
+        self.assertNotIn('HANDOFF.md',wf.split('permissions:',1)[0])
+
+
 if __name__=='__main__': unittest.main()
