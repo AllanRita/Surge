@@ -9,24 +9,24 @@
   "parts": [
     {
       "path": "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-00.json",
-      "sha256": "3a34829c9e4d76de8771eafc5097bfa0fb8f22f51b461e9d5d7524549dc36166"
+      "sha256": "de6f173d2fcfda4b1b491039cfe9765123d0e0dafe18aff35470519c9f723dac"
     },
     {
       "path": "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-01.json",
-      "sha256": "e8925071098dabc493dbdce05aedbe0337aee0ac44a6fb1ed74a4124d7db15b1"
+      "sha256": "cdd6f6185c5afe6f41146ae95c69b25ed6fe69c7c0e1f6cd53c52627252a8f64"
     },
     {
       "path": "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-02.json",
-      "sha256": "1340c56211fbf9df0cc6e7a7e0922584468b389a425c4f2ffbd55a5f91c44d1f"
+      "sha256": "750d578235b49a21a9fa13306c937b0cdc28415378cebe62c357ab46a66b370e"
     },
     {
       "path": "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-03.json",
-      "sha256": "c7ecb0dc039def9d03e362e6e679019d566acebc81a21713b894c60ef81d79be"
+      "sha256": "773b064026a94b712294f7667b8da28f57af398456f6d5e8e756bea4700c25be"
     }
   ],
   "counts": {
-    "records": 2975,
+    "records": 2978,
     "unmapped_source_records": 0
   },
-  "logical_sha256": "de5c2d8bc22aff8c617fc32fa0b47524dcce1b7cca420023b1909dcf9ffeca9b"
+  "logical_sha256": "f9eda05d2b0e3ee167efc0dd38a2af3b992075cc3a88484ea65fbde80a7e3c90"
 }

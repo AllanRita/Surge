@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2027-01-01T20:26:23Z",
+  "checked_at": "2027-01-01T22:52:03Z",
   "thresholds_percent": [
     70,
     80,
@@ -11,48 +11,48 @@
     "google": true
   },
   "apple_discovery_pause_reasons": [],
-  "apple_discovery_slots_at_start": 3800,
+  "apple_discovery_slots_at_start": 3787,
   "google_promotion_paused": true,
   "google_new_icons_owner_paused": true,
   "google_candidate_capacity_deferred": 0,
   "google_candidate_shards": 16,
   "google_identity_health": {
-    "checked_at": "2027-01-01T20:23:17Z",
+    "checked_at": "2027-01-01T22:49:31Z",
     "checked": 0,
     "verified": 0,
     "status_counts": {},
     "zero_success_rounds": 0,
     "stop_reason": "owner_paused"
   },
-  "hours_since_previous_publication": 1.74,
-  "run_id": "53193975043",
+  "hours_since_previous_publication": 2.39,
+  "run_id": "53211334567",
   "counts": {
     "subscription": {
-      "used": 27887,
+      "used": 27890,
       "limit": 40000,
-      "remaining": 12113,
+      "remaining": 12110,
       "level": "normal",
-      "until_watch": 113,
-      "until_warning": 4113,
-      "until_critical": 8113
+      "until_watch": 110,
+      "until_warning": 4110,
+      "until_critical": 8110
     },
     "apple_registrations": {
-      "used": 5213,
+      "used": 5220,
       "limit": 10000,
-      "remaining": 4787,
+      "remaining": 4780,
       "level": "normal",
-      "until_watch": 1787,
-      "until_warning": 2787,
-      "until_critical": 3787
+      "until_watch": 1780,
+      "until_warning": 2780,
+      "until_critical": 3780
     },
     "apple_history_versions": {
-      "used": 10922,
+      "used": 10940,
       "limit": 20000,
-      "remaining": 9078,
+      "remaining": 9060,
       "level": "normal",
-      "until_watch": 3078,
-      "until_warning": 5078,
-      "until_critical": 7078
+      "until_watch": 3060,
+      "until_warning": 5060,
+      "until_critical": 7060
     },
     "google_history_urls": {
       "used": 8598,
@@ -74,7 +74,7 @@
     }
   },
   "version": "3.9.2",
-  "run_number": 380,
+  "run_number": 381,
   "documentation": {
     "sources": [
       [
@@ -146,71 +146,71 @@
         "https://raw.githubusercontent.com/Koolson/Qure/master/Other/QureColor-Media.json"
       ]
     ],
-    "apple_current": 5213,
-    "apple_history": 5567,
+    "apple_current": 5220,
+    "apple_history": 5578,
     "apple_hidden": 0,
     "google_current": 8598,
     "google_history": 0,
     "google_hidden": 0
   },
   "apple_title_audit": {
-    "prior_titles": 2968,
+    "prior_titles": 2975,
     "restored_reference": 0,
-    "stable_primary": 2967
+    "stable_primary": 2975
   },
   "publication_clock": {
     "releases": [
       {
+        "run_id": "53193975043",
+        "commit": "345f83efcc3e8b01d897262757396c8a960ac557",
+        "completed_at": "2027-01-01T20:28:54Z"
+      },
+      {
         "run_id": "53181353374",
         "commit": "add4607571d0358af3b823c273f0bcf74ed46805",
         "completed_at": "2027-01-01T18:41:50Z"
-      },
-      {
-        "run_id": "53168251448",
-        "commit": "f6de3f9afd934cca535102dcd1bbdd1a6f7f9383",
-        "completed_at": "2027-01-01T17:00:12Z"
       }
     ],
-    "last_interval_seconds": 6098,
-    "last_epoch": 1798828910
+    "last_interval_seconds": 6424,
+    "last_epoch": 1798835334
   },
   "release_trigger": {
-    "source": "recovery",
-    "report_age_seconds": 5869
+    "source": "primary",
+    "report_age_seconds": 8242
   },
   "apple_lookup": {
-    "budget": 129,
-    "eligible": 3521,
+    "budget": 184,
+    "eligible": 3618,
     "not_yet_checked": 0,
-    "retry_due": 2,
-    "cooling": 1679,
-    "interval_seconds": 6306,
-    "target": 127,
-    "started_epoch": 1798834881,
-    "new_requested": 13,
-    "cached_requested": 129,
-    "request_budget": 253,
-    "requests": 34,
-    "batch_requests": 22,
-    "single_retries": 2,
+    "retry_due": 7,
+    "cooling": 1595,
+    "interval_seconds": 8752,
+    "target": 177,
+    "started_epoch": 1798843633,
+    "new_requested": 7,
+    "cached_requested": 184,
+    "request_budget": 247,
+    "requests": 41,
+    "batch_requests": 31,
+    "single_retries": 5,
     "recovered": 0,
-    "attempted": 142,
-    "succeeded": 140,
+    "attempted": 191,
+    "succeeded": 184,
     "failures": {
-      "missing": 2
+      "missing": 7
     },
     "stopped": null,
-    "elapsed_seconds": 115.26,
+    "elapsed_seconds": 137.18,
     "budget_deferred": 0,
-    "fallback": 2,
+    "fallback": 7,
     "deferred": 0,
-    "registered": 5213,
-    "tracked": 5213,
+    "registered": 5220,
+    "tracked": 5220,
     "unchecked": 0,
-    "checked_72h": 5213,
-    "successful_72h": 5181,
+    "checked_72h": 5220,
+    "successful_72h": 5188,
     "failed_latest": 32,
-    "next_retry_epoch": 1798839518
+    "next_retry_epoch": 1798849522
   },
   "apple_source_counts": {
     "Apple-Flags": {
@@ -226,19 +226,19 @@
       "duplicate_rows": 0
     },
     "Apple-App-Store": {
-      "input_rows": 10780,
+      "input_rows": 10798,
       "shared_rows": 0,
-      "unique_sources": 5715,
-      "duplicate_rows": 5065
+      "unique_sources": 5729,
+      "duplicate_rows": 5069
     }
   },
   "apple_history_storage": {
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.json": {
-      "logical_bytes": 8819055,
+      "logical_bytes": 8832568,
       "shards": 4
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-Version-History-Record.json": {
-      "logical_bytes": 4935991,
+      "logical_bytes": 4945814,
       "shards": 0
     }
   },
@@ -289,13 +289,13 @@
       "until_critical": 11322948
     },
     "Workflow-Data/Apple-PNG-Canonical-Map.json": {
-      "used": 1143095,
+      "used": 1147627,
       "limit": 12582912,
-      "remaining": 11439817,
+      "remaining": 11435285,
       "level": "normal",
-      "until_watch": 7664944,
-      "until_warning": 8923235,
-      "until_critical": 10181526
+      "until_watch": 7660412,
+      "until_warning": 8918703,
+      "until_critical": 10176994
     },
     "Personal-Icon-Libraries/Personal-Additions-Icon-Library/Surge-System-Registration.json": {
       "used": 1464236,
@@ -307,13 +307,13 @@
       "until_critical": 9860385
     },
     "Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-App-Store-Icon-Library-Index.json": {
-      "used": 1130775,
+      "used": 1131963,
       "limit": 12582912,
-      "remaining": 11452137,
+      "remaining": 11450949,
       "level": "normal",
-      "until_watch": 7677264,
-      "until_warning": 8935555,
-      "until_critical": 10193846
+      "until_watch": 7676076,
+      "until_warning": 8934367,
+      "until_critical": 10192658
     },
     "Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-Emoji-Icon-Library-Index.json": {
       "used": 1350470,
@@ -352,13 +352,13 @@
       "until_critical": 11322428
     },
     "All.json": {
-      "used": 7573264,
+      "used": 7574377,
       "limit": 12582912,
-      "remaining": 5009648,
+      "remaining": 5008535,
       "level": "normal",
-      "until_watch": 1234775,
-      "until_warning": 2493066,
-      "until_critical": 3751357
+      "until_watch": 1233662,
+      "until_warning": 2491953,
+      "until_critical": 3750244
     },
     "Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json": {
       "used": 1830651,
@@ -388,13 +388,13 @@
       "until_critical": 11225243
     },
     "Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json": {
-      "used": 1130899,
+      "used": 1132087,
       "limit": 12582912,
-      "remaining": 11452013,
+      "remaining": 11450825,
       "level": "normal",
-      "until_watch": 7677140,
-      "until_warning": 8935431,
-      "until_critical": 10193722
+      "until_watch": 7675952,
+      "until_warning": 8934243,
+      "until_critical": 10192534
     },
     "Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json": {
       "used": 3016426,
@@ -559,13 +559,13 @@
       "until_critical": 11324411
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-Version-History-Record.json": {
-      "used": 4935991,
+      "used": 4945814,
       "limit": 12582912,
-      "remaining": 7646921,
+      "remaining": 7637098,
       "level": "normal",
-      "until_watch": 3872048,
-      "until_warning": 5130339,
-      "until_critical": 6388630
+      "until_watch": 3862225,
+      "until_warning": 5120516,
+      "until_critical": 6378807
     },
     "Personal-Icon-Libraries/Google-Series/Google-Local-Asset-Record.json": {
       "used": 1820583,
@@ -577,31 +577,31 @@
       "until_critical": 9504038
     },
     "Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json": {
-      "used": 884011,
+      "used": 885101,
       "limit": 12582912,
-      "remaining": 11698901,
+      "remaining": 11697811,
       "level": "normal",
-      "until_watch": 7924028,
-      "until_warning": 9182319,
-      "until_critical": 10440610
+      "until_watch": 7922938,
+      "until_warning": 9181229,
+      "until_critical": 10439520
     },
     "Workflow-Data/Apple-App-Store-Cache.json": {
-      "used": 950483,
+      "used": 951739,
       "limit": 12582912,
-      "remaining": 11632429,
+      "remaining": 11631173,
       "level": "normal",
-      "until_watch": 7857556,
-      "until_warning": 9115847,
-      "until_critical": 10374138
+      "until_watch": 7856300,
+      "until_warning": 9114591,
+      "until_critical": 10372882
     },
     "Workflow-Data/Apple-App-Store-History-State.json": {
-      "used": 3099346,
+      "used": 3107423,
       "limit": 12582912,
-      "remaining": 9483566,
+      "remaining": 9475489,
       "level": "normal",
-      "until_watch": 5708693,
-      "until_warning": 6966984,
-      "until_critical": 8225275
+      "until_watch": 5700616,
+      "until_warning": 6958907,
+      "until_critical": 8217198
     },
     "Workflow-Data/Google-Play-Discovery-Candidates.json": {
       "used": 23548,
@@ -766,13 +766,13 @@
       "until_critical": 9200754
     },
     "Workflow-Data/Google-Play-History-State.json": {
-      "used": 4166474,
+      "used": 4170968,
       "limit": 12582912,
-      "remaining": 8416438,
+      "remaining": 8411944,
       "level": "normal",
-      "until_watch": 4641565,
-      "until_warning": 5899856,
-      "until_critical": 7158147
+      "until_watch": 4637071,
+      "until_warning": 5895362,
+      "until_critical": 7153653
     },
     "Personal-Icon-Libraries/Personal-Additions-Icon-Library/History-Archive/Personal-Additions-History-Record.json": {
       "used": 6312053,
@@ -829,40 +829,40 @@
       "until_critical": 11324356
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-00.json": {
-      "used": 2196719,
+      "used": 2307065,
       "limit": 12582912,
-      "remaining": 10386193,
+      "remaining": 10275847,
       "level": "normal",
-      "until_watch": 6611320,
-      "until_warning": 7869611,
-      "until_critical": 9127902
+      "until_watch": 6500974,
+      "until_warning": 7759265,
+      "until_critical": 9017556
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-01.json": {
-      "used": 2454149,
+      "used": 2372110,
       "limit": 12582912,
-      "remaining": 10128763,
+      "remaining": 10210802,
       "level": "normal",
-      "until_watch": 6353890,
-      "until_warning": 7612181,
-      "until_critical": 8870472
+      "until_watch": 6435929,
+      "until_warning": 7694220,
+      "until_critical": 8952511
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-02.json": {
-      "used": 2284778,
+      "used": 2137232,
       "limit": 12582912,
-      "remaining": 10298134,
+      "remaining": 10445680,
       "level": "normal",
-      "until_watch": 6523261,
-      "until_warning": 7781552,
-      "until_critical": 9039843
+      "until_watch": 6670807,
+      "until_warning": 7929098,
+      "until_critical": 9187389
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-03.json": {
-      "used": 2202715,
+      "used": 2335951,
       "limit": 12582912,
-      "remaining": 10380197,
+      "remaining": 10246961,
       "level": "normal",
-      "until_watch": 6605324,
-      "until_warning": 7863615,
-      "until_critical": 9121906
+      "until_watch": 6472088,
+      "until_warning": 7730379,
+      "until_critical": 8988670
     }
   },
   "samples": [
@@ -6488,531 +6488,610 @@
         "Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Record.json": 8632439,
         "Workflow-Data/Apple-PNG-Duplicate-Audit.json": 265
       }
+    },
+    {
+      "at": "2027-01-01T20:26:23Z",
+      "values": {
+        "subscription": 27887,
+        "apple_registrations": 5213,
+        "apple_history_versions": 10922,
+        "google_history_urls": 8598,
+        "google_candidates": 9344,
+        "Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Local-Asset-Record.json": 1648145,
+        "Workflow-Data/External-Author-Quality-Report.json": 1198909,
+        "Workflow-Data/Apple-Emoji-Source-Record.json": 436545,
+        "Workflow-Data/Source-Cache.json": 1260132,
+        "Workflow-Data/Emoji-Retry-State.json": 1673,
+        "Workflow-Data/Apple-PNG-Canonical-Map.json": 1143095,
+        "Personal-Icon-Libraries/Personal-Additions-Icon-Library/Surge-System-Registration.json": 1464236,
+        "Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-App-Store-Icon-Library-Index.json": 1130775,
+        "Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-Emoji-Icon-Library-Index.json": 1350470,
+        "Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-Flags-Icon-Library-Index.json": 99242,
+        "Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-Series-Icon-Library-Index.json": 514,
+        "Workflow-Data/HD-Coverage-Report.json": 2193,
+        "All.json": 7573264,
+        "Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json": 1830651,
+        "Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json": 1350594,
+        "Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json": 99378,
+        "Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json": 1130899,
+        "Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json": 3016426,
+        "Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json": 89027,
+        "Authors-Icon-Libraries/Qure-Color-Icon-Library.json": 51215,
+        "Authors-Icon-Libraries/Qure-Mini-Icon-Library.json": 50376,
+        "Authors-Icon-Libraries/Qure-Light-Icon-Library.json": 45061,
+        "Authors-Icon-Libraries/Orz3-Color-Icon-Library.json": 8213,
+        "Authors-Icon-Libraries/Orz3-Alpha-Icon-Library.json": 7276,
+        "Authors-Icon-Libraries/Orz3-Mini-Icon-Library.json": 11583,
+        "Authors-Icon-Libraries/Orz3-ColorPlus-Icon-Library.json": 12018,
+        "Authors-Icon-Libraries/Orz3-MiniPlus-Icon-Library.json": 1528,
+        "Authors-Icon-Libraries/Lige-Icon-Library.json": 116306,
+        "Authors-Icon-Libraries/Semporia-Icon-Library.json": 62534,
+        "Authors-Icon-Libraries/Oasisic-Icon-Library.json": 47850,
+        "Authors-Icon-Libraries/KeLee-Icon-Library.json": 59462,
+        "Authors-Icon-Libraries/fmz200-Icon-Library.json": 346363,
+        "Authors-Icon-Libraries/KeLee-Flags-Icon-Library.json": 36141,
+        "Personal-Icon-Libraries/Google-Series/Index-Management/Google-Play-Icon-Library-Index.json": 3016302,
+        "Personal-Icon-Libraries/Google-Series/Index-Management/Google-Series-Icon-Library-Index.json": 210,
+        "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-Version-History-Record.json": 4935991,
+        "Personal-Icon-Libraries/Google-Series/Google-Local-Asset-Record.json": 1820583,
+        "Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json": 884011,
+        "Workflow-Data/Apple-App-Store-Cache.json": 950483,
+        "Workflow-Data/Apple-App-Store-History-State.json": 3099346,
+        "Workflow-Data/Google-Play-Discovery-Candidates.json": 23548,
+        "Workflow-Data/Google-Play-Discovery-Candidates/00.json": 556659,
+        "Workflow-Data/Google-Play-Discovery-Candidates/01.json": 526866,
+        "Workflow-Data/Google-Play-Discovery-Candidates/02.json": 558717,
+        "Workflow-Data/Google-Play-Discovery-Candidates/03.json": 573661,
+        "Workflow-Data/Google-Play-Discovery-Candidates/04.json": 546651,
+        "Workflow-Data/Google-Play-Discovery-Candidates/05.json": 570771,
+        "Workflow-Data/Google-Play-Discovery-Candidates/06.json": 576522,
+        "Workflow-Data/Google-Play-Discovery-Candidates/07.json": 580420,
+        "Workflow-Data/Google-Play-Discovery-Candidates/08.json": 554652,
+        "Workflow-Data/Google-Play-Discovery-Candidates/09.json": 534515,
+        "Workflow-Data/Google-Play-Discovery-Candidates/10.json": 543419,
+        "Workflow-Data/Google-Play-Discovery-Candidates/11.json": 495830,
+        "Workflow-Data/Google-Play-Discovery-Candidates/12.json": 553130,
+        "Workflow-Data/Google-Play-Discovery-Candidates/13.json": 524965,
+        "Workflow-Data/Google-Play-Discovery-Candidates/14.json": 548658,
+        "Workflow-Data/Google-Play-Discovery-Candidates/15.json": 530754,
+        "Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json": 2123867,
+        "Workflow-Data/Google-Play-History-State.json": 4166474,
+        "Personal-Icon-Libraries/Personal-Additions-Icon-Library/History-Archive/Personal-Additions-History-Record.json": 6312053,
+        "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.json": 1409,
+        "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-Emoji-History-Record.json": 3254897,
+        "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-Flags-History-Record.json": 259278,
+        "Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Record.json": 8632439,
+        "Workflow-Data/Apple-PNG-Duplicate-Audit.json": 265,
+        "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-00.json": 2196719,
+        "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-01.json": 2454149,
+        "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-02.json": 2284778,
+        "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-03.json": 2202715
+      }
     }
   ],
   "forecast_utc": {
     "subscription": {
-      "days": 12.84,
-      "daily_growth": 59.181,
+      "days": 12.94,
+      "daily_growth": 58.95,
       "70": "2027-01-03",
       "80": "2027-03-12",
-      "90": "2027-05-18"
+      "90": "2027-05-19"
     },
     "apple_registrations": {
-      "days": 12.84,
-      "daily_growth": 108.005,
+      "days": 12.94,
+      "daily_growth": 107.702,
       "70": "2027-01-18",
       "80": "2027-01-27",
-      "90": "2027-02-05"
+      "90": "2027-02-06"
     },
     "apple_history_versions": {
-      "days": 12.84,
-      "daily_growth": 327.597,
+      "days": 12.94,
+      "daily_growth": 326.427,
       "70": "2027-01-11",
       "80": "2027-01-17",
       "90": "2027-01-23"
     },
     "google_history_urls": {
-      "days": 12.84,
+      "days": 12.94,
       "daily_growth": 0.0,
       "70": "reached",
       "80": "no_growth",
       "90": "no_growth"
     },
     "google_candidates": {
-      "days": 12.84,
+      "days": 12.94,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Local-Asset-Record.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/External-Author-Quality-Report.json": {
-      "days": 6.81,
-      "daily_growth": 62.158,
+      "days": 6.91,
+      "daily_growth": 61.247,
       "70": ">3650d",
       "80": ">3650d",
       "90": ">3650d"
     },
     "Workflow-Data/Apple-Emoji-Source-Record.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Source-Cache.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Emoji-Retry-State.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Apple-PNG-Canonical-Map.json": {
-      "days": 6.81,
-      "daily_growth": 37777.866,
+      "days": 6.91,
+      "daily_growth": 37880.74,
       "70": "2027-07-23",
-      "80": "2027-08-26",
-      "90": "2027-09-28"
+      "80": "2027-08-25",
+      "90": "2027-09-27"
     },
     "Personal-Icon-Libraries/Personal-Additions-Icon-Library/Surge-System-Registration.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-App-Store-Icon-Library-Index.json": {
-      "days": 6.81,
-      "daily_growth": 21355.263,
-      "70": "2027-12-27",
-      "80": "2028-02-24",
-      "90": "2028-04-23"
+      "days": 6.91,
+      "daily_growth": 21214.489,
+      "70": "2027-12-29",
+      "80": "2028-02-27",
+      "90": "2028-04-26"
     },
     "Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-Emoji-Icon-Library-Index.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-Flags-Icon-Library-Index.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Apple-Series/Index-Management/Apple-Series-Icon-Library-Index.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/HD-Coverage-Report.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "All.json": {
-      "days": 6.81,
-      "daily_growth": -81093.512,
+      "days": 6.91,
+      "daily_growth": -79744.591,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json": {
-      "days": 6.81,
-      "daily_growth": 21355.263,
-      "70": "2027-12-27",
-      "80": "2028-02-24",
-      "90": "2028-04-23"
+      "days": 6.91,
+      "daily_growth": 21214.489,
+      "70": "2027-12-29",
+      "80": "2028-02-27",
+      "90": "2028-04-26"
     },
     "Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Authors-Icon-Libraries/Qure-Color-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Authors-Icon-Libraries/Qure-Mini-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Authors-Icon-Libraries/Qure-Light-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Authors-Icon-Libraries/Orz3-Color-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Authors-Icon-Libraries/Orz3-Alpha-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Authors-Icon-Libraries/Orz3-Mini-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Authors-Icon-Libraries/Orz3-ColorPlus-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Authors-Icon-Libraries/Orz3-MiniPlus-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Authors-Icon-Libraries/Lige-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Authors-Icon-Libraries/Semporia-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Authors-Icon-Libraries/Oasisic-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Authors-Icon-Libraries/KeLee-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Authors-Icon-Libraries/fmz200-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Authors-Icon-Libraries/KeLee-Flags-Icon-Library.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Google-Series/Index-Management/Google-Play-Icon-Library-Index.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Google-Series/Index-Management/Google-Series-Icon-Library-Index.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-Version-History-Record.json": {
-      "days": 6.81,
-      "daily_growth": 164324.637,
+      "days": 6.91,
+      "daily_growth": 163340.095,
       "70": "2027-01-25",
       "80": "2027-02-02",
-      "90": "2027-02-09"
+      "90": "2027-02-10"
     },
     "Personal-Icon-Libraries/Google-Series/Google-Local-Asset-Record.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Apple-Series/Registration-Index/Apple-App-Store-Registration-Index.json": {
-      "days": 6.81,
-      "daily_growth": 13122.066,
-      "70": "2028-08-27",
-      "80": "2028-12-01",
-      "90": "2029-03-07"
+      "days": 6.91,
+      "daily_growth": 13087.693,
+      "70": "2028-08-29",
+      "80": "2028-12-03",
+      "90": "2029-03-09"
     },
     "Workflow-Data/Apple-App-Store-Cache.json": {
-      "days": 6.81,
-      "daily_growth": 15554.745,
-      "70": "2028-05-21",
-      "80": "2028-08-09",
-      "90": "2028-10-29"
+      "days": 6.91,
+      "daily_growth": 15508.776,
+      "70": "2028-05-22",
+      "80": "2028-08-11",
+      "90": "2028-10-31"
     },
     "Workflow-Data/Apple-App-Store-History-State.json": {
-      "days": 6.81,
-      "daily_growth": 134815.529,
+      "days": 6.91,
+      "daily_growth": 134010.394,
       "70": "2027-02-13",
       "80": "2027-02-22",
-      "90": "2027-03-03"
+      "90": "2027-03-04"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/00.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/01.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/02.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/03.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/04.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/05.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/06.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/07.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/08.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/09.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/10.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/11.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/12.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/13.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/14.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-Discovery-Candidates/15.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Google-Series/Registration-Index/Google-Play-Registration-Index.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Google-Play-History-State.json": {
-      "days": 6.81,
-      "daily_growth": 74970.303,
-      "70": "2027-03-04",
-      "80": "2027-03-21",
+      "days": 6.91,
+      "daily_growth": 74522.921,
+      "70": "2027-03-05",
+      "80": "2027-03-22",
       "90": "2027-04-07"
     },
     "Personal-Icon-Libraries/Personal-Additions-Icon-Library/History-Archive/Personal-Additions-History-Record.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.json": {
-      "days": 6.81,
-      "daily_growth": -1024687.889,
+      "days": 6.91,
+      "daily_growth": -1009679.406,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-Emoji-History-Record.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-Flags-History-Record.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Google-Series/History-Archive/Google-Play-History-Record.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Workflow-Data/Apple-PNG-Duplicate-Audit.json": {
-      "days": 6.81,
+      "days": 6.91,
       "daily_growth": 0.0,
       "70": "no_growth",
       "80": "no_growth",
       "90": "no_growth"
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-00.json": {
-      "days": 0,
+      "days": 0.1,
       "daily_growth": null,
       "70": "insufficient_data",
       "80": "insufficient_data",
       "90": "insufficient_data"
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-01.json": {
-      "days": 0,
+      "days": 0.1,
       "daily_growth": null,
       "70": "insufficient_data",
       "80": "insufficient_data",
       "90": "insufficient_data"
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-02.json": {
-      "days": 0,
+      "days": 0.1,
       "daily_growth": null,
       "70": "insufficient_data",
       "80": "insufficient_data",
       "90": "insufficient_data"
     },
     "Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Record.part-03.json": {
-      "days": 0,
+      "days": 0.1,
       "daily_growth": null,
       "70": "insufficient_data",
       "80": "insufficient_data",
       "90": "insufficient_data"
     }
   },
-  "app_store_versioned_urls": 2975,
+  "app_store_versioned_urls": 2978,
   "versioned_png_by_owner": {
-    "Apple-App-Store": 2975,
+    "Apple-App-Store": 2978,
     "Apple-Emoji": 3282,
     "Apple-Flags": 260,
     "Google-Play": 8523
@@ -7026,15 +7105,15 @@
     "entered_queue": 0
   },
   "cache_audit": {
-    "stable": 15033,
+    "stable": 15040,
     "changed": 0,
-    "added": 7,
+    "added": 3,
     "removed": 0
   },
   "series_path_audit": {
     "Apple-App-Store": {
-      "stable": 2968,
-      "added": 7,
+      "stable": 2975,
+      "added": 3,
       "removed": 0
     },
     "Google-Play": {
@@ -7054,8 +7133,8 @@
     }
   },
   "app_path_audit": {
-    "stable": 2968,
-    "added": 7,
+    "stable": 2975,
+    "added": 3,
     "removed": 0
   },
   "capacity_watchlist": {
@@ -7063,7 +7142,7 @@
       "level": "normal",
       "unit": "items",
       "next_percent": 70,
-      "remaining": 113,
+      "remaining": 110,
       "expected_utc": "2027-01-03",
       "near_percent": 70,
       "changed": false
@@ -7131,18 +7210,18 @@
       "referenced_local_png_bytes": 3221919
     },
     "Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json": {
-      "rows": 2975,
-      "unique": 2975,
-      "in_subscription": 2975,
+      "rows": 2978,
+      "unique": 2978,
+      "in_subscription": 2978,
       "missing_from_subscription": 0,
-      "local_refs": 2975,
+      "local_refs": 2978,
       "external_refs": 0,
-      "history_records": 2975,
-      "physical_png": 2975,
+      "history_records": 2978,
+      "physical_png": 2978,
       "missing_files": 0,
       "unrecorded": 0,
       "unmapped": 0,
-      "referenced_local_png_bytes": 346392059
+      "referenced_local_png_bytes": 346706491
     },
     "Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json": {
       "rows": 8523,
@@ -7326,19 +7405,19 @@
   },
   "icon_delivery": {
     "format": "idat-v1",
-    "measured_at": "2027-01-01T20:26:23Z",
+    "measured_at": "2027-01-01T22:52:03Z",
     "storage": {
       "total": {
-        "files": 22333,
-        "bytes": 1369001976,
-        "delta_bytes": 745444,
-        "delta_files": 7
+        "files": 22336,
+        "bytes": 1369316408,
+        "delta_bytes": 314432,
+        "delta_files": 3
       },
       "Apple-App-Store": {
-        "files": 2975,
-        "bytes": 346392059,
-        "delta_bytes": 745444,
-        "delta_files": 7
+        "files": 2978,
+        "bytes": 346706491,
+        "delta_bytes": 314432,
+        "delta_files": 3
       },
       "Apple-Emoji": {
         "files": 3282,
@@ -7425,6 +7504,10 @@
       {
         "at": "2027-01-01T18:40:11Z",
         "bytes": 1368256532
+      },
+      {
+        "at": "2027-01-01T20:26:23Z",
+        "bytes": 1369001976
       }
     ],
     "compatibility": {
@@ -7433,31 +7516,31 @@
       "excluded_from_catalog": 0
     },
     "selectable_png": {
-      "files": 22207,
-      "bytes": 1367752047
+      "files": 22210,
+      "bytes": 1368066479
     },
     "growth_alerts": [],
     "catalog": {
-      "rows": 27887,
-      "bytes": 7573264,
-      "pretty_bytes": 8270454,
-      "bytes_saved": 697190
+      "rows": 27890,
+      "bytes": 7574377,
+      "pretty_bytes": 8271642,
+      "bytes_saved": 697265
     },
     "compression": {
-      "checked": 8,
-      "files": 7,
-      "bytes_saved": 77492,
+      "checked": 3,
+      "files": 3,
+      "bytes_saved": 55747,
       "repacked_fixed_paths": 0,
       "bytes_saved_fixed_paths": 0
     },
     "cache": {
-      "stable_paths": 22200,
+      "stable_paths": 22207,
       "changed_keys": 0,
       "removed": 0,
-      "added": 7,
-      "new_url_bytes": 745444,
+      "added": 3,
+      "new_url_bytes": 314432,
       "external_urls": 5680,
-      "versioned": 15040
+      "versioned": 15043
     }
   },
   "build_event": "schedule"
