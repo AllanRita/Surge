@@ -1,6 +1,6 @@
 # Surge 图标库
 
-V3.9.2 · [#378](https://github.com/AllanRita/Surge/actions/runs/53168251448) · 数据核对时间 2027-01-01 08:57 PST
+V3.9.2 · [#379](https://github.com/AllanRita/Surge/actions/runs/53181353374) · 数据核对时间 2027-01-01 10:40 PST
 
 [唯一订阅 All.json](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) · [当前交班](SURGE-ICON-LIBRARY-HANDOFF.md) · [管理规则](ICON-LIBRARY-MANAGEMENT-RULES.md) · [历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)
 
@@ -65,8 +65,8 @@ V3.9.2 · [#378](https://github.com/AllanRita/Surge/actions/runs/53168251448) ·
 
 | 图库 | PNG 数 | 文件字节数 | 本次增减字节 |
 |---|---:|---:|---:|
-| 总计 | 22,326 | 1,368,256,532 | +1,741,561 |
-| Apple-App-Store | 2,968 | 345,646,615 | +1,741,561 |
+| 总计 | 22,326 | 1,368,256,532 | +0 |
+| Apple-App-Store | 2,968 | 345,646,615 | +0 |
 | Apple-Emoji | 3,282 | 80,956,825 | +0 |
 | Apple-Flags | 260 | 3,221,919 | +0 |
 | Google-Play | 8,523 | 793,149,586 | +0 |
@@ -75,13 +75,13 @@ V3.9.2 · [#378](https://github.com/AllanRita/Surge/actions/runs/53168251448) ·
 | Surge-System | 6,746 | 139,015,826 | +0 |
 
 总订阅含 27,880 项，占 7,570,723 字节。与缩进格式相比减少 697,015 字节。
-本次无损压缩 14 张 PNG，减少 234,953 字节。
-保留 22,186 个原图链接，新增 14 个仓库链接，新增文件共 1,741,561 字节。
+本次无损压缩 0 张 PNG，减少 0 字节。
+保留 22,200 个原图链接，新增 0 个仓库链接，新增文件共 0 字节。
 其中 22,200 张图片可选，占 1,367,006,603 字节。另有 126 个旧地址保留访问，占 1,249,929 字节，不重复进入订阅。
 
 ## 来源与发布检查
 
-- App Store 当前来源 5,200 条，历史可见来源 5,541 条，隐藏 0 条，累计版本 10,883 条。来源条数与图片数分别统计。
+- App Store 当前来源 5,200 条，历史可见来源 5,555 条，隐藏 0 条，累计版本 10,896 条。来源条数与图片数分别统计。
 - [Google 维护状态](Personal-Icon-Libraries/Google-Series/README.md)和[候选清单](Workflow-Data/Google-Play-Discovery-Candidates.json)独立于订阅。新增候选需核验官方应用身份和图片。移出登记的来源仍保留历史。
 - 对符合条件的 Apple 历史和 Google 来源分批检查。不同 UTC 日期连续三次返回 404 或 410 时隐藏对应来源，成功复核后恢复。临时错误不触发隐藏。外链的检查与保留规则见管理规则。
 - 构建和发布分开授权。检查 HTTPS、来源域名、路径、应用标识、重定向、大小、异常变动和[永久删除登记](Workflow-Data/Deleted-Icon-Registry.json)。缓存回退也需通过验证。发布前复核构建基准、文件清单、完整目录以及文档。图像格式检查不提供病毒扫描。
