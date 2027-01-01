@@ -1,10 +1,10 @@
 # Surge 图标库
 
-V3.9.2 · [#376](https://github.com/AllanRita/Surge/actions/runs/53124478963) · 数据核对时间 2027-01-01 02:24 PST
+V3.9.2 · [#378](https://github.com/AllanRita/Surge/actions/runs/53168251448) · 数据核对时间 2027-01-01 08:57 PST
 
 [唯一订阅 All.json](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json) · [当前交班](SURGE-ICON-LIBRARY-HANDOFF.md) · [管理规则](ICON-LIBRARY-MANAGEMENT-RULES.md) · [历史归档](SURGE-ICON-LIBRARY-HANDOFF-ARCHIVE.md)
 
-在 Surge 中只需添加上方总订阅。20 个分库合并后共 27,866 个不同地址，包括 22,186 张仓库图片和 5,680 条作者原链。
+在 Surge 中只需添加上方总订阅。20 个分库合并后共 27,880 个不同地址，包括 22,200 张仓库图片和 5,680 条作者原链。
 
 ## 目录与加载方式
 
@@ -15,7 +15,7 @@ V3.9.2 · [#376](https://github.com/AllanRita/Surge/actions/runs/53124478963) ·
 | [作者图库](Authors-Icon-Libraries/README.md) | Icons8 使用本地 PNG，其余分库使用作者原链。订阅中有 8 条原链最近检查时未找到 |
 | [工作流数据](Workflow-Data/README.md) | [容量报告](Workflow-Data/Capacity-Report.json)、缓存、来源审核、候选与兼容清单，仅用于维护 |
 
-- Apple 和 Google 的 15,019 个图片地址带有 `?v=` 参数，取值是最终 PNG 的 SHA-256。图像未变时沿用原地址。个人补充、Surge 系统图标和 Icons8 保持固定路径。客户端决定下载和清理缓存的时机。
+- Apple 和 Google 的 15,033 个图片地址带有 `?v=` 参数，取值是最终 PNG 的 SHA-256。图像未变时沿用原地址。个人补充、Surge 系统图标和 Icons8 保持固定路径。客户端决定下载和清理缓存的时机。
 - 同一应用的不同图样可以并存。App Store 使用透明圆角，名称保留地区和历史别名。Emoji 与 Flags 共用旗帜图片，270 个来源身份对应 260 张图片。同图不同地区仍可按名称与代码搜索。
 - 上游链接和版本保留在登记、映射或历史记录中。历史目录只存元数据。已验证的不同历史图样仍可从当前图库选择。
 
@@ -28,7 +28,7 @@ V3.9.2 · [#376](https://github.com/AllanRita/Surge/actions/runs/53124478963) ·
 | [Personal-Additions](Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) | 6,754 | 6,754 | 0 |
 | [Apple-Emoji](Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) | 3,542 | 3,542 | 0 |
 | [Apple-Flags](Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) | 260 | 260 | 0 |
-| [Apple-App-Store](Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) | 2,954 | 2,954 | 0 |
+| [Apple-App-Store](Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) | 2,968 | 2,968 | 0 |
 | [Google-Play](Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) | 8,523 | 8,523 | 0 |
 | [Icons8-Flat-Color](Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json) | 413 | 413 | 0 |
 | [Qure-Color](Authors-Icon-Libraries/Qure-Color-Icon-Library.json) | 347 | 0 | 347 |
@@ -53,9 +53,9 @@ V3.9.2 · [#376](https://github.com/AllanRita/Surge/actions/runs/53124478963) ·
 | Personal-Additions | 6,754 | 6,754 | 6,754 | 0 |
 | Apple-Emoji | 3,282 | 3,282 | 3,542 | 0 |
 | Apple-Flags | 260 | 260 | 260 | 0 |
-| Apple-App-Store | 2,954 | 2,954 | 2,954 | 0 |
+| Apple-App-Store | 2,968 | 2,968 | 2,968 | 0 |
 | Google-Play | 8,523 | 8,523 | 8,523 | 0 |
-| 合计 | 21,773 | 21,773 | 22,033 | 0 |
+| 合计 | 21,787 | 21,787 | 22,047 | 0 |
 
 账本按图片归属记录 SHA-256、尺寸、首次抓取、首次登记和最近验证时间。旧数据的未知抓取时间留空。
 
@@ -65,8 +65,8 @@ V3.9.2 · [#376](https://github.com/AllanRita/Surge/actions/runs/53124478963) ·
 
 | 图库 | PNG 数 | 文件字节数 | 本次增减字节 |
 |---|---:|---:|---:|
-| 总计 | 22,312 | 1,366,514,971 | +684,964 |
-| Apple-App-Store | 2,954 | 343,905,054 | +684,964 |
+| 总计 | 22,326 | 1,368,256,532 | +1,741,561 |
+| Apple-App-Store | 2,968 | 345,646,615 | +1,741,561 |
 | Apple-Emoji | 3,282 | 80,956,825 | +0 |
 | Apple-Flags | 260 | 3,221,919 | +0 |
 | Google-Play | 8,523 | 793,149,586 | +0 |
@@ -74,14 +74,14 @@ V3.9.2 · [#376](https://github.com/AllanRita/Surge/actions/runs/53124478963) ·
 | Personal-Additions | 8 | 1,139,561 | +0 |
 | Surge-System | 6,746 | 139,015,826 | +0 |
 
-总订阅含 27,866 项，占 7,565,608 字节。与缩进格式相比减少 696,665 字节。
-本次无损压缩 6 张 PNG，减少 61,690 字节。
-保留 22,180 个原图链接，新增 6 个仓库链接，新增文件共 684,964 字节。
-其中 22,186 张图片可选，占 1,365,265,042 字节。另有 126 个旧地址保留访问，占 1,249,929 字节，不重复进入订阅。
+总订阅含 27,880 项，占 7,570,723 字节。与缩进格式相比减少 697,015 字节。
+本次无损压缩 14 张 PNG，减少 234,953 字节。
+保留 22,186 个原图链接，新增 14 个仓库链接，新增文件共 1,741,561 字节。
+其中 22,200 张图片可选，占 1,367,006,603 字节。另有 126 个旧地址保留访问，占 1,249,929 字节，不重复进入订阅。
 
 ## 来源与发布检查
 
-- App Store 当前来源 5,170 条，历史可见来源 5,512 条，隐藏 0 条，累计版本 10,817 条。来源条数与图片数分别统计。
+- App Store 当前来源 5,200 条，历史可见来源 5,541 条，隐藏 0 条，累计版本 10,883 条。来源条数与图片数分别统计。
 - [Google 维护状态](Personal-Icon-Libraries/Google-Series/README.md)和[候选清单](Workflow-Data/Google-Play-Discovery-Candidates.json)独立于订阅。新增候选需核验官方应用身份和图片。移出登记的来源仍保留历史。
 - 对符合条件的 Apple 历史和 Google 来源分批检查。不同 UTC 日期连续三次返回 404 或 410 时隐藏对应来源，成功复核后恢复。临时错误不触发隐藏。外链的检查与保留规则见管理规则。
 - 构建和发布分开授权。检查 HTTPS、来源域名、路径、应用标识、重定向、大小、异常变动和[永久删除登记](Workflow-Data/Deleted-Icon-Registry.json)。缓存回退也需通过验证。发布前复核构建基准、文件清单、完整目录以及文档。图像格式检查不提供病毒扫描。
@@ -160,7 +160,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 <details>
-<summary>App Store 登记来源（5,170 条）</summary>
+<summary>App Store 登记来源（5,200 条）</summary>
 
 - [667935767](https://apps.apple.com/fr/app/id667935767)
 - [667861049](https://apps.apple.com/jp/app/id667861049)
@@ -5332,5 +5332,35 @@ SOFTWARE.
 - [355833469](https://apps.apple.com/us/app/id355833469)
 - [1591724001](https://apps.apple.com/ma/app/id1591724001)
 - [6743144770](https://apps.apple.com/ma/app/id6743144770)
+- [497964984](https://apps.apple.com/ae/app/id497964984)
+- [924977069](https://apps.apple.com/ke/app/id924977069)
+- [6745785228](https://apps.apple.com/ke/app/id6745785228)
+- [6757661674](https://apps.apple.com/no/app/id6757661674)
+- [6480351200](https://apps.apple.com/fi/app/id6480351200)
+- [6780489473](https://apps.apple.com/fi/app/id6780489473)
+- [409702778](https://apps.apple.com/dk/app/id409702778)
+- [751712884](https://apps.apple.com/dk/app/id751712884)
+- [6480351200](https://apps.apple.com/dk/app/id6480351200)
+- [6480351200](https://apps.apple.com/nl/app/id6480351200)
+- [6480351200](https://apps.apple.com/ch/app/id6480351200)
+- [6827515025](https://apps.apple.com/us/app/id6827515025)
+- [1056813463](https://apps.apple.com/us/app/id1056813463)
+- [1017492454](https://apps.apple.com/ca/app/id1017492454)
+- [6777471316](https://apps.apple.com/gb/app/id6777471316)
+- [6757661674](https://apps.apple.com/gb/app/id6757661674)
+- [771946428](https://apps.apple.com/gb/app/id771946428)
+- [6480351200](https://apps.apple.com/de/app/id6480351200)
+- [6839604924](https://apps.apple.com/id/app/id6839604924)
+- [1600195477](https://apps.apple.com/id/app/id1600195477)
+- [1444544611](https://apps.apple.com/vn/app/id1444544611)
+- [1325240739](https://apps.apple.com/pl/app/id1325240739)
+- [464273021](https://apps.apple.com/tr/app/id464273021)
+- [6618119931](https://apps.apple.com/il/app/id6618119931)
+- [1244444150](https://apps.apple.com/qa/app/id1244444150)
+- [1444860666](https://apps.apple.com/kw/app/id1444860666)
+- [6814124358](https://apps.apple.com/eg/app/id6814124358)
+- [1465450657](https://apps.apple.com/eg/app/id1465450657)
+- [1642672695](https://apps.apple.com/ma/app/id1642672695)
+- [6757661674](https://apps.apple.com/au/app/id6757661674)
 
 </details>
