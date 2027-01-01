@@ -947,6 +947,30 @@ class IconDocumentationTests(unittest.TestCase):
                 (root/d.README).write_text('stale')
                 with self.assertRaises(ValueError): d.generate(root,report,source)
 
+    def test_legacy_history_source_is_never_created(self):
+        import tempfile
+        import textwrap
+        from surge_icon_release import guarded, HISTORY_DIR
+        wf=(Path(__file__).resolve().parents[2]/'.github/workflows/BuildIcons.yml').read_text()
+        window=wf.split('migration_window=False',1)[1].split('          flag_snapshot_dir=',1)[0]
+        setup=textwrap.dedent(window[window.index('          snapshot_dir='):])
+        legacy=HISTORY_DIR+'Apple-App-Store-History-Assets'
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            history=root/HISTORY_DIR
+            history.mkdir(parents=True)
+            env={'safe_path':lambda rel:guarded(root,rel)}
+            exec(compile(setup,'migration inputs','exec'),env)
+            self.assertEqual(env['snapshot_dir'],root/legacy)
+            self.assertFalse((root/legacy).exists())
+            (root/legacy).mkdir()
+            sample=root/legacy/'legacy.png'
+            sample.write_bytes(b'original')
+            exec(compile(setup,'migration inputs','exec'),env)
+            self.assertEqual(list(env['snapshot_dir'].glob('*.png')),[sample])
+            self.assertEqual(sample.read_bytes(),b'original')
+            self.assertNotRegex(wf,r'(?m)^ +snapshot_dir[.]mkdir')
+
     def test_documentation_in_release_and_stale_head_check(self):
         wf=(Path(__file__).resolve().parents[2]/'.github/workflows/BuildIcons.yml').read_text()
         script='.github/scripts/surge_icon_docs.py'

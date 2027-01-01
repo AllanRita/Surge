@@ -2023,9 +2023,11 @@ jobs:
                   shutil.copyfile(target,source)
           migration_window=False  # User explicitly restored mandatory abnormal-change protection.
           print('V3.7.0 volume guard:', 'migration audit-only' if migration_window else 'enforced')
-          snapshot_dir=Path('Icon/Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets')
-          snapshot_dir.mkdir(parents=True,exist_ok=True)
-          # Keep historical PNGs temporarily until each one is migrated or safely accounted for.
+          # Legacy input only. A fresh checkout has no historical PNG directory.
+          # Never create that retired directory just to enumerate migration sources.
+          snapshot_dir=safe_path('Personal-Icon-Libraries/Apple-Series/History-Archive/Apple-App-Store-History-Assets')
+          if snapshot_dir.exists() and not snapshot_dir.is_dir():
+              raise ValueError('Invalid legacy Apple history path')
           local_history=[]
           print('Apple history migration source files:',sum(1 for p in snapshot_dir.glob('*.png') if p.is_file()))
 
