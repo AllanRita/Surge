@@ -5,20 +5,20 @@
 ## 最近一次发布
 
 <!-- icon-release:start -->
-V3.9.2 · [#384](https://github.com/AllanRita/Surge/actions/runs/53242204982) · 数据核对时间 2027-01-01 19:37 PST
+V3.9.2 · [#385](https://github.com/AllanRita/Surge/actions/runs/53264723396) · 数据核对时间 2027-01-01 23:21 PST
 
-运行 ID 53242204982 · [容量报告](Workflow-Data/Capacity-Report.json) · [总订阅](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json)
+运行 ID 53264723396 · [容量报告](Workflow-Data/Capacity-Report.json) · [总订阅](https://raw.githubusercontent.com/AllanRita/Surge/main/Icon/All.json)
 
-- 总订阅 27,898 项，仓库可选 PNG 22,218 张，作者原链 5,680 项。126 个兼容文件仅保留旧地址。
-- 本轮新增本地地址 4 个，沿用 22,214 个，同一路径版本参数变化 0 个。订阅文件 7,577,474 字节。
-- 个人图库实体与历史记录各 21,805 条。Surge 系统图标 6,746 张已计入个人补充。旗帜 270 个来源身份，260 张图片，7 组共用图片，已核对名称和映射。
+- 总订阅 27,908 项，仓库可选 PNG 22,228 张，作者原链 5,680 项。126 个兼容文件仅保留旧地址。
+- 本轮新增本地地址 10 个，沿用 22,218 个，同一路径版本参数变化 0 个。订阅文件 7,581,361 字节。
+- 个人图库实体与历史记录各 21,815 条。Surge 系统图标 6,746 张已计入个人补充。旗帜 270 个来源身份，260 张图片，7 组共用图片，已核对名称和映射。
 
 | 分库 | 可选引用 | 自有图片 | 历史记录 |
 |---|---:|---:|---:|
 | [Personal-Additions](Personal-Icon-Libraries/Personal-Additions-Icon-Library/Personal-Additions-Icon-Library.json) | 6,754 | 6,754 | 6,754 |
 | [Apple-Emoji](Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Emoji-Icon-Library.json) | 3,542 | 3,282 | 3,282 |
 | [Apple-Flags](Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-Flags-Icon-Library.json) | 260 | 260 | 260 |
-| [Apple-App-Store](Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) | 2,986 | 2,986 | 2,986 |
+| [Apple-App-Store](Personal-Icon-Libraries/Apple-Series/Current-Icon-Libraries/Apple-App-Store-Current-Icon-Library.json) | 2,996 | 2,996 | 2,996 |
 | [Google-Play](Personal-Icon-Libraries/Google-Series/Current-Icon-Libraries/Google-Play-Current-Icon-Library.json) | 8,523 | 8,523 | 8,523 |
 | [Icons8-Flat-Color](Authors-Icon-Libraries/Icons8-Flat-Color-Icon-Library.json) | 413 | 413 | — |
 
@@ -26,10 +26,10 @@ Emoji 复用 Flags 的图片，合计按唯一地址计算。
 
 ### 本轮复核与容量
 
-- Apple 近 72 小时检查 5,237/5,237 项，最近一次成功 5,205 项，最近失败 32 项。本轮查询成功 247/248 项。
+- Apple 近 72 小时检查 5,265/5,265 项，最近一次成功 5,233 项，最近失败 32 项。本轮查询成功 299/299 项。
 - [外链报告](Workflow-Data/External-Author-Quality-Report.json)中，订阅内未找到 8 项，低于 160 px 的原链 5,373 项。[Emoji](Workflow-Data/HD-Coverage-Report.json) 待重试 10 项，最近计划日期 2027-01-05。
-- Google 新增暂停。历史来源 8,598/12,000。总订阅上限 40,000 项，剩余 12,102 项。
-- 总订阅 距 70% 提示线还有 102 项。
+- Google 新增暂停。历史来源 8,598/12,000。总订阅上限 40,000 项，剩余 12,092 项。
+- 总订阅 距 70% 提示线还有 92 项。
 - Google 历史来源 距 80% 提示线还有 1,002 项。
 - Google-Play-History-Record.json 距 70% 提示线还有 175,600 字节。
 <!-- icon-release:end -->
